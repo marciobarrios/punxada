@@ -2,17 +2,20 @@ import { hasLocale } from "next-intl";
 import { defineRouting } from "next-intl/routing";
 
 export const routing = defineRouting({
-  locales: ["ca", "es"],
+  locales: ["ca", "es", "en"],
   defaultLocale: "ca",
   pathnames: {
     "/": "/",
-    "/pais/[slug]": "/pais/[slug]",
-    "/ruta": "/ruta",
-    "/llista": { ca: "/llista", es: "/lista" },
-    "/centres": { ca: "/centres", es: "/centros" },
-    "/fonts": { ca: "/fonts", es: "/fuentes" },
+    "/pais/[slug]": { ca: "/pais/[slug]", es: "/pais/[slug]", en: "/country/[slug]" },
+    "/ruta": { ca: "/ruta", es: "/ruta", en: "/route" },
+    "/llista": { ca: "/llista", es: "/lista", en: "/list" },
+    "/centres": { ca: "/centres", es: "/centros", en: "/centres" },
+    "/fonts": { ca: "/fonts", es: "/fuentes", en: "/sources" },
   },
 });
+
+/** Every language in its own words, so its readers find it whatever the page is in. */
+export const LANGUAGES: Record<Locale, string> = { ca: "Català", es: "Castellano", en: "English" };
 
 export type Locale = (typeof routing.locales)[number];
 

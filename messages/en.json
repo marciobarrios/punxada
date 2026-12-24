@@ -1,0 +1,467 @@
+{
+  "meta": {
+    "name": "Punxada",
+    "title": "Vaccines and medication before you travel",
+    "description": "What you need before travelling from Spain to each country: vaccines, malaria and yellow fever according to official sources, and the public centre that can see you."
+  },
+  "nav": {
+    "label": "Sections",
+    "map": "Map",
+    "route": "Route",
+    "centres": "Centres",
+    "sources": "Sources",
+    "language": "Language",
+    "skip": "Skip to content"
+  },
+  "home": {
+    "title": "Where to?",
+    "intro": "Vaccines and medication before travelling from Spain, with official data and the centre that can see you.",
+    "searchLabel": "Country you are going to",
+    "searchPlaceholder": "Type a country",
+    "searchEmpty": "We can’t find any country with that name.",
+    "searchClear": "Clear",
+    "searchGo": "Take a look",
+    "map": "World map with the countries coloured according to the chosen layer. The same information is in the table of countries, further down.",
+    "tableTitle": "All countries",
+    "tableIntro": "The same as the map says, country by country.",
+    "country": "Country",
+    "centresTitle": "And in Barcelona?",
+    "centresIntro": "These public centres offer travel health appointments in the city. You need to book at all of them.",
+    "centresAll": "See the {count} centres in Spain",
+    "routeTitle": "More than one country?",
+    "routeIntro": "The order matters: some countries only ask for the yellow fever certificate if you have been in a country that has the disease first.",
+    "routeGo": "Plan your route",
+    "stamp": "{count} countries"
+  },
+  "layers": {
+    "label": "What to show on the map",
+    "malaria": "Malaria",
+    "yellowFever": "Yellow fever",
+    "dengue": "Dengue",
+    "rabies": "Rabies",
+    "typhoid": "Typhoid",
+    "hepatitisA": "Hepatitis A"
+  },
+  "levels": {
+    "malaria": {
+      "high": "Preventive medication, in all or part of the country",
+      "mid": "Avoid mosquito bites",
+      "none": "No risk on the list",
+      "unknown": "No data"
+    },
+    "yellowFever": {
+      "high": "Present, in all or part of the country",
+      "mid": "Not present, but they may ask for the certificate",
+      "none": "They don’t ask for the certificate",
+      "unknown": "No data"
+    },
+    "dengue": {
+      "high": "The Ministry of Health warns about it",
+      "mid": "The Foreign Ministry mentions it",
+      "none": "Neither source mentions it",
+      "unknown": "No data"
+    },
+    "rabies": {
+      "high": "The Ministry of Health advises considering the vaccine, above all on trips of more than 30 days",
+      "mid": "The Foreign Ministry mentions it",
+      "none": "Neither source mentions it",
+      "unknown": "No data"
+    },
+    "typhoid": {
+      "high": "The Ministry of Health recommends the vaccine",
+      "mid": "The Foreign Ministry mentions it",
+      "none": "Neither source mentions it",
+      "unknown": "No data"
+    },
+    "hepatitisA": {
+      "high": "The Ministry of Health recommends the vaccine",
+      "mid": "The Foreign Ministry mentions it",
+      "none": "Neither source mentions it",
+      "unknown": "No data"
+    }
+  },
+  "short": {
+    "malaria": {
+      "high": "Medication",
+      "mid": "Bites",
+      "none": "No",
+      "unknown": "No data"
+    },
+    "yellowFever": {
+      "high": "Present",
+      "mid": "Certificate",
+      "none": "No",
+      "unknown": "No data"
+    },
+    "dengue": {
+      "high": "Health Ministry warns",
+      "mid": "Foreign Ministry note",
+      "none": "Not mentioned",
+      "unknown": "No data"
+    },
+    "rabies": {
+      "high": "To consider",
+      "mid": "Foreign Ministry note",
+      "none": "Not mentioned",
+      "unknown": "No data"
+    },
+    "typhoid": {
+      "high": "Recommended",
+      "mid": "Foreign Ministry note",
+      "none": "Not mentioned",
+      "unknown": "No data"
+    },
+    "hepatitisA": {
+      "high": "Recommended",
+      "mid": "Foreign Ministry note",
+      "none": "Not mentioned",
+      "unknown": "No data"
+    }
+  },
+  "regions": {
+    "label": "Area of the map",
+    "world": "World",
+    "africa": "Africa",
+    "americas": "Americas",
+    "caribbean": "Caribbean",
+    "asia": "Asia",
+    "europe": "Europe",
+    "oceania": "Oceania"
+  },
+  "card": {
+    "open": "See {country}",
+    "openShort": "See everything"
+  },
+  "countdown": {
+    "title": "When should you book?",
+    "intro": "Spain’s Ministry of Health recommends booking between 8 and 4 weeks before you leave.",
+    "source": "Source: Ministry of Health",
+    "date": "Departure date",
+    "empty": "Enter the day you leave and we’ll tell you when to book.",
+    "early": "You still have time",
+    "earlyText": "{days} days to go. Book your appointment between {from} and {to}.",
+    "now": "Book it now",
+    "nowText": "{days} days to go. The best time to book ends on {to}.",
+    "late": "Call today",
+    "lateText": "{days, plural, =0 {You leave today} one {# day to go} other {# days to go}}. Time is short, but call anyway and give the date: they can tell you what you still have time to do.",
+    "past": "That day has already passed",
+    "pastText": "If you are already back and have a fever, see a doctor and say where you have been.",
+    "centres": "Find a centre"
+  },
+  "country": {
+    "outline": "Outline of the country",
+    "facts": "In short",
+    "malaria": "Malaria",
+    "malariaFact": {
+      "everywhere": "There is a risk throughout the country. Ask about preventive medication.",
+      "medication": "There is a risk in some areas. Depending on where you go, you need preventive medication.",
+      "bites": "Low risk: avoiding mosquito bites is enough.",
+      "free": "Country certified malaria-free.",
+      "none": "The official list shows no risk.",
+      "unclear": "The official list does not include this territory. Ask at the centre."
+    },
+    "yellowFever": "Yellow fever",
+    "entry": {
+      "none": "They don’t ask for the certificate on entry.",
+      "fromRisk": "If you travel directly from Spain, they don’t ask for the certificate. They do ask for it if you have been in a country with yellow fever first.",
+      "all": "They ask everyone for the vaccination certificate, including people arriving from Spain.",
+      "unclear": "The official list does not make clear what they ask for on entry. Ask at the centre."
+    },
+    "age": "Applies from {months, plural, =12 {1 year} other {# months}} of age.",
+    "transit": "{hours, plural, =0 {Airport transits count too.} other {Airport transits of more than # hours count too.}}",
+    "advice": {
+      "yes": "The vaccine is recommended for going there.",
+      "someAreas": "The vaccine is recommended depending on the area you visit.",
+      "rarely": "The vaccine is not generally recommended, only in specific cases.",
+      "no": "The WHO does not recommend the vaccine for going there.",
+      "unclear": "We have no official recommendation about the vaccine."
+    },
+    "tenDays": "You need to have the vaccine at least 10 days before the trip, and a single dose lasts a lifetime. Only authorised centres give it.",
+    "vaccines": "Vaccines",
+    "noVaccines": "The Ministry of Health’s advice tool does not include this country. We don’t fill the gap: ask at the vaccination centre.",
+    "quote": "What the Ministry of Health says",
+    "quoteWho": "Text of the official list",
+    "quoteLanguage": "In English, as published by the Ministry of Health.",
+    "dated": "Data from {year}.",
+    "datedBefore": "Data from before {year}.",
+    "leaflet": "Ministry of Health leaflet (in Spanish)",
+    "types": {
+      "A": "Prevention A: avoid mosquito bites.",
+      "B": "Prevention B: avoid mosquito bites and take chloroquine, doxycycline, atovaquone-proguanil or mefloquine, depending on the area.",
+      "C": "Prevention C: avoid mosquito bites and take atovaquone-proguanil, doxycycline or mefloquine, depending on the area."
+    },
+    "prescription": "The health professional who sees you chooses the medicine and the dose. Start it before you leave and don’t stop when you get back until they tell you to.",
+    "contrast": "Other sources",
+    "contrastIntro": "We show them separately. If they don’t agree, ask at your appointment.",
+    "who": {
+      "label": "WHO, {year}",
+      "cases": "There are cases caught in the country.",
+      "zero": "No cases caught in the country.",
+      "certified": "Certified malaria-free.",
+      "never": "There has never been malaria, or it disappeared without specific measures."
+    },
+    "cdc": {
+      "label": "CDC, United States",
+      "medication": "Recommends preventive medication in some areas.",
+      "noMedication": "Does not recommend preventive medication.",
+      "areas": "Areas",
+      "link": "CDC page"
+    },
+    "disputedRisk": "The sources don’t agree: the list published by the Ministry of Health shows a risk, and the WHO counts no local cases in {year}.",
+    "disputedFree": "The sources don’t agree: the list published by the Ministry of Health shows no risk, and the WHO counts local cases in {year}.",
+    "knowlesi": "There is a malaria here that comes from monkeys, P. knowlesi, which the WHO counts separately.",
+    "notices": "What the Foreign Ministry says",
+    "noticesUpdated": "Page updated on {date}.",
+    "noticesIntro": "This is the official text from Spain’s Foreign Ministry, in Spanish and unedited. It is the source that is updated most often.",
+    "health": "Health",
+    "entryRequirements": "Vaccines and entry",
+    "general": "General notices",
+    "noNotices": "We have no Foreign Ministry page about this territory.",
+    "noNoticesDate": "Page with no update date.",
+    "readMaec": "Read it on the Foreign Ministry’s website",
+    "diseases": "Other risks",
+    "otherRequirements": "Other entry requirements",
+    "ask": "What you need to tell them",
+    "askText": "Pregnancy, children, allergies, illnesses or medication you take: they can change what is right for you. Take your vaccination record. We don’t ask you about any of this here, or store it.",
+    "route": "Add more countries",
+    "list": "Make the list for your appointment",
+    "sources": "Where this comes from",
+    "sourcesDate": "Consulted on {date}",
+    "map": "Back to the map",
+    "gaps": "This is what the Ministry of Health’s tool says, and it has gaps: a vaccine not being listed does not mean you don’t need it."
+  },
+  "groups": {
+    "everyone": {
+      "title": "For everyone",
+      "text": "The ones to keep up to date, wherever you travel.",
+      "stamp": "Up to date"
+    },
+    "recommended": {
+      "title": "Recommended",
+      "text": "The Ministry of Health recommends them if you haven’t had them.",
+      "stamp": "Recommended"
+    },
+    "depends": {
+      "title": "Depending on the trip",
+      "text": "They depend on what you do there: nature, animals, close contact with local people.",
+      "stamp": "To consider"
+    },
+    "longTrips": {
+      "title": "If you go for more than 30 days",
+      "text": "The Ministry of Health adds them when the trip is long.",
+      "stamp": "Long trip"
+    },
+    "special": {
+      "title": "Required in specific cases",
+      "text": "For pilgrims, or for people who live in a country with the disease. Read the official text.",
+      "stamp": "Specific case"
+    },
+    "mentioned": {
+      "title": "Also mentioned by the Foreign Ministry",
+      "text": "They appear in the Foreign Ministry’s text and not in the Ministry of Health’s tool. Ask about them at your appointment.",
+      "stamp": "Ask about it"
+    }
+  },
+  "vaccines": {
+    "tetanus": {
+      "name": "Tetanus and diphtheria",
+      "text": "A dirty wound is enough. You can get it at your local health centre."
+    },
+    "hepatitisA": {
+      "name": "Hepatitis A",
+      "text": "From contaminated food or water."
+    },
+    "hepatitisB": {
+      "name": "Hepatitis B",
+      "text": "From blood, sex, tattoos or medical care."
+    },
+    "typhoid": {
+      "name": "Typhoid",
+      "text": "From contaminated food or water."
+    },
+    "polio": {
+      "name": "Polio",
+      "text": "Where the virus is still circulating or may come back."
+    },
+    "meningitis": {
+      "name": "Meningitis",
+      "text": "In very crowded places and in close contact with people."
+    },
+    "cholera": {
+      "name": "Cholera",
+      "text": "For health workers, aid workers and areas with little clean water."
+    },
+    "rabies": {
+      "name": "Rabies",
+      "text": "From animal bites or scratches."
+    },
+    "japaneseEncephalitis": {
+      "name": "Japanese encephalitis",
+      "text": "From mosquitoes, above all in rural areas."
+    },
+    "tickEncephalitis": {
+      "name": "Tick-borne encephalitis",
+      "text": "From ticks, in woods and meadows."
+    },
+    "flu": {
+      "name": "Flu",
+      "text": "Through the air, as at home."
+    },
+    "yellowFever": {
+      "name": "Yellow fever",
+      "text": "From mosquitoes that bite during the day."
+    }
+  },
+  "diseases": {
+    "dengue": {
+      "name": "Dengue",
+      "text": "From mosquitoes that bite during the day: repellent and long sleeves."
+    },
+    "chikungunya": {
+      "name": "Chikungunya",
+      "text": "From the same mosquitoes as dengue."
+    },
+    "schistosomiasis": {
+      "name": "Schistosomiasis",
+      "text": "Don’t swim in freshwater rivers or lakes."
+    },
+    "chagas": {
+      "name": "Chagas disease",
+      "text": "From bugs that live in adobe walls."
+    },
+    "leishmaniasis": {
+      "name": "Leishmaniasis",
+      "text": "From the bite of a very small insect, the sandfly."
+    }
+  },
+  "route": {
+    "title": "Your route",
+    "intro": "Put the countries in the order you will visit them.",
+    "add": "Add a country",
+    "placeholder": "Type a country",
+    "empty": "There are no countries yet. Add the first one.",
+    "stops": "Stops",
+    "up": "Move {country} up",
+    "down": "Move {country} down",
+    "remove": "Remove {country}",
+    "date": "Departure date",
+    "long": "I’ll be away for more than 30 days",
+    "full": "You have reached the maximum of {max} countries.",
+    "yellowTitle": "Yellow fever, in this order",
+    "yellowIntro": "We assume you leave from Spain. Check airport transits too.",
+    "certificate": {
+      "all": "They ask everyone for the certificate.",
+      "after": "They will ask you for the certificate, because you visit {countries} first.",
+      "none": "According to the list, they don’t ask you for the certificate.",
+      "unclear": "The official list does not make it clear. Ask about it."
+    },
+    "avoid": "If you go there before {countries}, they won’t ask you for it. But the vaccine may still be advisable.",
+    "needs": "What you need to check",
+    "needsIntro": "Everything from all the countries on the route.",
+    "malariaNone": "No country on the route has a risk on the official list.",
+    "list": "Make the list for your appointment",
+    "share": "The route is kept in the address of this page: copy it to share it. We don’t store anything."
+  },
+  "list": {
+    "title": "List for your appointment",
+    "intro": "Print it or save it as a PDF and take it to the vaccination centre.",
+    "print": "Print the list",
+    "edit": "Change the route",
+    "empty": "First choose which countries you are going to.",
+    "emptyGo": "Plan your route",
+    "trip": "Trip",
+    "length": "Length",
+    "departure": "Departure",
+    "noDate": "No date",
+    "long": "More than 30 days",
+    "short": "Up to 30 days",
+    "vaccine": "Vaccine",
+    "why": "Where",
+    "stamp": "What the Ministry of Health says",
+    "have": "I’ve had it",
+    "malaria": "Malaria",
+    "malariaStamp": {
+      "medication": "Medication",
+      "bites": "Bites",
+      "unclear": "Ask about it"
+    },
+    "yellowStamp": {
+      "required": "Certificate",
+      "recommended": "Recommended",
+      "someAreas": "Some areas"
+    },
+    "askTitle": "Questions to ask",
+    "ask1": "Which vaccines am I missing, according to my vaccination record?",
+    "ask2": "Do I need malaria medication? Which one, and when do I start and finish it?",
+    "ask3": "What changes if I am pregnant, travel with children, have allergies or take medication?",
+    "ask4": "What do I do if an animal bites me or I have a fever, there or once I’m back?",
+    "notes": "Notes",
+    "footer": "Made with data from Spain’s Ministry of Health and the WHO consulted on {date}. It is for guidance and does not replace the appointment."
+  },
+  "centres": {
+    "title": "Where to get vaccinated",
+    "intro": "Public international vaccination centres in Spain. Call first: you need to book at all of them.",
+    "communities": "Regions",
+    "checked": "Checked on the official websites on {date}",
+    "unchecked": "Data from the Ministry, not checked one by one",
+    "uncheckedIntro": "Outside Catalonia we copy the Ministry of Health’s list, consulted on {date}. The texts are in Spanish. If a phone number doesn’t answer, look at their page.",
+    "ministryList": "The Ministry’s list",
+    "changed": "The Ministry’s list still has different details.",
+    "missing": "Not on the Ministry’s list.",
+    "book": "Book an appointment",
+    "website": "Website",
+    "phone": "Phone",
+    "noYellowFever": "Does not give the yellow fever vaccine",
+    "count": "{count, plural, one {# centre} other {# centres}}"
+  },
+  "sources": {
+    "title": "Where it all comes from",
+    "intro": "We copy official data and link to it. When a source says nothing, we say so and add nothing of our own.",
+    "used": "What we use from each source",
+    "consulted": "Consulted on {date}",
+    "open": "Open the source",
+    "sisaex": {
+      "name": "Spain’s Ministry of Health, advice for travellers",
+      "text": "Vaccines and other diseases for each country. It is the advice for an adult, with a short trip and one of more than 30 days. Some texts are more than ten years old."
+    },
+    "list": {
+      "name": "Spain’s Ministry of Health and WHO, country list 2023",
+      "text": "Malaria and yellow fever: risk, entry certificate and recommendation. It belongs to the WHO, under the CC BY-NC-SA 3.0 IGO licence."
+    },
+    "maec": {
+      "name": "Spain’s Foreign Ministry, travel recommendations",
+      "text": "Notices and health advice, quoted in Spanish and unedited. The Foreign Ministry points out that they are for guidance only."
+    },
+    "centres": {
+      "name": "International vaccination centres",
+      "text": "The Ministry of Health’s list. We have checked the ones in Catalonia one by one on Canal Salut and on each centre’s website."
+    },
+    "who": {
+      "name": "WHO, malaria data {year}",
+      "text": "Only for comparison: which countries have had local cases."
+    },
+    "cdc": {
+      "name": "CDC, United States",
+      "text": "Only to compare malaria, and with advice meant for travellers from the United States."
+    },
+    "limits": "What this website does not do",
+    "limit1": "It does not replace the appointment: it doesn’t know who you are, where you will sleep or which vaccines you have had.",
+    "limit2": "It is not instant: if there is a new outbreak, follow what the Foreign Ministry, the Ministry of Health and the centre say.",
+    "limit3": "It stores nothing about you. The route lives in the address of the page and nowhere else.",
+    "translated": "The vaccines, the risks and the names of diseases are our own translation. The official paragraphs appear as they are."
+  },
+  "footer": {
+    "disclaimer": "This website is for guidance and does not replace a visit to the vaccination centre.",
+    "independent": "An independent project, not an official website."
+  },
+  "error": {
+    "notFound": "This page does not exist",
+    "notFoundText": "The address may be misspelt. Look for the country on the map.",
+    "home": "Go to the map"
+  },
+  "routes": {
+    "mosquitoes": "From mosquitoes",
+    "animals": "From animals",
+    "food": "From food and water"
+  }
+}

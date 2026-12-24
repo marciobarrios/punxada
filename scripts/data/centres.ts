@@ -34,6 +34,7 @@ const title = (name: string) =>
 const NO_YELLOW_FEVER = {
   ca: "No administra la vacuna de la febre groga.",
   es: "No administra la vacuna de la fiebre amarilla.",
+  en: "Does not give the yellow fever vaccine.",
 };
 
 const ACCENTS: Record<string, string> = {
@@ -157,11 +158,11 @@ export function parseCentres(html: string, verifiedFile: string): Centre[] {
       city: place(postcode?.text ?? ""),
       phones: rest.filter((line) => phoneLine(line) && !/^fax/i.test(line.text)).flatMap((line) => phone(line.text)),
       email: /mailto:([^"?]+)/.exec(item)?.[1]?.trim() ?? null,
-      hours: hours ? { ca: hours, es: hours } : null,
+      hours: hours ? { ca: hours, es: hours, en: hours } : null,
       bookingUrl: booking,
       website: links.find((link) => link !== booking && !/maps\./.test(link)) ?? null,
       fee: null,
-      notes: note === null ? null : { ca: note, es: note },
+      notes: note === null ? null : { ca: note, es: note, en: note },
       yellowFever: null,
       checked: null,
     });
@@ -183,6 +184,7 @@ export function parseCentres(html: string, verifiedFile: string): Centre[] {
     notes: centre.notes && {
       ca: centre.notes.ca.replace(NO_YELLOW_FEVER.ca, "").trim(),
       es: centre.notes.es.replace(NO_YELLOW_FEVER.es, "").trim(),
+      en: centre.notes.en.replace(NO_YELLOW_FEVER.en, "").trim(),
     },
     yellowFever: !centre.notes?.ca.includes(NO_YELLOW_FEVER.ca),
     checked: {

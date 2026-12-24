@@ -65,11 +65,21 @@ test("says when to ask for the appointment", async ({ page }) => {
 
 test("keeps the page when the language changes", async ({ page }) => {
   await page.goto("/ca/pais/alemanya");
-  await page.getByRole("link", { name: "Castellano" }).click();
+  await page.getByRole("button", { name: "Idioma" }).click();
+  await expect(page.getByRole("menuitem", { name: "Català" })).toHaveAttribute("aria-current", "true");
+  await page.getByRole("menuitem", { name: "Castellano" }).click();
   await expect(page).toHaveURL(/\/es\/pais\/alemania$/);
   await expect(page.getByRole("heading", { level: 1, name: "Alemania" })).toBeVisible();
+  await page.getByRole("button", { name: "Idioma" }).click();
+  await page.getByRole("menuitem", { name: "English" }).click();
+  await expect(page).toHaveURL(/\/en\/country\/germany$/);
+  await expect(page.getByRole("heading", { level: 1, name: "Germany" })).toBeVisible();
   await page.goto("/ca/ruta?p=KE,TZ");
-  await page.getByRole("link", { name: "Castellano" }).click();
+  await page.getByRole("button", { name: "Idioma" }).press("Enter");
+  await expect(page.getByRole("menuitem", { name: "Català" })).toBeFocused();
+  await page.keyboard.press("ArrowDown");
+  await expect(page.getByRole("menuitem", { name: "Castellano" })).toBeFocused();
+  await page.keyboard.press("Enter");
   await expect(page).toHaveURL(/\/es\/ruta\?p=KE(,|%2C)TZ/);
 });
 
