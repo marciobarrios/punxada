@@ -25,7 +25,7 @@ export function LanguageMenu() {
       </Menu.Trigger>
       <Menu.Portal>
         <Menu.Positioner align="end" sideOffset={6} collisionPadding={12} className="z-50">
-          <Menu.Popup className="on-ink min-w-48 bg-ink text-lg font-semibold text-paper outline-none">
+          <Menu.Popup className="on-ink min-w-48 bg-ink p-1.5 text-lg font-semibold text-paper outline-none">
             <Languages />
           </Menu.Popup>
         </Menu.Positioner>
@@ -51,7 +51,7 @@ function Languages() {
       render={<Link href={href} locale={locale} />}
       lang={locale}
       aria-current={locale === current ? "true" : undefined}
-      className="flex min-h-11 items-center justify-between gap-6 px-5 py-2 outline-none data-highlighted:bg-sheet data-highlighted:text-ink"
+      className="flex min-h-11 items-center justify-between gap-6 px-3.5 py-2 outline-none data-highlighted:bg-sheet data-highlighted:text-ink"
     >
       {LANGUAGES[locale]}
       {locale === current && <Check aria-hidden strokeWidth={3} className="size-5" />}
