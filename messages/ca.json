@@ -128,6 +128,10 @@
     "europe": "Europa",
     "oceania": "Oceania"
   },
+  "zoom": {
+    "in": "Amplia el mapa",
+    "out": "Redueix el mapa"
+  },
   "card": {
     "open": "Veure {country}",
     "openShort": "Veure-ho tot"

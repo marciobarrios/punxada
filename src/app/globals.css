@@ -99,9 +99,53 @@
   }
 }
 
+/* A window to the map, never too low to see it: on a narrow screen it cuts the sides. */
+.map-frame {
+  position: relative;
+  width: 100%;
+  container-type: size;
+  aspect-ratio: 1600 / 707;
+  min-height: 25rem;
+  overflow: clip;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  touch-action: pan-y;
+}
+@media (width >= 64rem) {
+  .map-frame {
+    min-height: 20rem;
+  }
+}
+.map-frame[data-zoomed] {
+  touch-action: none;
+}
+.map-frame:active,
+.map-frame:active .map-country {
+  cursor: grabbing;
+}
+.map-sheet {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: max(100cqw, 100cqh * 1600 / 707);
+  aspect-ratio: 1600 / 707;
+  transform: translate(-50%, -50%);
+}
+/* Under the fingers the map moves with them, without delay. */
+.map-frame:not([data-gliding]) :is(.map-zoom, .map-ring, .map-tag) {
+  transition: none;
+}
 .map-zoom,
 .map-ring {
   transition: transform 0.7s cubic-bezier(0.3, 0, 0.1, 1);
+}
+/* The name travels with the ring. */
+.map-tag {
+  transition-property: left, top, translate;
+  transition-duration: 0.7s;
+  transition-timing-function: cubic-bezier(0.3, 0, 0.1, 1);
 }
 .map-ring {
   fill: none;
