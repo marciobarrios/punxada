@@ -8,16 +8,16 @@ import { MalariaSection } from "@/components/malaria-section";
 import { NoticesSection } from "@/components/notices-section";
 import { OfficialText } from "@/components/official-text";
 import { Section } from "@/components/section";
+import { StampRows } from "@/components/stamp-rows";
 import { VaccineGroups } from "@/components/vaccine-groups";
 import { YellowFeverSection } from "@/components/yellow-fever-section";
 import { Link, permanentRedirect } from "@/i18n/navigation";
 import { toLocale } from "@/i18n/routing";
 import { countries, countryOf, findBySlug, meta, outlineOf } from "@/lib/data";
 import { SOURCES } from "@/lib/links";
-import { paletteOf } from "@/lib/palette";
+import { rowsOf } from "@/lib/stamps";
 import type { Country, CountrySummary } from "@/lib/types";
 import { cn } from "@/lib/utils";
-import { reviewCount } from "@/lib/vaccines";
 
 type Props = PageProps<"/[locale]/pais/[slug]">;
 
@@ -45,6 +45,8 @@ export default async function CountryPage({ params }: Props) {
   return <CountryView summary={summary} country={country} outline={outline} />;
 }
 
+const ANCHORS: Partial<Record<string, string>> = { malaria: "#malaria", yellowFever: "#febre-groga" };
+
 type ViewProps = { summary: CountrySummary; country: Country; outline: string | null };
 
 function CountryView({ summary, country, outline }: ViewProps) {
@@ -53,74 +55,52 @@ function CountryView({ summary, country, outline }: ViewProps) {
   const name = summary.name[locale];
   // Long names break at their longest word, so that word decides the size.
   const longest = Math.max(...name.split(/[\s-]+/).map((word) => word.length));
-  const { malaria, yellowFever } = summary;
-  const facts = [
-    {
-      href: "#malaria",
-      title: t("country.malaria"),
-      text: t(
-        `country.malariaFact.${malaria.level === "medication" && malaria.everywhere ? "everywhere" : malaria.level}`,
-      ),
-    },
-    {
-      href: "#febre-groga",
-      title: t("country.yellowFever"),
-      text: yellowFever.entry === "all" ? t("country.entry.all") : t(`country.advice.${yellowFever.advice}`),
-    },
-    {
-      href: "#vacunes",
-      title: t("country.vaccines"),
-      text: t("country.vaccinesFact", { count: reviewCount(summary) }),
-    },
-  ];
+  const rows = rowsOf([summary], true);
   return (
-    <div data-palette={paletteOf(summary)}>
-      <div className="relative overflow-x-clip px-5 pb-10 sm:px-10">
-        {outline !== null && (
-          <svg
-            viewBox="0 0 600 600"
-            aria-hidden
-            className="absolute top-4 right-4 h-72 w-2/3 fill-risk lg:top-0 lg:right-10 lg:h-full lg:w-1/2"
-            preserveAspectRatio="xMaxYMid meet"
-          >
-            <path d={outline} />
-          </svg>
-        )}
-        <div className="relative flex min-h-96 flex-col justify-between gap-12 lg:min-h-128">
+    <>
+      <div className="leaf lg:grid lg:grid-cols-5">
+        <div className="flex flex-col gap-8 px-5 py-8 sm:px-10 lg:col-span-3 lg:py-12">
           <h1
             className={cn(
-              "min-h-60 max-w-6xl font-display text-balance",
-              longest <= 7 && name.length <= 9
-                ? "text-poster"
-                : longest <= 11
-                  ? "text-title"
-                  : "text-headline lg:text-8xl",
+              "type-display text-balance",
+              longest <= 8 && name.length <= 12 ? "text-poster" : longest <= 11 ? "text-title" : "text-headline",
             )}
           >
             {name}
           </h1>
-          <ul aria-label={t("country.facts")} className="grid gap-1.5 lg:grid-cols-3">
-            {facts.map(({ href, title, text }) => (
-              <li key={href}>
-                <a href={href} className="flex h-full flex-col gap-2 bg-paper p-6 hover:bg-pop">
-                  <span className="font-display text-3xl">{title}</span>
-                  <span className="text-lg leading-snug font-semibold">{text}</span>
-                </a>
-              </li>
-            ))}
-          </ul>
+          {outline !== null && (
+            <svg viewBox="-6 -6 612 612" aria-hidden className="mx-auto h-64 w-full grow lg:h-80">
+              <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                <rect width="2.5" height="9" fill="var(--color-ink)" />
+              </pattern>
+              <path
+                d={outline}
+                fill="url(#hatch)"
+                stroke="var(--color-ink)"
+                strokeWidth="3"
+                vectorEffect="non-scaling-stroke"
+              />
+            </svg>
+          )}
+          <p className="mt-auto flex flex-wrap gap-3">
+            <Link href={{ pathname: "/llista", query: { p: summary.iso } }} className={button({ className: "on-ink" })}>
+              {t("country.list")}
+            </Link>
+            <Link href={{ pathname: "/ruta", query: { p: summary.iso } }} className={button({ tone: "line" })}>
+              {t("country.route")}
+            </Link>
+          </p>
         </div>
-        <p className="relative mt-6 flex flex-wrap gap-3">
-          <Link href={{ pathname: "/llista", query: { p: summary.iso } }} className={button({ className: "on-ink" })}>
-            {t("country.list")}
-          </Link>
-          <Link href={{ pathname: "/ruta", query: { p: summary.iso } }} className={button({ tone: "paper" })}>
-            {t("country.route")}
-          </Link>
-        </p>
+        <div className="fold px-5 pb-8 sm:px-10 lg:col-span-2 lg:py-12">
+          {rows.length > 0 ? (
+            <StampRows rows={rows} label={t("country.facts")} href={({ id }) => ANCHORS[id] ?? "#vacunes"} />
+          ) : (
+            <p className="text-lead">{t("country.noVaccines")}</p>
+          )}
+        </div>
       </div>
 
-      <Section id="vacunes" title={t("country.vaccines")} className="bg-paper">
+      <Section id="vacunes" title={t("country.vaccines")}>
         {country.vaccines ? (
           <p className="mb-10 max-w-prose text-lg">{t("country.gaps")}</p>
         ) : (
@@ -132,11 +112,11 @@ function CountryView({ summary, country, outline }: ViewProps) {
       <YellowFeverSection country={country} summary={summary} />
       <NoticesSection maec={country.maec} />
       {country.diseases.length > 0 && (
-        <Section title={t("country.diseases")} className="bg-page">
-          <ul className="grid gap-1.5 md:grid-cols-2">
+        <Section title={t("country.diseases")}>
+          <ul className="grid pt-0.5 pl-0.5 md:grid-cols-2">
             {country.diseases.map(({ id, quote }) => (
-              <li key={id} className="bg-paper p-6 text-lg">
-                <h3 className="font-display text-3xl">{t(`diseases.${id}.name`)}</h3>
+              <li key={id} className="-mt-0.5 -ml-0.5 border-2 border-ink p-5 text-lg">
+                <h3 className="type-display text-3xl">{t(`diseases.${id}.name`)}</h3>
                 <p>{t(`diseases.${id}.text`)}</p>
                 <OfficialText title={t("country.quote")} lang="es">
                   <p>{quote}</p>
@@ -146,12 +126,12 @@ function CountryView({ summary, country, outline }: ViewProps) {
           </ul>
         </Section>
       )}
-      <Section title={t("country.ask")} className="bg-pop">
+      <Section title={t("country.ask")}>
         <p className="max-w-prose text-lead">{t("country.askText")}</p>
       </Section>
       <Countdown />
       <CountrySources country={country} />
-    </div>
+    </>
   );
 }
 
@@ -175,7 +155,7 @@ function CountrySources({ country }: { country: Country }) {
     country.cdc && { href: country.cdc.url, name: t("sources.cdc.name"), date: meta.cdc },
   ].filter((source) => source !== null && source !== undefined);
   return (
-    <Section title={t("country.sources")} className="bg-page">
+    <Section title={t("country.sources")}>
       <ul className="flex flex-col gap-3 text-lg">
         {sources.map(({ href, name, date }) => (
           <li key={href}>

@@ -1,6 +1,6 @@
 import { defineConfig, devices } from "@playwright/test";
 
-const port = 3211;
+const port = Number(process.env.PORT ?? 3211);
 
 /** Runs against a production build: `pnpm build` first. */
 export default defineConfig({

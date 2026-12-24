@@ -8,7 +8,7 @@ export function NoticesSection({ maec }: { maec: Country["maec"] }) {
   const format = useFormatter();
   if (maec === null) {
     return (
-      <Section title={t("notices")} className="bg-paper">
+      <Section title={t("notices")} loose>
         <p className="text-lead">{t("noNotices")}</p>
       </Section>
     );
@@ -22,13 +22,13 @@ export function NoticesSection({ maec }: { maec: Country["maec"] }) {
     ? t("noticesUpdated", { date: format.dateTime(new Date(maec.updated), { dateStyle: "long" }) })
     : t("noNoticesDate");
   return (
-    <Section id="exteriors" title={t("notices")} intro={`${t("noticesIntro")} ${updated}`} className="bg-paper">
-      <div className="border-t-3 border-ink">
+    <Section id="exteriors" title={t("notices")} intro={`${t("noticesIntro")} ${updated}`} loose>
+      <div className="border-t-2 border-ink">
         {parts
           .filter(({ blocks }) => blocks.length > 0)
           .map(({ title, blocks, open }) => (
-            <details key={title} open={open} className="border-b-3 border-ink">
-              <summary className="py-4 font-display text-3xl">
+            <details key={title} open={open} className="border-b-2 border-ink">
+              <summary className="py-4 type-display text-3xl">
                 <h3 className="inline">{title}</h3>
               </summary>
               <div className="pb-6">

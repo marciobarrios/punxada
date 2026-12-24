@@ -1,18 +1,38 @@
+import type { Tone } from "@/lib/stamps";
 import { cn } from "@/lib/utils";
 
 const TONES = { red: "text-stamp-red", blue: "text-stamp-blue", violet: "text-stamp-violet" };
-export type Tone = keyof typeof TONES;
 const TILTS = ["-rotate-5", "rotate-3", "-rotate-3", "rotate-4", "-rotate-2"];
+const SIZES = {
+  sm: "px-3 py-2 text-base",
+  md: "px-5 py-2.5 text-xl max-sm:whitespace-nowrap print:px-3 print:py-1.5 print:text-base",
+  lg: "px-7 py-5 text-3xl sm:text-4xl",
+};
 
-/** An ink stamp, like the ones of the yellow vaccination booklet. Each one lands a bit crooked. */
-export function Stamp({ tone, index, children }: { tone: Tone; index: number; children: React.ReactNode }) {
+type Props = {
+  tone: Tone;
+  /** Its place among the others: each one lands a bit crooked, and after the one before. */
+  index: number;
+  size?: keyof typeof SIZES;
+  /** Comes down on the paper when it appears. */
+  press?: boolean;
+  className?: string;
+  children: React.ReactNode;
+};
+
+/** An ink stamp, like the ones of the yellow vaccination booklet. */
+export function Stamp({ tone, index, size = "md", press, className, children }: Props) {
   return (
     <span
       className={cn(
-        "stamp inline-block px-5 py-2.5 text-xl leading-none font-extrabold max-sm:whitespace-nowrap print:px-3 print:py-1.5 print:text-base",
+        "stamp inline-block leading-none font-extrabold",
+        SIZES[size],
         TONES[tone],
         TILTS[index % TILTS.length],
+        press && "animate-press",
+        className,
       )}
+      style={press ? { animationDelay: `${index * 45}ms` } : undefined}
     >
       {children}
     </span>

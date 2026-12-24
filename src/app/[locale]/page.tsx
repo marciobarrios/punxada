@@ -26,10 +26,10 @@ function HomePage() {
       <Explorer countries={mapCountries(locale)} />
       <Countdown />
       <CountryTable />
-      <section className="bg-risk px-5 py-14 sm:px-10 lg:py-20">
-        <h2 className="font-display text-headline text-paper">{t("centresTitle")}</h2>
-        <p className="mt-3 max-w-prose text-lead text-paper">{t("centresIntro")}</p>
-        <div className="mt-8 grid gap-1.5 md:grid-cols-2 xl:grid-cols-4">
+      <section className="leaf px-5 py-8 sm:px-10 lg:py-12">
+        <h2 className="type-display text-headline">{t("centresTitle")}</h2>
+        <p className="mt-3 max-w-prose text-lead">{t("centresIntro")}</p>
+        <div className="mt-8 grid pt-0.5 pl-0.5 md:grid-cols-2 xl:grid-cols-4">
           {barcelona.map((centre) => (
             <CentreCard key={centre.id} centre={centre} />
           ))}
@@ -38,8 +38,8 @@ function HomePage() {
           {t("centresAll", { count: centres.length })}
         </Link>
       </section>
-      <section className="bg-pop px-5 py-14 sm:px-10 lg:py-20">
-        <h2 className="font-display text-headline">{t("routeTitle")}</h2>
+      <section className="leaf px-5 py-8 sm:px-10 lg:py-12">
+        <h2 className="type-display text-headline">{t("routeTitle")}</h2>
         <p className="mt-3 max-w-prose text-lead">{t("routeIntro")}</p>
         <Link href="/ruta" className={button({ className: "on-ink mt-6" })}>
           {t("routeGo")}

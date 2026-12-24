@@ -18,10 +18,10 @@ export function VaccineGroups({ vaccines, mentions }: { vaccines: Array<Vaccine>
           <section key={group}>
             <h3 className="text-2xl font-extrabold">{t(`groups.${group}.title`)}</h3>
             <p className="max-w-prose text-lg">{t(`groups.${group}.text`)}</p>
-            <ul className="mt-4 border-t-3 border-ink">
+            <ul className="mt-4 border-t-2 border-ink">
               {list.map(({ id, quote }) => (
-                <li key={id} className="grid gap-x-8 border-b-3 border-ink py-4 md:grid-cols-2">
-                  <h4 className="font-display text-3xl">{t(`vaccines.${id}.name`)}</h4>
+                <li key={id} className="grid gap-x-8 border-b-2 border-ink py-4 md:grid-cols-2">
+                  <h4 className="type-display text-3xl">{t(`vaccines.${id}.name`)}</h4>
                   <div className="text-lg">
                     <p>{t(`vaccines.${id}.text`)}</p>
                     <OfficialText title={t("country.quote")} lang="es">
@@ -40,10 +40,10 @@ export function VaccineGroups({ vaccines, mentions }: { vaccines: Array<Vaccine>
         );
       })}
       {mentioned.length > 0 && (
-        <section className="bg-pop p-6">
+        <section className="border-3 border-dashed border-ink p-6">
           <h3 className="text-2xl font-extrabold">{t("groups.mentioned.title")}</h3>
           <p className="max-w-prose text-lg">{t("groups.mentioned.text")}</p>
-          <ul className="mt-4 flex flex-wrap gap-x-8 gap-y-2 font-display text-3xl">
+          <ul className="mt-4 flex flex-wrap gap-x-8 gap-y-2 type-display text-3xl">
             {mentioned.map((id) => (
               <li key={id}>{t(`vaccines.${id}.name`)}</li>
             ))}

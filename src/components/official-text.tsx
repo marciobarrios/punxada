@@ -13,7 +13,7 @@ export function OfficialText({
   return (
     <details className="mt-3">
       <summary className="inline-block font-bold underline decoration-2 underline-offset-4">{title}</summary>
-      <blockquote lang={lang} className="mt-3 max-w-prose border-l-6 border-risk pl-4">
+      <blockquote lang={lang} className="mt-3 max-w-prose bg-paper p-4">
         {children}
       </blockquote>
     </details>

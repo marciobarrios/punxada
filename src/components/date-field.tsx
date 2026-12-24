@@ -14,7 +14,7 @@ export function DateField({ label, value, onChange }: Props) {
         type="date"
         value={value}
         onChange={(event) => onChange(event.target.value)}
-        className="h-18 w-full max-w-80 bg-paper px-5 text-2xl font-semibold text-ink"
+        className="h-18 w-full max-w-80 border-3 border-ink bg-paper px-5 text-2xl font-semibold text-ink"
       />
     </div>
   );
