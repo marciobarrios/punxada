@@ -1,0 +1,13 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "printWidth": 120,
+  "ignorePatterns": [
+    "AGENTS.md",
+    "data/**",
+    "pnpm-lock.yaml",
+    "src/components/ui/**",
+    "src/data/**",
+    "src/lib/database.types.ts",
+    "supabase/migrations/**"
+  ]
+}

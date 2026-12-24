@@ -1,0 +1,12 @@
+node_modules
+.next
+.vercel
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+test-results
+playwright-report
+# Pages downloaded by scripts/data/download.ts; src/data/*.json is built from them.
+data/raw
+data/*.log
