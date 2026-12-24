@@ -9,7 +9,7 @@ export function Stamp({ tone, index, children }: { tone: Tone; index: number; ch
   return (
     <span
       className={cn(
-        "stamp inline-block px-5 py-2.5 text-xl leading-none font-extrabold",
+        "stamp inline-block px-5 py-2.5 text-xl leading-none font-extrabold max-sm:whitespace-nowrap print:px-3 print:py-1.5 print:text-base",
         TONES[tone],
         TILTS[index % TILTS.length],
       )}

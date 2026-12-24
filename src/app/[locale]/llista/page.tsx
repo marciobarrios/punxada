@@ -121,7 +121,7 @@ function Booklet({ trip }: { trip: Trip }) {
   const long = (date: string) => format.dateTime(new Date(`${date}T12:00:00Z`), { dateStyle: "long" });
   const names = trip.stops.map((iso) => summaryOf(iso).name[locale]);
   const missing = trip.stops.filter((iso) => summaryOf(iso).vaccines.length === 0);
-  const cell = "border-3 border-booklet-ink p-4 text-left align-top";
+  const cell = "border-3 border-booklet-ink p-4 text-left align-top print:border-2 print:px-3 print:py-1.5";
   return (
     <div className="px-3 pb-16 sm:px-10 print:p-0">
       <StampInk />
@@ -132,24 +132,28 @@ function Booklet({ trip }: { trip: Trip }) {
           {t("list.edit")}
         </Link>
       </div>
-      <article className="mx-auto max-w-6xl rounded-l-lg rounded-r-3xl bg-booklet p-5 text-booklet-ink sm:p-10 print:rounded-none print:bg-paper print:p-0">
-        <h1 className="text-4xl leading-none font-extrabold tracking-tight sm:text-6xl">{t("list.title")}</h1>
-        <dl className="mt-8 grid border-3 border-booklet-ink sm:grid-cols-4 print:grid-cols-4">
-          <div className="border-booklet-ink p-4 max-sm:border-b-3 sm:col-span-2 sm:border-r-3 print:col-span-2">
+      <article className="mx-auto max-w-6xl rounded-l-lg rounded-r-3xl bg-booklet p-5 text-booklet-ink sm:p-10 print:rounded-none print:text-sm print:bg-paper print:p-0">
+        <h1 className="text-4xl leading-none font-extrabold tracking-tight sm:text-6xl print:text-4xl">
+          {t("list.title")}
+        </h1>
+        <dl className="mt-8 grid border-3 print:mt-4 border-booklet-ink sm:grid-cols-4 print:grid-cols-4">
+          <div className="border-booklet-ink p-4 print:p-2 max-sm:border-b-3 sm:col-span-2 sm:border-r-3 print:col-span-2">
             <dt>{t("list.trip")}</dt>
-            <dd className="text-2xl font-bold">{format.list(names, { type: "unit" })}</dd>
+            <dd className="text-2xl font-bold print:text-base">{format.list(names, { type: "unit" })}</dd>
           </div>
-          <div className="border-booklet-ink p-4 max-sm:border-b-3 sm:border-r-3">
+          <div className="border-booklet-ink p-4 print:p-2 max-sm:border-b-3 sm:border-r-3">
             <dt>{t("list.departure")}</dt>
-            <dd className="text-2xl font-bold">{trip.date === null ? t("list.noDate") : long(trip.date)}</dd>
+            <dd className="text-2xl font-bold print:text-base">
+              {trip.date === null ? t("list.noDate") : long(trip.date)}
+            </dd>
           </div>
-          <div className="p-4">
-            <dt>{t("list.trip")}</dt>
-            <dd className="text-2xl font-bold">{t(trip.long ? "list.long" : "list.short")}</dd>
+          <div className="p-4 print:p-2">
+            <dt>{t("list.length")}</dt>
+            <dd className="text-2xl font-bold print:text-base">{t(trip.long ? "list.long" : "list.short")}</dd>
           </div>
         </dl>
 
-        <table className="mt-6 w-full border-collapse max-sm:block">
+        <table className="mt-6 w-full border-collapse max-sm:block print:mt-3">
           <thead className="max-sm:sr-only">
             <tr>
               <th scope="col" className={cell}>
@@ -165,9 +169,9 @@ function Booklet({ trip }: { trip: Trip }) {
           </thead>
           <tbody className="max-sm:block">
             {rows.map((row, index) => (
-              <tr key={row.key} className="break-inside-avoid max-sm:mb-3 max-sm:grid max-sm:grid-cols-2">
-                <th scope="row" className={`${cell} font-medium max-sm:col-span-2 max-sm:border-b-0`}>
-                  <span className="block text-2xl leading-tight font-bold">{row.title}</span>
+              <tr key={row.key} className="break-inside-avoid max-sm:mb-3 max-sm:grid max-sm:grid-cols-3">
+                <th scope="row" className={`${cell} font-medium max-sm:col-span-3 max-sm:border-b-0`}>
+                  <span className="block text-2xl leading-tight font-bold print:text-lg">{row.title}</span>
                   {row.text}
                   {row.where.length > 0 && trip.stops.length > 1 && (
                     <span className="block font-bold">
@@ -175,13 +179,13 @@ function Booklet({ trip }: { trip: Trip }) {
                     </span>
                   )}
                 </th>
-                <td className={`${cell} align-middle max-sm:border-r-0`}>
+                <td className={`${cell} align-middle max-sm:col-span-2 max-sm:border-r-0`}>
                   <Stamp tone={row.tone} index={index}>
                     {row.stamp}
                   </Stamp>
                 </td>
                 <td className={cell}>
-                  <span aria-hidden className="block size-9 border-3 border-booklet-ink" />
+                  <span aria-hidden className="block size-9 border-3 border-booklet-ink print:size-6 print:border-2" />
                 </td>
               </tr>
             ))}
@@ -193,16 +197,16 @@ function Booklet({ trip }: { trip: Trip }) {
           </p>
         ))}
 
-        <div className="mt-8 grid gap-6 sm:grid-cols-2 print:grid-cols-2">
+        <div className="mt-8 grid gap-6 sm:grid-cols-2 print:mt-4 print:grid-cols-2">
           <section className="break-inside-avoid">
             <h2 className="text-2xl font-bold">{t("list.askTitle")}</h2>
-            <ul className="mt-2 flex list-disc flex-col gap-1.5 pl-5 text-lg">
+            <ul className="mt-2 flex list-disc flex-col gap-1.5 pl-5 text-lg print:text-sm">
               {(["ask1", "ask2", "ask3", "ask4"] as const).map((key) => (
                 <li key={key}>{t(`list.${key}`)}</li>
               ))}
             </ul>
           </section>
-          <section className="min-h-48 break-inside-avoid border-3 border-booklet-ink p-4">
+          <section className="min-h-48 break-inside-avoid print:min-h-32 border-3 border-booklet-ink p-4">
             <h2 className="text-2xl font-bold">{t("list.notes")}</h2>
           </section>
         </div>

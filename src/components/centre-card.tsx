@@ -43,7 +43,7 @@ export function CentreCard({ centre }: { centre: Centre }) {
         </a>
       )}
       {hours && <p lang={lang}>{hours[locale]}</p>}
-      {fee && <p>{fee[locale]}</p>}
+      {fee && <p>{fee[locale].replaceAll(" €", "\u00A0€")}</p>}
       {notes && <p lang={lang}>{notes[locale]}</p>}
       {centre.yellowFever === false && <p className="self-start bg-pop px-2 py-1 font-bold">{t("noYellowFever")}</p>}
       {(bookingUrl ?? website) && (
