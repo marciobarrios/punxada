@@ -76,7 +76,7 @@ export function Explorer({ countries }: { countries: Array<MapCountry> }) {
       </div>
 
       <p className="sr-only">{t("home.map")}</p>
-      <div className="mt-6 lg:absolute lg:inset-x-0 lg:bottom-0 lg:mt-0">
+      <div className="mt-6 lg:absolute lg:inset-0 lg:mt-0 lg:flex lg:flex-col lg:justify-end lg:overflow-clip">
         <WorldMap
           region={region}
           countries={Object.fromEntries(
