@@ -5,6 +5,8 @@ import { useState } from "react";
 import { Link, useRouter } from "@/i18n/navigation";
 import { ROUTE_NAMES, ROUTES } from "@/lib/layers";
 import type { Layer, Level } from "@/lib/layers";
+import { REGION_NAMES } from "@/lib/map-view";
+import type { MapView } from "@/lib/map-view";
 import type { Row } from "@/lib/stamps";
 import { cn } from "@/lib/utils";
 import { button } from "./button";
@@ -12,8 +14,7 @@ import { CountrySearch } from "./country-search";
 import type { SearchItem } from "./country-search";
 import { Stamp } from "./stamp";
 import { StampRows } from "./stamp-rows";
-import { REGION_NAMES, WorldMap } from "./world-map";
-import type { Region } from "./world-map";
+import { WorldMap } from "./world-map";
 
 export type MapCountry = SearchItem & { levels: Record<Layer, Level>; rows: Array<Row> };
 
@@ -24,7 +25,7 @@ export function Explorer({ countries }: { countries: Array<MapCountry> }) {
   const t = useTranslations();
   const router = useRouter();
   const [layer, setLayer] = useState<Layer>("malaria");
-  const [region, setRegion] = useState<Region>("world");
+  const [view, setView] = useState<MapView>("world");
   const [selected, setSelected] = useState("KE");
   const [picked, setPicked] = useState<MapCountry | null>(null);
   const country = countries.find(({ iso }) => iso === selected) ?? countries[0];
@@ -55,7 +56,7 @@ export function Explorer({ countries }: { countries: Array<MapCountry> }) {
             placeholder={t("home.searchPlaceholder")}
             value={picked}
             onPick={(item) => {
-              setRegion("world");
+              setView("world");
               select(item.iso);
             }}
             className="min-w-0 grow"
@@ -68,7 +69,8 @@ export function Explorer({ countries }: { countries: Array<MapCountry> }) {
         <p className="sr-only">{t("home.map")}</p>
         <div className="relative -mx-5 sm:mx-0">
           <WorldMap
-            region={region}
+            view={view}
+            onView={setView}
             countries={Object.fromEntries(
               countries.map(({ iso, label, levels }) => [iso, { name: label, level: levels[layer] }]),
             )}
@@ -79,8 +81,8 @@ export function Explorer({ countries }: { countries: Array<MapCountry> }) {
           <p
             aria-hidden
             className={cn(
-              "pointer-events-none px-5 pt-2 sm:px-0 lg:absolute lg:bottom-0 lg:left-0",
-              region !== "world" && "lg:hidden",
+              "pointer-events-none px-5 pt-2 sm:px-0 xl:absolute xl:bottom-0 xl:left-0",
+              view !== "world" && "xl:hidden",
             )}
           >
             <Stamp key={layer} tone="red" index={0} press className="px-7 py-5 text-2xl sm:text-3xl">
@@ -102,8 +104,8 @@ export function Explorer({ countries }: { countries: Array<MapCountry> }) {
                 type="radio"
                 name="region"
                 value={name}
-                checked={name === region}
-                onChange={() => setRegion(name)}
+                checked={name === view}
+                onChange={() => setView(name)}
                 className="sr-only"
               />
               {t(`regions.${name}`)}

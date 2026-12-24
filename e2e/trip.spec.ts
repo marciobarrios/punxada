@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import type { Page } from "@playwright/test";
 
 test("finds a country and opens its page", async ({ page }) => {
   await page.goto("/");
@@ -29,6 +30,91 @@ test("picks a country on the map and changes what it shows", async ({ page }) =>
   await expect(page.locator('[data-iso="TZ"]')).toHaveAttribute("data-level", "mid");
   await page.getByRole("radio", { name: "Hepatitis A" }).check({ force: true });
   await expect(page.locator('[data-iso="FR"]')).toHaveAttribute("data-level", "none");
+});
+
+const zoomOf = (page: Page) =>
+  page.locator(".map-zoom").evaluate((element) => Number(getComputedStyle(element).getPropertyValue("--zoom")));
+
+test("drags and zooms the map without choosing a country", async ({ page }) => {
+  await page.goto("/ca");
+  const map = page.locator(".map-frame");
+  await page.getByRole("button", { name: "Amplia el mapa" }).click();
+  await expect.poll(() => zoomOf(page)).toBeCloseTo(1.8);
+  const box = (await map.boundingBox())!;
+  const [x, y] = [box.x + box.width / 2, box.y + box.height / 2];
+  const before = await page.locator(".map-zoom").getAttribute("style");
+  await page.mouse.move(x, y);
+  await page.mouse.down();
+  await page.mouse.move(x - 80, y - 20, { steps: 4 });
+  await page.mouse.up();
+  await expect(page.locator(".map-zoom")).not.toHaveAttribute("style", before!);
+  await expect(page.locator(".map-tag")).toHaveText("Kenya");
+  await page.keyboard.down("Control");
+  await page.mouse.wheel(0, -50);
+  await page.keyboard.up("Control");
+  await expect.poll(() => zoomOf(page)).toBeGreaterThan(2);
+  await page.getByText("Món", { exact: true }).click();
+  await expect.poll(() => zoomOf(page)).toBe(1);
+});
+
+/** Real fingers: the browser decides whether they are for the page or for the map. */
+async function touchOf(page: Page) {
+  const cdp = await page.context().newCDPSession(page);
+  return (type: "touchStart" | "touchMove" | "touchEnd", ...points: Array<[number, number]>) =>
+    cdp.send("Input.dispatchTouchEvent", { type, touchPoints: points.map(([x, y], id) => ({ x, y, id })) });
+}
+
+test.describe("on a phone", () => {
+  test.use({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true });
+
+  test("scrolls the page over the map until it is zoomed", async ({ page }) => {
+    await page.goto("/ca");
+    const box = (await page.locator(".map-frame").boundingBox())!;
+    const [x, y] = [box.x + box.width / 2, box.y + 200];
+    const touch = await touchOf(page);
+    await touch("touchStart", [x, y]);
+    for (const step of [20, 60, 100, 140]) {
+      await touch("touchMove", [x, y - step]);
+    }
+    await touch("touchEnd");
+    await expect.poll(() => page.evaluate(() => scrollY)).toBeGreaterThan(50);
+    expect(await zoomOf(page)).toBe(1);
+  });
+
+  test("pinches the map, drags it and picks a country", async ({ page }) => {
+    await page.goto("/ca");
+    const map = page.locator(".map-frame");
+    await map.scrollIntoViewIfNeeded();
+    const box = (await map.boundingBox())!;
+    const [x, y] = [box.x + box.width / 2, box.y + box.height / 2];
+    const touch = await touchOf(page);
+
+    await touch("touchStart", [x - 30, y], [x + 30, y]);
+    for (const spread of [45, 60, 75, 90]) {
+      await touch("touchMove", [x - spread, y], [x + spread, y]);
+    }
+    await touch("touchEnd");
+    await expect.poll(() => zoomOf(page)).toBeCloseTo(3, 0);
+    expect(await page.evaluate(() => window.visualViewport?.scale)).toBe(1);
+
+    const [before, scroll] = [
+      await page.locator(".map-zoom").getAttribute("style"),
+      await page.evaluate(() => scrollY),
+    ];
+    await touch("touchStart", [x, y]);
+    for (const step of [15, 30, 45, 60]) {
+      await touch("touchMove", [x, y + step]);
+    }
+    await touch("touchEnd");
+    await expect(page.locator(".map-zoom")).not.toHaveAttribute("style", before!);
+    expect(await page.evaluate(() => scrollY)).toBe(scroll);
+    await expect(page.locator(".map-tag")).toHaveText("Kenya");
+
+    // Chrome ignores a tap right after a drag, in case it is there to stop the movement.
+    await page.waitForTimeout(300);
+    await page.touchscreen.tap(x, y);
+    await expect(page.locator(".map-tag")).not.toHaveText("Kenya");
+  });
 });
 
 test("warns about yellow fever only when the order calls for it", async ({ page }) => {
