@@ -25,7 +25,18 @@
   "status": "cases",
   "year": 2025
  },
- "cdc": null,
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/philippines",
+  "areas": [
+   "Province of Palawan and the Mindanao Island group",
+   "No malaria transmission in metropolitan Manila (the capital) or other urban areas"
+  ],
+  "prophylaxis": [
+   "Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
  "vaccines": [
   {
    "id": "tetanus",

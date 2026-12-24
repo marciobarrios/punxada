@@ -26,7 +26,20 @@
   "status": "cases",
   "year": 2025
  },
- "cdc": null,
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/peru",
+  "areas": [
+   "All areas of the country <2,500 m (<8,200 ft) elevation east of the Andes, including the cities of Iquitos and Puerto Maldonado",
+   "Rare cases in Tumbes and Piura regions",
+   "No malaria transmission in the following areas: Lima Province; the cities of Arequipa, Ica, Moquegua, Nazca, Puno, or Tacna; the highland tourist areas (the city of Cusco, Machu Picchu, Lake Titicaca); along the central and southern Pacific Coast"
+  ],
+  "prophylaxis": [
+   "Areas <2,500m (<8,200 ft) elevation east of the Andes (see map): Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine",
+   "All other areas with malaria transmission (see map): No chemoprophylaxis recommended (insect bite precautions and mosquito avoidance only)"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
  "vaccines": [
   {
    "id": "tetanus",

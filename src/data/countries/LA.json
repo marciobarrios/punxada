@@ -25,7 +25,20 @@
   "status": "cases",
   "year": 2025
  },
- "cdc": null,
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/laos",
+  "areas": [
+   "Present in the southern part of the country in the provinces of Attapeu, Champasak, Khammouane, Salavan, Savannakhet, and Sekong",
+   "Rare cases in the northern part of the country",
+   "None in the cities of Luang Prabang and Vientiane (the capital)"
+  ],
+  "prophylaxis": [
+   "In the provinces of Attapeu, Champasak, Khammouane, Salavan, Savannakhet, and Sekong: Atovaquone-proguanil, doxycycline, tafenoquine",
+   "Northern part of the country: No chemoprophylaxis recommended (insect bite precautions and mosquito avoidance only)"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
  "vaccines": [
   {
    "id": "tetanus",

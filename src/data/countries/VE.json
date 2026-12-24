@@ -26,7 +26,17 @@
   "status": "cases",
   "year": 2025
  },
- "cdc": null,
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/venezuela",
+  "areas": [
+   "All areas <1,700 m (<5,600 ft) elevation and Angel Falls"
+  ],
+  "prophylaxis": [
+   "Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
  "vaccines": [
   {
    "id": "tetanus",

@@ -25,7 +25,20 @@
   "status": "cases",
   "year": 2025
  },
- "cdc": null,
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/vietnam",
+  "areas": [
+   "Rural areas only; rare cases in the Mekong and Red River Deltas",
+   "None in the cities of Da Nang, Hai Phong, Hanoi, Ho Chi Minh City (Saigon), Nha Trang, and Quy Nhon"
+  ],
+  "prophylaxis": [
+   "Provinces of B&igrave;nh Dương, B&igrave;nh Phước, Đắk Lắk, Đắk N&ocirc;ng, Gia Lai, Khánh H&ograve;a, Kon Tum, L&acirc;m Đồng, Ninh Thuận, T&acirc;y Ninh: Atovaquone-proguanil, doxycycline, tafenoquine",
+   "All other areas with malaria transmission (except Mekong and Red River Deltas): Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine",
+   "Mekong and Red River Deltas: No chemoprophylaxis recommended (insect bite precautions and mosquito avoidance only)"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
  "vaccines": [
   {
    "id": "tetanus",

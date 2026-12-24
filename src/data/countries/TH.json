@@ -26,7 +26,20 @@
   "status": "cases",
   "year": 2025
  },
- "cdc": null,
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/thailand",
+  "areas": [
+   "Primarily the provinces that border Burma (Myanmar), Cambodia (rare cases in Buri Ram Province), and Malaysia (especially in the rural forest and forest-fringe areas of these provinces)",
+   "Rare to few cases in other parts of Thailand, including the cities of Bangkok (the capital), Chiang Mai, and Chiang Rai, or on the islands of Koh Pha Ngan, Koh Samui, or Phuket",
+   "No malaria transmission on the islands of Krabi Province (Koh Lanta, Koh Phi Phi, Koh Yao Noi, Koh Yao Yai) or in Pattaya City"
+  ],
+  "prophylaxis": [
+   "Provinces that border Burma (Myanmar), Cambodia (except Buri Ram Province), and Malaysia: Atovaquone-proguanil, doxycycline, tafenoquine",
+   "All other areas with malaria transmission (including Buri Ram province): No chemoprophylaxis recommended (insect bite precautions and mosquito avoidance only)"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
  "vaccines": [
   {
    "id": "tetanus",

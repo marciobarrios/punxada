@@ -25,7 +25,18 @@
   "status": "zero",
   "year": 2025
  },
- "cdc": null,
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/saudi-arabia",
+  "areas": [
+   "Asir and Jazan (also spelled Jizan) Regions near the Yemen border only",
+   "No malaria transmission in the cities of Jeddah, Mecca, Medina, Riyadh (the capital), or Ta’if"
+  ],
+  "prophylaxis": [
+   "Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
  "vaccines": [
   {
    "id": "tetanus",

@@ -25,7 +25,22 @@
   "status": "cases",
   "year": 2025
  },
- "cdc": null,
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/south-africa",
+  "areas": [
+   "Along the border with Mozambique and Zimbabwe",
+   "KwaZulu-Natal Province: uMkhanyakude District; the districts of King Cetshwayo and Zululand (few cases)",
+   "Limpopo Province: the districts of Mopani and Vhembe; the districts of Capricorn, Greater Sekhukhune, and Waterberg (few cases)",
+   "Mpumalanga Province: Ehlanzeni District",
+   "Kruger National Park"
+  ],
+  "prophylaxis": [
+   "KwaZulu-Natal Province (uMkhanyakude District); Limpopo Province (the districts of Mopani and Vhembe); Mpumalanga Province (Ehlanzeni District); and Kruger National Park: Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine",
+   "All other areas with malaria transmission (including the districts of King Cetshwayo and Zululand in KwaZulu-Natal Province, and the districts of Capricorn, Greater Sekhukhune, and Waterberg in Limpopo Province): No chemoprophylaxis recommended (insect bite precautions and mosquito avoidance only)"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
  "vaccines": [
   {
    "id": "tetanus",

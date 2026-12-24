@@ -25,7 +25,19 @@
   "status": "cases",
   "year": 2025
  },
- "cdc": null,
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/guyana",
+  "areas": [
+   "All",
+   "Rare cases in the cities of Georgetown (the capital) and New Amsterdam"
+  ],
+  "prophylaxis": [
+   "All areas (except the cities of Georgetown and New Amsterdam): Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine",
+   "Cities of Georgetown and Amsterdam: No chemoprophylaxis recommended (insect bite precautions and mosquito avoidance only)"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
  "vaccines": [
   {
    "id": "tetanus",

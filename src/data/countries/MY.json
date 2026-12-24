@@ -25,7 +25,18 @@
   "status": "zero",
   "year": 2025
  },
- "cdc": null,
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/malaysia",
+  "areas": [
+   "Zoonotic transmission of P. knowlesi malaria occurs in rural, forested areas",
+   "No malaria transmission in other areas, including Kuala Lumpur (the capital), in Penang State, on Penang Island, or in George Town (capital of Penang State)"
+  ],
+  "prophylaxis": [
+   "In rural, forested areas: atovaquone-proguanil, doxycycline, mefloquine, tafenoquine"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
  "vaccines": [
   {
    "id": "tetanus",

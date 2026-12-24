@@ -25,7 +25,17 @@
   "status": "cases",
   "year": 2025
  },
- "cdc": null,
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/south-korea",
+  "areas": [
+   "Limited to the months of March–December in rural areas in the northern parts of the provinces of Incheon (also spelled Inch’ŏn), Gangwon (also spelled Kangwŏn), and Gyeonggi (also spelled Kyŏnggi), including the demilitarized zone (DMZ)"
+  ],
+  "prophylaxis": [
+   "Atovaquone-proguanil, chloroquine, doxycycline, mefloquine, primaquine, or tafenoquine"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
  "vaccines": [
   {
    "id": "tetanus",

@@ -25,7 +25,18 @@
   "status": "certified",
   "year": 2025
  },
- "cdc": null,
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/suriname",
+  "areas": [
+   "No indigenous cases since 2021",
+   "Previously, primarily in Sipaliwini District, near the border with French Guiana, with limited transmission in Brokopondo, Marowijne, and Para (near the border with French Guiana)"
+  ],
+  "prophylaxis": [
+   "None (insect bite precautions and mosquito avoidance only)"
+  ],
+  "medication": false,
+  "updated": "2025-04-23"
+ },
  "vaccines": [
   {
    "id": "tetanus",

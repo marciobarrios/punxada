@@ -26,7 +26,20 @@
   "status": "cases",
   "year": 2025
  },
- "cdc": null,
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/nicaragua",
+  "areas": [
+   "Región Autónoma Atlántico Norte (RAAN) and Región Autónoma Atlántico Sur (RAAS)",
+   "Rare cases in the departments of Boaco, Chinandega, Estelí, Jinotega, León, Matagalpa, Nueva Segovia, and other parts of the country",
+   "No malaria transmission in Managua (the capital)"
+  ],
+  "prophylaxis": [
+   "Región Autónoma Atlántico Norte (RAAN) and Región Autónoma Atlántico Sur (RAAS): Atovaquone-proguanil, chloroquine, doxycycline, mefloquine, tafenoquine",
+   "All other areas with malaria transmission: No chemoprophylaxis recommended (insect bite precautions and mosquito avoidance only)"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
  "vaccines": [
   {
    "id": "tetanus",

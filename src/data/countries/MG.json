@@ -25,7 +25,18 @@
   "status": "cases",
   "year": 2025
  },
- "cdc": null,
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/madagascar",
+  "areas": [
+   "All; except in Antananarivo (the capital) where malaria transmission is rare"
+  ],
+  "prophylaxis": [
+   "All areas (except the city of Antananarivo): Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine",
+   "Antananarivo: No chemoprophylaxis recommended (insect bite precautions and mosquito avoidance only)"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
  "vaccines": [
   {
    "id": "tetanus",

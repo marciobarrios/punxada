@@ -26,7 +26,18 @@
   "status": "cases",
   "year": 2025
  },
- "cdc": null,
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/honduras",
+  "areas": [
+   "Throughout the country and on the island of Roat á n and other Bay Islands",
+   "No malaria transmission in the cities of San Pedro Sula or Tegucigalpa (the capital)"
+  ],
+  "prophylaxis": [
+   "Atovaquone-proguanil, chloroquine, doxycycline, mefloquine, tafenoquine"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
  "vaccines": [
   {
    "id": "tetanus",

@@ -25,7 +25,20 @@
   "status": "cases",
   "year": 2025
  },
- "cdc": null,
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/nepal",
+  "areas": [
+   "Sudurpashchim and Karnali provinces in areas <2,000m (~6,500 ft) elevation",
+   "Rare cases in other areas throughout the country in areas <2,000 m (~6,500 ft) elevation",
+   "No malaria transmission in Kathmandu (the capital), Pokhara, or on typical Himalayan treks"
+  ],
+  "prophylaxis": [
+   "Areas <2,000m in Sudurpashchim and Kernali Provinces: Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine",
+   "All other areas with reported malaria transmission: No chemoprophylaxis recommended (insect bite precautions and mosquito avoidance only)"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
  "vaccines": [
   {
    "id": "tetanus",

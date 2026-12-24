@@ -25,7 +25,21 @@
   "status": "cases",
   "year": 2025
  },
- "cdc": null,
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/indonesia",
+  "areas": [
+   "All areas of eastern Indonesia (the provinces of Maluku, North Maluku, East Nusa Tenggara, Papua, and West Papua), including the town of Labuan Bajo and the Komodo Islands in the Nusa Tenggara region",
+   "Rural areas of Kalimantan (Borneo), West Nusa Tenggara (includes the island of Lombok), Sulawesi, and Sumatra",
+   "Low transmission in rural areas of Java, including Pangandaran, Sukabumi, and Ujung Kulon",
+   "No malaria transmission in the cities of Jakarta (the capital) or Ubud",
+   "No malaria transmission in the resort areas of Bali or Java, the Gili Islands, or the Thousand Islands (Pulau Seribu)"
+  ],
+  "prophylaxis": [
+   "Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
  "vaccines": [
   {
    "id": "tetanus",

@@ -25,7 +25,19 @@
   "status": "cases",
   "year": 2025
  },
- "cdc": null,
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/iran",
+  "areas": [
+   "Previously, March–November in rural areas of Fars Province, Sistan-Baluchestan Province, and southern, tropical parts of Hormozgan and Kerman Provinces",
+   "Recent outbreaks in Sistan-Baluchestan Province near the border with Pakistan"
+  ],
+  "prophylaxis": [
+   "Sistan-Baluchestan Province along the border with Pakistan: Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine",
+   "All other areas with previous transmission: No chemoprophylaxis recommended (insect bite precautions and mosquito avoidance only)"
+  ],
+  "medication": true,
+  "updated": null
+ },
  "vaccines": [
   {
    "id": "tetanus",

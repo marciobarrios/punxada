@@ -26,7 +26,17 @@
   "status": "cases",
   "year": 2025
  },
- "cdc": null,
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/yemen",
+  "areas": [
+   "All areas <2,500 m (<8,200 ft) elevation"
+  ],
+  "prophylaxis": [
+   "Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine"
+  ],
+  "medication": true,
+  "updated": "2026-06-11"
+ },
  "vaccines": [
   {
    "id": "tetanus",

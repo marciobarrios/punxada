@@ -25,7 +25,21 @@
   "status": "cases",
   "year": 2025
  },
- "cdc": null,
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/guatemala",
+  "areas": [
+   "Primarily in the departments of Alta Verapaz, Baja Verapaz, Escuintla, Izabal, and Petén",
+   "Few cases reported in other departments",
+   "No malaria transmission in the cities of Antigua or Guatemala City (the capital)",
+   "No malaria transmission at Lake Atitlán"
+  ],
+  "prophylaxis": [
+   "Departments of Alta Verapaz, Baja Verapaz, Escuintla, Izabal, and Petén: Atovaquone-proguanil, chloroquine, doxycycline, mefloquine, primaquine, tafenoquine",
+   "Other areas with reported malaria transmission: No chemoprophylaxis recommended (insect bite precautions and mosquito avoidance only)"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
  "vaccines": [
   {
    "id": "tetanus",

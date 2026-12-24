@@ -26,7 +26,21 @@
   "status": "cases",
   "year": 2025
  },
- "cdc": null,
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/panama",
+  "areas": [
+   "The provinces of Bocas del Toro, Chiriquí, Colón, Darién, Panamá, Panamá Oeste, and Veraguas",
+   "The indigenous provinces ( comarcas indígena ) of Emberá, Kuna Yala (also spelled Guna Yala) and Ng&auml;be-Buglé",
+   "Rare cases in other parts of the country, including Panama City (the capital) and the Panama Canal, and the provinces of Coclé, Herrera, and Los Santos"
+  ],
+  "prophylaxis": [
+   "Darién, Emberá, Kuna Yala, and Panamá Provinces : Atovaquone-proguanil, doxycycline, mefloquine, primaquine, tafenoquine",
+   "Bocas del Toro, Chiriquí, Colón, Ng&auml;be-Buglé, Panamá Oeste, and Veraguas Provinces: Atovaquone-proguanil, chloroquine, doxycycline, mefloquine, primaquine, tafenoquine",
+   "All other areas with malaria transmission: No chemoprophylaxis recommended (insect bite precautions and mosquito avoidance only)"
+  ],
+  "medication": true,
+  "updated": "2026-11-17"
+ },
  "vaccines": [
   {
    "id": "tetanus",

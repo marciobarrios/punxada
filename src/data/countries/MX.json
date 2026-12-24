@@ -25,7 +25,20 @@
   "status": "cases",
   "year": 2025
  },
- "cdc": null,
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/mexico",
+  "areas": [
+   "Campeche, Chiapas, and the southern part of Chihuahua state",
+   "Rare in the states of Oaxaca, Sinaloa, Sonora, and Tabasco",
+   "No malaria transmission along the U.S.–Mexico border"
+  ],
+  "prophylaxis": [
+   "Campeche, Chiapas, and the southern part of Chihuahua state: Atovaquone-proguanil, chloroquine, doxycycline, mefloquine, primaquine, tafenoquine",
+   "All other areas with malaria transmission: No chemoprophylaxis recommended (insect bite precautions and mosquito avoidance only)"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
  "vaccines": [
   {
    "id": "tetanus",

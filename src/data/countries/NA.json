@@ -25,7 +25,20 @@
   "status": "cases",
   "year": 2025
  },
- "cdc": null,
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/namibia",
+  "areas": [
+   "In the regions of Kavango (East and West), Kunene, Ohangwena, Omaheke, Omusati, Oshana, Oshikoto, Otjozondjupa, and Zambezi",
+   "Rare in other parts of the country",
+   "No malaria transmission in Windhoek (the capital)"
+  ],
+  "prophylaxis": [
+   "Kavango (East and West), Kunene, Ohangwena, Omaheke, Omusati, Oshana, Oshikoto, Otjozondjupa, and Zambezi: Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine",
+   "All other areas with malaria transmission: No chemoprophylaxis recommended (insect bite precautions and mosquito avoidance only)"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
  "vaccines": [
   {
    "id": "tetanus",
