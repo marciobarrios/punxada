@@ -57,8 +57,12 @@ test("says when to ask for the appointment", async ({ page }) => {
   await page.clock.setFixedTime(new Date("2027-01-10T10:00:00Z"));
   await page.goto("/ca");
   const date = page.getByLabel("Dia de sortida");
-  await date.fill("2027-02-20");
-  await expect(page.getByText("Demana-la ara")).toBeVisible();
+  // A date written before the page is ready goes unnoticed, so it is written again until there is an answer.
+  await expect(async () => {
+    await date.fill("");
+    await date.fill("2027-02-20");
+    await expect(page.getByText("Demana-la ara")).toBeVisible({ timeout: 1000 });
+  }).toPass({ timeout: 10_000 });
   await date.fill("2027-01-15");
   await expect(page.getByText("Truca avui")).toBeVisible();
 });
