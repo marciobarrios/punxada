@@ -30,7 +30,8 @@
     "centresAll": "Veure els {count} centres d’Espanya",
     "routeTitle": "Més d’un país?",
     "routeIntro": "L’ordre compta: hi ha països que només demanen el certificat de la febre groga si abans has passat per un altre on n’hi ha.",
-    "routeGo": "Munta la ruta"
+    "routeGo": "Munta la ruta",
+    "stamp": "{count} països"
   },
   "layers": {
     "label": "Què vols veure al mapa",
@@ -128,23 +129,6 @@
     "oceania": "Oceania"
   },
   "card": {
-    "malaria": {
-      "everywhere": "Malària a tot el país",
-      "medication": "Malària en alguna zona",
-      "bites": "Malària: evita les picades",
-      "free": "Lliure de malària",
-      "none": "Sense malària a la llista",
-      "unclear": "Malària: sense dades"
-    },
-    "yellowFever": {
-      "yes": "Vacuna de la febre groga recomanada",
-      "someAreas": "Febre groga en alguna zona",
-      "rarely": "Febre groga: rarament cal vacuna",
-      "all": "Demanen el certificat de febre groga",
-      "no": "Sense vacuna de febre groga recomanada",
-      "unclear": "Febre groga: sense dades"
-    },
-    "vaccines": "{count, plural, =0 {Vacunes: sense dades} one {# vacuna per revisar} other {# vacunes per revisar}}",
     "open": "Veure {country}",
     "openShort": "Veure-ho tot"
   },
@@ -194,7 +178,6 @@
     },
     "tenDays": "La vacuna s’ha de posar almenys 10 dies abans del viatge i una sola dosi serveix per a tota la vida. Només la posen els centres autoritzats.",
     "vaccines": "Vacunes",
-    "vaccinesFact": "{count, plural, =0 {Sanitat no té aquest país al seu consell per a viatgers.} one {# vacuna per revisar a la cita.} other {# vacunes per revisar a la cita.}}",
     "noVaccines": "L’eina de consells de Sanitat no inclou aquest país. No omplim el buit: pregunta-ho al centre de vacunació.",
     "quote": "Què diu Sanitat",
     "quoteWho": "Text de la llista oficial",
@@ -375,7 +358,6 @@
     "avoid": "Si hi vas abans que a {countries}, no te’l demanaran. Però la vacuna pot ser recomanable igualment.",
     "needs": "Què has de revisar",
     "needsIntro": "La suma de tots els països de la ruta.",
-    "malaria": "Malària",
     "malariaNone": "Cap país de la ruta té risc a la llista oficial.",
     "list": "Fes la llista per a la cita",
     "share": "La ruta es guarda a l’adreça d’aquesta pàgina: copia-la per compartir-la. No desem res."

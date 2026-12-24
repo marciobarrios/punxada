@@ -13,9 +13,9 @@ export function CentreCard({ centre }: { centre: Centre }) {
   // The Ministry only publishes its list in Spanish.
   const lang = checked ? undefined : "es";
   return (
-    <article className="flex flex-col gap-3 bg-paper p-6">
+    <article className="flex min-w-0 flex-col -mt-0.5 -ml-0.5 gap-3 border-2 border-ink p-5">
       <header lang={lang}>
-        <h3 className="font-display text-3xl">{name}</h3>
+        <h3 className="type-display text-3xl">{name}</h3>
         {unit && <p className="font-semibold">{unit}</p>}
       </header>
       <address className="not-italic" lang={lang}>
@@ -27,7 +27,10 @@ export function CentreCard({ centre }: { centre: Centre }) {
             <li key={phone}>
               <span className="sr-only">{t("phone")} </span>
               {dial(phone) ? (
-                <a href={`tel:+34${dial(phone)}`} className="underline decoration-2 underline-offset-4 hover:bg-pop">
+                <a
+                  href={`tel:+34${dial(phone)}`}
+                  className="underline decoration-2 underline-offset-4 hover:decoration-4"
+                >
                   {phone}
                 </a>
               ) : (
@@ -38,14 +41,16 @@ export function CentreCard({ centre }: { centre: Centre }) {
         </ul>
       )}
       {email && (
-        <a href={`mailto:${email}`} className="break-words underline underline-offset-4">
+        <a href={`mailto:${email}`} className="wrap-anywhere underline underline-offset-4">
           {email}
         </a>
       )}
       {hours && <p lang={lang}>{hours[locale]}</p>}
       {fee && <p>{fee[locale].replaceAll(" €", "\u00A0€")}</p>}
       {notes && <p lang={lang}>{notes[locale]}</p>}
-      {centre.yellowFever === false && <p className="self-start bg-pop px-2 py-1 font-bold">{t("noYellowFever")}</p>}
+      {centre.yellowFever === false && (
+        <p className="self-start bg-ink px-2 py-1 font-bold text-sheet">{t("noYellowFever")}</p>
+      )}
       {(bookingUrl ?? website) && (
         <p className="mt-auto flex flex-wrap items-center gap-4 pt-2">
           {bookingUrl && (

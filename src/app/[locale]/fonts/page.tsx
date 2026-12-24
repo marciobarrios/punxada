@@ -33,15 +33,15 @@ function SourcesView() {
   const t = useTranslations("sources");
   const format = useFormatter();
   return (
-    <div data-palette="dengue">
-      <div className="px-5 pb-14 sm:px-10">
-        <h1 className="max-w-6xl font-display text-title">{t("title")}</h1>
+    <>
+      <div className="leaf px-5 py-8 sm:px-10 lg:py-12">
+        <h1 className="max-w-6xl type-display text-title">{t("title")}</h1>
         <p className="mt-6 max-w-prose text-lead font-semibold">{t("intro")}</p>
       </div>
-      <Section title={t("used")} intro={t("translated")} className="bg-paper">
-        <ul className="border-t-3 border-ink">
+      <Section title={t("used")} intro={t("translated")}>
+        <ul className="border-t-2 border-ink">
           {LIST.map(([key, date]) => (
-            <li key={key} className="border-b-3 border-ink py-5 text-lg">
+            <li key={key} className="border-b-2 border-ink py-5 text-lg">
               <h3 className="text-2xl leading-tight font-extrabold">
                 {t(`${key}.name`, { year: String(meta.whoYear) })}
               </h3>
@@ -56,13 +56,13 @@ function SourcesView() {
           ))}
         </ul>
       </Section>
-      <Section title={t("limits")} className="bg-pop">
+      <Section title={t("limits")}>
         <ul className="flex max-w-prose flex-col gap-5 text-lead">
           {(["limit1", "limit2", "limit3"] as const).map((key) => (
             <li key={key}>{t(key)}</li>
           ))}
         </ul>
       </Section>
-    </div>
+    </>
   );
 }

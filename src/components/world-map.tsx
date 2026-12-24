@@ -45,10 +45,7 @@ export function WorldMap({ region, countries, selected, onSelect }: Props) {
     return { x: x * zoom + left, y: y * zoom + top };
   };
   const target = place(selected);
-  const named = hovered ?? selected;
-  const label = { name: countries[named]?.name, ...place(named) };
-  // Zoomed in on a region, the chosen country may be somewhere else.
-  const inView = label.x >= 0 && label.x <= WIDTH && label.y >= 0 && label.y <= HEIGHT;
+  const label = hovered === null ? null : { name: countries[hovered]?.name, ...place(hovered) };
 
   // On a phone the map is wider than the screen, so it moves to the chosen country.
   useEffect(() => {
@@ -59,20 +56,23 @@ export function WorldMap({ region, countries, selected, onSelect }: Props) {
   }, [target.x]);
 
   return (
-    <div ref={scroller} aria-hidden className="overflow-x-auto lg:overflow-visible">
-      <div className="relative min-w-225">
-        <svg viewBox={`0 0 ${WIDTH} ${HEIGHT}`} className="block w-full overflow-visible">
+    <div ref={scroller} aria-hidden className="overflow-x-auto overflow-y-clip lg:overflow-clip">
+      <div className="relative min-w-225 lg:min-w-0">
+        <svg viewBox={`0 0 ${WIDTH} ${HEIGHT}`} className="block w-full">
           <defs>
-            <pattern
-              id="stripes"
-              width="7"
-              height="7"
-              patternUnits="userSpaceOnUse"
-              patternTransform={`scale(${1 / zoom}) rotate(45)`}
-            >
-              <rect width="7" height="7" fill="#fff" />
-              <rect width="4" height="7" fill="var(--risk)" />
-            </pattern>
+            {(["high", "mid"] as const).map((level) => (
+              <pattern
+                key={level}
+                id={`hatch-${level}`}
+                width="6"
+                height="6"
+                patternUnits="userSpaceOnUse"
+                patternTransform={`scale(${1 / zoom}) rotate(45)`}
+              >
+                <rect width="6" height="6" fill={level === "high" ? "#f0a63a" : "var(--color-sheet)"} />
+                <rect width={level === "high" ? 3.8 : 1.4} height="6" fill="var(--color-stamp-red)" />
+              </pattern>
+            ))}
           </defs>
           <g
             className="map-zoom"
@@ -107,10 +107,13 @@ export function WorldMap({ region, countries, selected, onSelect }: Props) {
               );
             })}
           </g>
+          <g className="map-ring pointer-events-none" style={{ transform: `translate(${target.x}px, ${target.y}px)` }}>
+            <circle r="42" />
+          </g>
         </svg>
-        {label.name && inView && (
+        {label?.name && (
           <span
-            className="map-label pointer-events-none absolute -translate-x-1/2 -translate-y-full bg-ink px-3 py-1 text-lg font-bold whitespace-nowrap text-paper"
+            className="pointer-events-none absolute -translate-x-1/2 -translate-y-full bg-ink px-3 py-1 text-lg font-bold whitespace-nowrap text-paper"
             style={{ left: `${(label.x / WIDTH) * 100}%`, top: `${(label.y / HEIGHT) * 100 - 2}%` }}
           >
             {label.name}

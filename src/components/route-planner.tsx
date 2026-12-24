@@ -37,7 +37,7 @@ export function RoutePlanner({ trip: saved, items }: { trip: Trip; items: Array<
       {stops.length === 0 ? (
         <p className="text-lead font-semibold">{t("empty")}</p>
       ) : (
-        <ol aria-label={t("stops")} className="flex flex-col gap-1.5">
+        <ol aria-label={t("stops")} className="border-2 border-ink">
           {stops.map((iso, index) => {
             const country = names.get(iso) ?? iso;
             const actions = [
@@ -56,9 +56,11 @@ export function RoutePlanner({ trip: saved, items }: { trip: Trip; items: Array<
               },
             ];
             return (
-              <li key={iso} className="flex items-stretch bg-paper">
-                <span className="grid w-14 shrink-0 place-items-center bg-pop font-display text-3xl">{index + 1}</span>
-                <span className="min-w-0 grow self-center px-4 py-3 font-display text-2xl sm:text-4xl">{country}</span>
+              <li key={iso} className="flex items-stretch border-ink not-last:border-b-2">
+                <span className="grid w-14 shrink-0 place-items-center border-r-2 border-ink type-display text-3xl">
+                  {index + 1}
+                </span>
+                <span className="min-w-0 grow self-center px-4 py-3 type-display text-2xl sm:text-4xl">{country}</span>
                 {actions.map(({ label, icon: Icon, run, off }) => (
                   <button
                     key={label}
@@ -67,7 +69,7 @@ export function RoutePlanner({ trip: saved, items }: { trip: Trip; items: Array<
                     title={label}
                     disabled={off}
                     onClick={run}
-                    className="grid w-11 shrink-0 cursor-pointer place-items-center hover:bg-pop disabled:cursor-default disabled:opacity-25 disabled:hover:bg-paper sm:w-14"
+                    className="grid w-11 shrink-0 cursor-pointer place-items-center hover:bg-ink hover:text-sheet disabled:cursor-default disabled:opacity-25 disabled:hover:bg-transparent disabled:hover:text-ink sm:w-14"
                   >
                     <Icon aria-hidden strokeWidth={3} />
                   </button>
@@ -78,13 +80,15 @@ export function RoutePlanner({ trip: saved, items }: { trip: Trip; items: Array<
         </ol>
       )}
       {stops.length < MAX_STOPS ? (
-        <CountrySearch
-          key={stops.join()}
-          items={items.filter((item) => !stops.includes(item.iso))}
-          label={t("add")}
-          placeholder={t(stops.length === 0 ? "placeholder" : "add")}
-          onPick={(item) => update({ stops: [...stops, item.iso] })}
-        />
+        <div className="border-3 border-ink">
+          <CountrySearch
+            key={stops.join()}
+            items={items.filter((item) => !stops.includes(item.iso))}
+            label={t("add")}
+            placeholder={t(stops.length === 0 ? "placeholder" : "add")}
+            onPick={(item) => update({ stops: [...stops, item.iso] })}
+          />
+        </div>
       ) : (
         <p className="text-lg font-bold">{t("full", { max: MAX_STOPS })}</p>
       )}
@@ -95,7 +99,7 @@ export function RoutePlanner({ trip: saved, items }: { trip: Trip; items: Array<
             type="checkbox"
             checked={trip.long}
             onChange={(event) => update({ long: event.target.checked })}
-            className="size-7 accent-ink"
+            className="tick"
           />
           {t("long")}
         </label>

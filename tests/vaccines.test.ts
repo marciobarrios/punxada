@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { groupOf, needsOf, reviewCount } from "@/lib/vaccines";
+import { groupOf, needsOf } from "@/lib/vaccines";
 import type { VaccineId } from "@/lib/types";
 
 const vaccine = (id: VaccineId, extra = {}) => ({ id, required: false, longTripsOnly: false, ...extra });
@@ -20,6 +20,5 @@ describe("vaccines", () => {
     ].map((stop) => ({ ...stop, mentions: [...stop.mentions] }));
     expect(needsOf(stops, false)).toEqual([{ id: "typhoid", group: "recommended", stops: ["IN", "KE"] }]);
     expect(needsOf(stops, true)).toContainEqual({ id: "cholera", group: "longTrips", stops: ["IN"] });
-    expect(reviewCount(stops[0])).toBe(2);
   });
 });

@@ -28,10 +28,6 @@ export function groupOf(vaccine: Pick<Vaccine, "id" | "required" | "longTripsOnl
   return DEPENDS.has(vaccine.id) ? "depends" : "recommended";
 }
 
-/** How many vaccines there are to talk about at the appointment, whoever names them. */
-export const reviewCount = ({ vaccines, mentions }: Omit<Stop, "iso">) =>
-  vaccines.length + mentions.filter((id) => id !== "dengue").length;
-
 type Stop = {
   iso: string;
   vaccines: Array<Pick<Vaccine, "id" | "required" | "longTripsOnly">>;

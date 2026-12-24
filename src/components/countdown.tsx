@@ -16,15 +16,15 @@ export function Countdown() {
   const t = useTranslations("countdown");
   const [date, setDate] = useState("");
   return (
-    <section className="on-ink grid gap-8 bg-ink px-5 py-14 text-paper sm:px-10 lg:grid-cols-2 lg:gap-16 lg:py-20">
-      <div>
-        <h2 className="font-display text-headline text-pop">{t("title")}</h2>
+    <section className="on-ink grid gap-8 px-2 py-12 text-paper sm:px-10 lg:grid-cols-5 lg:gap-0 lg:py-16">
+      <div className="lg:col-span-2 lg:pr-10">
+        <h2 className="type-display text-headline text-sheet">{t("title")}</h2>
         <p className="mt-4 max-w-prose text-lead">{t("intro")}</p>
         <a href={SOURCE} className="mt-2 inline-block underline underline-offset-4">
           {t("source")}
         </a>
       </div>
-      <div className="flex flex-col gap-6">
+      <div className="flex flex-col gap-6 lg:col-span-3 lg:pl-10">
         <DateField label={t("date")} value={date} onChange={setDate} />
         <div aria-live="polite" className="min-h-36">
           {isDate(date) ? (
@@ -33,7 +33,7 @@ export function Countdown() {
             <p className="max-w-prose text-lead">{t("empty")}</p>
           )}
         </div>
-        <Link href="/centres" className={button({ tone: "pop", className: "self-start" })}>
+        <Link href="/centres" className={button({ tone: "sheet", className: "self-start" })}>
           {t("centres")}
         </Link>
       </div>

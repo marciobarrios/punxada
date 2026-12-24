@@ -46,7 +46,7 @@ export function CountrySearch({ items, label, placeholder, value, onPick, classN
         <Combobox.Input
           id={id}
           placeholder={placeholder}
-          className="on-ink h-18 w-full bg-ink px-6 text-2xl font-semibold text-paper placeholder:text-paper/75"
+          className="h-16 w-full bg-paper px-5 text-2xl font-bold text-ink placeholder:font-semibold placeholder:text-ink/70"
         />
       </div>
       <Combobox.Portal>
@@ -60,7 +60,7 @@ export function CountrySearch({ items, label, placeholder, value, onPick, classN
                 <Combobox.Item
                   key={item.iso}
                   value={item}
-                  className="cursor-pointer px-6 py-2.5 outline-none data-highlighted:bg-pop data-highlighted:text-ink"
+                  className="cursor-pointer px-6 py-2.5 outline-none data-highlighted:bg-sheet data-highlighted:text-ink"
                 >
                   {item.label}
                 </Combobox.Item>

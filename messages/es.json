@@ -30,7 +30,8 @@
     "centresAll": "Ver los {count} centros de España",
     "routeTitle": "¿Más de un país?",
     "routeIntro": "El orden cuenta: hay países que solo piden el certificado de la fiebre amarilla si antes has pasado por otro donde la hay.",
-    "routeGo": "Monta la ruta"
+    "routeGo": "Monta la ruta",
+    "stamp": "{count} países"
   },
   "layers": {
     "label": "Qué quieres ver en el mapa",
@@ -128,23 +129,6 @@
     "oceania": "Oceanía"
   },
   "card": {
-    "malaria": {
-      "everywhere": "Malaria en todo el país",
-      "medication": "Malaria en alguna zona",
-      "bites": "Malaria: evita las picaduras",
-      "free": "Libre de malaria",
-      "none": "Sin malaria en la lista",
-      "unclear": "Malaria: sin datos"
-    },
-    "yellowFever": {
-      "yes": "Vacuna de la fiebre amarilla recomendada",
-      "someAreas": "Fiebre amarilla en alguna zona",
-      "rarely": "Fiebre amarilla: rara vez hace falta vacuna",
-      "all": "Piden el certificado de fiebre amarilla",
-      "no": "Sin vacuna de fiebre amarilla recomendada",
-      "unclear": "Fiebre amarilla: sin datos"
-    },
-    "vaccines": "{count, plural, =0 {Vacunas: sin datos} one {# vacuna por revisar} other {# vacunas por revisar}}",
     "open": "Ver {country}",
     "openShort": "Verlo todo"
   },
@@ -194,7 +178,6 @@
     },
     "tenDays": "La vacuna se tiene que poner al menos 10 días antes del viaje y una sola dosis sirve para toda la vida. Solo la ponen los centros autorizados.",
     "vaccines": "Vacunas",
-    "vaccinesFact": "{count, plural, =0 {Sanidad no tiene este país en su consejo para viajeros.} one {# vacuna por revisar en la cita.} other {# vacunas por revisar en la cita.}}",
     "noVaccines": "La herramienta de consejos de Sanidad no incluye este país. No rellenamos el hueco: pregúntalo en el centro de vacunación.",
     "quote": "Qué dice Sanidad",
     "quoteWho": "Texto de la lista oficial",
@@ -375,7 +358,6 @@
     "avoid": "Si vas antes que a {countries}, no te lo pedirán. Pero la vacuna puede ser recomendable igualmente.",
     "needs": "Qué tienes que revisar",
     "needsIntro": "La suma de todos los países de la ruta.",
-    "malaria": "Malaria",
     "malariaNone": "Ningún país de la ruta tiene riesgo en la lista oficial.",
     "list": "Haz la lista para la cita",
     "share": "La ruta se guarda en la dirección de esta página: cópiala para compartirla. No guardamos nada."

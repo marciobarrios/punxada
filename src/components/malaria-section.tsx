@@ -3,15 +3,22 @@ import { SOURCES } from "@/lib/links";
 import type { Country, CountrySummary } from "@/lib/types";
 import { OfficialText } from "./official-text";
 import { Section } from "./section";
+import { Stamp } from "./stamp";
 
 export function MalariaSection({ country, summary }: { country: Country; summary: CountrySummary }) {
   const t = useTranslations("country");
   const { malaria, who, cdc } = country;
   const { level, everywhere } = summary.malaria;
   const risky = level === "medication" || level === "bites";
+  const list = useTranslations("list");
+  const stamp = (risky || level === "unclear") && (
+    <Stamp tone="red" index={0} size="lg">
+      {list(`malariaStamp.${level}`)}
+    </Stamp>
+  );
   const dated = malaria?.year ? { year: String(malaria.year) } : null;
   return (
-    <Section id="malaria" title={t("malaria")} className="bg-page">
+    <Section id="malaria" title={t("malaria")} stamp={stamp}>
       <div className="flex flex-col gap-4 text-lg">
         <p className="max-w-3xl text-2xl leading-snug font-bold">
           {t(`malariaFact.${level === "medication" && everywhere ? "everywhere" : level}`)}
@@ -36,11 +43,11 @@ export function MalariaSection({ country, summary }: { country: Country; summary
       </div>
 
       {(who !== null || cdc !== null) && (
-        <div className="mt-10 bg-paper p-6">
+        <div className="mt-10 border-2 border-ink p-6">
           <h3 className="text-2xl font-extrabold">{t("contrast")}</h3>
           <p className="text-lg">{t("contrastIntro")}</p>
           {summary.malariaDisputed && who && (
-            <p className="mt-4 bg-pop p-4 text-lg font-bold">
+            <p className="mt-4 bg-ink p-4 text-lg font-bold text-sheet">
               {t(risky ? "disputedRisk" : "disputedFree", { year: String(who.year) })}{" "}
               {risky && malaria?.quote?.includes("knowlesi") && t("knowlesi")}
             </p>

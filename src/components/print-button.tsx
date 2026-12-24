@@ -7,7 +7,7 @@ export function PrintButton({ children }: { children: React.ReactNode }) {
     <button
       type="button"
       onClick={() => window.print()}
-      className={button({ tone: "pop", className: "cursor-pointer" })}
+      className={button({ tone: "sheet", className: "cursor-pointer" })}
     >
       {children}
     </button>
