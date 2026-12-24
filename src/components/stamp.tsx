@@ -4,9 +4,9 @@ import { cn } from "@/lib/utils";
 const TONES = { red: "text-stamp-red", blue: "text-stamp-blue", violet: "text-stamp-violet" };
 const TILTS = ["-rotate-5", "rotate-3", "-rotate-3", "rotate-4", "-rotate-2"];
 const SIZES = {
-  sm: "px-3 py-2 text-base",
-  md: "px-5 py-2.5 text-xl max-sm:whitespace-nowrap print:px-3 print:py-1.5 print:text-base",
-  lg: "px-7 py-5 text-3xl sm:text-4xl",
+  sm: "px-4 py-3 text-base",
+  md: "px-6 py-3.5 text-xl max-sm:px-3.5 max-sm:py-3 max-sm:text-base max-sm:whitespace-nowrap print:px-4 print:py-2.5 print:text-base",
+  lg: "px-8 py-6 text-3xl sm:text-4xl",
 };
 
 type Props = {
@@ -39,16 +39,14 @@ export function Stamp({ tone, index, size = "md", press, className, children }: 
   );
 }
 
-/** Worn ink: some of it does not reach the paper, and the edges wobble. */
+/** Worn ink: some of it does not reach the paper. */
 export function StampInk() {
   return (
     <svg aria-hidden width="0" height="0" className="absolute">
       <filter id="ink">
         <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" result="grain" />
         <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -4 3.5" result="holes" />
-        <feComposite in="SourceGraphic" in2="holes" operator="in" result="worn" />
-        <feTurbulence baseFrequency=".04" numOctaves="2" result="wave" />
-        <feDisplacementMap in="worn" in2="wave" scale="2" />
+        <feComposite in="SourceGraphic" in2="holes" operator="in" />
       </filter>
     </svg>
   );

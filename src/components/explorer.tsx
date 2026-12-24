@@ -83,7 +83,7 @@ export function Explorer({ countries }: { countries: Array<MapCountry> }) {
               region !== "world" && "lg:hidden",
             )}
           >
-            <Stamp key={layer} tone="red" index={0} press className="px-6 py-4 text-2xl sm:text-3xl">
+            <Stamp key={layer} tone="red" index={0} press className="px-7 py-5 text-2xl sm:text-3xl">
               {t(`layers.${layer}`)}
               <span className="mt-1.5 block text-base font-bold">
                 {t("home.stamp", { count: countries.filter(({ levels }) => levels[layer] === "high").length })}
