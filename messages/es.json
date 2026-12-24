@@ -30,9 +30,7 @@
     "centresAll": "Ver los {count} centros de España",
     "routeTitle": "¿Más de un país?",
     "routeIntro": "El orden cuenta: hay países que solo piden el certificado de la fiebre amarilla si antes has pasado por otro donde la hay.",
-    "routeGo": "Monta la ruta",
-    "pause": "Para el cambio automático",
-    "play": "Haz que cambie solo"
+    "routeGo": "Monta la ruta"
   },
   "layers": {
     "label": "Qué quieres ver en el mapa",

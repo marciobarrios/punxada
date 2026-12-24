@@ -30,9 +30,7 @@
     "centresAll": "Veure els {count} centres d’Espanya",
     "routeTitle": "Més d’un país?",
     "routeIntro": "L’ordre compta: hi ha països que només demanen el certificat de la febre groga si abans has passat per un altre on n’hi ha.",
-    "routeGo": "Munta la ruta",
-    "pause": "Atura el canvi automàtic",
-    "play": "Fes que canviï sol"
+    "routeGo": "Munta la ruta"
   },
   "layers": {
     "label": "Què vols veure al mapa",

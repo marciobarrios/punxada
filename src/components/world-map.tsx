@@ -2,8 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import map from "@/data/map.json";
-import type { Layer, Level } from "@/lib/layers";
-import { ANCHORS, Creature } from "./creatures";
+import type { Level } from "@/lib/layers";
 
 export const REGIONS = {
   world: [0, 0, 1600, 707],
@@ -30,7 +29,6 @@ function zoomOn(region: Region) {
 }
 
 type Props = {
-  layer: Layer;
   region: Region;
   countries: Record<string, { name: string; level: Level }>;
   selected: string;
@@ -38,7 +36,7 @@ type Props = {
 };
 
 /** A drawing for the mouse and the finger. Everything it says is also in the search box and in the table of countries. */
-export function WorldMap({ layer, region, countries, selected, onSelect }: Props) {
+export function WorldMap({ region, countries, selected, onSelect }: Props) {
   const [hovered, setHovered] = useState<string | null>(null);
   const scroller = useRef<HTMLDivElement>(null);
   const { zoom, left, top } = zoomOn(region);
@@ -47,10 +45,10 @@ export function WorldMap({ layer, region, countries, selected, onSelect }: Props
     return { x: x * zoom + left, y: y * zoom + top };
   };
   const target = place(selected);
-  // Near the right edge the creature turns around to stay on the map.
-  const flip = target.x > WIDTH * 0.68;
-  const [anchorX, anchorY] = ANCHORS[layer];
-  const label = hovered === null ? null : { name: countries[hovered]?.name, ...place(hovered) };
+  const named = hovered ?? selected;
+  const label = { name: countries[named]?.name, ...place(named) };
+  // Zoomed in on a region, the chosen country may be somewhere else.
+  const inView = label.x >= 0 && label.x <= WIDTH && label.y >= 0 && label.y <= HEIGHT;
 
   // On a phone the map is wider than the screen, so it moves to the chosen country.
   useEffect(() => {
@@ -109,16 +107,8 @@ export function WorldMap({ layer, region, countries, selected, onSelect }: Props
               );
             })}
           </g>
-          <g
-            className="map-creature pointer-events-none"
-            style={{ transform: `translate(${target.x}px, ${target.y}px) scale(${flip ? -0.62 : 0.62}, 0.62)` }}
-          >
-            <g transform={`translate(${-anchorX} ${-anchorY})`}>
-              <Creature layer={layer} />
-            </g>
-          </g>
         </svg>
-        {label && (
+        {label.name && inView && (
           <span
             className="map-label pointer-events-none absolute -translate-x-1/2 -translate-y-full bg-ink px-3 py-1 text-lg font-bold whitespace-nowrap text-paper"
             style={{ left: `${(label.x / WIDTH) * 100}%`, top: `${(label.y / HEIGHT) * 100 - 2}%` }}

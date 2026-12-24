@@ -1,8 +1,7 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
-import { Pause, Play } from "lucide-react";
-import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { useState } from "react";
 import { Link, useRouter } from "@/i18n/navigation";
 import { ROUTE_NAMES, ROUTES } from "@/lib/layers";
 import type { Layer, Level } from "@/lib/layers";
@@ -22,66 +21,11 @@ export type MapCountry = SearchItem & {
 
 const LEVELS: Array<Level> = ["high", "mid", "none", "unknown"];
 
-/** One disease for each way of catching them, so the poster does not look like it is only about mosquitoes. */
-const TOUR: Array<Layer> = ["malaria", "rabies", "typhoid"];
-const TOUR_STEP = 4500;
-
-const REDUCED = "(prefers-reduced-motion: reduce)";
-const useReducedMotion = () =>
-  useSyncExternalStore(
-    (onChange) => {
-      const query = matchMedia(REDUCED);
-      query.addEventListener("change", onChange);
-      return () => query.removeEventListener("change", onChange);
-    },
-    () => matchMedia(REDUCED).matches,
-    () => true,
-  );
-
-/** Goes through the layers on its own until the person touches or types anything. It waits while the poster is out of sight. */
-function useTour(onStep: (next: (layer: Layer) => Layer) => void) {
-  const [stopped, setStopped] = useState(false);
-  const poster = useRef<HTMLElement>(null);
-  const toggle = useRef<HTMLButtonElement>(null);
-  const playing = !useReducedMotion() && !stopped;
-
-  useEffect(() => {
-    if (!playing) {
-      return;
-    }
-    const timer = setInterval(() => {
-      const bottom = poster.current?.getBoundingClientRect().bottom ?? 0;
-      if (!document.hidden && bottom > innerHeight / 3) {
-        onStep((layer) => TOUR[(TOUR.indexOf(layer) + 1) % TOUR.length]);
-      }
-    }, TOUR_STEP);
-    const stop = (event: Event) => {
-      // The button stops it by itself.
-      if (!(event.target instanceof Node && toggle.current?.contains(event.target))) {
-        setStopped(true);
-      }
-    };
-    const events = ["pointerdown", "keydown"] as const;
-    for (const name of events) {
-      addEventListener(name, stop, { passive: true });
-    }
-    return () => {
-      clearInterval(timer);
-      for (const name of events) {
-        removeEventListener(name, stop);
-      }
-    };
-  }, [playing, onStep]);
-
-  return { playing, poster, toggle, onToggle: () => setStopped(playing) };
-}
-
 export function Explorer({ countries }: { countries: Array<MapCountry> }) {
   const t = useTranslations();
   const locale = useLocale();
   const router = useRouter();
   const [layer, setLayer] = useState<Layer>("malaria");
-  const { playing, poster, toggle, onToggle } = useTour(setLayer);
   const [region, setRegion] = useState<Region>("world");
   const [selected, setSelected] = useState("KE");
   const [picked, setPicked] = useState<MapCountry | null>(null);
@@ -94,11 +38,7 @@ export function Explorer({ countries }: { countries: Array<MapCountry> }) {
   };
 
   return (
-    <section
-      ref={poster}
-      data-palette={layer}
-      className="poster-height relative flex flex-col overflow-x-clip lg:block"
-    >
+    <section data-palette={layer} className="poster-height relative flex flex-col overflow-x-clip lg:block">
       <h1
         className={cn(
           "pointer-events-none relative z-10 px-5 font-display tracking-tight sm:px-9",
@@ -138,7 +78,6 @@ export function Explorer({ countries }: { countries: Array<MapCountry> }) {
       <p className="sr-only">{t("home.map")}</p>
       <div className="mt-6 lg:absolute lg:inset-x-0 lg:bottom-0 lg:mt-0">
         <WorldMap
-          layer={layer}
           region={region}
           countries={Object.fromEntries(
             countries.map(({ iso, label, levels }) => [iso, { name: label, level: levels[layer] }]),
@@ -148,36 +87,25 @@ export function Explorer({ countries }: { countries: Array<MapCountry> }) {
         />
       </div>
 
-      <div className="z-10 flex items-center px-5 pt-4 sm:px-10 lg:absolute lg:bottom-5 lg:left-1/2 lg:-translate-x-1/2 lg:p-0">
-        <button
-          ref={toggle}
-          type="button"
-          onClick={onToggle}
-          aria-label={t(playing ? "home.pause" : "home.play")}
-          className="grid size-11 shrink-0 cursor-pointer place-items-center bg-ink text-pop motion-reduce:hidden"
-        >
-          {playing ? <Pause aria-hidden fill="currentColor" /> : <Play aria-hidden fill="currentColor" />}
-        </button>
-        <fieldset className="hidden gap-x-4 bg-page px-4 xl:flex 2xl:gap-x-5">
-          <legend className="sr-only">{t("regions.label")}</legend>
-          {REGION_NAMES.map((name) => (
-            <label
-              key={name}
-              className="cursor-pointer py-1 text-base font-bold decoration-4 2xl:text-lg underline-offset-8 hover:underline has-checked:underline has-focus-visible:outline-4 has-focus-visible:outline-ink"
-            >
-              <input
-                type="radio"
-                name="region"
-                value={name}
-                checked={name === region}
-                onChange={() => setRegion(name)}
-                className="sr-only"
-              />
-              {t(`regions.${name}`)}
-            </label>
-          ))}
-        </fieldset>
-      </div>
+      <fieldset className="z-10 hidden gap-x-4 bg-page px-4 xl:absolute xl:bottom-5 xl:left-1/2 xl:flex xl:-translate-x-1/2 2xl:gap-x-5">
+        <legend className="sr-only">{t("regions.label")}</legend>
+        {REGION_NAMES.map((name) => (
+          <label
+            key={name}
+            className="cursor-pointer py-1 text-base font-bold decoration-4 2xl:text-lg underline-offset-8 hover:underline has-checked:underline has-focus-visible:outline-4 has-focus-visible:outline-ink"
+          >
+            <input
+              type="radio"
+              name="region"
+              value={name}
+              checked={name === region}
+              onChange={() => setRegion(name)}
+              className="sr-only"
+            />
+            {t(`regions.${name}`)}
+          </label>
+        ))}
+      </fieldset>
 
       <div className="z-10 flex flex-col gap-4 px-5 py-6 sm:px-10 lg:pointer-events-none lg:absolute lg:bottom-0 lg:left-0 lg:py-10">
         <fieldset className="flex flex-col gap-3 lg:pointer-events-auto">

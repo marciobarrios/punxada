@@ -102,7 +102,6 @@
 }
 
 .map-zoom,
-.map-creature,
 .map-label {
   transition: transform 0.7s var(--ease-land);
 }
