@@ -1,11 +1,12 @@
 import type { Layer } from "@/lib/layers";
 
-/** Who carries each disease. Drawn in a 600 by 450 box; the anchor is the point that touches the country. */
+/** How each disease reaches you. Drawn in a 600 by 450 box; the anchor is the point that touches the country. */
 export const ANCHORS: Record<Layer, [number, number]> = {
   malaria: [92, 330],
   yellowFever: [92, 330],
   dengue: [92, 330],
   rabies: [62, 160],
+  hepatitisA: [212, 420],
   typhoid: [96, 360],
 };
 
@@ -109,9 +110,33 @@ function Bacterium() {
   );
 }
 
+/** A glass of tap water with ice: hepatitis A travels in it. */
+function Glass() {
+  return (
+    <>
+      <path d="M318 190 L392 -40 L486 -62" fill="none" stroke="var(--ink)" strokeWidth="20" strokeLinejoin="round" />
+      <path d="M168 60 H452 L408 420 H212 Z" fill="var(--ink)" />
+      <path d="M194 128 Q252 104 310 128 T426 128 L394 396 H226 Z" fill="var(--pop)" />
+      <g fill="#fff" stroke="var(--ink)" strokeWidth="9" strokeLinejoin="round">
+        <rect x="222" y="112" width="84" height="84" rx="10" transform="rotate(-14 264 154)" />
+        <rect x="318" y="136" width="78" height="78" rx="10" transform="rotate(18 357 175)" />
+      </g>
+      <g fill="var(--ink)">
+        <circle cx="270" cy="262" r="13" />
+        <circle cx="336" cy="290" r="19" />
+        <circle cx="286" cy="340" r="17" />
+        <circle cx="356" cy="356" r="10" />
+      </g>
+    </>
+  );
+}
+
 export function Creature({ layer }: { layer: Layer }) {
   if (layer === "rabies") {
     return <Dog />;
+  }
+  if (layer === "hepatitisA") {
+    return <Glass />;
   }
   if (layer === "typhoid") {
     return <Bacterium />;

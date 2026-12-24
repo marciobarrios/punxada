@@ -29,6 +29,7 @@ export const mapCountries = (locale: Locale): Array<MapCountry> =>
         yellowFever: levelOf(country, "yellowFever"),
         dengue: levelOf(country, "dengue"),
         rabies: levelOf(country, "rabies"),
+        hepatitisA: levelOf(country, "hepatitisA"),
         typhoid: levelOf(country, "typhoid"),
       },
       malaria: malaria.level === "medication" && malaria.everywhere ? "everywhere" : malaria.level,

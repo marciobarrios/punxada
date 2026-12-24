@@ -1,12 +1,12 @@
-# Nom pendent
+# Punxada
 
-A guide for travellers from Spain: which vaccines and medication to ask about before going to each country, according to official sources, and which public centre can see you. In Catalan and Spanish. The name is not decided yet.
+A guide for travellers from Spain: which vaccines and medication to ask about before going to each country, according to official sources, and which public centre can see you. In Catalan and Spanish. _Punxada_ is Catalan for a jab.
 
 It gives directions, not medical advice: it does not replace the visit to an international vaccination centre.
 
 ## What it does
 
-- **Map.** Malaria, yellow fever, dengue, rabies and typhoid, each with its own colours. Pick a country on the map, in the search box or in the table, which says the same as the map.
+- **Map.** Malaria, dengue and yellow fever (from mosquitoes), rabies (from animals), hepatitis A and typhoid (from food and water), each with its own colours. It goes through one of each kind until you touch something. Pick a country on the map, in the search box or in the table, which says the same as the map.
 - **Country.** Vaccines, malaria, yellow fever and the health notices of the Foreign Ministry. Every claim keeps the official text and its date next to it.
 - **Route.** Several countries in order. Some only ask for the yellow fever certificate if you come from a country that has it, so the order matters.
 - **List.** One page to print and take to the appointment.

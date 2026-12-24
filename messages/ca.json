@@ -1,6 +1,6 @@
 {
   "meta": {
-    "name": "Nom pendent",
+    "name": "Punxada",
     "title": "Vacunes i medicació abans de viatjar",
     "description": "Què et cal abans de viatjar a cada país: vacunes, malària i febre groga segons les fonts oficials, i el centre públic on et poden atendre."
   },
@@ -30,7 +30,9 @@
     "centresAll": "Veure els {count} centres d’Espanya",
     "routeTitle": "Més d’un país?",
     "routeIntro": "L’ordre compta: hi ha països que només demanen el certificat de la febre groga si abans has passat per un altre on n’hi ha.",
-    "routeGo": "Munta la ruta"
+    "routeGo": "Munta la ruta",
+    "pause": "Atura el canvi automàtic",
+    "play": "Fes que canviï sol"
   },
   "layers": {
     "label": "Què vols veure al mapa",
@@ -38,7 +40,8 @@
     "yellowFever": "Febre groga",
     "dengue": "Dengue",
     "rabies": "Ràbia",
-    "typhoid": "Febre tifoide"
+    "typhoid": "Febre tifoide",
+    "hepatitisA": "Hepatitis A"
   },
   "levels": {
     "malaria": {
@@ -66,6 +69,12 @@
       "unknown": "Sense dades"
     },
     "typhoid": {
+      "high": "Sanitat recomana la vacuna",
+      "mid": "Exteriors en parla",
+      "none": "Cap de les dues fonts la menciona",
+      "unknown": "Sense dades"
+    },
+    "hepatitisA": {
       "high": "Sanitat recomana la vacuna",
       "mid": "Exteriors en parla",
       "none": "Cap de les dues fonts la menciona",
@@ -98,6 +107,12 @@
       "unknown": "Sense dades"
     },
     "typhoid": {
+      "high": "Recomanada",
+      "mid": "Exteriors en parla",
+      "none": "No es menciona",
+      "unknown": "Sense dades"
+    },
+    "hepatitisA": {
       "high": "Recomanada",
       "mid": "Exteriors en parla",
       "none": "No es menciona",
@@ -463,5 +478,10 @@
     "notFound": "Aquesta pàgina no existeix",
     "notFoundText": "Pot ser que l’adreça estigui mal escrita. Busca el país al mapa.",
     "home": "Ves al mapa"
+  },
+  "routes": {
+    "mosquitoes": "Per mosquits",
+    "animals": "Per animals",
+    "food": "Per menjar i aigua"
   }
 }

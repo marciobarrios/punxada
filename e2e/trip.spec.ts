@@ -76,3 +76,26 @@ test("answers an unknown address in its language", async ({ page }) => {
   expect(response?.status()).toBe(404);
   await expect(page.getByRole("heading", { name: "Esta página no existe" })).toBeVisible();
 });
+
+test("shows a disease of each kind until someone touches the page", async ({ page }) => {
+  await page.goto("/ca");
+  const checked = (name: string) => expect(page.getByRole("radio", { name })).toBeChecked();
+  await checked("Malària");
+  await checked("Ràbia");
+  await checked("Febre tifoide");
+  await page.getByRole("button", { name: "Atura el canvi automàtic" }).click();
+  await expect(page.getByRole("button", { name: "Fes que canviï sol" })).toBeVisible();
+  await page.waitForTimeout(5500);
+  await checked("Febre tifoide");
+});
+
+test("stays still for whoever picks a disease or asks for less motion", async ({ page }) => {
+  await page.goto("/ca");
+  await page.getByText("Hepatitis A", { exact: true }).first().click();
+  await page.waitForTimeout(5500);
+  await expect(page.getByRole("radio", { name: "Hepatitis A" })).toBeChecked();
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.reload();
+  await page.waitForTimeout(5500);
+  await expect(page.getByRole("radio", { name: "Malària" })).toBeChecked();
+});

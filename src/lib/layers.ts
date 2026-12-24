@@ -1,7 +1,15 @@
 import type { CountrySummary } from "./types";
 
-export const LAYERS = ["malaria", "yellowFever", "dengue", "rabies", "typhoid"] as const;
-export type Layer = (typeof LAYERS)[number];
+/** The layers of the map, by how each disease reaches you. */
+export const ROUTES = {
+  mosquitoes: ["malaria", "dengue", "yellowFever"],
+  animals: ["rabies"],
+  food: ["hepatitisA", "typhoid"],
+} as const;
+export type Route = keyof typeof ROUTES;
+export const ROUTE_NAMES = ["mosquitoes", "animals", "food"] as const satisfies Array<Route>;
+export const LAYERS = ROUTE_NAMES.flatMap((route): ReadonlyArray<Layer> => ROUTES[route]);
+export type Layer = (typeof ROUTES)[Route][number];
 
 /** high and mid are drawn solid and striped; unknown means that no official source we read covers the country. */
 export type Level = "high" | "mid" | "none" | "unknown";

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "name": "Nombre pendiente",
+    "name": "Punxada",
     "title": "Vacunas y medicación antes de viajar",
     "description": "Qué necesitas antes de viajar a cada país: vacunas, malaria y fiebre amarilla según las fuentes oficiales, y el centro público donde te pueden atender."
   },
@@ -30,7 +30,9 @@
     "centresAll": "Ver los {count} centros de España",
     "routeTitle": "¿Más de un país?",
     "routeIntro": "El orden cuenta: hay países que solo piden el certificado de la fiebre amarilla si antes has pasado por otro donde la hay.",
-    "routeGo": "Monta la ruta"
+    "routeGo": "Monta la ruta",
+    "pause": "Para el cambio automático",
+    "play": "Haz que cambie solo"
   },
   "layers": {
     "label": "Qué quieres ver en el mapa",
@@ -38,7 +40,8 @@
     "yellowFever": "Fiebre amarilla",
     "dengue": "Dengue",
     "rabies": "Rabia",
-    "typhoid": "Fiebre tifoidea"
+    "typhoid": "Fiebre tifoidea",
+    "hepatitisA": "Hepatitis A"
   },
   "levels": {
     "malaria": {
@@ -66,6 +69,12 @@
       "unknown": "Sin datos"
     },
     "typhoid": {
+      "high": "Sanidad recomienda la vacuna",
+      "mid": "Exteriores habla de ella",
+      "none": "Ninguna de las dos fuentes la menciona",
+      "unknown": "Sin datos"
+    },
+    "hepatitisA": {
       "high": "Sanidad recomienda la vacuna",
       "mid": "Exteriores habla de ella",
       "none": "Ninguna de las dos fuentes la menciona",
@@ -98,6 +107,12 @@
       "unknown": "Sin datos"
     },
     "typhoid": {
+      "high": "Recomendada",
+      "mid": "Exteriores la menciona",
+      "none": "No se menciona",
+      "unknown": "Sin datos"
+    },
+    "hepatitisA": {
       "high": "Recomendada",
       "mid": "Exteriores la menciona",
       "none": "No se menciona",
@@ -463,5 +478,10 @@
     "notFound": "Esta página no existe",
     "notFoundText": "Puede que la dirección esté mal escrita. Busca el país en el mapa.",
     "home": "Ir al mapa"
+  },
+  "routes": {
+    "mosquitoes": "Por mosquitos",
+    "animals": "Por animales",
+    "food": "Por comida y agua"
   }
 }

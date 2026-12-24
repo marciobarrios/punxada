@@ -51,6 +51,11 @@
   --risk: #f0440a;
   --pop: #ffd400;
 }
+:root:has([data-palette="hepatitisA"]) {
+  --page: #c9a6ff;
+  --risk: #006d77;
+  --pop: #d9f53c;
+}
 :root:has([data-palette="typhoid"]) {
   --page: #ff8a3d;
   --risk: #005c40;
@@ -90,9 +95,10 @@
   }
 }
 
-/* The hero is a poster: at least as tall as the map needs, so the title never sits on Africa. */
+/* The hero is a poster: at least as tall as the map needs, so the title never sits on Africa,
+   and as the list of diseases needs under the title. */
 @utility poster-height {
-  min-height: max(calc(100svh - 5.5rem), 56vw);
+  min-height: max(calc(100svh - 5.5rem), 56vw, 49rem);
 }
 
 .map-zoom,

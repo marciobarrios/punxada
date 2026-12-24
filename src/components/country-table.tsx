@@ -1,7 +1,7 @@
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { byName, countries } from "@/lib/data";
-import { LAYERS, levelOf } from "@/lib/layers";
+import { LAYERS, levelOf, ROUTE_NAMES, ROUTES } from "@/lib/layers";
 
 const REGIONS = ["africa", "americas", "asia", "europe", "oceania"] as const;
 
@@ -23,8 +23,21 @@ export function CountryTable() {
                 <span className="font-sans text-lg font-semibold">{list.length}</span>
               </summary>
               <div className="overflow-x-auto px-5 pb-5">
-                <table className="w-full min-w-180 text-left">
+                <table className="w-full min-w-220 text-left">
                   <thead>
+                    <tr>
+                      <td />
+                      {ROUTE_NAMES.map((route) => (
+                        <th
+                          key={route}
+                          scope="colgroup"
+                          colSpan={ROUTES[route].length}
+                          className="pt-4 pr-4 font-semibold"
+                        >
+                          {t(`routes.${route}`)}
+                        </th>
+                      ))}
+                    </tr>
                     <tr className="border-b-3 border-ink align-bottom">
                       <th scope="col" className="py-3 pr-4">
                         {t("home.country")}
