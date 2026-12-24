@@ -1,0 +1,162 @@
+"use client";
+
+import { useLocale, useTranslations } from "next-intl";
+import { useState } from "react";
+import { Link, useRouter } from "@/i18n/navigation";
+import { LAYERS } from "@/lib/layers";
+import type { Layer, Level } from "@/lib/layers";
+import { cn } from "@/lib/utils";
+import { button } from "./button";
+import { CountrySearch } from "./country-search";
+import type { SearchItem } from "./country-search";
+import { REGION_NAMES, WorldMap } from "./world-map";
+import type { Region } from "./world-map";
+
+export type MapCountry = SearchItem & {
+  levels: Record<Layer, Level>;
+  malaria: "everywhere" | "medication" | "bites" | "free" | "none" | "unclear";
+  yellowFever: "yes" | "someAreas" | "rarely" | "all" | "no" | "unclear";
+  vaccines: number;
+};
+
+const LEVELS: Array<Level> = ["high", "mid", "none", "unknown"];
+
+export function Explorer({ countries }: { countries: Array<MapCountry> }) {
+  const t = useTranslations();
+  const locale = useLocale();
+  const router = useRouter();
+  const [layer, setLayer] = useState<Layer>("malaria");
+  const [region, setRegion] = useState<Region>("world");
+  const [selected, setSelected] = useState("KE");
+  const [picked, setPicked] = useState<MapCountry | null>(null);
+  const country = countries.find(({ iso }) => iso === selected) ?? countries[0];
+  const href = { pathname: "/pais/[slug]", params: { slug: country.slug } } as const;
+
+  const select = (iso: string) => {
+    setSelected(iso);
+    setPicked(countries.find((candidate) => candidate.iso === iso) ?? null);
+  };
+
+  return (
+    <section data-palette={layer} className="poster-height relative flex flex-col overflow-x-clip lg:block">
+      <h1
+        className={cn(
+          "pointer-events-none relative z-10 px-5 font-display tracking-tight sm:px-9",
+          // "¿Dónde vas?" is longer: it goes on two lines.
+          locale === "es" ? "max-w-min text-title" : "text-poster",
+        )}
+      >
+        {t("home.title")}
+      </h1>
+
+      <div className="z-20 mt-6 flex flex-col gap-5 px-5 sm:px-10 lg:absolute lg:top-3 lg:right-10 lg:mt-0 lg:w-110 lg:px-0">
+        <p className="bg-page text-lead font-semibold">{t("home.intro")}</p>
+        <form
+          className="flex"
+          onSubmit={(event) => {
+            event.preventDefault();
+            router.push(href);
+          }}
+        >
+          <CountrySearch
+            items={countries}
+            label={t("home.searchLabel")}
+            placeholder={t("home.searchPlaceholder")}
+            value={picked}
+            onPick={(item) => {
+              setRegion("world");
+              select(item.iso);
+            }}
+            className="min-w-0 grow"
+          />
+          <button type="submit" className={cn(button(), "on-ink shrink-0 text-xl")}>
+            {t("home.searchGo")}
+          </button>
+        </form>
+      </div>
+
+      <p className="sr-only">{t("home.map")}</p>
+      <div className="mt-6 lg:absolute lg:inset-x-0 lg:bottom-0 lg:mt-0">
+        <WorldMap
+          layer={layer}
+          region={region}
+          countries={Object.fromEntries(
+            countries.map(({ iso, label, levels }) => [iso, { name: label, level: levels[layer] }]),
+          )}
+          selected={selected}
+          onSelect={select}
+        />
+      </div>
+
+      <div className="z-10 flex flex-col gap-4 px-5 py-6 sm:px-10 lg:pointer-events-none lg:absolute lg:bottom-0 lg:left-0 lg:py-10">
+        <fieldset className="flex flex-wrap items-start gap-1.5 lg:pointer-events-auto lg:flex-col">
+          <legend className="sr-only">{t("layers.label")}</legend>
+          {LAYERS.map((name) => (
+            <label
+              key={name}
+              className="cursor-pointer bg-paper px-3.5 pt-1.5 pb-2 font-display text-2xl leading-tight has-checked:bg-pop has-focus-visible:outline-4 has-focus-visible:outline-offset-2 has-focus-visible:outline-ink lg:text-3xl"
+            >
+              <input
+                type="radio"
+                name="layer"
+                value={name}
+                checked={name === layer}
+                onChange={() => setLayer(name)}
+                className="sr-only"
+              />
+              {t(`layers.${name}`)}
+            </label>
+          ))}
+        </fieldset>
+        <ul className="flex max-w-72 flex-col self-start bg-page py-2 pr-3 gap-1.5 text-base leading-snug font-semibold">
+          {LEVELS.map((level) => {
+            const text = t(`levels.${layer}.${level}`);
+            return (
+              text !== "" && (
+                <li key={level} className="flex gap-2">
+                  <span className="swatch mt-0.5" data-level={level} />
+                  {text}
+                </li>
+              )
+            );
+          })}
+        </ul>
+      </div>
+
+      <fieldset className="z-10 hidden gap-x-5 bg-page px-4 lg:absolute lg:bottom-5 lg:left-1/2 lg:flex lg:-translate-x-1/2">
+        <legend className="sr-only">{t("regions.label")}</legend>
+        {REGION_NAMES.map((name) => (
+          <label
+            key={name}
+            className="cursor-pointer py-1 text-lg font-bold decoration-4 underline-offset-8 hover:underline has-checked:underline has-focus-visible:outline-4 has-focus-visible:outline-ink"
+          >
+            <input
+              type="radio"
+              name="region"
+              value={name}
+              checked={name === region}
+              onChange={() => setRegion(name)}
+              className="sr-only"
+            />
+            {t(`regions.${name}`)}
+          </label>
+        ))}
+      </fieldset>
+
+      <div
+        aria-live="polite"
+        className="z-20 mx-5 mb-8 bg-pop p-6 sm:mx-10 lg:absolute lg:right-10 lg:bottom-0 lg:mx-0 lg:mb-0 lg:w-84 lg:translate-y-1/3"
+      >
+        <h2 className={cn("font-display", country.label.length > 11 ? "text-4xl" : "text-6xl")}>{country.label}</h2>
+        <ul className="mt-3 flex flex-col gap-1 text-lg leading-snug font-semibold">
+          <li>{t(`card.malaria.${country.malaria}`)}</li>
+          <li>{t(`card.yellowFever.${country.yellowFever}`)}</li>
+          <li>{t("card.vaccines", { count: country.vaccines })}</li>
+        </ul>
+        <Link href={href} className={cn(button(), "on-ink mt-5 w-full")}>
+          {country.label.length > 18 ? t("card.openShort") : t("card.open", { country: country.label })}
+        </Link>
+      </div>
+    </section>
+  );
+}

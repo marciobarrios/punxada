@@ -1,0 +1,466 @@
+{
+  "meta": {
+    "name": "Nombre pendiente",
+    "title": "Vacunas y medicación antes de viajar",
+    "description": "Qué necesitas antes de viajar a cada país: vacunas, malaria y fiebre amarilla según las fuentes oficiales, y el centro público donde te pueden atender."
+  },
+  "nav": {
+    "label": "Secciones",
+    "map": "Mapa",
+    "route": "Ruta",
+    "centres": "Centros",
+    "sources": "Fuentes",
+    "language": "Català",
+    "skip": "Ir al contenido"
+  },
+  "home": {
+    "title": "¿Dónde vas?",
+    "intro": "Vacunas y medicación antes de viajar, con datos oficiales y el centro donde te pueden atender.",
+    "searchLabel": "País al que vas",
+    "searchPlaceholder": "Escribe un país",
+    "searchEmpty": "No encontramos ningún país con ese nombre.",
+    "searchClear": "Borrar",
+    "searchGo": "Míralo",
+    "map": "Mapa del mundo con los países coloreados según la capa elegida. La misma información está en la tabla de países, más abajo.",
+    "tableTitle": "Todos los países",
+    "tableIntro": "Lo mismo que dice el mapa, país por país.",
+    "country": "País",
+    "centresTitle": "¿Y en Barcelona?",
+    "centresIntro": "Estos centros públicos hacen la visita del viajero en la ciudad. Todos piden cita previa.",
+    "centresAll": "Ver los {count} centros de España",
+    "routeTitle": "¿Más de un país?",
+    "routeIntro": "El orden cuenta: hay países que solo piden el certificado de la fiebre amarilla si antes has pasado por otro donde la hay.",
+    "routeGo": "Monta la ruta"
+  },
+  "layers": {
+    "label": "Qué quieres ver en el mapa",
+    "malaria": "Malaria",
+    "yellowFever": "Fiebre amarilla",
+    "dengue": "Dengue",
+    "rabies": "Rabia",
+    "typhoid": "Fiebre tifoidea"
+  },
+  "levels": {
+    "malaria": {
+      "high": "Medicación preventiva, en todo el país o en alguna zona",
+      "mid": "Hay que evitar las picaduras",
+      "none": "Sin riesgo en la lista",
+      "unknown": "Sin datos"
+    },
+    "yellowFever": {
+      "high": "La hay, en todo el país o en alguna zona",
+      "mid": "No la hay, pero pueden pedir el certificado",
+      "none": "No piden el certificado",
+      "unknown": "Sin datos"
+    },
+    "dengue": {
+      "high": "Sanidad avisa",
+      "mid": "Exteriores habla de él",
+      "none": "Ninguna de las dos fuentes habla de él",
+      "unknown": "Sin datos"
+    },
+    "rabies": {
+      "high": "Sanidad la hace valorar, sobre todo en viajes de más de 30 días",
+      "mid": "Exteriores habla de ella",
+      "none": "Ninguna de las dos fuentes la menciona",
+      "unknown": "Sin datos"
+    },
+    "typhoid": {
+      "high": "Sanidad recomienda la vacuna",
+      "mid": "Exteriores habla de ella",
+      "none": "Ninguna de las dos fuentes la menciona",
+      "unknown": "Sin datos"
+    }
+  },
+  "short": {
+    "malaria": {
+      "high": "Medicación",
+      "mid": "Picaduras",
+      "none": "No",
+      "unknown": "Sin datos"
+    },
+    "yellowFever": {
+      "high": "La hay",
+      "mid": "Certificado",
+      "none": "No",
+      "unknown": "Sin datos"
+    },
+    "dengue": {
+      "high": "Sanidad avisa",
+      "mid": "Exteriores lo menciona",
+      "none": "No se menciona",
+      "unknown": "Sin datos"
+    },
+    "rabies": {
+      "high": "Por valorar",
+      "mid": "Exteriores la menciona",
+      "none": "No se menciona",
+      "unknown": "Sin datos"
+    },
+    "typhoid": {
+      "high": "Recomendada",
+      "mid": "Exteriores la menciona",
+      "none": "No se menciona",
+      "unknown": "Sin datos"
+    }
+  },
+  "regions": {
+    "label": "Zona del mapa",
+    "world": "Mundo",
+    "africa": "África",
+    "americas": "América",
+    "caribbean": "Caribe",
+    "asia": "Asia",
+    "europe": "Europa",
+    "oceania": "Oceanía"
+  },
+  "card": {
+    "malaria": {
+      "everywhere": "Malaria en todo el país",
+      "medication": "Malaria en alguna zona",
+      "bites": "Malaria: evita las picaduras",
+      "free": "Libre de malaria",
+      "none": "Sin malaria en la lista",
+      "unclear": "Malaria: sin datos"
+    },
+    "yellowFever": {
+      "yes": "Vacuna de la fiebre amarilla recomendada",
+      "someAreas": "Fiebre amarilla en alguna zona",
+      "rarely": "Fiebre amarilla: rara vez hace falta vacuna",
+      "all": "Piden el certificado de fiebre amarilla",
+      "no": "Sin vacuna de fiebre amarilla recomendada",
+      "unclear": "Fiebre amarilla: sin datos"
+    },
+    "vaccines": "{count, plural, =0 {Vacunas: sin datos} one {# vacuna por revisar} other {# vacunas por revisar}}",
+    "open": "Ver {country}",
+    "openShort": "Verlo todo"
+  },
+  "countdown": {
+    "title": "¿Cuándo tienes que pedir cita?",
+    "intro": "Sanidad recomienda pedirla entre 8 y 4 semanas antes de salir.",
+    "source": "Fuente: Ministerio de Sanidad",
+    "date": "Día de salida",
+    "empty": "Pon el día que sales y te decimos cuándo toca.",
+    "early": "Aún tienes tiempo",
+    "earlyText": "Faltan {days} días. Pide la cita entre el {from} y el {to}.",
+    "now": "Pídela ahora",
+    "nowText": "Faltan {days} días. El mejor momento se acaba el {to}.",
+    "late": "Llama hoy",
+    "lateText": "{days, plural, =0 {Sales hoy} one {Falta # día} other {Faltan # días}}. Vas justo, pero llama igualmente y di la fecha: pueden decirte qué estás aún a tiempo de hacer.",
+    "past": "Ese día ya ha pasado",
+    "pastText": "Si ya has vuelto y tienes fiebre, ve al médico y di dónde has estado.",
+    "centres": "Busca un centro"
+  },
+  "country": {
+    "outline": "Silueta del país",
+    "facts": "En resumen",
+    "malaria": "Malaria",
+    "malariaFact": {
+      "everywhere": "Hay riesgo en todo el país. Pregunta por la medicación preventiva.",
+      "medication": "Hay riesgo en algunas zonas. Según dónde vayas, hace falta medicación preventiva.",
+      "bites": "Riesgo bajo: basta con evitar las picaduras.",
+      "free": "País certificado libre de malaria.",
+      "none": "La lista oficial no indica ningún riesgo.",
+      "unclear": "La lista oficial no incluye este territorio. Pregúntalo en el centro."
+    },
+    "yellowFever": "Fiebre amarilla",
+    "entry": {
+      "none": "No piden el certificado para entrar.",
+      "fromRisk": "Si vas directamente desde España, no te piden el certificado. Sí te lo piden si antes has pasado por un país con fiebre amarilla.",
+      "all": "Piden el certificado de vacunación a todo el mundo, también si vienes de España.",
+      "unclear": "La lista oficial no aclara qué piden para entrar. Pregúntalo en el centro."
+    },
+    "age": "Se aplica a partir de {months, plural, =12 {1 año} other {los # meses}}.",
+    "transit": "{hours, plural, =0 {También cuentan los tránsitos de aeropuerto.} other {También cuentan los tránsitos de más de # horas en un aeropuerto.}}",
+    "advice": {
+      "yes": "La vacuna se recomienda para ir.",
+      "someAreas": "La vacuna se recomienda según la zona a la que vayas.",
+      "rarely": "En general la vacuna no se recomienda, solo en casos concretos.",
+      "no": "La OMS no recomienda la vacuna para ir.",
+      "unclear": "No tenemos ninguna recomendación oficial sobre la vacuna."
+    },
+    "tenDays": "La vacuna se tiene que poner al menos 10 días antes del viaje y una sola dosis sirve para toda la vida. Solo la ponen los centros autorizados.",
+    "vaccines": "Vacunas",
+    "vaccinesFact": "{count, plural, =0 {Sanidad no tiene este país en su consejo para viajeros.} one {# vacuna por revisar en la cita.} other {# vacunas por revisar en la cita.}}",
+    "noVaccines": "La herramienta de consejos de Sanidad no incluye este país. No rellenamos el hueco: pregúntalo en el centro de vacunación.",
+    "quote": "Qué dice Sanidad",
+    "quoteWho": "Texto de la lista oficial",
+    "quoteLanguage": "En inglés, tal como la publica Sanidad.",
+    "dated": "Dato de {year}.",
+    "datedBefore": "Dato anterior a {year}.",
+    "leaflet": "Ficha de Sanidad",
+    "types": {
+      "A": "Prevención A: evitar las picaduras.",
+      "B": "Prevención B: evitar las picaduras y tomar cloroquina, doxiciclina, atovacuona-proguanil o mefloquina, según la zona.",
+      "C": "Prevención C: evitar las picaduras y tomar atovacuona-proguanil, doxiciclina o mefloquina, según la zona."
+    },
+    "prescription": "El medicamento y la dosis los elige quien te atiende. Empiézalo antes de salir y no lo dejes al volver hasta que te lo digan.",
+    "contrast": "Otras fuentes",
+    "contrastIntro": "Las enseñamos aparte. Si no coinciden, pregúntalo en la cita.",
+    "who": {
+      "label": "OMS, {year}",
+      "cases": "Hay casos contraídos en el país.",
+      "zero": "Ningún caso contraído en el país.",
+      "certified": "Certificado libre de malaria.",
+      "never": "Nunca ha habido malaria, o desapareció sin medidas específicas."
+    },
+    "cdc": {
+      "label": "CDC, Estados Unidos",
+      "medication": "Recomienda medicación preventiva en alguna zona.",
+      "noMedication": "No recomienda medicación preventiva.",
+      "areas": "Zonas, en inglés",
+      "link": "Página del CDC"
+    },
+    "disputedRisk": "Las fuentes no coinciden: la lista que publica Sanidad ve riesgo y la OMS no cuenta ningún caso propio en {year}.",
+    "disputedFree": "Las fuentes no coinciden: la lista que publica Sanidad no ve riesgo y la OMS cuenta casos propios en {year}.",
+    "knowlesi": "Aquí hay una malaria que viene de los monos, P. knowlesi, que la OMS cuenta aparte.",
+    "notices": "Qué dice Exteriores",
+    "noticesUpdated": "Página actualizada el {date}.",
+    "noticesIntro": "Es el texto oficial, sin retocar. Es la fuente que se actualiza más a menudo.",
+    "health": "Salud",
+    "entryRequirements": "Vacunas y entrada",
+    "general": "Avisos generales",
+    "noNotices": "No tenemos ninguna página de Exteriores sobre este territorio.",
+    "noNoticesDate": "Página sin fecha de actualización.",
+    "readMaec": "Leerlo en Exteriores",
+    "diseases": "Otros riesgos",
+    "otherRequirements": "Otros requisitos de entrada",
+    "ask": "Qué tienes que contar",
+    "askText": "Embarazo, niños, alergias, enfermedades o medicación que tomas: pueden cambiar lo que te conviene. Lleva la cartilla de vacunas. Aquí no te lo preguntamos ni lo guardamos.",
+    "route": "Añade más países",
+    "list": "Haz la lista para la cita",
+    "sources": "De dónde sale esto",
+    "sourcesDate": "Consultado el {date}",
+    "map": "Volver al mapa",
+    "gaps": "Es lo que dice la herramienta de Sanidad, que tiene huecos: que una vacuna no salga no quiere decir que no te convenga."
+  },
+  "groups": {
+    "everyone": {
+      "title": "Para todo el mundo",
+      "text": "Las que has de tener al día, viajes donde viajes.",
+      "stamp": "Al día"
+    },
+    "recommended": {
+      "title": "Recomendadas",
+      "text": "Sanidad las recomienda si no las tienes puestas.",
+      "stamp": "Recomendada"
+    },
+    "depends": {
+      "title": "Según el viaje",
+      "text": "Dependen de lo que hagas: naturaleza, animales, contacto estrecho con la población.",
+      "stamp": "Por valorar"
+    },
+    "longTrips": {
+      "title": "Si vas más de 30 días",
+      "text": "Sanidad las añade cuando el viaje es largo.",
+      "stamp": "Viaje largo"
+    },
+    "special": {
+      "title": "Exigidas en casos concretos",
+      "text": "Para peregrinos, o para quien vive en un país con la enfermedad. Lee el texto oficial.",
+      "stamp": "Caso concreto"
+    },
+    "mentioned": {
+      "title": "Exteriores también habla de ellas",
+      "text": "Salen en el texto de Exteriores y no en la herramienta de Sanidad. Pregúntalas en la cita.",
+      "stamp": "Pregúntalo"
+    }
+  },
+  "vaccines": {
+    "tetanus": {
+      "name": "Tétanos y difteria",
+      "text": "Basta una herida sucia. Te la ponen en tu centro de salud."
+    },
+    "hepatitisA": {
+      "name": "Hepatitis A",
+      "text": "Por comida o agua contaminadas."
+    },
+    "hepatitisB": {
+      "name": "Hepatitis B",
+      "text": "Por sangre, sexo, tatuajes o atención médica."
+    },
+    "typhoid": {
+      "name": "Fiebre tifoidea",
+      "text": "Por comida o agua contaminadas."
+    },
+    "polio": {
+      "name": "Polio",
+      "text": "Donde el virus aún circula o puede volver."
+    },
+    "meningitis": {
+      "name": "Meningitis",
+      "text": "En sitios muy llenos y en contacto estrecho con la gente."
+    },
+    "cholera": {
+      "name": "Cólera",
+      "text": "Para sanitarios, cooperantes y zonas con poca agua limpia."
+    },
+    "rabies": {
+      "name": "Rabia",
+      "text": "Por mordeduras o arañazos de animales."
+    },
+    "japaneseEncephalitis": {
+      "name": "Encefalitis japonesa",
+      "text": "Por mosquitos, sobre todo en zonas rurales."
+    },
+    "tickEncephalitis": {
+      "name": "Encefalitis por garrapatas",
+      "text": "Por garrapatas, en bosques y prados."
+    },
+    "flu": {
+      "name": "Gripe",
+      "text": "Por el aire, como aquí."
+    },
+    "yellowFever": {
+      "name": "Fiebre amarilla",
+      "text": "Por mosquitos que pican de día."
+    }
+  },
+  "diseases": {
+    "dengue": {
+      "name": "Dengue",
+      "text": "Por mosquitos que pican de día: repelente y manga larga."
+    },
+    "chikungunya": {
+      "name": "Chikungunya",
+      "text": "Por los mismos mosquitos que el dengue."
+    },
+    "schistosomiasis": {
+      "name": "Esquistosomiasis",
+      "text": "No te bañes en ríos ni lagos de agua dulce."
+    },
+    "chagas": {
+      "name": "Enfermedad de Chagas",
+      "text": "Por chinches que viven en paredes de adobe."
+    },
+    "leishmaniasis": {
+      "name": "Leishmaniasis",
+      "text": "Por la picadura de un mosquito muy pequeño, el flebótomo."
+    }
+  },
+  "route": {
+    "title": "Tu ruta",
+    "intro": "Pon los países en el orden en que pasarás por ellos.",
+    "add": "Añade un país",
+    "placeholder": "Escribe un país",
+    "empty": "Aún no hay ningún país. Añade el primero.",
+    "stops": "Paradas",
+    "up": "Subir {country}",
+    "down": "Bajar {country}",
+    "remove": "Quitar {country}",
+    "date": "Día de salida",
+    "long": "Estaré fuera más de 30 días",
+    "full": "Has llegado al máximo de {max} países.",
+    "yellowTitle": "Fiebre amarilla, en este orden",
+    "yellowIntro": "Suponemos que sales de España. Comprueba también los tránsitos de aeropuerto.",
+    "certificate": {
+      "all": "Piden el certificado a todo el mundo.",
+      "after": "Te pedirán el certificado, porque antes pasas por {countries}.",
+      "none": "Según la lista, no te piden el certificado.",
+      "unclear": "La lista oficial no lo aclara. Pregúntalo."
+    },
+    "avoid": "Si vas antes que a {countries}, no te lo pedirán. Pero la vacuna puede ser recomendable igualmente.",
+    "needs": "Qué tienes que revisar",
+    "needsIntro": "La suma de todos los países de la ruta.",
+    "malaria": "Malaria",
+    "malariaNone": "Ningún país de la ruta tiene riesgo en la lista oficial.",
+    "list": "Haz la lista para la cita",
+    "share": "La ruta se guarda en la dirección de esta página: cópiala para compartirla. No guardamos nada."
+  },
+  "list": {
+    "title": "Lista para la cita",
+    "intro": "Imprímela o guárdala en PDF y llévala al centro de vacunación.",
+    "print": "Imprimir la lista",
+    "edit": "Cambiar la ruta",
+    "empty": "Primero elige a qué países vas.",
+    "emptyGo": "Monta la ruta",
+    "trip": "Viaje",
+    "departure": "Salida",
+    "noDate": "Sin fecha",
+    "long": "Más de 30 días",
+    "short": "Hasta 30 días",
+    "vaccine": "Vacuna",
+    "why": "Dónde",
+    "stamp": "Qué dice Sanidad",
+    "have": "Ya la tengo",
+    "malaria": "Malaria",
+    "malariaStamp": {
+      "medication": "Medicación",
+      "bites": "Picaduras",
+      "unclear": "Pregúntalo"
+    },
+    "yellowStamp": {
+      "required": "Certificado",
+      "recommended": "Recomendada",
+      "someAreas": "Según zona"
+    },
+    "askTitle": "Para preguntar",
+    "ask1": "¿Qué vacunas me faltan, según mi cartilla?",
+    "ask2": "¿Necesito medicación para la malaria? ¿Cuál, y cuándo la empiezo y la acabo?",
+    "ask3": "¿Qué cambia si estoy embarazada, viajo con niños, tengo alergias o tomo medicación?",
+    "ask4": "¿Qué hago si me muerde un animal o tengo fiebre, allí o al volver?",
+    "notes": "Notas",
+    "footer": "Hecho con datos del Ministerio de Sanidad y de la OMS consultados el {date}. Orienta y no sustituye la visita."
+  },
+  "centres": {
+    "title": "Dónde te vacunan",
+    "intro": "Centros públicos de vacunación internacional. Llama antes: todos piden cita previa.",
+    "communities": "Comunidades",
+    "checked": "Comprobado en las webs oficiales el {date}",
+    "unchecked": "Datos del Ministerio, sin comprobar uno por uno",
+    "uncheckedIntro": "Fuera de Cataluña copiamos la lista del Ministerio de Sanidad, consultada el {date}. Si un teléfono no responde, mira su página.",
+    "ministryList": "Lista del Ministerio",
+    "changed": "La lista del Ministerio aún tiene otros datos.",
+    "missing": "No sale en la lista del Ministerio.",
+    "book": "Pide cita",
+    "website": "Web",
+    "phone": "Teléfono",
+    "noYellowFever": "No pone la vacuna de la fiebre amarilla",
+    "count": "{count, plural, one {# centro} other {# centros}}"
+  },
+  "sources": {
+    "title": "De dónde sale todo",
+    "intro": "Copiamos datos oficiales y los enlazamos. Cuando una fuente no dice nada, lo decimos y no ponemos nada nuestro.",
+    "used": "Qué usamos de cada fuente",
+    "consulted": "Consultada el {date}",
+    "open": "Abrir la fuente",
+    "sisaex": {
+      "name": "Ministerio de Sanidad, consejos para viajeros",
+      "text": "Vacunas y otras enfermedades de cada país. Es el consejo para una persona adulta, con un viaje corto y uno de más de 30 días. Algunos textos tienen más de diez años."
+    },
+    "list": {
+      "name": "Ministerio de Sanidad y OMS, lista de países 2023",
+      "text": "Malaria y fiebre amarilla: riesgo, certificado de entrada y recomendación. Es de la OMS, con licencia CC BY-NC-SA 3.0 IGO."
+    },
+    "maec": {
+      "name": "Ministerio de Asuntos Exteriores, recomendaciones de viaje",
+      "text": "Avisos y consejos de salud, citados sin retocar. Exteriores avisa de que son orientativos."
+    },
+    "centres": {
+      "name": "Centros de vacunación internacional",
+      "text": "La lista del Ministerio de Sanidad. Los de Cataluña los hemos comprobado uno por uno en Canal Salut y en la web de cada centro."
+    },
+    "who": {
+      "name": "OMS, datos de malaria {year}",
+      "text": "Solo para contrastar: qué países han tenido casos propios."
+    },
+    "cdc": {
+      "name": "CDC, Estados Unidos",
+      "text": "Solo para contrastar la malaria, y con consejos pensados para viajeros de Estados Unidos."
+    },
+    "limits": "Qué no hace esta web",
+    "limit1": "No sustituye la visita: no sabe quién eres, dónde dormirás ni qué vacunas tienes.",
+    "limit2": "No es instantánea: si hay un brote nuevo, manda lo que digan Exteriores, Sanidad y el centro.",
+    "limit3": "No guarda nada de ti. La ruta vive en la dirección de la página y en ningún otro sitio.",
+    "translated": "Los resúmenes y la versión en catalán son nuestros. Los párrafos oficiales salen tal como son."
+  },
+  "footer": {
+    "disclaimer": "Esta web orienta y no sustituye la visita al centro de vacunación.",
+    "independent": "Proyecto independiente, no es una web oficial."
+  },
+  "error": {
+    "notFound": "Esta página no existe",
+    "notFoundText": "Puede que la dirección esté mal escrita. Busca el país en el mapa.",
+    "home": "Ir al mapa"
+  }
+}

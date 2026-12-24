@@ -1,0 +1,187 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-bricolage);
+  --font-display: var(--font-anton);
+  --color-page: var(--page);
+  --color-risk: var(--risk);
+  --color-pop: var(--pop);
+  --color-ink: var(--ink);
+  --color-paper: #fff;
+  --color-heading: var(--heading);
+  --color-booklet: #f7d538;
+  --color-booklet-ink: #1c2433;
+  --color-stamp-red: #b3152f;
+  --color-stamp-blue: #24407a;
+  --color-stamp-violet: #5a2a82;
+}
+
+@theme {
+  --text-poster: clamp(6.5rem, 18.2vw, 20rem);
+  --text-poster--line-height: 0.86;
+  --text-title: clamp(4rem, 11.5vw, 12rem);
+  --text-title--line-height: 0.92;
+  --text-headline: clamp(2.5rem, 5.4vw, 5rem);
+  --text-headline--line-height: 0.98;
+  --text-lead: 1.375rem;
+  --text-lead--line-height: 1.25;
+  --ease-land: cubic-bezier(0.3, 1.35, 0.5, 1);
+}
+
+/* One flat palette for each layer of the map. The page takes the colours of what it is showing. */
+:root {
+  --ink: #1d1160;
+  --page: #ff9ec7;
+  --risk: #e3170a;
+  --pop: #ffd400;
+  --heading: var(--ink);
+}
+:root:has([data-palette="yellowFever"]) {
+  --page: #ffd400;
+  --risk: #1f3fd6;
+  --pop: #ff9ec7;
+}
+:root:has([data-palette="dengue"]) {
+  --page: #7fe0c3;
+  --risk: #d4006a;
+  --pop: #ffd400;
+}
+:root:has([data-palette="rabies"]) {
+  --page: #8ec9ff;
+  --risk: #f0440a;
+  --pop: #ffd400;
+}
+:root:has([data-palette="typhoid"]) {
+  --page: #ff8a3d;
+  --risk: #005c40;
+  --pop: #ffe14d;
+}
+:root:has([data-palette="booklet"]) {
+  --page: #24407a;
+  --heading: #fff;
+}
+
+@layer base {
+  html {
+    background: var(--page);
+    color: var(--ink);
+    transition: background-color 0.4s;
+  }
+  body {
+    min-height: 100svh;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    text-wrap: pretty;
+  }
+  :focus-visible {
+    outline: 4px solid var(--ink);
+    outline-offset: 3px;
+  }
+  .on-ink :focus-visible,
+  .on-ink:focus-visible {
+    outline-color: var(--pop);
+  }
+  ::selection {
+    background: var(--ink);
+    color: var(--pop);
+  }
+  summary {
+    cursor: pointer;
+  }
+}
+
+/* The hero is a poster: at least as tall as the map needs, so the title never sits on Africa. */
+@utility poster-height {
+  min-height: max(calc(100svh - 5.5rem), 56vw);
+}
+
+.map-zoom,
+.map-creature,
+.map-label {
+  transition: transform 0.7s var(--ease-land);
+}
+.map-zoom {
+  transition-timing-function: cubic-bezier(0.3, 0, 0.1, 1);
+}
+.map-label {
+  transition: none;
+}
+.map-country {
+  stroke: var(--page);
+  stroke-width: 1.4px;
+  vector-effect: non-scaling-stroke;
+  cursor: pointer;
+  transition:
+    fill 0.4s,
+    stroke 0.4s;
+}
+.map-country[data-level="high"] {
+  fill: var(--risk);
+}
+.map-country[data-level="mid"] {
+  fill: url("#stripes");
+}
+.map-country[data-level="none"] {
+  fill: #fff;
+}
+.map-country[data-level="unknown"] {
+  fill: color-mix(in oklab, #fff 45%, var(--page));
+}
+.map-country:hover,
+.map-country[data-selected] {
+  stroke: var(--ink);
+  stroke-width: 3px;
+}
+circle.map-country {
+  r: calc(5px / var(--zoom));
+}
+
+.swatch {
+  width: 1.1rem;
+  height: 1.1rem;
+  flex: none;
+  outline: 2px solid var(--ink);
+  outline-offset: -2px;
+}
+.swatch[data-level="high"] {
+  background: var(--risk);
+}
+.swatch[data-level="mid"] {
+  background: repeating-linear-gradient(135deg, var(--risk) 0 4px, #fff 4px 7px);
+}
+.swatch[data-level="none"] {
+  background: #fff;
+}
+.swatch[data-level="unknown"] {
+  background: color-mix(in oklab, #fff 45%, var(--page));
+}
+
+.stamp {
+  filter: url("#ink");
+  border: 4px solid currentColor;
+  border-radius: 0.55rem;
+  outline: 1.5px solid currentColor;
+  outline-offset: -8px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    transition-duration: 0s !important;
+    animation-duration: 0s !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  @page {
+    margin: 12mm;
+  }
+  html {
+    background: #fff;
+  }
+  .stamp {
+    filter: none;
+  }
+}

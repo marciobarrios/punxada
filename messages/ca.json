@@ -1,0 +1,466 @@
+{
+  "meta": {
+    "name": "Nom pendent",
+    "title": "Vacunes i medicació abans de viatjar",
+    "description": "Què et cal abans de viatjar a cada país: vacunes, malària i febre groga segons les fonts oficials, i el centre públic on et poden atendre."
+  },
+  "nav": {
+    "label": "Seccions",
+    "map": "Mapa",
+    "route": "Ruta",
+    "centres": "Centres",
+    "sources": "Fonts",
+    "language": "Castellano",
+    "skip": "Ves al contingut"
+  },
+  "home": {
+    "title": "On vas?",
+    "intro": "Vacunes i medicació abans de viatjar, amb dades oficials i el centre on et poden atendre.",
+    "searchLabel": "País on vas",
+    "searchPlaceholder": "Escriu un país",
+    "searchEmpty": "No trobem cap país amb aquest nom.",
+    "searchClear": "Esborra",
+    "searchGo": "Mira-ho",
+    "map": "Mapa del món amb els països acolorits segons la capa triada. La mateixa informació és a la taula de països, més avall.",
+    "tableTitle": "Tots els països",
+    "tableIntro": "El mateix que diu el mapa, país per país.",
+    "country": "País",
+    "centresTitle": "I a Barcelona?",
+    "centresIntro": "Aquests centres públics fan la visita del viatger a la ciutat. Tots demanen cita prèvia.",
+    "centresAll": "Veure els {count} centres d’Espanya",
+    "routeTitle": "Més d’un país?",
+    "routeIntro": "L’ordre compta: hi ha països que només demanen el certificat de la febre groga si abans has passat per un altre on n’hi ha.",
+    "routeGo": "Munta la ruta"
+  },
+  "layers": {
+    "label": "Què vols veure al mapa",
+    "malaria": "Malària",
+    "yellowFever": "Febre groga",
+    "dengue": "Dengue",
+    "rabies": "Ràbia",
+    "typhoid": "Febre tifoide"
+  },
+  "levels": {
+    "malaria": {
+      "high": "Medicació preventiva, a tot el país o en alguna zona",
+      "mid": "Cal evitar les picades",
+      "none": "Sense risc a la llista",
+      "unknown": "Sense dades"
+    },
+    "yellowFever": {
+      "high": "N’hi ha, a tot el país o en alguna zona",
+      "mid": "No n’hi ha, però poden demanar el certificat",
+      "none": "No demanen el certificat",
+      "unknown": "Sense dades"
+    },
+    "dengue": {
+      "high": "Sanitat n’avisa",
+      "mid": "Exteriors en parla",
+      "none": "Cap de les dues fonts en parla",
+      "unknown": "Sense dades"
+    },
+    "rabies": {
+      "high": "Sanitat la fa valorar, sobretot en viatges de més de 30 dies",
+      "mid": "Exteriors en parla",
+      "none": "Cap de les dues fonts la menciona",
+      "unknown": "Sense dades"
+    },
+    "typhoid": {
+      "high": "Sanitat recomana la vacuna",
+      "mid": "Exteriors en parla",
+      "none": "Cap de les dues fonts la menciona",
+      "unknown": "Sense dades"
+    }
+  },
+  "short": {
+    "malaria": {
+      "high": "Medicació",
+      "mid": "Picades",
+      "none": "No",
+      "unknown": "Sense dades"
+    },
+    "yellowFever": {
+      "high": "N’hi ha",
+      "mid": "Certificat",
+      "none": "No",
+      "unknown": "Sense dades"
+    },
+    "dengue": {
+      "high": "Sanitat n’avisa",
+      "mid": "Exteriors en parla",
+      "none": "No es menciona",
+      "unknown": "Sense dades"
+    },
+    "rabies": {
+      "high": "Per valorar",
+      "mid": "Exteriors en parla",
+      "none": "No es menciona",
+      "unknown": "Sense dades"
+    },
+    "typhoid": {
+      "high": "Recomanada",
+      "mid": "Exteriors en parla",
+      "none": "No es menciona",
+      "unknown": "Sense dades"
+    }
+  },
+  "regions": {
+    "label": "Zona del mapa",
+    "world": "Món",
+    "africa": "Àfrica",
+    "americas": "Amèrica",
+    "caribbean": "Carib",
+    "asia": "Àsia",
+    "europe": "Europa",
+    "oceania": "Oceania"
+  },
+  "card": {
+    "malaria": {
+      "everywhere": "Malària a tot el país",
+      "medication": "Malària en alguna zona",
+      "bites": "Malària: evita les picades",
+      "free": "Lliure de malària",
+      "none": "Sense malària a la llista",
+      "unclear": "Malària: sense dades"
+    },
+    "yellowFever": {
+      "yes": "Vacuna de la febre groga recomanada",
+      "someAreas": "Febre groga en alguna zona",
+      "rarely": "Febre groga: rarament cal vacuna",
+      "all": "Demanen el certificat de febre groga",
+      "no": "Sense vacuna de febre groga recomanada",
+      "unclear": "Febre groga: sense dades"
+    },
+    "vaccines": "{count, plural, =0 {Vacunes: sense dades} one {# vacuna per revisar} other {# vacunes per revisar}}",
+    "open": "Veure {country}",
+    "openShort": "Veure-ho tot"
+  },
+  "countdown": {
+    "title": "Quan has de demanar cita?",
+    "intro": "Sanitat recomana demanar-la entre 8 i 4 setmanes abans de marxar.",
+    "source": "Font: Ministeri de Sanitat",
+    "date": "Dia de sortida",
+    "empty": "Posa el dia que marxes i et diem quan toca.",
+    "early": "Encara tens temps",
+    "earlyText": "Falten {days} dies. Demana la cita entre el {from} i el {to}.",
+    "now": "Demana-la ara",
+    "nowText": "Falten {days} dies. El millor moment s’acaba el {to}.",
+    "late": "Truca avui",
+    "lateText": "{days, plural, =0 {Marxes avui} one {Falta # dia} other {Falten # dies}}. Vas just, però truca igualment i digues la data: poden dir-te què encara hi ets a temps de fer.",
+    "past": "Aquest dia ja ha passat",
+    "pastText": "Si ja has tornat i tens febre, ves al metge i digues on has estat.",
+    "centres": "Busca un centre"
+  },
+  "country": {
+    "outline": "Silueta del país",
+    "facts": "En resum",
+    "malaria": "Malària",
+    "malariaFact": {
+      "everywhere": "Hi ha risc a tot el país. Pregunta per la medicació preventiva.",
+      "medication": "Hi ha risc en algunes zones. Segons on vagis, cal medicació preventiva.",
+      "bites": "Risc baix: n’hi ha prou d’evitar les picades.",
+      "free": "País certificat lliure de malària.",
+      "none": "La llista oficial no hi indica cap risc.",
+      "unclear": "La llista oficial no inclou aquest territori. Pregunta-ho al centre."
+    },
+    "yellowFever": "Febre groga",
+    "entry": {
+      "none": "No demanen el certificat per entrar.",
+      "fromRisk": "Si hi vas directament des d’Espanya, no et demanen el certificat. Sí que te’l demanen si abans has passat per un país amb febre groga.",
+      "all": "Demanen el certificat de vacunació a tothom, també si vens d’Espanya.",
+      "unclear": "La llista oficial no aclareix què demanen per entrar. Pregunta-ho al centre."
+    },
+    "age": "S’aplica a partir {months, plural, =12 {d’1 any} other {dels # mesos}}.",
+    "transit": "{hours, plural, =0 {També compten els trànsits d’aeroport.} other {També compten els trànsits de més de # hores en un aeroport.}}",
+    "advice": {
+      "yes": "La vacuna es recomana per anar-hi.",
+      "someAreas": "La vacuna es recomana segons la zona on vagis.",
+      "rarely": "En general la vacuna no es recomana, només en casos concrets.",
+      "no": "L’OMS no recomana la vacuna per anar-hi.",
+      "unclear": "No tenim cap recomanació oficial sobre la vacuna."
+    },
+    "tenDays": "La vacuna s’ha de posar almenys 10 dies abans del viatge i una sola dosi serveix per a tota la vida. Només la posen els centres autoritzats.",
+    "vaccines": "Vacunes",
+    "vaccinesFact": "{count, plural, =0 {Sanitat no té aquest país al seu consell per a viatgers.} one {# vacuna per revisar a la cita.} other {# vacunes per revisar a la cita.}}",
+    "noVaccines": "L’eina de consells de Sanitat no inclou aquest país. No omplim el buit: pregunta-ho al centre de vacunació.",
+    "quote": "Què diu Sanitat",
+    "quoteWho": "Text de la llista oficial",
+    "quoteLanguage": "En anglès, tal com la publica Sanitat.",
+    "dated": "Dada de {year}.",
+    "datedBefore": "Dada anterior al {year}.",
+    "leaflet": "Fitxa de Sanitat",
+    "types": {
+      "A": "Prevenció A: evitar les picades.",
+      "B": "Prevenció B: evitar les picades i prendre cloroquina, doxiciclina, atovaquona-proguanil o mefloquina, segons la zona.",
+      "C": "Prevenció C: evitar les picades i prendre atovaquona-proguanil, doxiciclina o mefloquina, segons la zona."
+    },
+    "prescription": "El medicament i la dosi els tria qui t’atén. Comença’l abans de marxar i no el deixis en tornar fins que t’ho diguin.",
+    "contrast": "Altres fonts",
+    "contrastIntro": "Les ensenyem a part. Si no coincideixen, pregunta-ho a la cita.",
+    "who": {
+      "label": "OMS, {year}",
+      "cases": "Hi ha casos contrets al país.",
+      "zero": "Cap cas contret al país.",
+      "certified": "Certificat lliure de malària.",
+      "never": "No hi ha hagut mai malària, o va desaparèixer sense mesures específiques."
+    },
+    "cdc": {
+      "label": "CDC, Estats Units",
+      "medication": "Recomana medicació preventiva en alguna zona.",
+      "noMedication": "No recomana medicació preventiva.",
+      "areas": "Zones, en anglès",
+      "link": "Pàgina del CDC"
+    },
+    "disputedRisk": "Les fonts no coincideixen: la llista que publica Sanitat hi veu risc i l’OMS no hi compta cap cas propi el {year}.",
+    "disputedFree": "Les fonts no coincideixen: la llista que publica Sanitat no hi veu risc i l’OMS hi compta casos propis el {year}.",
+    "knowlesi": "Aquí hi ha una malària que ve dels micos, P. knowlesi, que l’OMS compta a part.",
+    "notices": "Què diu Exteriors",
+    "noticesUpdated": "Pàgina actualitzada el {date}.",
+    "noticesIntro": "És el text oficial, en castellà i sense retocar. És la font que s’actualitza més sovint.",
+    "health": "Salut",
+    "entryRequirements": "Vacunes i entrada",
+    "general": "Avisos generals",
+    "noNotices": "No tenim cap pàgina d’Exteriors sobre aquest territori.",
+    "noNoticesDate": "Pàgina sense data d’actualització.",
+    "readMaec": "Llegeix-ho a Exteriors",
+    "diseases": "Altres riscos",
+    "otherRequirements": "Altres requisits d’entrada",
+    "ask": "Què has d’explicar",
+    "askText": "Embaràs, criatures, al·lèrgies, malalties o medicació que prens: poden canviar què et convé. Porta-hi el carnet de vacunes. Aquí no t’ho preguntem ni ho desem.",
+    "route": "Afegeix-hi més països",
+    "list": "Fes la llista per a la cita",
+    "sources": "D’on surt això",
+    "sourcesDate": "Consultat el {date}",
+    "map": "Torna al mapa",
+    "gaps": "És el que diu l’eina de Sanitat, que té buits: que una vacuna no hi surti no vol dir que no et convingui."
+  },
+  "groups": {
+    "everyone": {
+      "title": "Per a tothom",
+      "text": "Les que has de tenir al dia, viatgis on viatgis.",
+      "stamp": "Al dia"
+    },
+    "recommended": {
+      "title": "Recomanades",
+      "text": "Sanitat les recomana si no les tens posades.",
+      "stamp": "Recomanada"
+    },
+    "depends": {
+      "title": "Segons el viatge",
+      "text": "Depenen de què hi facis: natura, animals, contacte estret amb la població.",
+      "stamp": "Per valorar"
+    },
+    "longTrips": {
+      "title": "Si hi vas més de 30 dies",
+      "text": "Sanitat les afegeix quan el viatge és llarg.",
+      "stamp": "Viatge llarg"
+    },
+    "special": {
+      "title": "Exigides en casos concrets",
+      "text": "Per a pelegrins, o per a qui viu en un país amb la malaltia. Llegeix el text oficial.",
+      "stamp": "Cas concret"
+    },
+    "mentioned": {
+      "title": "Exteriors també en parla",
+      "text": "Surten al text d’Exteriors i no a l’eina de Sanitat. Pregunta-les a la cita.",
+      "stamp": "Pregunta-ho"
+    }
+  },
+  "vaccines": {
+    "tetanus": {
+      "name": "Tètanus i diftèria",
+      "text": "Una ferida bruta és suficient. Te la posen al teu CAP."
+    },
+    "hepatitisA": {
+      "name": "Hepatitis A",
+      "text": "Per menjar o aigua contaminats."
+    },
+    "hepatitisB": {
+      "name": "Hepatitis B",
+      "text": "Per sang, sexe, tatuatges o atenció mèdica."
+    },
+    "typhoid": {
+      "name": "Febre tifoide",
+      "text": "Per menjar o aigua contaminats."
+    },
+    "polio": {
+      "name": "Pòlio",
+      "text": "On el virus encara circula o pot tornar."
+    },
+    "meningitis": {
+      "name": "Meningitis",
+      "text": "En llocs molt plens i en contacte estret amb la gent."
+    },
+    "cholera": {
+      "name": "Còlera",
+      "text": "Per a sanitaris, cooperants i zones amb poca aigua neta."
+    },
+    "rabies": {
+      "name": "Ràbia",
+      "text": "Per mossegades o esgarrapades d’animals."
+    },
+    "japaneseEncephalitis": {
+      "name": "Encefalitis japonesa",
+      "text": "Per mosquits, sobretot en zones rurals."
+    },
+    "tickEncephalitis": {
+      "name": "Encefalitis per paparres",
+      "text": "Per paparres, en boscos i prats."
+    },
+    "flu": {
+      "name": "Grip",
+      "text": "Per l’aire, com aquí."
+    },
+    "yellowFever": {
+      "name": "Febre groga",
+      "text": "Per mosquits que piquen de dia."
+    }
+  },
+  "diseases": {
+    "dengue": {
+      "name": "Dengue",
+      "text": "Per mosquits que piquen de dia: repel·lent i màniga llarga."
+    },
+    "chikungunya": {
+      "name": "Chikungunya",
+      "text": "Pels mateixos mosquits que el dengue."
+    },
+    "schistosomiasis": {
+      "name": "Esquistosomosi",
+      "text": "No et banyis en rius ni llacs d’aigua dolça."
+    },
+    "chagas": {
+      "name": "Malaltia de Chagas",
+      "text": "Per xinxes que viuen en parets de tova."
+    },
+    "leishmaniasis": {
+      "name": "Leishmaniosi",
+      "text": "Per la picada d’un mosquit molt petit, el flebòtom."
+    }
+  },
+  "route": {
+    "title": "La teva ruta",
+    "intro": "Posa els països en l’ordre en què hi passaràs.",
+    "add": "Afegeix un país",
+    "placeholder": "Escriu un país",
+    "empty": "Encara no hi ha cap país. Afegeix el primer.",
+    "stops": "Parades",
+    "up": "Puja {country}",
+    "down": "Baixa {country}",
+    "remove": "Treu {country}",
+    "date": "Dia de sortida",
+    "long": "Seré fora més de 30 dies",
+    "full": "Has arribat al màxim de {max} països.",
+    "yellowTitle": "Febre groga, en aquest ordre",
+    "yellowIntro": "Suposem que surts d’Espanya. Comprova també els trànsits d’aeroport.",
+    "certificate": {
+      "all": "Demanen el certificat a tothom.",
+      "after": "Et demanaran el certificat, perquè abans passes per {countries}.",
+      "none": "Segons la llista, no et demanen el certificat.",
+      "unclear": "La llista oficial no ho aclareix. Pregunta-ho."
+    },
+    "avoid": "Si hi vas abans que a {countries}, no te’l demanaran. Però la vacuna pot ser recomanable igualment.",
+    "needs": "Què has de revisar",
+    "needsIntro": "La suma de tots els països de la ruta.",
+    "malaria": "Malària",
+    "malariaNone": "Cap país de la ruta té risc a la llista oficial.",
+    "list": "Fes la llista per a la cita",
+    "share": "La ruta es guarda a l’adreça d’aquesta pàgina: copia-la per compartir-la. No desem res."
+  },
+  "list": {
+    "title": "Llista per a la cita",
+    "intro": "Imprimeix-la o desa-la en PDF i porta-la al centre de vacunació.",
+    "print": "Imprimeix la llista",
+    "edit": "Canvia la ruta",
+    "empty": "Primer tria a quins països vas.",
+    "emptyGo": "Munta la ruta",
+    "trip": "Viatge",
+    "departure": "Sortida",
+    "noDate": "Sense data",
+    "long": "Més de 30 dies",
+    "short": "Fins a 30 dies",
+    "vaccine": "Vacuna",
+    "why": "On",
+    "stamp": "Què en diu Sanitat",
+    "have": "Ja la tinc",
+    "malaria": "Malària",
+    "malariaStamp": {
+      "medication": "Medicació",
+      "bites": "Picades",
+      "unclear": "Pregunta-ho"
+    },
+    "yellowStamp": {
+      "required": "Certificat",
+      "recommended": "Recomanada",
+      "someAreas": "Segons zona"
+    },
+    "askTitle": "Per preguntar",
+    "ask1": "Quines vacunes em falten, segons el meu carnet?",
+    "ask2": "Em cal medicació per a la malària? Quina, i quan la començo i l’acabo?",
+    "ask3": "Què canvia si estic embarassada, viatjo amb criatures, tinc al·lèrgies o prenc medicació?",
+    "ask4": "Què faig si em mossega un animal o tinc febre, allà o en tornar?",
+    "notes": "Notes",
+    "footer": "Fet amb dades del Ministeri de Sanitat i de l’OMS consultades el {date}. Orienta i no substitueix la visita."
+  },
+  "centres": {
+    "title": "On et vacunen",
+    "intro": "Centres públics de vacunació internacional. Truca abans: tots demanen cita prèvia.",
+    "communities": "Comunitats",
+    "checked": "Comprovat a les webs oficials el {date}",
+    "unchecked": "Dades del Ministeri, sense comprovar una per una",
+    "uncheckedIntro": "Fora de Catalunya copiem la llista del Ministeri de Sanitat, consultada el {date}. Els textos són en castellà. Si un telèfon no respon, mira la seva pàgina.",
+    "ministryList": "Llista del Ministeri",
+    "changed": "La llista del Ministeri encara té altres dades.",
+    "missing": "No surt a la llista del Ministeri.",
+    "book": "Demana cita",
+    "website": "Web",
+    "phone": "Telèfon",
+    "noYellowFever": "No posa la vacuna de la febre groga",
+    "count": "{count, plural, one {# centre} other {# centres}}"
+  },
+  "sources": {
+    "title": "D’on surt tot",
+    "intro": "Copiem dades oficials i les enllacem. Quan una font no diu res, ho diem i no hi posem res nostre.",
+    "used": "Què fem servir de cada font",
+    "consulted": "Consultada el {date}",
+    "open": "Obre la font",
+    "sisaex": {
+      "name": "Ministeri de Sanitat, consells per a viatgers",
+      "text": "Vacunes i altres malalties de cada país. És el consell per a una persona adulta, amb un viatge curt i un de més de 30 dies. Alguns textos són de fa més de deu anys."
+    },
+    "list": {
+      "name": "Ministeri de Sanitat i OMS, llista de països 2023",
+      "text": "Malària i febre groga: risc, certificat d’entrada i recomanació. És de l’OMS, amb llicència CC BY-NC-SA 3.0 IGO."
+    },
+    "maec": {
+      "name": "Ministeri d’Afers Exteriors, recomanacions de viatge",
+      "text": "Avisos i consells de salut, citats en castellà sense retocar. Exteriors avisa que són orientatius."
+    },
+    "centres": {
+      "name": "Centres de vacunació internacional",
+      "text": "La llista del Ministeri de Sanitat. Els de Catalunya els hem comprovat un per un a Canal Salut i a la web de cada centre."
+    },
+    "who": {
+      "name": "OMS, dades de malària {year}",
+      "text": "Només per contrastar: quins països han tingut casos propis."
+    },
+    "cdc": {
+      "name": "CDC, Estats Units",
+      "text": "Només per contrastar la malària, i amb consells pensats per a viatgers dels Estats Units."
+    },
+    "limits": "Què no fa aquesta web",
+    "limit1": "No substitueix la visita: no sap qui ets, on dormiràs ni quines vacunes tens.",
+    "limit2": "No és instantània: si hi ha un brot nou, mana el que diguin Exteriors, Sanitat i el centre.",
+    "limit3": "No desa res de tu. La ruta viu a l’adreça de la pàgina i enlloc més.",
+    "translated": "Les vacunes, els riscos i els noms de malalties són traducció nostra. Els paràgrafs oficials surten tal com són."
+  },
+  "footer": {
+    "disclaimer": "Aquesta web orienta i no substitueix la visita al centre de vacunació.",
+    "independent": "Projecte independent, no és una web oficial."
+  },
+  "error": {
+    "notFound": "Aquesta pàgina no existeix",
+    "notFoundText": "Pot ser que l’adreça estigui mal escrita. Busca el país al mapa.",
+    "home": "Ves al mapa"
+  }
+}
