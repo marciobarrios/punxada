@@ -32,7 +32,7 @@ Rules the code follows:
 - A gap is shown as a gap. When the Ministry of Health leaves out a vaccine that the Foreign Ministry names, the page says so.
 - When sources disagree, both are shown and nobody is declared right.
 
-The WHO list has a CC BY-NC-SA 3.0 IGO licence, so **this project cannot be commercial** as it is.
+This project is **not commercial**, and the licence of the WHO list does not allow it to be: see [Licence of the data](#licence-of-the-data).
 
 ## Updating the data
 
@@ -67,3 +67,10 @@ pnpm format:check
 pnpm test
 pnpm build && pnpm test:e2e   # browser and accessibility
 ```
+
+## Licence of the data
+
+- **Malaria and yellow fever** in `src/data` are adapted and translated from the country list of the World Health Organization (2023), published in Spanish by the Ministry of Health. The list is under [CC BY-NC-SA 3.0 IGO](https://creativecommons.org/licenses/by-nc-sa/3.0/igo/), and so is this adaptation: give credit, no commercial use, share under the same licence. WHO did not make this adaptation, does not endorse it and is not responsible for its content or accuracy.
+- **Everything else** belongs to the source named in the table above and follows its own terms.
+
+This is an independent project. No public body takes part in it or endorses it.
