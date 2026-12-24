@@ -1,0 +1,154 @@
+{
+ "iso": "NE",
+ "malaria": {
+  "year": 2020,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": true
+ },
+ "yellowFever": {
+  "entry": "all",
+  "ageMonths": 9,
+  "transitHours": null,
+  "advice": "someAreas",
+  "atRisk": true,
+  "year": 2020,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for all travellers aged 9 months or over. WHO vaccination recommendation: yes Recommended for all travellers aged 9 months or over going to areas south of the Sahara Desert. Not recommended for travellers whose itineraries are limited to areas within the Sahara Desert."
+ },
+ "otherRequirements": "Proof of meningococcal (groups A, C, Y and W-135) meningitis vaccination is required for travellers going to Hajj and Umrah.",
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "polio",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna a las personas no inmunizadas previamente y en viajes a zonas de prevalecía de esta enfermedad."
+  },
+  {
+   "id": "meningitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta recomendada si va a mantener un contacto estrecho con la población, en lugares masificados donde se producen aglomeraciones, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  },
+  {
+   "id": "cholera",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta indicada en viajeros con alto riesgo, sanitarios y personal de ayuda humanitaria y en estrecho contacto con la población."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "schistosomiasis",
+   "quote": "Esquistosomiasis: Se adquiere por contacto con agua dulce que contiene larvas que penetran en la piel. Riesgo para el viajero: al nadar, lavar, vadear en aguas dulces contaminadas. Precauciones: Evitar el contacto directo con agua dulce potencialmente contaminada. En caso de exposición accidental, secar enérgicamente la piel."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=N%C3%ADger",
+  "updated": "2026-02-09",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "La situación de seguridad en Níger es extremadamente grave. La actividad terrorista está en aumento y el riesgo de secuestro a extranjeros es muy elevado. Dadas las circunstancias, SE DESACONSEJA ABSOLUTAMENTE VIAJAR A NÍGER."
+   },
+   {
+    "kind": "text",
+    "text": "Si se encuentra en Níger, le rogamos que se ponga en contacto lo antes posible con la Embajada y se inscriba en el Registro de Matrícula Consular. Se aconseja mantener de forma permanente el contacto con la Embajada y estar atento a toda comunicación que ésta publique."
+   },
+   {
+    "kind": "text",
+    "text": "Se desaconseja caminar por la ciudad, y en cualquier caso todo desplazamiento tras la puesta del sol. Se recomienda extremar las precauciones en las viviendas particulares y no abrir a desconocidos. Se desaconseja absolutamente todo desplazamiento fuera de la ciudad de Niamey y en el resto del territorio del país."
+   },
+   {
+    "kind": "text",
+    "text": "Se ruega seguir estas recomendaciones de viaje, especialmente en el apartado referido a la seguridad."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "Recomendaciones generales sanitarias"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda la contratación de un seguro médico que incluya los gastos de repatriación por urgencia médica."
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias son muy precarias en todo el país, especialmente fuera de Niamey, lo que no asegura el tratamiento de enfermedades severas o que impliquen intervenciones quirúrgicas. Se recomienda viajar provisto de medicamentos en caso de estar en tratamiento médico o de enfermedades crónicas."
+   },
+   {
+    "kind": "text",
+    "text": "En lo que se refiere a Niamey, se señala a título indicativo dos clínicas privadas: Clinique Gamkalley (+227 20 73 20 33) y Clinique Magori (+227 20 74 12 91). Ver el apartado direcciones y teléfonos de interés para más clínicas y hospitales."
+   },
+   {
+    "kind": "text",
+    "text": "Ante el menor indicio de cualquier malestar, conviene ser atendido por un médico cuanto antes, sin perjuicio de pueda ser necesaria una evacuación dependiendo de la gravedad del diagnóstico."
+   },
+   {
+    "kind": "text",
+    "text": "La vacuna de la fiebre amarilla es obligatoria para la entrada en el país. Al margen de la información especializada que se pueda obtener en los centros de vacunación internacional, se recomienda vacunarse contra la hepatitis y la fiebre tifoidea, así como el tétanos-difteria y la meningitis. Para más información sobre vacunas, consulte la web del Ministerio de Sanidad, Servicios Sociales e Igualdad."
+   },
+   {
+    "kind": "text",
+    "text": "Como enfermedades más comunes pueden citarse el paludismo o malaria, la chikunguya-dengue, la meningitis, la fiebre del valle del Rift, las infecciones pulmonares, el cólera y la fiebre tifoidea."
+   },
+   {
+    "kind": "text",
+    "text": "Una vez en Níger, es conveniente usar mosquitera, vestir con ropa amplia y de manga larga, así como utilizar repelentes antimosquitos de forma regular, especialmente al atardecer y en la época de lluvias."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda evitar el consumo de agua no embotellada, de hielos, la ingesta de alimentos crudos o poco cocinados, y de comida procedente de los puestos locales callejeros. Se recomienda lavar los alimentos crudos, así como los huevos, con amukina (desinfectante para fruta y verdura) o un poco de lejía."
+   },
+   {
+    "kind": "text",
+    "text": "Para evitar infecciones parasitarias, es aconsejable evitar bañarse en aguas estancadas y caminar con los pies descalzos sobre la arena o suelos húmedos."
+   },
+   {
+    "kind": "text",
+    "text": "La Embajada de España en Níger recomienda a los nacionales españoles residentes en territorio nigerino seguir estas indicaciones sin menoscabo de las recomendaciones que en razón de su trabajo o destino familiar en organizaciones nacionales nigerinas o internacionales en Níger reciban por parte de éstas. Níger está afectado por el terrorismo que afecta a toda la región del Sahel. La situación sanitaria es muy deficiente. Los riesgos de seguridad y de salud se ven incrementados por la gran extensión de un territorio nacional de más de 1,2 millones de km cuadrados."
+   }
+  ],
+  "entry": []
+ }
+}

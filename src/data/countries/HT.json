@@ -1,0 +1,175 @@
+{
+ "iso": "HT",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "Malaria risk due exclusively to P. falciparum exists throughout the year in the entire country, but especially in the southern departments such as Grand'Anse, Nippes, and Sud-Est . No chloroquine-resistant P. falciparum has been reported. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over, arriving from countries at risk for yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  },
+  {
+   "id": "schistosomiasis",
+   "quote": "Esquistosomiasis: Se adquiere por contacto con agua dulce que contiene larvas que penetran en la piel. Riesgo para el viajero: al nadar, lavar, vadear en aguas dulces contaminadas. Precauciones: Evitar el contacto directo con agua dulce potencialmente contaminada. En caso de exposición accidental, secar enérgicamente la piel."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Hait%C3%AD",
+  "updated": "2026-05-13",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "TRAS EL PROGRESIVO DETERIORO DE LA SITUACIÓN DE SEGURIDAD DESDE 2021 Y ANTE LAS OLEADAS DE SECUESTROS Y LOS FRECUENTES PERÍODOS DE DESABASTECIMIENTO DE COMBUSTIBLE Y OTROS PRODUCTOS BÁSICOS SE DESACONSEJA ENCARECIDAMENTE VIAJAR A HAITÍ. A LOS ESPAÑOLES QUE SE ENCUENTREN EN EL PAÍS Y CUYA PRESENCIA AQUÍ NO SEA ESENCIAL, SE LES RECOMIENDA QUE ABANDONEN TEMPORALMENTE EL PAÍS, HACIENDO USO PREFERENTEMENTE DE LOS VUELOS COMERCIALES DISPONIBLES, ANTE LA INSEGURIDAD DE LA MAYORÍA DE CARRETERAS."
+   },
+   {
+    "kind": "text",
+    "text": "Si se encuentra en la capital, a la hora de organizar su salida se recomienda exclusivamente el uso de la vía aérea. Existe una restricción de vuelos en el aeropuerto internacional de Puerto Príncipe, aunque se han recuperado los vuelos comerciales internos entre Puerto Príncipe y Cabo Haitiano. Es habitual que estos vuelos sufran cancelaciones o cambios en horarios por episodios de inestabilidad; consulten con la compañía aérea antes de cualquier desplazamiento. Se desaconseja totalmente viajar por vía terrestre desde Puerto Príncipe hacia otras ciudades del país o a la República Dominicana, dada la peligrosidad del trayecto y en particular debido a la oleada de secuestros que asola el país."
+   },
+   {
+    "kind": "text",
+    "text": "A quienes se encuentren en el resto del país, se deben valorar con prudencia las condiciones de seguridad cambiantes que pueden condicionar el acceso a los aeropuertos o carreteras."
+   },
+   {
+    "kind": "text",
+    "text": "En lo relativo al tránsito desde o hacia la República Dominicana, se recuerda que la frontera terrestre está cerrada. Solo excepcionalmente las autoridades dominicanas pueden autorizar el cruce por tierra a Haití en casos de viaje de carácter humanitario o esencial."
+   },
+   {
+    "kind": "text",
+    "text": "Dada la actual oleada de violentas manifestaciones y desabastecimiento, fruto de la inestabilidad política e institucional y de la grave inseguridad se recomienda a la colectividad española presente en el país que:"
+   },
+   {
+    "kind": "text",
+    "text": "-Limite sus desplazamientos en lo posible, y los evite después de que anochezca"
+   },
+   {
+    "kind": "text",
+    "text": "-Extreme las precauciones durante dichos desplazamientos"
+   },
+   {
+    "kind": "text",
+    "text": "-Procure hacer acopio de agua, combustible, alimentos no perecederos y otros bienes de primera necesidad"
+   },
+   {
+    "kind": "text",
+    "text": "-Respete el resto de recomendaciones de seguridad."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda a todas aquellas personas que pretendan abandonar Haití se mantengan en contacto con la Embajada de España en Puerto Príncipe y sigan las indicaciones de la Embajada. La Embajada de España emite comunicados regularmente en su cuenta X, @EmbEspHaiti."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Es imprescindible contratar un seguro médico internacional con cobertura suficiente para todo el tiempo que dure su viaje y que cubra la repatriación. Debido a los casos de cólera, dengue y chikungunya en distintas zonas del país, se recomienda la profilaxis que habrá de ser consultada con personal médico especializado."
+   },
+   {
+    "kind": "text",
+    "text": "Haití cuenta con una red hospitalaria muy frágil: los médicos suelen estar bien formados, pero faltan muchos medios para diagnosticar. Si padece una enfermedad crónica, viaje con medicamentos de sobra. Es altamente recomendable viajar al país con un botiquín completo, haciendo especial hincapié con medicinas que combatan las infecciones tropicales como cólera, dengue, malaria o chikungunya."
+   },
+   {
+    "kind": "text",
+    "text": "Debido a los recurrentes BROTES DE CÓLERA, con especial intensidad desde octubre de 2022, se recomienda seguir las instrucciones de higiene y precaución indicadas por la Organización Mundial de la Salud (OMS). Se recomienda ser particularmente escrupuloso con los alimentos crudos y el agua e incluso evaluar la pertinencia de vacunarse contra dicha enfermedad."
+   },
+   {
+    "kind": "text",
+    "text": "Por otra parte, se hace notar que, durante los meses de más calor y lluvias, suele aumentar la incidencia de las infecciones por los virus del dengue, el chikungunya y el zika. Normalmente no son enfermedades mortales, aunque implican riesgos diversos, en especial para personas con su sistema inmunológico debilitado, mujeres embarazadas, niños o ancianos. La OMS ha alertado sobre riesgos en la salud del feto en caso de que embarazadas contraigan el zika. Para más información, se recomienda consultar la web de la OMS y la página de Sanidad Exterior del Ministerio de Sanidad y que se tengan en cuenta las siguientes medidas de prevención y autoprotección:"
+   },
+   {
+    "kind": "text",
+    "text": "• Utilizar camisas de manga larga y pantalones largos."
+   },
+   {
+    "kind": "text",
+    "text": "• Utilizar repelentes de insectos."
+   },
+   {
+    "kind": "text",
+    "text": "• Evitar lugares y horarios propensos a la proliferación de mosquitos en la medida de lo posible."
+   },
+   {
+    "kind": "text",
+    "text": "• Tapar todo recipiente en el que se almacene agua y botellas de refrescos."
+   },
+   {
+    "kind": "text",
+    "text": "En 2018 se registró un brote de difteria en el departamento del oeste de Haití, en el que se encuentra la capital Puerto Príncipe, que ha dado lugar a una campaña de vacunación promovida por el Ministerio de Sanidad y la OMS. Por ello, es recomendable que, antes de viajar al país, se vacune contra esta enfermedad."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Ninguna."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: cólera, tétanos, hepatitis A y B, tuberculosis, tifoidea y poliomielitis. Tras la aparición del mencionado brote de difteria, se recomienda también vacunarse contra la misma."
+   },
+   {
+    "kind": "text",
+    "text": "Existe un alto índice de afectados por el VIH/SIDA, por lo que se recomienda adoptar precauciones al respecto."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la siguiente página web."
+   }
+  ]
+ }
+}

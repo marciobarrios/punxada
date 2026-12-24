@@ -1,0 +1,280 @@
+{
+ "iso": "BY",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "tickEncephalitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda la vacunación de encefalitis por garrapatas en algunas zonas rurales del país, si van a visitar o trabajar en zonas boscosas, campos o pastos, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Bielorrusia",
+  "updated": "2026-10-29",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN"
+   },
+   {
+    "kind": "text",
+    "text": "Tras el estallido de la guerra en la región en febrero del año 2022, se recomienda antes de viajar informarse sobre la situación política en Bielorrusia y los requisitos de entrada."
+   },
+   {
+    "kind": "text",
+    "text": "El nivel de criminalidad en Bielorrusia es bajo si bien se recomienda adoptar las precauciones normales en lugares frecuentados por turistas y transportes públicos."
+   },
+   {
+    "kind": "text",
+    "text": "Nunca puede descartarse la comisión de un delito de robo, hurto o un atentado terrorista, por lo que habrá que atenerse a las medidas elementales de seguridad que se señalan más adelante en estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda encarecidamente al viajero contratar un seguro médico de viaje completo que contemple todo el espectro de asistencia médica durante su estancia, así como la repatriación en caso necesario."
+   },
+   {
+    "kind": "text",
+    "text": "La posesión de drogas es ilegal y puede conllevar severas penas de cárcel."
+   },
+   {
+    "kind": "text",
+    "text": "En Bielorrusia, las manifestaciones de afecto en público entre personas del mismo sexo pueden ser mal aceptadas socialmente e incluso pueden acarrear penas que van de multas hasta la detención y deportación."
+   },
+   {
+    "kind": "text",
+    "text": "Debe llevar consigo el pasaporte en todo momento. Este es un requisito legal en Bielorrusia y la policía realiza controles con frecuencia."
+   },
+   {
+    "kind": "heading",
+    "text": "Gestación subrogada"
+   },
+   {
+    "kind": "text",
+    "text": "La gestación subrogada no tiene cabida en el ordenamiento jurídico español. Para más información consulte el siguiente enlace."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "A modo meramente informativo, se facilita un listado de algunos proveedores de servicios médicos en las principales ciudades de Bielorrusia."
+   },
+   {
+    "kind": "heading",
+    "text": "Minsk"
+   },
+   {
+    "kind": "heading",
+    "text": "Hospital № 1"
+   },
+   {
+    "kind": "text",
+    "text": "Dirección: Nezavisimosty ave 64"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfonos: +375 17 373 46 12; +375 17 292 65 59"
+   },
+   {
+    "kind": "text",
+    "text": "E-Mail: lpu1gkb@mail.belpak.by"
+   },
+   {
+    "kind": "heading",
+    "text": "Hospital № 10"
+   },
+   {
+    "kind": "text",
+    "text": "Dirección: Uborevicha street 73"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfonos: +375 44 552 51 83; +375 17 345 30 46"
+   },
+   {
+    "kind": "text",
+    "text": "E-Mail: info@10gkb.by"
+   },
+   {
+    "kind": "heading",
+    "text": "Medical centre Ecomedservis"
+   },
+   {
+    "kind": "text",
+    "text": "Dirección: Tolstogo street 4"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfonos: +375 17 207 74 74, 160 número corto (llamar desde Minsk)"
+   },
+   {
+    "kind": "text",
+    "text": "E-Mail: info@ems.by"
+   },
+   {
+    "kind": "heading",
+    "text": "Medical centre Nordin"
+   },
+   {
+    "kind": "text",
+    "text": "Dirección: Surganova street, 47B"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfonos: +375 44 50 60 159; 159 número corto (llamar desde Minsk)"
+   },
+   {
+    "kind": "text",
+    "text": "E-Mail: info@nordin.by"
+   },
+   {
+    "kind": "heading",
+    "text": "Minsk Municipal Hospital for Emergency Aid"
+   },
+   {
+    "kind": "text",
+    "text": "Dirección: Kizhevatova street, 58/4"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfonos: +375 17 212 76 21; +375 17 287 00 01; + 375 17 287 00 10"
+   },
+   {
+    "kind": "text",
+    "text": "E-Mail: mingkbsmp@gmail.com"
+   },
+   {
+    "kind": "heading",
+    "text": "Brest"
+   },
+   {
+    "kind": "heading",
+    "text": "Hospital for Emergency Aid in Brest"
+   },
+   {
+    "kind": "text",
+    "text": "Dirección: Lenina street, 15"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfonos: +375 162 21 48 55; +375 162 35 50 80"
+   },
+   {
+    "kind": "text",
+    "text": "E-Mail: bolnica-smp@mail.ru"
+   },
+   {
+    "kind": "heading",
+    "text": "Medical centre Novamed"
+   },
+   {
+    "kind": "text",
+    "text": "Dirección: Republic Avenue, 1"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfonos: +375 162 27 30 03; 7703 número corto (llamar desde Brest)"
+   },
+   {
+    "kind": "text",
+    "text": "E-Mail: novamed@tut.by"
+   },
+   {
+    "kind": "heading",
+    "text": "Grodno"
+   },
+   {
+    "kind": "heading",
+    "text": "Hospital for Emergency Aid in Grodno"
+   },
+   {
+    "kind": "text",
+    "text": "Dirección: Sovetskih pogranichnikov street 115"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfonos: +375 152 68 19 12; +375 152 68 19 73"
+   },
+   {
+    "kind": "text",
+    "text": "E-Mail: mail@bsmpgrodno.by"
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones y atención sanitaria en la República de Bielorrusia pueden variar considerablemente según la región y no siempre están a la altura de los estándares occidentales. Los centros de atención médica privada exigen el previo pago o garantía de los tratamientos médicos que van a dispensar. Por ello, se recomienda al viajero contratar un seguro médico de viaje completo que contemple todo el espectro de asistencia médica durante su estancia así como la repatriación en caso necesario."
+   },
+   {
+    "kind": "text",
+    "text": "Es aconsejable consultar antes de viajar la página Web del Ministerio de Sanidad y la de la Organización Mundial de la Salud."
+   },
+   {
+    "kind": "heading",
+    "text": "Narcóticos"
+   },
+   {
+    "kind": "text",
+    "text": "La legislación bielorrusa es muy severa en cuanto a la tenencia de drogas, ya sea para consumo propio o para su venta. La tolerancia es cero en cuanto a la entrada en el país de psicotrópicos y sustancias narcóticas y sus precursores en cualquier forma, incluidas plantas que contienen estas sustancias o sus partes. No se permite ninguna cantidad de estas sustancias aunque está sea ínfima."
+   },
+   {
+    "kind": "heading",
+    "text": "Medicamentos"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda a los viajeros que necesiten medicación que viajen con ella para evitar tener que recurrir al mercado local. Estos viajeros deberán llevar consigo documentación que justifique su necesidad. Si se trata de sustancias psicotrópicas, narcóticos o sus precursores, el viajero deberá declararlas y llevar consigo un informe médico en el que estos medicamentos estén indicados traducido al ruso. Algunos medicamentos, aparentemente inofensivos, como por ejemplo jarabes para la tos (que contengan codeína) pueden llevar en su composición sustancias de obligada declaración. Consulte con su médico si los medicamentos que necesita llevan algunas de estas sustancias."
+   },
+   {
+    "kind": "text",
+    "text": "Si los medicamentos que necesita el viajero no pertenecen a estos grupos farmacológicos, bastará con una receta médica traducida al ruso en que conste su principio activo, su nombre genérico así como las dosis y la frecuencia de su consumo."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "No existen obligaciones específicas de vacunación para viajar a Bielorrusia."
+   }
+  ]
+ }
+}

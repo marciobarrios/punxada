@@ -1,0 +1,103 @@
+{
+ "iso": "UY",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Uruguay",
+  "updated": "2026-12-21",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCION. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "No se conocen problemas sanitarios destacables, pero deben tomarse precauciones contra las picaduras de mosquito, Si bien la mayoría de los escasos casos de dengue que se registran cada año son importados, en los últimos años se han detectado casos de transmisión autóctona."
+   },
+   {
+    "kind": "text",
+    "text": "Es necesario que el viajero tenga un seguro médico particular ya que en Uruguay no existe convenio de asistencia sanitaria con la Seguridad Social española."
+   },
+   {
+    "kind": "text",
+    "text": "Debido a la elevada radiación ultravioleta, resulta aconsejable el uso de protector solar."
+   },
+   {
+    "kind": "text",
+    "text": "Cabe destacar la existencia, especialmente en la capital, de centros médicos privados de calidad, pero con un elevado coste. Los públicos cuentan con buenos profesionales, pero en numerosos casos carecen de recursos suficientes para la correcta atención a los pacientes. Los principales hospitales de asistencia privada o mutualista en Montevideo son:"
+   },
+   {
+    "kind": "item",
+    "text": "Asociación Española (Bulevar Artigas 1525)"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Británico (Av. Italia 2420)"
+   },
+   {
+    "kind": "item",
+    "text": "Clínica: MP Medicina Personalizada (Avda. Américo Ricaldoni 2452)"
+   },
+   {
+    "kind": "item",
+    "text": "Centro Médico de Carrasco (Esteban Elena 6565)"
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": []
+ }
+}

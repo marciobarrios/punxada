@@ -1,0 +1,136 @@
+{
+ "iso": "US",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Estados+Unidos",
+  "updated": "2026-07-24",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A LOS VIAJES POR EEUU. Se sugiere leer con atención el resto de las recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "A causa del brote de ébola en África Central, EE.UU. ha impuesto restricciones de entrada a los extranjeros que hayan visitado en los 21 días previos la República Democrática del Congo, Uganda o Sudán del Sur. Ver información actualizada."
+   },
+   {
+    "kind": "text",
+    "text": "Permanecer en Estados Unidos más allá del período de tiempo autorizado por las autoridades norteamericanas en cada caso es una violación de las leyes de inmigración del país, y puede traer consecuencias muy graves, como ser arrestado y/o deportad, y no poder regresar a EEUU en el futuro"
+   },
+   {
+    "kind": "text",
+    "text": "Pérdida de pasaporte: En caso de pérdida de pasaporte, el Consulado competente puede emitirle un salvoconducto, que es válido únicamente para regresar a España (no autoriza a permanecer en EEUU ni a viajar a otro país). Contacte con su aerolínea si debe realizar escalas. Solicite el salvoconducto al Consulado competente."
+   },
+   {
+    "kind": "text",
+    "text": "Entrada en EEUU como turistas: los españoles que entren a EEUU como turistas necesitan pasaporte con datos biométricos (con chip incorporado, en principio todos los expedidos desde agosto de 2006 menos los pasaportes provisionales), así como una autorización de viaje ESTA o un visado de turismo, expedidos por EEUU."
+   },
+   {
+    "kind": "text",
+    "text": "Un menor que viaje sin estar acompañado por ambos progenitores debe llevar una carta de autorización notarizada (preferiblemente en inglés). Si un solo progenitor tiene la patria potestad, debe acreditarlo con la sentencia correspondiente."
+   },
+   {
+    "kind": "text",
+    "text": "Una vez entre en EEUU descárguese el documento I-94, que recoge hasta qué fecha puede permanecer en el país. No supere dicha fecha, dado que puede suponer arresto por parte de la policía migratoria (ICE)."
+   },
+   {
+    "kind": "text",
+    "text": "Si es arrestado por ICE, solicite llamar por teléfono al Consulado competente en función del lugar en que se encuentre retenido. Consulte qué consulado es competente aquí."
+   },
+   {
+    "kind": "text",
+    "text": "Contratación de seguro de viaje: Contrate un seguro de viaje lo más amplio posible, con cobertura de gastos médicos y hospitalarios durante toda la estancia y que incluya la repatriación o evacuación médica a España. En EE.UU., la atención médica es extremadamente cara. Se recuerda que el viaje se realiza siempre por cuenta y riesgo del viajero, y que todos los gastos derivados de la hospitalización, la repatriación de heridos o el traslado de cadáveres corren a cargo del particular o de su seguro."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Aunque las condiciones de atención médica en EEUU son excelentes, sin embargo, el sistema sanitariodifiere sustancialmente del español, dado que la cobertura no es universal ni gratuita. Debido al elevado coste de los tratamientos médicos, gran parte de la población está cubierta por un seguro médico particular. Por ello, la garantía de una asistencia médica imprevista requiere la subscripción de un seguro médico privado temporal antes de iniciar el viaje, cerciorándose de que la cobertura contratada sea lo más amplia posible. Es conveniente informarse acerca del seguro médico suscrito con carácter previo al inicio del viaje, pues los médicos o los servicios de urgencias realizan a menudo comprobaciones antes de atender al paciente."
+   },
+   {
+    "kind": "text",
+    "text": "Puerto Rico es zona de posible contagio de los virus de DENGUE, ZICA y CHIKUNGGUNYA, transmitidos por la picadura de mosquitos. Para más información consulte antes de su viaje la página web del Gobierno de Puerto Rico, Departamento de Salud (DS)"
+   },
+   {
+    "kind": "text",
+    "text": "En 2016 y 2017 hubo casos de transmisión del virus del zika en Florida y Texas. En la actualidad el Centro de Control y Prevención de Enfermedades (CPC) declara que no se han detectado casos de transmisión local del virus en EEUU. Para mayor información este enlace y también en este."
+   },
+   {
+    "kind": "heading",
+    "text": "Requisitos para viajar a EEUU con medicamentos."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda viajar con una receta o carta en inglés firmada por el médico que haya recetado el medicamento. Cuando se trate de sustancias controladas, debe tenerse en cuenta el procedimiento y la información que facilita la web del CBP."
+   },
+   {
+    "kind": "heading",
+    "text": "Fin de los requisitos sanitarios relacionados con la COVID 19."
+   },
+   {
+    "kind": "text",
+    "text": "Las autoridades estadounidenses han actualizado las disposiciones que regulan la entrada en Estados Unidos de viajeros internacionales, y que pueden consultarse en esta página web."
+   },
+   {
+    "kind": "text",
+    "text": "Desde el 12 de mayo de 2023, los extranjeros que entren a EE.UU. no tendrán que presentar certificado oficial de haber recibido la pauta completa de vacunación."
+   },
+   {
+    "kind": "text",
+    "text": "Desde el 12 de junio de 2022, las autoridades estadounidenses no exigen una prueba negativa de COVID-19 para entrar en el país."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web"
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Obligatorias: Ninguna."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: Ninguna."
+   }
+  ]
+ }
+}

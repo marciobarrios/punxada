@@ -1,0 +1,206 @@
+{
+ "iso": "SR",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "Malaria risk due to P. falciparum and P. vivax continues to decrease in recent years. The last indigenous case of P. falciparum infection was registered in 2018 and the last outbreak of P. vivax was reported in August 2021. Suriname is in the process of malaria elimination. Malaria occurs throughout the year in the interior of the country beyond the coastal savannah area, with highest risk mainly along the eastern border and in gold‐ mining areas. Paramaribo city and the other seven coastal districts have been free from malaria transmission since 1968. P. falciparum resistant to mefloquine has been reported. Some decline in quinine sensitivity has also been reported. WHO recommended prevention in risk areas: B",
+  "level": "medication",
+  "types": [
+   "B"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": 12,
+  "advice": "yes",
+  "atRisk": true,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: yes"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "certified",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Surinam",
+  "updated": "2026-12-14",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Fiebre amarilla: Tenga en cuenta que las autoridades de Surinam podrían exigirle el certificado de vacunación para entrar en el país si usted ha estado en un país con riesgo de transmisión de fiebre amarilla."
+   },
+   {
+    "kind": "text",
+    "text": "Dengue, chikungunya y el zika. Ha aumentado la incidencia de las infecciones por los virus del dengue, el chikungunya y el zika, sobre todo durante los meses de más calor y lluvias, en gran parte de los países americanos. Normalmente, no constituyen enfermedades mortales, aunque implican riesgos diversos, en especial para personas con su sistema inmunológico debilitado, embarazadas, niños o ancianos. En este país incide especialmente en época de lluvias (de mayo a agosto y de diciembre a febrero). No se requiere vacunación."
+   },
+   {
+    "kind": "text",
+    "text": "Tras circular en niveles endémicos con casos esporádicos y localizados entre 2016 y 2025, se ha detectado un claro resurgimiento del virus de chikungunya en el año 2026, con más de 1.000 casos confirmados. La Organización Panamericana de la Salud (OPS) emitió el 10 de febrero una alarma sobre un incremento sostenido de casos de chikungunya en la Región de las Américas, así como la reanudación de la transmisión autóctona en áreas que no habían reportado circulación del virus por varios años. En Surinam no se habían reportado casos autóctonos desde 2016; sin embargo, el primer caso autóctono reciente se notificó en la semana epidemiológica (SE) 51 de 2025. Los casos confirmados se distribuyen en distritos como Paramaribo, Commewijne, Nickerie y Wanica, afectando principalmente a niños de 0 a 14 años y a adultos de 30 a 49 años."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda:"
+   },
+   {
+    "kind": "item",
+    "text": "Utilizar camisas de manga larga y pantalones largos."
+   },
+   {
+    "kind": "item",
+    "text": "Utilizar repelentes de insectos"
+   },
+   {
+    "kind": "item",
+    "text": "Evitar lugares y horarios propensos a la proliferación de mosquitos en la medida de lo posible"
+   },
+   {
+    "kind": "item",
+    "text": "Tapar todo recipiente en el que se almacene agua y botellas de refrescos"
+   },
+   {
+    "kind": "text",
+    "text": "En caso de emergencia médica o circunstancia excepcional, se ruega que se pongan en contacto con la Embajada en los siguientes teléfonos:"
+   },
+   {
+    "kind": "text",
+    "text": "Centralita: (+1 868) 625 79 38/ 622 11 51/ 628 25 60"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono móvil de emergencia consular 24 horas: (+1 868) 780 26 79"
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se advierte sobre la necesidad de viajar provisto de un seguro de atención médica válido con la cobertura más amplia posible, que cubra todas las incidencias posibles, muy particularmente una eventual repatriación médica y la repatriación del cuerpo."
+   },
+   {
+    "kind": "text",
+    "text": "Tenga en cuenta que las autoridades de Surinam podrían exigirle el certificado de vacunación para entrar en el país si Usted ha estado en un país con riesgo de transmisión de fiebre amarilla."
+   },
+   {
+    "kind": "text",
+    "text": "Los servicios médicos y hospitalarios son limitados y normalmente se requiere realizar pagos en efectivo antes de recibir atención sanitaria. Es conveniente la contratación de un seguro de atención médica lo más amplio posible que cubra todas las incidencias que puedan surgir durante el viaje."
+   },
+   {
+    "kind": "text",
+    "text": "El agua es potable, aunque es recomendable la utilización de agua mineral embotellada para mayor tranquilidad."
+   },
+   {
+    "kind": "text",
+    "text": "Especialmente en la época de lluvias aumentan los casos de chikungunya en Surinam por lo que se aconseja extremar las precauciones para evitar la picadura de mosquitos. Tras circular en niveles endémicos con casos esporádicos y localizados entre 2016 y 2025, se ha detectado un claro resurgimiento del virus de chikungunya en el año 2026, con más de 1.000 casos confirmados. La Organización Panamericana de la Salud (OPS) emitió el 10 de febrero una alarma sobre un incremento sostenido de casos de chikungunya en la Región de las Américas, así como la reanudación de la transmisión autóctona en áreas que no habían reportado circulación del virus por varios años. En Surinam no se habían reportado casos autóctonos desde 2016; sin embargo, el primer caso autóctono reciente se notificó en la semana epidemiológica (SE) 51 de 2025. Los casos confirmados se distribuyen en distritos como Paramaribo, Commewijne, Nickerie y Wanica, afectando principalmente a niños de 0 a 14 años y a adultos de 30 a 49 años. La mayoría de las personas a quienes ha picado el mosquito infectado con el virus chikungunya suelen desarrollar los síntomas tras un periodo de 3 a 7 días de incubación. Tales síntomas pueden incluir: cansancio, fiebres altas (39º), fuerte dolor de las articulaciones y de los músculos, dolor de cabeza, sarpullidos en las extremidades, y náuseas."
+   },
+   {
+    "kind": "text",
+    "text": "Todo el Caribe está potencialmente expuesto a la infección por virus del zika, que es transmitido por el mismo tipo de mosquito. Los síntomas más comunes del zika son similares a los del dengue o chikungunya, e incluyen fiebre leve y exantema (erupción en la piel o sarpullido). Suele acompañarse de conjuntivitis, dolor muscular o en las articulaciones, con un malestar general que comienza entre 2 y 7 días después de la picadura de un mosquito infectado. Una de cada cuatro personas infectadas desarrolla los síntomas de la enfermedad y en quienes los desarrollan, la enfermedad es usualmente leve y puede durar de entre 2 y 7 días."
+   },
+   {
+    "kind": "text",
+    "text": "Para evitar la picadura del mosquito y las posibles infecciones por dengue, chikungunya o zika la Organización Panamericana de la Salud / Organización Mundial de la Salud (OMS/OPS) recomienda tanto a personas que habitan en zonas donde hay casos como a los viajeros y especialmente a embarazadas:"
+   },
+   {
+    "kind": "item",
+    "text": "Cubrir la piel expuesta con camisas de manga larga, pantalones y sombreros"
+   },
+   {
+    "kind": "item",
+    "text": "Usar repelentes recomendados por las autoridades de salud y aplicar como indica las etiquetas"
+   },
+   {
+    "kind": "item",
+    "text": "Dormir en lugares que estén protegidos con mosquiteros."
+   },
+   {
+    "kind": "heading",
+    "text": "Centros médicos y hospitalarios de Surinam"
+   },
+   {
+    "kind": "item",
+    "text": "Academisch Ziekenhuis Paramaribo: Abraham Samsonstraat 9-11, Paramaribo. Tel: +597 442 222. Fax: +597 440 022."
+   },
+   {
+    "kind": "item",
+    "text": "Diakonessenhuis: Zinniastraat 64, Paramaribo. Tel: +597 427 228 Fax: +597 499 224."
+   },
+   {
+    "kind": "item",
+    "text": "Stichting’s Lands Hospital: Henck Arronstraat 64, Paramaribo"
+   },
+   {
+    "kind": "item",
+    "text": "Tel: +597 473 655. Fax: +597 470 691. Correo electrónico:"
+   },
+   {
+    "kind": "item",
+    "text": "Sint Vincentius Ziekenhuis: Annastraat 35, Nieuw Nickerie, District Nickerie. Tel: +597 471 212. Fax: +597 473 148."
+   },
+   {
+    "kind": "item",
+    "text": "Olina Medical Services (Medical Center). Jacques Gompert St 148, Paramaribo, Surinam. Tel: +597 551-020"
+   },
+   {
+    "kind": "item",
+    "text": "Annastraat 35, Nieuw Nickerie, District Nickerie. Tel: +597 0231 241/ 0231 950. Fax: +597 0232 325."
+   },
+   {
+    "kind": "item",
+    "text": "Stichting Lobi Health Center Lelydorp: Fajalobilaan 13, Lelydorp, Surinam. Tel: +597 367-227"
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Se requiere prueba de la vacuna contra la fiebre amarilla si se desea viajar a Surinam procedente de un país con riesgo de contagio de fiebre amarilla."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Se recomienda que aquellas personas que tengan la intención de visitar el interior se vacunen contra la fiebre amarilla, Hepatitis A y B, la Difteria y el tétano. Si la estancia se desarrollará previsiblemente en lugares de higiene cuestionable, se recomienda asimismo la vacuna contra las fiebres tifoideas y la tuberculosis."
+   },
+   {
+    "kind": "text",
+    "text": "Se puede consultar más información en la web del Ministerio de Sanidad."
+   }
+  ]
+ }
+}

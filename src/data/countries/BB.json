@@ -1,0 +1,247 @@
+{
+ "iso": "BB",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2020,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from countries with risk of yellow fever transmission, and with the exception of Guyana and Trinidad and Tobago unless an outbreak is occurring. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Barbados",
+  "updated": "2026-12-14",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Visados de turismo"
+   },
+   {
+    "kind": "text",
+    "text": "Los nacionales de Estados miembros de la Unión Europea no requieren visado para estancias como turistas inferiores a tres meses."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "Obligatorias: Contra el cólera si el visitante procede de un país donde el cólera es endémico. Y contra la fiebre amarilla si el visitante de más de un año de edad procede de un país en el que es corriente esta enfermedad."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: se recomienda estar al día con todas las vacunas rutinarias como la referida al tétanos-difteria, sarampión, paperas, rubeola y varicela. Igualmente recomendables son las vacunas contra la hepatitis A y la hepatitis B."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web"
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se advierte sobre la necesidad de viajar provisto de un seguro de atención médica válido con la cobertura más amplia posible, que cubra todas las incidencias posibles, muy particularmente una eventual repatriación médica y la repatriación del cuerpo."
+   },
+   {
+    "kind": "text",
+    "text": "En general, las condiciones de los hospitales, clínicas y demás centros de atención médica en Barbados son muy buenas, contando la mayoría de los hoteles con su propio servicio médico adecuado para tratar los contratiempos menores."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda consultar el sitio web de \"Sanidad Exterior\"."
+   },
+   {
+    "kind": "heading",
+    "text": "Centros médicos y hospitalarios de Barbados"
+   },
+   {
+    "kind": "item",
+    "text": "Queen Elizabeth Hospital: Dirección: Martindales Rd, Bridgetown, Barbados, Horario: Abierto 24 horas. Teléfono: +1 246-436-6450"
+   },
+   {
+    "kind": "item",
+    "text": "Bayview Hospital: Dirección: Bridgetown, Barbados. Horario: Abierto 24 horas. Teléfono: +1 246-436-5446"
+   },
+   {
+    "kind": "item",
+    "text": "Nuclear Medicine Barbados Inc.: Dirección: \"Bay House\", Bay Street, Barbados, Barbados. Horario: Abierto 24 horas. Teléfono: +1 246-435-2574"
+   },
+   {
+    "kind": "item",
+    "text": "CT Barbados Inc.: Dirección: Bridgetown, Barbados. Horario: Abierto 24 horas. Teléfono: +1 246-427-4779"
+   },
+   {
+    "kind": "item",
+    "text": "Geriatric Hospital: Dirección: Beckles Road, Bridgetown, Barbados. Horario: Abierto 24 horas. Teléfono: +1 246-436-6663"
+   },
+   {
+    "kind": "item",
+    "text": "Sandy Crest Medical Centre: Dirección: Holetown, Barbados. Horario: Abierto 24 horas. Teléfono: +1 246-419-4911"
+   },
+   {
+    "kind": "item",
+    "text": "Premiere Surgical Centre: Dirección: Bridgetown, Barbados. Horario: Cierra a las 16:00. Teléfono: +1 246-537-3200"
+   },
+   {
+    "kind": "item",
+    "text": "Radnor Hospital: Dirección: Bridgetown, Barbados. Horario: Abierto 24 horas"
+   },
+   {
+    "kind": "item",
+    "text": "The Sparman Clinic: Dirección: 4, 6th Ave, Bridgetown, Barbados. Horario: Abierto 24 horas. Teléfono: +1 246-624-3278"
+   },
+   {
+    "kind": "item",
+    "text": "St Philip District Hospital: Dirección: Jezreel, Barbados. Horario: Abierto 24 horas. Teléfono: +1 246-423-7311"
+   },
+   {
+    "kind": "item",
+    "text": "Maurice Byer Clinic: Dirección: Douglas, Barbados. Horario: Cierra a las 19:00. Teléfono: +1 246-419-2550"
+   },
+   {
+    "kind": "item",
+    "text": "Psychiatric Hospital: Dirección: Black Rock Main Rd, Bridgetown, Barbados. Horario: Abierto 24 horas. Teléfono: +1 246-536-3001"
+   },
+   {
+    "kind": "item",
+    "text": "Bradford Taitt Polyclinic: Dirección: Black Rock Main Rd, Bridgetown, Barbados. Horario: Cierra a las 18:30. Teléfono: +1 246-536-3700"
+   },
+   {
+    "kind": "item",
+    "text": "MD Alliance Surgery & Birthing Centre: Dirección: 35 Pine Rd, Bridgetown, Barbados. Horario: Abierto 24 horas. Teléfono: +1 246-622-2424"
+   },
+   {
+    "kind": "item",
+    "text": "Mayfield medical Centre: Hospital en Bridgetown, Barbados"
+   },
+   {
+    "kind": "item",
+    "text": "Wellness Clinic: Dirección: Bridgetown, Barbados. Horario: Abierto 24 horas. Teléfono: +1 5371313"
+   },
+   {
+    "kind": "item",
+    "text": "Bellvile Dental Services: Dirección: Pine Rd, Bridgetown, Barbados. Horario: Abierto 24 horas. Teléfono: +1 246-429-2617"
+   },
+   {
+    "kind": "item",
+    "text": "Gordon Cummins District Hospital: Dirección: Rock Hall, Barbados"
+   },
+   {
+    "kind": "item",
+    "text": "Horario: Abierto 24 horas."
+   },
+   {
+    "kind": "item",
+    "text": "MRI Barbados Inc.: Dirección: 3rd Ave, Bridgetown, Barbados. Horario: Abierto 24 horas. Teléfono: +1 246-426-6989"
+   },
+   {
+    "kind": "item",
+    "text": "Winston Scott Polyclinic: Dirección: Ladymeade Gardens, Bridgetown, Barbados. Horario: Cierra a las 22:00. Teléfono: +1 246-536-3400"
+   },
+   {
+    "kind": "heading",
+    "text": "Dengue"
+   },
+   {
+    "kind": "text",
+    "text": "Como es tradicional en la temporada de lluvias, se suele registrar un aumento de casos de dengue en Barbados durante los meses de verano."
+   },
+   {
+    "kind": "text",
+    "text": "Barbados ostenta, no obstante, los mejores datos del Caribe en casos por dengue debido a sus estrictas políticas en materia de fumigación."
+   },
+   {
+    "kind": "text",
+    "text": "Los síntomas de la enfermedad son: vómitos, cansancio, hemorragias, dolores de cabeza, resfriado común, gastroenteritis, dolores de espalda, fiebre alta y dolor de ojos."
+   },
+   {
+    "kind": "text",
+    "text": "La abundancia de mosquitos dado el clima tropical aconseja el uso diario de repelentes (en el mercado local se puede adquirir Odomos en crema o en spray), especialmente al atardecer, y fumigar las viviendas periódicamente."
+   },
+   {
+    "kind": "text",
+    "text": "Igualmente, por picadura de mosquito se transmite el virus del chikungunya, por lo que se aconseja extremar las precauciones. La mayoría de las personas a quienes ha picado el mosquito infectado con el chikungunya suelen desarrollar los síntomas tras un periodo de 3 a 7 días de incubación. Tales síntomas pueden incluir cansancio, fiebres altas (39º), fuerte dolor de las articulaciones y de los músculos, dolor de cabeza, sarpullidos en las extremidades, náuseas... En algunos casos más extremos, dichos dolores de articulaciones pueden transformarse en crónicos, y requieren hasta un año de terapia antiinflamatoria. No hay medicación antiviral contra el CHIKV, sino que el tratamiento pasa por la ingesta de líquidos (sobre todo en el caso de náuseas de vómitos), descanso, medicamentos antitérmicos y agentes antiinflamatorios. Si sospecha que tiene chikungunya, acuda inmediatamente a un médico."
+   },
+   {
+    "kind": "text",
+    "text": "Todo el Caribe está potencialmente expuesto a la infección por virus del zika, que es transmitido por el mismo tipo de mosquito, habiéndose detectado casos de infección por zika en Trinidad y Tobago. Los síntomas más comunes del zika son similares a los del dengue o chikungunya, e incluyen fiebre leve y exantema (erupción en la piel o sarpullido). Suele acompañarse de conjuntivitis, dolor muscular o en las articulaciones, con un malestar general que comienza entre 2 y 7 días después de la picadura de un mosquito infectado. Una de cada cuatro personas infectadas desarrolla los síntomas de la enfermedad y en quienes los desarrollan, la enfermedad es usualmente leve y puede durar de entre 2 y 7 días."
+   },
+   {
+    "kind": "text",
+    "text": "Como medidas preventivas, se recomienda:"
+   },
+   {
+    "kind": "item",
+    "text": "Cubrir la piel expuesta con camisas de manga larga, pantalones y sombreros"
+   },
+   {
+    "kind": "item",
+    "text": "Usar repelentes recomendados por las autoridades de salud y aplicar como indica las etiquetas"
+   },
+   {
+    "kind": "item",
+    "text": "Dormir en lugares que estén protegidos con mosquiteros."
+   },
+   {
+    "kind": "item",
+    "text": "Barbados tiene un alto nivel de atención de salud que es de fácil acceso para todos. El Queen Elizabeth Hospital, hospital público de referencia y el Bay View Hospital son buenos. Se ofrecen también policlínicas, que son descentralizadas, y clínicas privadas."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "Obligatorias: Contra el cólera si el visitante procede de un país donde el cólera es endémico. Y contra la fiebre amarilla si el visitante de más de un año de edad procede de un país en el que es corriente esta enfermedad."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: se recomienda estar al día con todas las vacunas rutinarias como la referida al tétanos-difteria, sarampión, paperas, rubeola y varicela."
+   },
+   {
+    "kind": "text",
+    "text": "Igualmente recomendables son las vacunas contra la hepatitis A y la hepatitis B."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web"
+   }
+  ],
+  "entry": []
+ }
+}

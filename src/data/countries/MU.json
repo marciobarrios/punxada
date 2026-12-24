@@ -1,0 +1,212 @@
+{
+ "iso": "MU",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2020,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "chikungunya",
+   "quote": "Fiebre de Chikungunya: Transmisión: Por picadura de los mosquitos durante las horas diurnas. Profilaxis: Ninguna. Precauciones: Los viajeros deben adoptar medidas para evitar las picaduras de mosquitos tanto durante el día como durante la noche."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Mauricio",
+  "updated": "2026-05-18",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Es importante viajar con pasaporte válido y con una vigencia superior a 6 meses. Las autoridades migratorias de Mauricio suelen detectar y rechazar en frontera los pasaportes previamente denunciados como extraviados que han sido anulados y que se intentan utilizar de nuevo con posterioridad al extravío."
+   },
+   {
+    "kind": "text",
+    "text": "Asimismo, es fundamental portar la receta médica correspondiente de cualquier medicamento que se transporte durante el viaje, ya que la normativa mauriciana en esta materia es particularmente estricta y la falta de dicha documentación puede conllevar penas de prisión."
+   },
+   {
+    "kind": "text",
+    "text": "La temporada de ciclones va desde mediados de noviembre a mediados de abril. Mauricio experimenta a menudo inundaciones repentinas en zonas específicas y sin advertencias para poder prevenir a tiempo. Antes de iniciar el viaje, deben consultarse las circunstancias meteorológicas en la que se encuentra el país en el Servicio Metereológico de Mauricio."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Existen casos esporádicos de dengue, paludismo o Chikungunya, por picadura de mosquitos. Se recomienda el uso de productos y cremas repelentes en áreas proclives a mosquitos."
+   },
+   {
+    "kind": "text",
+    "text": "No se exigen vacunas a la entrada del país, excepto viajeros que provengan de países de riesgo. Conviene tener vacuna en vigor contra la rubeola (se han dado casos)."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "heading",
+    "text": "Hospitales Estatales:"
+   },
+   {
+    "kind": "item",
+    "text": "HOSPITAL Dr. AG JEETOO (Port Louis):, Port Louis. Teléfono (+230) 203 1001"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital SAJ: Constance Flacq. Teléfono (+230 413 2566)"
+   },
+   {
+    "kind": "item",
+    "text": "HOSPITAL Nacional Sir Seewoosagur Ramgoolam. B18. Teléfono (+230) 209-3500. Fax (+230)243-8965"
+   },
+   {
+    "kind": "item",
+    "text": "HOSPITAL Jawaharlal Nehru. M2, Rose Belle, Teléfono (+230) 603 7000"
+   },
+   {
+    "kind": "item",
+    "text": "HOSPITAL Bruno Cheong Flacq: Central Flacq, Teléfono (+230) 402 2400. Fax: +230 4132566"
+   },
+   {
+    "kind": "item",
+    "text": "HOSPITAL Poudre d’Or. B 16, Poudred’Or, Teléfono (+230) 282 1181. Fax: (+230) 2836916"
+   },
+   {
+    "kind": "item",
+    "text": "QUEEN VICTORIA Hospital: Candos, Candos - Vacoas Road, Quatre Bornes. Teléfono (+ 230) 4020800. Fax: (+ 230) 4278534"
+   },
+   {
+    "kind": "item",
+    "text": "HOSPITAL Souillac, Souillac: Teléfono (+230) 6037100"
+   },
+   {
+    "kind": "item",
+    "text": "HOSPITAL Moka Eye, ( S.Bharati) Moka: Teléfono (+230) 4605000"
+   },
+   {
+    "kind": "item",
+    "text": "HOSPITAL ENT, Vacoas: Teléfono (+230) 4022400"
+   },
+   {
+    "kind": "item",
+    "text": "HOSPITAL Brown Sequard, Beau Bassin: Teléfono (+230) 4021400"
+   },
+   {
+    "kind": "item",
+    "text": "HOSPITAL Long Mountain: Teléfono (+230) 2452532"
+   },
+   {
+    "kind": "item",
+    "text": "HOSPITAL Mahebourg, Mahebourg: Teléfono (+230) 6042000"
+   },
+   {
+    "kind": "item",
+    "text": "HOSPITAL Medpoint Cancer: Teléfono (+230) 4267777"
+   },
+   {
+    "kind": "heading",
+    "text": "Clínicas Privadas:"
+   },
+   {
+    "kind": "item",
+    "text": "WELLKIN Hospital (Fortis Darné): Moka. Teléfono (+230) 605 1000"
+   },
+   {
+    "kind": "item",
+    "text": "Medical & Surgical Centre Ltd. Fortis Darné): Rue Georges Guibert, Floreal, Curepipe. Teléfono (+230) 601 2300"
+   },
+   {
+    "kind": "item",
+    "text": "Medical & Surgical Centre Ltd. Fortis Darné): La Croisette, Grand Baie. Teléfono (+230) 601 2500"
+   },
+   {
+    "kind": "item",
+    "text": "Clinique du Bon Pasteur: Rue Inkerman, DrFerriere St, Beau Bassin-Rose Hill. Teléfono (+230 401 9500)"
+   },
+   {
+    "kind": "item",
+    "text": "Clinique du Nord: Baie du Tombeau Rd, Port Louis. Teléfono (+230) 247 2532"
+   },
+   {
+    "kind": "item",
+    "text": "Clinique de Grand Baie: Sottise Road, Grand Baie. Teléfono (+230) 263 1212"
+   },
+   {
+    "kind": "item",
+    "text": "Royal Green Hospital: Reduit Triangle, Moka, Mauritius. Teléfono: + 230 460 6543. Correo electrónico: info@royalgreenhospital.com"
+   },
+   {
+    "kind": "item",
+    "text": "Life ǀ Nova +: Cap Tamarin. Teléfono: + 230 460 1900"
+   },
+   {
+    "kind": "text",
+    "text": "Life Viva Ambulatory Clinic: Forbach c/o Life Together Medical Clinic Ltd, HealthScape, Forbach, Mauritius Teléfono: + 230 260 8182, Correo electrónico: contact@viva-life.mu"
+   },
+   {
+    "kind": "text",
+    "text": "No hay convenios en materia de Sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "Los servicios de Sanidad tienen un buen nivel, pero se recomienda viajar con un seguro médico internacional que incluya la repatriación en avión medicalizado en caso necesario."
+   },
+   {
+    "kind": "text",
+    "text": "Algunos medicamentos (tales como: Coproxamal, Di-antalvic), autorizados en España con receta médica están prohibidos en Mauricio. Se aconseja tener a mano la receta médica y la caja original del fabricante del medicamento al pasar la inspección de aduanas. En caso de duda, se recomienda remitir una solicitud por correo al Ministerio de Salud de Mauricio (amangatha@govmu.org) para obtener permiso de importación de medicamentos con receta antes de viajar al país."
+   },
+   {
+    "kind": "text",
+    "text": "La temporada de ciclones va de noviembre a abril. Cuando se declara estado de alerta por peligro de ciclones conviene, si se reside en casa alquilada, conservar agua potable en botellas, velas, pilas, radiotransmisores, linternas, botellas de gas y alimentos en conserva. Antes de viajar conviene consultar el servicio meteorológico del país."
+   }
+  ],
+  "entry": []
+ }
+}

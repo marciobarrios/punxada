@@ -1,0 +1,129 @@
+{
+ "iso": "SS",
+ "malaria": {
+  "year": 2018,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": true
+ },
+ "yellowFever": {
+  "entry": "all",
+  "ageMonths": 9,
+  "transitHours": null,
+  "advice": "yes",
+  "atRisk": true,
+  "year": 2018,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for all travellers aged 9 months or over. WHO vaccination recommendation: yes"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Sud%C3%A1n+del+Sur",
+  "updated": "2025-03-28",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE DESACONSEJA EL VIAJE BAJO CUALQUIER CIRCUNSTANCIA. DEBIDO AL DETERIORO DE LA SITUACIÓN DE SEGURIDAD SE INSTA A LOS ESPAÑOLES QUE SE ENCUENTREN EN EL PAÍS A QUE LO ABANDONEN DE INMEDIATO USANDO LAS VÍAS COMERCIALES DISPONIBLES."
+   },
+   {
+    "kind": "text",
+    "text": "En todo caso, si se decide viajar, se recomienda informar a la Embajada de España en Jartum, con residencia temporal en El Cairo, de cualquier viaje y mantenerse en contacto con ella durante la duración del mismo, así como inscribirse en el Registro de Viajeros."
+   },
+   {
+    "kind": "text",
+    "text": "Se ruega seguir con atención las publicaciones en redes sociales, y por otros medios, que desde esta Embajada se emiten puntualmente sobre la evolución de la situación."
+   },
+   {
+    "kind": "text",
+    "text": "Además del correspondiente visado, se exigen permisos específicos para la utilización de cámaras fotográficas o de video."
+   },
+   {
+    "kind": "text",
+    "text": "No se admite el uso de tarjetas de crédito extranjeras en ningún establecimiento o cajero de Sudán del Sur y resulta muy complicado hacer transferencias desde el extranjero a cuentas sursudanesas."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Sudán del Sur ha levantado las restricciones sanitarias relacionadas con el COVID-19. No obstante, en algunas ocasiones se ha seguido pidiendo la cartilla de vacunación a los viajeros que llegan al país. Se ruega que antes de todo desplazamiento se consulte con la aerolínea y en el sitio web de las autoridades locales la situación de los requerimientos sanitarios."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda realizar las consultas médicas oportunas antes de viajar y contratar un seguro médico en origen con cobertura internacional que incluya los gastos de asistencia sanitaria y evacuación y/o repatriación."
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones médico-sanitarias son muy deficientes en todo el país si bien en Juba, pueden encontrarse servicios médicos muy básicos. En casos graves o casos que requieran intervención quirúrgica se recomienda la evacuación inmediata al extranjero. Los hospitales y médicos suelen exigir el pago en efectivo por adelantado del tratamiento."
+   },
+   {
+    "kind": "text",
+    "text": "En cuanto a las normas de salubridad, el viajero ha de beber agua embotellada y evitar el hielo si se desconoce el origen de su composición. Se recomienda evitar el consumo de verduras crudas y frutas sin pelar. La bilharzia (parásito que vive en aguas estancadas o fangosas, especialmente en algunos puntos del Nilo) está muy extendida y representa un grave riesgo de infección cutánea y ocular. Se puede prevenir evitando el baño en los ríos o embalses y el andar descalzo en zonas pantanosas."
+   },
+   {
+    "kind": "text",
+    "text": "La malaria tiene una gran incidencia en todo el país, especialmente durante la temporada de lluvias, por lo que se recomienda consultar con su médico la posibilidad de iniciar el correspondiente tratamiento profiláctico con la suficiente antelación."
+   },
+   {
+    "kind": "text",
+    "text": "Centros hospitalarios recomendados por las Representaciones Diplomáticas europeas en Juba:"
+   },
+   {
+    "kind": "text",
+    "text": "• MRDC International. +211 (0) 954044333/954044222"
+   },
+   {
+    "kind": "text",
+    "text": "• Juba Medical Complex. +211 (0) 955523371"
+   },
+   {
+    "kind": "text",
+    "text": "Ambulancias:"
+   },
+   {
+    "kind": "text",
+    "text": "Sólo MRDC tiene un teléfono operativo: +211 (0) 954044333 y una dirección de correo electrónico: jubaemergency@mrdc-int.com."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "• Obligatorias: Fiebre amarilla. Las autoridades locales pueden solicitar en el aeropuerto certificado internacional de vacunación (cartilla amarilla)."
+   },
+   {
+    "kind": "text",
+    "text": "• Recomendadas: Tétanos, cólera, difteria, poliomielitis, hepatitis A y profilaxis contra la malaria/paludismo."
+   },
+   {
+    "kind": "text",
+    "text": "En función de los lugares y la duración de la estancia se aconsejan unas vacunas suplementarias: la tifoidea, la rabia, la hepatitis B, la meningitis a meningococo A+C y W 135."
+   },
+   {
+    "kind": "text",
+    "text": "Algunos casos de meningitis bacteriana reaparecen regularmente."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte las recomendaciones del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Consúltense, asimismo, las indicaciones de la Organización Mundial de Salud."
+   }
+  ]
+ }
+}

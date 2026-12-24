@@ -1,0 +1,284 @@
+{
+ "iso": "CO",
+ "malaria": {
+  "year": 2020,
+  "before": false,
+  "quote": "Malaria risk is high in some municipalities of the departments of Antioquia, Bolívar, Cauca, Chocó, Córdoba, La Guajira, Nariño, and Risaralda. Lower level risk is also present in some municipalities of Amazonas, Caqueta, Guaviare, Guainía, Meta, Norte de Santander, Putumayo, Vaupes, and Vichada. WHO recommended prevention in risk areas: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": 12,
+  "advice": "someAreas",
+  "atRisk": true,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from Angola, Brazil, Democratic Republic of the Congo, and Uganda and for travellers having transited for more than 12 hours through an airport from the same countries. WHO vaccination recommendation: yes Recommended for all travellers aged 9 months or over going to Colombia except for the areas described below. Generally not recommended for travellers going to the cities of Barranquilla, Cali, Cartagena and Medellín. Not recommended for travellers whose itineraries are limited to all areas above 2300 m, the department of San Andrès y Providencia, and the capital city of Bogotá."
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/colombia",
+  "areas": [
+   "All areas <1,700 m (<5,600 ft) elevation",
+   "No malaria transmission in the cities of Bogotá (the capital), Cartagena, or Medellín"
+  ],
+  "prophylaxis": [
+   "Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  },
+  {
+   "id": "chagas",
+   "quote": "Enfermedad de Chagas: Se transmite por insectos triatomineos hematófagos. Principalmente en áreas rurales donde vive en las paredes de viviendas de adobe. Riesgo para el viajero: Están expuestos cuando practican trekking, camping o utilizan viviendas de baja calidad. Precauciones: Usar mosquiteras sobres las camas de viviendas rurales y campamentos, así como el uso de insecticidas residuales en las viviendas."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Colombia",
+  "updated": "2026-08-15",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "INFORMACIÓN SOBRE EL TERREMOTO"
+   },
+   {
+    "kind": "text",
+    "text": "El pasado 10 de agosto se produjo un seísmo de 7,4 grados en la escala de Richter que afectó fundamentalmente al Eje Cafetero y a amplias zonas del Suroriente colombiano (Ver mapa del seísmo). Como consecuencia de ello, más allá de las tristes pérdidas humanas, seis aeropuertos fueron cerrados o afectados, multitud de carreteras y de vías permanecen cortadas para la circulación e incluso, en algún caso, como en la ciudad de Pereira, se ha ordenado un toque de queda vehicular."
+   },
+   {
+    "kind": "text",
+    "text": "Por todo lo anterior, el Consulado General de España en Bogotá recomienda abstenerse de viajar en los próximos días a la zona afectada hasta que las autoridades confirmen que la situación de seguridad, de comunicaciones terrestres y aéreas y los servicios públicos están restablecidos."
+   },
+   {
+    "kind": "text",
+    "text": "No obstante, si ya se encuentra en Colombia, además de consultar el conjunto de las Recomendaciones de Viaje, se sugiere, dado lo cambiante de la situación, seguir las pautas que en cada lugar puedan marcar las autoridades nacionales, departamentales y locales y, en especial, la Policía Nacional de Colombia( INICIO | Policía Nacional de Colombia; Trámites e Información sobre Tránsito y Transporte Ofrecidos por la Policía Nacional | Policía Nacional de Colombia ) y Aeronáutica Civil (Aeronáutica Civil), así como su compañía aérea o su agencia de viajes, ante eventuales cambios en sus reservas."
+   },
+   {
+    "kind": "text",
+    "text": "En todo caso es recomendable inscribirse en el Registro de Viajeros del Ministerio de Asuntos Exteriores, Unión Europea y Cooperación (MAUC Registro de viajeros) para reflejar las fechas y los lugares de su estancia en Colombia. Del mismo modo se recuerda la necesidad de disponer de un seguro de viaje, que cubra cualquier eventualidad, así como de medios de comunicación operativos y mantener al tanto a familiares o acompañantes sobre posibles desplazamientos, informándose siempre a través de canales o medios de comunicación confiables."
+   },
+   {
+    "kind": "text",
+    "text": "Por último, se recuerda que el Teléfono de Emergencia Consular, solo para españoles, está disponible 24/7. (+573164733216)"
+   },
+   {
+    "kind": "heading",
+    "text": "RECOMENDACIÓN GENERAL"
+   },
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS. En términos generales se puede viajar sin restricciones especificas a la capital, Bogotá, y a las grandes ciudades como Medellín, Cali y Barranquilla, además de a los principales lugares turísticos, Cartagena de Indias y Santa Marta. Sin embargo, el deterioro que la seguridad ciudadana está experimentando, en los últimos meses y en los grandes núcleos urbanos, con episodios de asaltos con arma y uso de violencia, hace necesario que se tenga especial prudencia en zonas turísticas, y durante la noche, así como que se adopten las medidas de autoprotección básicas en las ciudades más importantes del país. También es necesario seguir las recomendaciones que, en materia de seguridad, divulguen las Autoridades nacionales, departamentales y locales."
+   },
+   {
+    "kind": "text",
+    "text": "En algunas zonas del interior del país las medidas de seguridad deben extremarse aún más."
+   },
+   {
+    "kind": "heading",
+    "text": "DECLARACIÓN EMERGENCIA SANITARIA FIEBRE AMARILLA"
+   },
+   {
+    "kind": "text",
+    "text": "El Gobierno de Colombia declaró el16 de abril de 2025 la emergencia sanitaria en todo el territorio ante el aumento de casos de fiebre amarilla en varias regiones del país. Hasta el momento, los departamentos más afectados son Tolima, Putumayo, Nariño, Caquetá, Huila, Vaupés, Cauca, Meta y Caldas. Es por ello que estas autoridades han recomendado a la ciudadanía vacunarse contra este virus, al menos diez días antes de entrar en una zona de riesgo. La vacuna es gratuita y se aplica en una única dosis."
+   },
+   {
+    "kind": "text",
+    "text": "El Ministerio de Salud y Protección Social de Colombia ha recordado que el Reglamento Sanitario Internacional (RSI-2005), indica que se podrá exigir a los viajeros procedentes o con destino a zonas con riesgo de transmisión de la fiebre amarilla el certificado de vacunación correspondiente."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "heading",
+    "text": "ENTRADA EN COLOMBIA"
+   },
+   {
+    "kind": "text",
+    "text": "En los últimos meses se han retomado los vuelos internacionales con destino a Colombia, de forma regular, con total normalidad."
+   },
+   {
+    "kind": "text",
+    "text": "Los pasajeros pueden comprar sus billetes directamente a las aerolíneas Air Europa, Iberia y Avianca, que operan actualmente vuelos directos entre España y Colombia."
+   },
+   {
+    "kind": "text",
+    "text": "Para mejor información, consultar por favor la página web de Migración Colombia."
+   },
+   {
+    "kind": "heading",
+    "text": "VUELOS DE RETORNO A ESPAÑA"
+   },
+   {
+    "kind": "text",
+    "text": "En la actualidad, los vuelos más frecuentes son de las aerolíneas Air Europa, Iberia y Avianca que están operando vuelos directos de Colombia a España. Los pasajeros pueden comprar sus billetes directamente en la respectiva aerolínea y en Agencias de Viajes."
+   },
+   {
+    "kind": "text",
+    "text": "La información sobre la normativa en vigor para entrar en España figura en la página web del Consulado General en Bogotá, en el apartado “El Consulado Informa”, tanto en cuanto a la documentación necesaria para viajar como a las normas de control sanitario."
+   },
+   {
+    "kind": "text",
+    "text": "Rogamos que, antes de proceder a la reserva de su pasaje de avión, consulten esta página web y a su aerolínea."
+   },
+   {
+    "kind": "heading",
+    "text": "TELEFONOS DE INFORMACIÓN DEL CONSULADO GENERAL DE ESPAÑA EN BOGOTÁ"
+   },
+   {
+    "kind": "text",
+    "text": "CENTRALITA (de 08:00 a 15:00)"
+   },
+   {
+    "kind": "text",
+    "text": "6283910 (desde Colombia)"
+   },
+   {
+    "kind": "text",
+    "text": "+ 57 1 6283910 (desde España)"
+   },
+   {
+    "kind": "heading",
+    "text": "TELEFONO DE EMERGENCIA CONSULAR"
+   },
+   {
+    "kind": "text",
+    "text": "Está operativo las 24 horas (incluso festivos), PARA ATENDER ÚNICAMENTE EMERGENCIAS Y ASUNTOS DE GRAVEDAD que afecten EXCLUSIVAMENTE a personas de NACIONALIDAD ESPAÑOLA que se encuentren en Colombia (Fallecimientos, Accidentes o enfermedad grave, Desaparición, Víctima de delitos violentos, Robo de documentación, Detención, Retención en frontera o aeropuerto, etc.)"
+   },
+   {
+    "kind": "text",
+    "text": "El número de teléfono de emergencia es:"
+   },
+   {
+    "kind": "text",
+    "text": "316 4733216 (desde Colombia)"
+   },
+   {
+    "kind": "text",
+    "text": "+57 316 4733216 (desde España)"
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "El agua sólo se considera potable en Bogotá y en las principales ciudades del país. En general se recomienda consumir agua embotellada."
+   },
+   {
+    "kind": "text",
+    "text": "El Ministerio de Salud de Colombia emitió el 29 de marzo de 2017 la Circular 018 sobre la exigencia y/o recomendación de la vacuna de la fiebre amarilla. Dicha Circular informa que se exigirá el Certificado Internacional de Fiebre Amarilla únicamente para viajeros que se dirijan o regresen de los siguientes países: Angola, República Democrática del Congo, Uganda y Brasil. Asimismo, para viajeros nacionales o internacionales que se dirijan a zonas endémicas en Colombia."
+   },
+   {
+    "kind": "text",
+    "text": "Para información adicional consultar la siguiente página web."
+   },
+   {
+    "kind": "text",
+    "text": "Actualmente el Ministerio de Protección Social y la Secretaría Distrital de Salud de Bogotá D.C. mantienen la recomendación de vacunarse contra la fiebre amarilla por lo menos con quince días de anticipación al desplazamiento a las zonas donde se han detectado brotes en el pasado, y en particular: las zonas selváticas, zonas tropicales de las cuencas de los ríos Amazonas, Catatumbo, Guaviare, Meta, Vaupés, Apaporis, Orinoco y Magdalena así como la región del Catatumbo, la serranía del Perijá, los parques naturales de la Sierra Nevada de Santa Marta, Tairona, Isla Salamanca y los santuarios de flora y fauna de la Ciénaga Grande de Santa Marta y los Flamencos, departamentos de Norte de Santander, Magdalena, Guajira, Cesar y en general la región de la Costa Atlántica, así como los departamentos de El Guaviare, Casanare, Vichada, Vaupes, Arauca y Meta."
+   },
+   {
+    "kind": "text",
+    "text": "En las zonas anteriormente señaladas es recomendable consumir agua embotellada, utilizar ropa de algodón que cubra la mayor parte del cuerpo, y aplicar repelente en las zonas descubiertas del cuerpo."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de visita a zonas endémicas, fundamentalmente la selva amazónica se recomienda profilaxis antipalúdica."
+   },
+   {
+    "kind": "text",
+    "text": "En general se desaconseja tomar verduras crudas, ensaladas y agua no embotellada. Es la mejor profilaxis para evitar enfermedades gastrointestinales y la amebiasis, endémica en el país."
+   },
+   {
+    "kind": "text",
+    "text": "En Colombia, debido a la latitud en la que se encuentra, se dan múltiples enfermedades de carácter tropical como el dengue, la leishmaniasis, entre otras enfermedades típicas, pero sólo en determinados departamentos del país. Si desea conocer exactamente el estado de la situación epidemiológica, consulte la página web del Instituto Nacional de Salud de Colombia, en la que se publica un boletín epidemiológico semanal."
+   },
+   {
+    "kind": "text",
+    "text": "Asimismo y si bien el brote del virus del Zika ha sido controlado, esta enfermedad ha adquirido en Colombia carácter “endémico”, de ahí que se deban extremar las precauciones, especialmente para mujeres embarazadas, si se van a visitar departamentos situados por debajo de los 2200 metros sobre el nivel del mar."
+   },
+   {
+    "kind": "text",
+    "text": "En general, en las grandes ciudades como Bogotá y Medellín, los hospitales y clínicas son aceptables, incluso algunos están muy bien dotados. La atención médica en zonas rurales es impredecible y mucho más deficiente."
+   },
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA ENCARECIDAMENTE CONTAR CON UN SEGURO MÉDICO INTERNACIONAL EN VIGOR AL VIAJAR A COLOMBIA, y que tenga muy amplia cobertura ya que no existe convenio sanitario Colombia-España. Téngase también en cuenta que las autoridades consulares españolas en Colombia no asumen gastos médicos incurridos por turistas españoles. No hay un sistema público de sanidad equiparable al español, pudiendo comportar el uso de la sanidad privada un coste muy elevado."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "El16 de abril de 2025 se declaró la emergencia sanitaria en todo el país por el aumento de los contagios de fiebre amarilla. Hasta el momento, los departamentos más afectados son Tolima, Putumayo, Nariño, Caquetá, Huila, Vaupés, Cauca, Meta y Caldas. Es por ello que estas autoridades han recomendado a la ciudadanía vacunarse, al menos diez días antes de entrar en una zona de riesgo."
+   },
+   {
+    "kind": "text",
+    "text": "El Ministerio de Salud de Colombia emitió el 29 de marzo de 2017 la Circular 018 sobre la exigencia y/o recomendación de la vacuna de la fiebre amarilla. Dicha Circular informa que se exigirá el Certificado Internacional de Fiebre Amarilla únicamente para viajeros que se dirijan o regresen de los siguientes países: Angola, República Democrática del Congo, Uganda y Brasil. Asimismo, para viajeros nacionales o internacionales que se dirijan a zonas endémicas en Colombia."
+   },
+   {
+    "kind": "text",
+    "text": "Las autoridades brasileñas exigen la vacuna de la fiebre amarilla para viajeros procedentes de Colombia. Las compañías aéreas con destino a Brasil deniegan el embarque si el pasajero no presenta el correspondiente certificado de vacunación. Asimismo, se exige dicha vacuna para ingresar en la mayoría de los Parques Nacionales colombianos."
+   },
+   {
+    "kind": "text",
+    "text": "Al margen de lo anterior, no existen vacunas obligatorias para ingresar a Colombia. Sin embargo, el Ministerio de Salud recomienda a todos los viajeros tener sus vacunas al día, incluidas las de sarampión, rubeola y fiebre amarilla."
+   },
+   {
+    "kind": "text",
+    "text": "Para información adicional consultar el siguiente enlace."
+   },
+   {
+    "kind": "text",
+    "text": "Para información del Ministerio de Sanidad de España sobre viajes internacionales, por favor consulte la siguiente página web."
+   }
+  ]
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "iso": "IR",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "Malaria risk due to P. vivax and very limited risk due to P. falciparum exist from March through November in rural areas of the provinces of Hormozgan and Kerman (tropical part) and the southern part of Sistan and Baluchestan. WHO recommended prevention in risk areas: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": "Proof of polio vaccination between 4 weeks and 12 months prior to arrival to Iran is required for all travellers of all ages arriving from a polio-endemic country (Afghanistan, Nigeria, Pakistan). If such a certificate cannot be presented, travellers will receive a dose of polio vaccine at entry",
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "cholera",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta indicada en viajeros con alto riesgo, sanitarios y personal de ayuda humanitaria y en estrecho contacto con la población."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Ir%C3%A1n",
+  "updated": "2026-12-10",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "LA REGIÓN DE ORIENTE PRÓXIMO SE ENCUENTRA AFECTADA POR UN CONFLICTO DE ALCANCE REGIONAL. SE DESACONSEJA COMPLETAMENTE VIAJAR A IRÁN."
+   },
+   {
+    "kind": "text",
+    "text": "DEBIDO AL CONFLICTO Y A LAS MEDIDAS ADOPTADAS, LAS COMPAÑÍAS AÉREAS IRANÍES HAN DEJADO DE OPERAR HACIA TERCEROS DESTINOS Y LAS COMPAÑÍAS EUROPEAS HAN DEJADO DE VOLAR A IRÁN."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de encontrase en Irán, se recomienda extremar las precauciones. Se recomienda leer con atención el resto de estas recomendaciones de viaje y consultar para actualización la cuenta de la Embajada de España en Irán en la red X (@EmbEspIran)."
+   },
+   {
+    "kind": "text",
+    "text": "Se ruega que los ciudadanos no residentes se inscriban en el Registro consular de la Embajada de España en Irán como transeúntes. Se recomienda leer con atención el resto de estas recomendaciones de viaje y consultar para actualización la cuenta de la Embajada de España en Irán en la red X (@EmbEspIran)."
+   },
+   {
+    "kind": "text",
+    "text": "Entrada en Irán: Desde octubre de 2024 están en vigor medidas restrictivas de la Unión Europea en relación con las aerolíneas iraníes Iran Air, Mahan Air y Saha Airlines. Varias aerolíneas iraníes han sido incluidas en la lista de seguridad aérea de la UE por no cumplir con los estándares de seguridad internacionales. El espacio aéreo se encuentra actualmente abierto. Las fronteras terrestres con Turquía, Armenia y Azerbaiyán están abiertas."
+   },
+   {
+    "kind": "text",
+    "text": "Se ruega que los ciudadanos no residentes se inscriban en el Registro consular de la Embajada de España en Irán como transeúntes."
+   },
+   {
+    "kind": "text",
+    "text": "Salida de Irán: Los extranjeros que permanezcan en Irán más tiempo del permitido en su visado o permiso de residencia deberán pagar una multa por cada día que se supere el plazo. Los extranjeros que residan en Irán con un permiso de trabajo deben tramitar una autorización de salida cada vez que deseen salir del país. La Embajada no tiene ninguna capacidad de autorizar la salida de Irán de los ciudadanos españoles que se encuentren en Irán, ya que es una cuestión que depende enteramente de las autoridades y la ley iraní."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendaciones generales: Ante la situación actual de tensión regional, se recomiendan las siguientes consignas de seguridad a los ciudadanos/as españoles que se encuentren en Irán:"
+   },
+   {
+    "kind": "text",
+    "text": "• Mantenerse informado acerca de la evolución de la situación."
+   },
+   {
+    "kind": "text",
+    "text": "• Evitar los lugares donde se puedan producir aglomeraciones, manifestaciones y protestas."
+   },
+   {
+    "kind": "text",
+    "text": "• Hallarse en todo momento debidamente documentado e informado."
+   },
+   {
+    "kind": "text",
+    "text": "• Si sigue un tratamiento médico, proveerse de medicinas suficientes."
+   },
+   {
+    "kind": "text",
+    "text": "• Llevar, si es posible, un teléfono móvil para realizar llamadas a familiares y, en caso de emergencia, a la División de Emergencia Consular."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se recomienda encarecidamente disponer de un seguro de asistencia sanitaria con la mayor cobertura posible (atención médica, hospitalización, cirugía, repatriación, etc.) y para todo el periodo de estancia en Irán. La Embajada no puede sufragar ningún tipo de gasto médico."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda traer desde su lugar de residencia toda la medicación que necesite tomar habitualmente, dadas las dificultades que pueden producirse para encontrar determinados medicamentos."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, leer las consejos sanitarios para viajeros internacionales del Ministerio de Sanidad y consultar periódicamente la página web de la Organización Mundial de la Salud y la Red de Información de la OMS sobre epidemias."
+   },
+   {
+    "kind": "text",
+    "text": "Seguridad alimentaria: Para evitar las intoxicaciones alimentarias, resulta aconsejable beber agua y otras bebidas siempre embotelladas, pelar las frutas y verduras y evitar consumir alimentos crudos o en cuya preparación no se hayan respetado las medidas básicas de higiene (productos de venta en la calle, por ejemplo). Contaminación del aire: Teherán tiene uno de los índices de contaminación más altos del mundo, que empeora durante los meses de invierno. Las personas asmáticas o con cualquier tipo de problema respiratorio u otros condicionantes de salud deben tenerlo en cuenta, especialmente para estancias de larga duración."
+   },
+   {
+    "kind": "text",
+    "text": "Altitud: La elevada altitud en numerosos puntos del país, incluido Teherán, puede provocar problemas en personas sensibles o con problemas de salud preexistentes."
+   },
+   {
+    "kind": "text",
+    "text": "Otras enfermedades: Se recomienda mantenerse alejado de los cadáveres de animales y de los animales de granja, aves, animales salvajes o callejeros, por el riesgo de transmisión de enfermedades."
+   },
+   {
+    "kind": "heading",
+    "text": "Teléfonos de interés"
+   },
+   {
+    "kind": "item",
+    "text": "Emergencias sanitarias y ambulancias públicas: 115"
+   },
+   {
+    "kind": "item",
+    "text": "Policía: 110"
+   },
+   {
+    "kind": "item",
+    "text": "Bomberos: 125"
+   },
+   {
+    "kind": "item",
+    "text": "Asistencia en carretera: 09629"
+   },
+   {
+    "kind": "item",
+    "text": "Ambulancia privada: (+98) 88464000 (área de la Embajada). Se trata de un servicio de ambulancias privado que traslada al interesado al hospital que éste indique. Los costos deben ser sufragados íntegramente por el usuario o, en su caso, por su seguro médico en función de la cobertura y condiciones de la póliza."
+   },
+   {
+    "kind": "heading",
+    "text": "Hospitales en Teherán"
+   },
+   {
+    "kind": "item",
+    "text": "Bahman Hospital: (+98 21) 88575901-10. North Iran Zamin Str., Shohrak-e Gharb. Tehran."
+   },
+   {
+    "kind": "item",
+    "text": "Erfan Hospital: (+98 21) 23021000-3.Sa´databad, Shahrdari Sq., Sarg Crossroads, Ria Zi Bakhshayesh Str. Tehran."
+   },
+   {
+    "kind": "item",
+    "text": "Parsian Hospital: (+98 21) 22060810. Antes Farhoug Sq., East Sarv St., Kaj Sq., Sa´adat Abad. Tehran."
+   },
+   {
+    "kind": "item",
+    "text": "Tehran Clinic: (+98 21) 8871 2931-4. Ghaem Magham Farahani Ave, Upper Motahari Ave., Tehran."
+   },
+   {
+    "kind": "item",
+    "text": "Jam Hospital: (+98 21) 8882 0091-9, Motahari Ave., Fajr Ave. Tehran."
+   },
+   {
+    "kind": "item",
+    "text": "Apadana Hospital: (+98 21) 8882 7045-9, Ferdowsi, Sepahbod Gharani, corner Sepand, Tehran."
+   },
+   {
+    "kind": "item",
+    "text": "Arad Hospital: (+98 21) 7760 1004/6, Dr. Shariati Ave., Somaye Ave., Crossroad Bahar/ Somaye. Tehran."
+   },
+   {
+    "kind": "item",
+    "text": "Tehran Hospital: (+98 21) 88845076/8882 1021-25, 7th Tir, Karim Khan Zand Ave., Shahid Hosseini, Tehran."
+   },
+   {
+    "kind": "item",
+    "text": "Mehrad Hospital: (+98 21) 8874 7401-9, Dr. Beheshti Ave., Mir-e-mad Ave., Tehran."
+   },
+   {
+    "kind": "item",
+    "text": "Khatam-ol-Ambia: (+98 21) 88884040. Vali-e-Asr Ave., Upper Vanak, opposite Zafar. Tehran."
+   },
+   {
+    "kind": "item",
+    "text": "Day Hospital: (+98 21) 88785811-19/8879 7111-9, Vali-e-Asr Ave., Next to Tavanir Ave., Tehran."
+   },
+   {
+    "kind": "item",
+    "text": "Pars Hospital: (+98 21) 8896 0051-9, Keshavarz Blvd. No. 83, Tehran."
+   },
+   {
+    "kind": "item",
+    "text": "Saj’jad Hospital: (+98 21) 57902000. Dr. Fatemi Sq., Fatemi Ave., Tehran."
+   },
+   {
+    "kind": "item",
+    "text": "Iran Mehr Hospital: (+98 21) 2200 9071. Ali Shariati Ave. sare Golhak. Tehran."
+   },
+   {
+    "kind": "item",
+    "text": "Nikan Hospital: (+98 21) 26720653. Ahour Alley, Shariati Street, Tehran, Iran."
+   },
+   {
+    "kind": "heading",
+    "text": "Hospitales en otras ciudades"
+   },
+   {
+    "kind": "item",
+    "text": "Rasht: PoorSina Hospital: 013-33322444. Parastar St., Rasht."
+   },
+   {
+    "kind": "item",
+    "text": "Shiraz: Azadi Hospital: 071-38370400. Paeez St., Shiraz."
+   },
+   {
+    "kind": "item",
+    "text": "Isfahan: Milad Hospital: 031-3777400. Shahid Bakhshi St., Isfahan."
+   },
+   {
+    "kind": "item",
+    "text": "Tabriz: Valiasr Hospital: 041-33273000. Imam St., Tabriz."
+   },
+   {
+    "kind": "item",
+    "text": "Mashhad: Imam Zaman Hospital: 051-33652000. Mosalla 2, Mosalla Blvd., Mashhad."
+   },
+   {
+    "kind": "item",
+    "text": "Kerman: Pyambar Azam Hospital: 034-32260041. Abouhamed St., Kerman."
+   },
+   {
+    "kind": "item",
+    "text": "Yazd: Mortaz Hospital: 035-38248000. Kashani Blvd., Yazd."
+   },
+   {
+    "kind": "item",
+    "text": "Kermanshah: Taleghani Hospital: 083-38367984. Beheshti Blvd., Kermanshah."
+   },
+   {
+    "kind": "item",
+    "text": "Ahvaz: Razi Hospital: 061-33335935. Felestin St., Amanieh, Ahvaz."
+   },
+   {
+    "kind": "item",
+    "text": "Qom: Valiasr Hospital: 025-32884310. Amin Blvd., Qom."
+   },
+   {
+    "kind": "item",
+    "text": "Kashan: Yasrebi Hospital: 031-55621532. Parastar Blvd., Qotbe Ravandi Blvd., Kashan."
+   },
+   {
+    "kind": "item",
+    "text": "Ardabil: Arta Hospital: 045-33335244. Simetri St., Ardabil."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Obligatorias: Ninguna."
+   },
+   {
+    "kind": "item",
+    "text": "Se exige certificado de vacunación contra la fiebre amarilla a los viajeros de más de nueve meses de edad procedentes de países con riesgo de transmisión de dicha enfermedad."
+   },
+   {
+    "kind": "item",
+    "text": "Se exige vacunación frente a la polio para todos los viajeros con destino a Irán que procedan de países endémicos de polio o países reinfectados. Deben presentar un certificado internacional que pruebe que han recibido una dosis de vacuna antipoliomielítica entre las cuatro semanas y los 12 meses anteriores al viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: Ninguna."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, leer las recomendaciones sanitarias por países del Ministerio de Sanidad y consultar la información disponible en la web de Sanidad Exterior. También es conveniente tener actualizado el calendario oficial de vacunaciones."
+   }
+  ]
+ }
+}

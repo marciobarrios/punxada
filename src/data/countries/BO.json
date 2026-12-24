@@ -1,0 +1,335 @@
+{
+ "iso": "BO",
+ "malaria": {
+  "year": 2021,
+  "before": false,
+  "quote": "Malaria risk due almost exclusively to P. vivax (99.9%) exists throughout the year in the entire country below 2500 m. The risk of malaria is highest in the northern departments of Beni and Pando, especially in the localities of Riberalta, Guayaramerín and Sena. WHO recommended prevention in risk areas: B",
+  "level": "medication",
+  "types": [
+   "B"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": null,
+  "advice": "someAreas",
+  "atRisk": true,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from countries with risk of yellow fever transmission. WHO vaccination recommendation: yes Recommended for all travellers aged 9 months or over going to the following areas east of the Andes below 2300 m: the entire departments of Beni, Pando and Santa Cruz; and designated areas of the departments of Chuquisaca, Cochabamba, La Paz and Tarija. Not recommended for travellers whose itineraries are limited to areas above 2300 m and all areas not listed above, including the cities of La Paz and Sucre."
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/bolivia",
+  "areas": [
+   "All areas <2,500 m (<8,200 ft) elevation",
+   "No malaria transmission in La Paz (administrative capital)"
+  ],
+  "prophylaxis": [
+   "Atovaquone-proguanil, doxycycline, mefloquine, primaquine, tafenoquine"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "chagas",
+   "quote": "Enfermedad de Chagas: Se transmite por insectos triatomineos hematófagos. Principalmente en áreas rurales donde vive en las paredes de viviendas de adobe. Riesgo para el viajero: Están expuestos cuando practican trekking, camping o utilizan viviendas de baja calidad. Precauciones: Usar mosquiteras sobres las camas de viviendas rurales y campamentos, así como el uso de insecticidas residuales en las viviendas."
+  },
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Bolivia",
+  "updated": "2026-10-16",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "heading",
+    "text": "Ingreso de viajeros a Bolivia"
+   },
+   {
+    "kind": "text",
+    "text": "Actualmente, Bolivia mantiene todas sus fronteras terrestres abiertas. Al ingresar a Bolivia es necesario que el viajero se registre en el plazo de 48 horas en la Dirección General de Migración y rellene el formulario indicando dónde se va a alojar a lo largo de su estancia. Este requisito también es obligatorio para los RESIDENTES, sin importar el tiempo que lleven viviendo en el país. Dicho formulario será revisado por las autoridades fronterizas al abandonar Bolivia y, en caso de no haberlo rellenado, el ciudadano extranjero podrá verse sujeto al pago de una multa (unos 300 bolivianos). En el caso de ingresar en Bolivia por vía aérea, la Dirección General de Migraciones, que realiza el control migratorio aeroportuario, se ocupa de registrar al viajero, por lo que el mismo no tiene que rellenar el formulario indicado más arriba y registrarse. Se recomienda verificar que el registro ha sido realizado correctamente con las propias autoridades migratorias aeroportuarias."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "En la página web del Ministerio de Salud y Deportes puede encontrar información actualizada sobre la situación sanitaria en Bolivia, incluyendo normativa para la entrada en el país y medidas preventivas en vigor."
+   },
+   {
+    "kind": "heading",
+    "text": "Condiciones sanitarias generales"
+   },
+   {
+    "kind": "text",
+    "text": "Excepto en las grandes ciudades y en los hoteles de alta categoría, las condiciones sanitarias son deficientes."
+   },
+   {
+    "kind": "text",
+    "text": "El sistema público de salud demuestra insuficiencias en la atención de casos que requieren terapia intensiva y provisión de medicamentos. El coste de la asistencia y tratamientos en la sanidad privada es elevado. Se recomienda adquirir un seguro médico de calidad y cobertura amplia."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda evitar el consumo del agua de grifo y no ingerir alimentos en puestos ambulantes."
+   },
+   {
+    "kind": "heading",
+    "text": "Medicamentos"
+   },
+   {
+    "kind": "text",
+    "text": "Respecto a la adquisición de medicamentos, se recomienda adquirirlos exclusivamente en farmacias habilitadas, y nunca en puestos callejeros u otro tipo de establecimientos."
+   },
+   {
+    "kind": "text",
+    "text": "Se aconseja contar con medicamentos de primer auxilio, como antidiarreicos."
+   },
+   {
+    "kind": "heading",
+    "text": "Enfermedades a las que puede ser vulnerable un viajero"
+   },
+   {
+    "kind": "text",
+    "text": "Las enfermedades que se presentan en lugares situados a una altitud mayor a 1.700 m.s.n.m (Pando, Beni, Santa Cruz, Tarija, Chuquisaca y Cochabamba, así como en áreas tropicales y subtropicales de La Paz) son Dengue, Chikungunya, Zika y Malaria."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, recomendamos consultar la web de la OMS y la página de Sanidad Exterior del Ministerio de Sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "Las medidas de prevención y autoprotección son:"
+   },
+   {
+    "kind": "item",
+    "text": "Utilizar camisas de manga larga y pantalones largos."
+   },
+   {
+    "kind": "item",
+    "text": "Utilizar repelentes de insectos."
+   },
+   {
+    "kind": "item",
+    "text": "Evitar, en la medida de lo posible, lugares y horarios propensos a la proliferación de mosquitos."
+   },
+   {
+    "kind": "item",
+    "text": "Tapar todo recipiente en el que se almacene agua y botellas de refrescos."
+   },
+   {
+    "kind": "heading",
+    "text": "Dengue"
+   },
+   {
+    "kind": "text",
+    "text": "Existe incidencia de infecciones por los virus del Dengue (así como por el Chikungunya y el Zika), sobre todo durante los meses de más calor y lluvias. Normalmente, no son enfermedades mortales, aunque implican riesgos diversos, en especial para personas con su sistema inmunológico debilitado, como embarazadas, niños o ancianos."
+   },
+   {
+    "kind": "heading",
+    "text": "Virus del Zika"
+   },
+   {
+    "kind": "text",
+    "text": "Existen casos de microcefalia por Zika, especialmente en el departamento de Santa Cruz, y se ha confirmado el primer fallecimiento por el síndrome Guillain-Barré, asociado al virus del Zika. Los síntomas son debilidad muscular, dolores y deficiencia de sensibilidad, seguidos de parálisis. Se recomienda acudir de inmediato al centro médico en caso de experimentar los síntomas de la enfermedad."
+   },
+   {
+    "kind": "text",
+    "text": "La OMS ha alertado sobre riesgos en la salud del feto en caso de que embarazadas contraigan el Zika y existen evidencias de su transmisión por vía sexual."
+   },
+   {
+    "kind": "heading",
+    "text": "Malaria"
+   },
+   {
+    "kind": "text",
+    "text": "En los últimos años, el número de casos de malaria se ha reducido sustancialmente. No obstante, se recomienda tomar precauciones en caso de viajar a la Amazonía en Pando, Riberalta, Guayaramerín y norte de La Paz, ya que en estas zonas se localizaron el 99 % de los casos, causados por los dos tipos de malaria existentes, Plasmodium falciparum y Plasmodium Vivax."
+   },
+   {
+    "kind": "heading",
+    "text": "Leishmaniasis"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda incrementar las precauciones para evitar picaduras de mosquito y visitar un centro médico cuando se hayan visitado zonas de riesgo (selva, ríos de clima cálido o humedales) y se detecten úlceras cutáneas, congestión, goteo o hemorragia nasal persistente."
+   },
+   {
+    "kind": "heading",
+    "text": "Fiebre amarilla"
+   },
+   {
+    "kind": "text",
+    "text": "Esta enfermedad se transmite a través de la picadura de los mosquitos Haemagogus, en el área selvática, y Aedes Aegypti, en área urbana y suburbana. Aunque el riesgo, en general, es bajo, se recomienda adoptar medidas de profilaxis en las zonas tropicales y acudir a un centro de salud en cuanto se detecten síntomas sospechosos."
+   },
+   {
+    "kind": "text",
+    "text": "Los siguientes municipios se consideran endémicos, según el Ministerio de Salud boliviano, y requieren especial precaución:"
+   },
+   {
+    "kind": "item",
+    "text": "Chuquisaca: Azurduy, Monteagudo, Huacareta, Incahuasi, Villa Serrano, Vaca Guzmán, Huacaya y Macharety."
+   },
+   {
+    "kind": "item",
+    "text": "La Paz: Guanay, Tipuani, Mapiri, Teoponte, Apolo, Inquisivi, Cajuata, Chulumani, Irupana, Palos Blancos, La Asunta, Ixiamas, San Buena Ventura y Caranavi."
+   },
+   {
+    "kind": "item",
+    "text": "Cochabamba: Morachata, Villa Tunari, Chimore, Puerto Villarroel, Entre Ríos y Tiraque."
+   },
+   {
+    "kind": "item",
+    "text": "Tarija: Padcaya, Bermejo, Yacuiba, Carapari, Villamontes y Entre Ríos."
+   },
+   {
+    "kind": "item",
+    "text": "Santa Cruz: todas las provincias, excepto Andrés Ibañes, Warnes y Florida."
+   },
+   {
+    "kind": "item",
+    "text": "Beni: todo el departamento."
+   },
+   {
+    "kind": "item",
+    "text": "Pando: todo el departamento."
+   },
+   {
+    "kind": "heading",
+    "text": "Rabia humana"
+   },
+   {
+    "kind": "text",
+    "text": "Se han reportado casos de fallecimientos con síntomas de rabia humana (encefalitis rábica) en diversas ciudades del país y un aumento en las cifras de incidencia de la rabia canina. Aunque las autoridades desarrollan periódicamente campañas antirrábicas, existe un amplio número de perros en situación de abandono, en especial en zonas urbanas y periurbanas, que no siempre reciben el tratamiento adecuado."
+   },
+   {
+    "kind": "heading",
+    "text": "Gripe H1N1"
+   },
+   {
+    "kind": "text",
+    "text": "Se han registrado fallecimientos en el departamento de Santa Cruz por influenza tipo A y tipo B."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de experimentar síntomas gripales, con malestar gastrointestinal, fiebre y malestar general, se aconseja acudir inmediatamente a un centro médico, especialmente si se ha permanecido en el departamento de Santa Cruz o zonas limítrofes de Cochabamba o Beni. En el caso de las personas que vayan a permanecer en esas zonas y pertenezcan a grupos de riesgo (pacientes con alguna patología crónica, mayores de 65 años o embarazadas), se aconseja recibir la vacuna en un centro habilitado."
+   },
+   {
+    "kind": "heading",
+    "text": "Meningitis meningocócica"
+   },
+   {
+    "kind": "text",
+    "text": "Es una infección bacteriana grave de las membranas que rodean el cerebro y la médula espinal. La bacteria se transmite de persona a persona a través de gotículas de las secreciones respiratorias o de la garganta. La propagación de la enfermedad se ve facilitada por el contacto estrecho y prolongado (besos, estornudos, tos, dormitorios colectivos, vajillas y cubiertos compartidos) con una persona infectada. El periodo de incubación medio es de 4 días, pero puede oscilar entre 2 y 10 días."
+   },
+   {
+    "kind": "text",
+    "text": "Los síntomas más frecuentes son: rigidez de nuca, fiebre elevada, fotosensibilidad, confusión, cefalea y vómitos. Si experimenta estos síntomas, debe acudir rápidamente a un centro médico."
+   },
+   {
+    "kind": "text",
+    "text": "Existen vacunas para prevenir el contagio. En caso de que éste se dé, se pueden utilizar diferentes antibióticos, como la penicilina, ampicilina, cloranfenicol y ceftriaxona."
+   },
+   {
+    "kind": "heading",
+    "text": "Mal de altura"
+   },
+   {
+    "kind": "text",
+    "text": "En el occidente del país (La Paz, Oruro y Potosí), que es la zona de más altura, puede afectar el \"soroche\" (mal de altura). Para su tratamiento es aconsejable el reposo de 2 días, no tomar alcohol, no comer mucho, realizar actividades leves e ingerir mucho líquido. Las farmacias disponen de productos específicos, aunque también es común consumir infusiones de mate de coca. Deben evitar viajar a esta zona personas con serios problemas respiratorios o cardíacos y/o cardiovasculares."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "heading",
+    "text": "Vacuna obligatoria"
+   },
+   {
+    "kind": "text",
+    "text": "Fiebre amarilla: Las autoridades bolivianas exigen portar el carnet de vacunación de fiebre amarilla a las siguientes personas:"
+   },
+   {
+    "kind": "item",
+    "text": "Toda persona nacional o extranjera que provenga de zonas, áreas o países de riesgo endémico. El listado aportado por estas autoridades incluye los siguientes países: Angola, Argentina, Benín, Brasil, Burkina Faso, Burundi, Camerún, Chad, Colombia, Congo, Costa de Marfil, Ecuador, Etiopía, Gabón, Gambia, Ghana, Guinea, Guinea-Bissau, Guinea Ecuatorial, Guayana Francesa, Guyana, Kenia, Liberia, Mali, Mauritania, Níger, Nigeria, Panamá, Paraguay, Perú, República Centroafricana, República Democrática del Congo, Senegal, Sierra Leona, Sudán, Sudán del Sur, Surinam, Togo, Trinidad y Tobago, Uganda y Venezuela."
+   },
+   {
+    "kind": "item",
+    "text": "Toda persona nacional o extranjera que pretenda ingresar a zonas consideradas de riesgo endémico en territorio boliviano. Se incluyen las siguientes zonas: En el departamento de Chuquisaca, los municipios de Azurduy, Monteagudo, Huacareta, Incahuasi, Villa Serrano, Vaca Guzmán, Huacaya y Macharety; en el departamento de La Paz, los municipios de Guanay, Tipuani, Mapiri, Teoponte, Apolo, Inquisivi, Cajuata, Chulumani, Irupana, Palos Blancos, La Asunta, Iziamas, San Buena Aventura y Caranavi; en el departamento de Cochabamba, los municipios de Morachata, Villa Tunari, Chimore, Puerto Villarroel, Entre Ríos, y Tiraque; en el departamento de Tarija, los municipios de Padcaya, Bermejo, Yacuiba, Carapari, Villamontes y Entre Ríos; en el departamento de Santa Cruz, todas las provincias excepto Andrés Ibáñez, Warnes y Florida; así como los departamentos de Beni y Pando (todos los municipios)"
+   },
+   {
+    "kind": "item",
+    "text": "Toda persona nacional o extranjera que pretenda salir de Bolivia con destino a los países de riesgo endémico citados en el primer punto."
+   },
+   {
+    "kind": "text",
+    "text": "No se impedirá la entrada a quienes no porten el carnet, sino que se les orientará para que se vacunen en los servicios de salud habilitados. Si un ciudadano que requiera viajar no puede ser vacunado por razones médicas, sus circunstancias deberán ser certificadas por las autoridades competentes de conformidad con la normativa internacional. Ante la alta demanda de la vacuna en ciertas zonas del país, se recomienda vacunarse en España antes de viajar."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas recomendadas"
+   },
+   {
+    "kind": "heading",
+    "text": "Tifus"
+   },
+   {
+    "kind": "item",
+    "text": "Antirrábica: por la excesiva cantidad de perros callejeros, se aconseja la administración previa de la vacuna antirrábica para estancias largas o si se prevé realizar actividades al aire libre en zonas con alto riesgo de exposición."
+   },
+   {
+    "kind": "item",
+    "text": "En todo caso, se debe mantener la debida precaución ante la presencia de animales sin dueño conocido y acudir con la máxima urgencia a un centro sanitario en caso de sufrir mordeduras o heridas, para recibir profilaxis post-exposición."
+   },
+   {
+    "kind": "item",
+    "text": "Influenza tipo A y tipo B: recomendada en especial para colectivos de riesgo, como niños, mujeres embarazadas y personas mayores."
+   }
+  ],
+  "entry": []
+ }
+}

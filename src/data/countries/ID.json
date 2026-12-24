@@ -1,0 +1,239 @@
+{
+ "iso": "ID",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "Malaria risk exists throughout the year in most areas of the five eastern provinces of East Nusa Tenggara, Maluku, North Maluku, Papua, and West Papua. In other parts of the country, there is malaria risk in some districts, except in Jakarta municipality, in cities and urban areas, and in the areas of the main tourist resorts. P. vivax resistance to chloroquine has been reported. Human P. knowlesi infection has been reported in the province of Kalimantan. WHO recommended prevention in risk areas: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over arriving from countries with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": "Proof of vaccination against meningococcal meningitis for departing travellers to Saudi Arabia and Meningitis Belt areas. Proof of vaccination against poliomyelitis for departing travellers to endemic countries.",
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "japaneseEncephalitis",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda la vacunación de encefalitis japonesa en algunas zonas rurales del país, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  },
+  {
+   "id": "flu",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se aconseja la vacunación frente a la gripe."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "schistosomiasis",
+   "quote": "Esquistosomiasis: Se adquiere por contacto con agua dulce que contiene larvas que penetran en la piel. Riesgo para el viajero: al nadar, lavar, vadear en aguas dulces contaminadas. Precauciones: Evitar el contacto directo con agua dulce potencialmente contaminada. En caso de exposición accidental, secar enérgicamente la piel."
+  },
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Indonesia",
+  "updated": "2026-05-27",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS."
+   },
+   {
+    "kind": "text",
+    "text": "Lea con detenimiento el resto de estas recomendaciones de viaje. La Embajada de España cuenta con una línea de teléfono disponible las 24 horas para atender situaciones de emergencia que afecten a ciudadanos españoles. (+62 81380013988)"
+   },
+   {
+    "kind": "text",
+    "text": "Dado que las normas establecidas por las autoridades indonesias en materia de visados y control de fronteras cambian constantemente, es recomendable estar atento a las instrucciones gubernamentales y consultar información lo más actualizada posible. A fecha de hoy no existen restricciones sanitarias relevantes."
+   },
+   {
+    "kind": "text",
+    "text": "Las exenciones de visado se encuentran aún suspendidas para españoles, de manera general. Las visas on arrival están disponibles bajo ciertas condiciones en numerosos puntos de entrada por vía aérea, terrestre y marítima."
+   },
+   {
+    "kind": "text",
+    "text": "La Isla de Bali cobra una tasa turística especial a los visitantes extranjeros."
+   },
+   {
+    "kind": "text",
+    "text": "El apartado Documentación y Visados contiene más información sobre esta cuestión."
+   },
+   {
+    "kind": "text",
+    "text": "Por razones de seguridad, los extranjeros pueden ser sujetos a restricciones de movilidad en la isla de Nueva Guinea (Papúa), adoptadas por las propias autoridades indonesias. Se desaconseja encarecidamente que los ciudadanos españoles traten de viajar a dicho territorio. En estos momentos la situación es crítica, con riesgo de atentados y amenazas contra la seguridad."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Se recuerda que es necesario contar con un seguro médico que cubra situaciones de cuarentena, hospitalizaciones y consultas médicas."
+   },
+   {
+    "kind": "text",
+    "text": "Durante la estación seca, los incendios forestales provocados en Sumatra y Kalimantan generan nubes tóxicas altamente nocivas para la salud que han afectado a cientos de miles de personas en los últimos años. Se recomienda evitar viajar a Kalimantan y a Sumatra si se da esta situación."
+   },
+   {
+    "kind": "text",
+    "text": "Asimismo, Indonesia es un país afectado por la gripe aviar, por lo que antes de viajar es preceptivo consultar la página web del Ministerio de Sanidad y la de la Organización Mundial de la Salud (OMS). El virus es endémico en Java, Sumatra, Bali y el sur de Sulawesi, con brotes esporádicos en otras zonas. Se recomienda mantenerse alejado de los mercados de aves, reservas naturales de aves y granjas. El mismo cuidado debe tenerse con el ganado porcino, así como muy especialmente con la ingesta de huevos, carne de aves y de cerdos, en particular en crudo. Es oportuno volver a consultar la página de referencia con regularidad por si se produjeran novedades al respecto. La introducción en España de cualquier tipo de ave está totalmente prohibida."
+   },
+   {
+    "kind": "text",
+    "text": "El dengue es un serio problema de salud pública en Indonesia. Es el país más afectado de Asia, especialmente en las regiones de Java y Kalimantan Oriental. Por ello se recomienda extremar las precauciones para prevenir la picadura del mosquito transmisor del dengue. Se aconseja usar ropa adecuada que cubra la mayor parte de la superficie corporal y aplicarse repelente, sobre todo en la época de lluvias, entre octubre y abril.l dengue es un serio problema de salud pública en Indonesia. Es el país más afectado de Asia, especialmente en las regiones de Java y Kalimantan Oriental. Por ello se recomienda extremar las precauciones para prevenir la picadura del mosquito transmisor del dengue. Se aconseja usar ropa adecuada que cubra la mayor parte de la superficie corporal y aplicarse repelente, sobre todo en la época de lluvias, entre octubre y abril."
+   },
+   {
+    "kind": "text",
+    "text": "Indonesia tiene una alta incidencia de tuberculosis (TB), siendo uno de los países con mayor carga de esta enfermedad en el mundo. La transmisión ocurre principalmente a través del aire, y el riesgo es mayor en áreas densamente pobladas o con acceso limitado a servicios de salud. Aunque el tratamiento está disponible, la presencia de cepas resistentes a los antibióticos representa un desafío adicional. Se recomienda a los viajeros y residentes tomar precauciones, como evitar el contacto cercano con personas con síntomas respiratorios persistentes y mantener una buena higiene."
+   },
+   {
+    "kind": "item",
+    "text": "Las infecciones transmitidas por agua y alimentos, como la hepatitis A y E, la fiebre tifoidea y la leptospirosis, pueden prevenirse manteniendo una buena higiene, consumiendo agua embotellada y evitando alimentos en condiciones poco higiénicas."
+   },
+   {
+    "kind": "item",
+    "text": "La rabia sigue siendo un problema en varias regiones, como Bali, por lo que se aconseja evitar el contacto con animales callejeros y considerar la vacunación si se planean actividades al aire libre."
+   },
+   {
+    "kind": "item",
+    "text": "La malaria está presente en algunas regiones fuera de las grandes ciudades, como las zonas rurales en Riau, Jambi, Papúa, Borneo y Nusa Tenggara Oriental y Occidental. Se aconseja consultar a un médico sobre profilaxis si se viaja a zonas de riesgo."
+   },
+   {
+    "kind": "text",
+    "text": "Por otro lado, con carácter general, se recomienda no consumir alimentos crudos, frutas no peladas ni bebidas no envasadas industrialmente. Asimismo, se recomienda limitar el consumo de alcohol a lugares que cumplan ciertos estándares de higiene, ya que se han dado casos de enfermedades graves en Indonesia después de consumir licores que contienen metanol, debido a una destilación inadecuada."
+   },
+   {
+    "kind": "text",
+    "text": "En cualquier caso, se recomienda estar en posesión de un seguro médico y de viaje completo para estancias en Indonesia que deberá cubrir los gastos asociados a cualquier imprevisto que pueda ocurrir. Se recomienda que la póliza contratada cubra gastos médicos de, por los menos, 80.000 euros."
+   },
+   {
+    "kind": "text",
+    "text": "La calidad de los servicios médicos y sanitarios en Indonesia no es muy elevada, siendo imprescindible la evacuación médica para los casos más serios. Igualmente se informa de que no es infrecuente que los hospitales cobren cantidades exorbitantes a los turistas extranjeros, sobre todo en situaciones en que la atención médica urgente es imprescindible. En ocasiones, los centros médicos recomiendan intervenciones quirúrgicas innecesarias con el simple objetivo de incrementar el gasto médico. Se ha detectado este tipo de abusos incluso en zonas muy turísticas como Bali."
+   },
+   {
+    "kind": "text",
+    "text": "Los principales centros hospitalarios a los que se puede acudir en caso de necesidad son:"
+   },
+   {
+    "kind": "heading",
+    "text": "Yakarta"
+   },
+   {
+    "kind": "item",
+    "text": "Siloam Hospital, Jl. Garnisun Dalam Nº 2-3 Semanggi. Teléfono: (021) 299 62 888"
+   },
+   {
+    "kind": "item",
+    "text": "Carolus, Jl. Salemba Raya 41. Teléfono: (021) 390 44 41"
+   },
+   {
+    "kind": "item",
+    "text": "Cikini DGI, Jl. Raden Saleh 40. Teléfono: (021) 310 74 25, 3107792"
+   },
+   {
+    "kind": "item",
+    "text": "Medistra, Jl. Jend. Gatot Subroto. Teléfono: (021) 521 02 00"
+   },
+   {
+    "kind": "item",
+    "text": "MMC, Jl. Rasuna Said C 21. Teléfono: (021) 520 34 35"
+   },
+   {
+    "kind": "item",
+    "text": "Pondok Indah, Jl. Metro Duta. Teléfono: (021) 765 75 25"
+   },
+   {
+    "kind": "heading",
+    "text": "Yogyakarta"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Internacional Yogyakarta, Jl. Ring Road Utara. Teléfono: (0274) 446 32 14"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Doctor Sarcito. Jl. Kesehatan. Teléfono: (0274) 587 715"
+   },
+   {
+    "kind": "heading",
+    "text": "Bali"
+   },
+   {
+    "kind": "item",
+    "text": "Siloam Hospital, sunset road no.818, Kuta,, Teléfono: (0361) 779900"
+   },
+   {
+    "kind": "item",
+    "text": "BIMC, Jl. By Pass Ngurah Rai, Kuta. Teléfono: (0361) 761 263"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Sanglah, Jl. Kesehatan, Denpasar. Teléfono: (0361) 227 914"
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Obligatorias: Las personas procedentes de África o América del Sur que hayan permanecido en dichos continentes durante los seis meses anteriores a su entrada en Indonesia deben acreditar que están vacunados contra la fiebre amarilla."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: Se deben tener actualizadas las vacunas estándar, como la triple vírica (sarampión, paperas y rubéola - MMR), la difteria, tétanos y tos ferina (DTP), la varicela, la polio y la influenza. Se aconseja asimismo la vacunación de Hepatitis A, Hepatitis B, Dengue, Encefalitis Japonesa y fiebre tifoidea. A pesar de que en las principales ciudades del país no existe riesgo de malaria, en caso de viajar a zonas rurales en Riau, Jambi, Papúa, Borneo y Nusa Tenggara Oriental y Occidental es conveniente seguir la oportuna profilaxis, utilizar repelente de mosquitos y venir provisto de telas mosquiteras de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, puede consultar la página web del Ministerio de Sanidad."
+   }
+  ]
+ }
+}

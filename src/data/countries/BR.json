@@ -1,0 +1,193 @@
+{
+ "iso": "BR",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "According to 2021 data, malaria risk due to P. vivax (83%), P. falciparum and mixed infections (17%) exists in most forested areas below 900 m within in eight states of the administrative region of Amazonas (Acre, Amapá, Amazonas, Maranhão, Mato Grosso [northern part], Pará, Rondônia and Roraima). Transmission intensity varies from one municipality to another and is higher in jungle-mining areas, in agricultural settlements, in indigenous areas, and in some peripheral urban areas, including the large cities of Cruzeiro do Sul, Manaus, Porto Velho, Boa Vista, Macapá, Maraba and Rio Branco. P. vivax and P. falciparum are co- circulating in the above-mentioned areas. P. falciparum circulating in Brazil is resistant to chloroquine, hence the use of this drug for chemoprophylactic purposes is not recommended. In the states outside the administrative region of Amazonas, the risk of malaria transmission is negligible or non-existent, but there is a residual risk of P. vivax transmission in Atlantic forest areas of the states of São Paulo, Minas Gerais, Rio de Janeiro and Espirito Santo. Detailed information on the epidemiological situation of malaria in Brazil is available at www.saude.gov.br/malaria. WHO recommended prevention in risk areas: C in areas where P. vivax and P. falciparum; A according to the level of risk in the area visited.",
+  "level": "medication",
+  "types": [
+   "A",
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "someAreas",
+  "atRisk": true,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: yes Recommended for all travellers aged 9 months or over going to the states of Acre, Amapá, Amazonas, Distrito Federal (including the capital Brasília), Espirito Santo, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Pará, Paraná, Piauí, Rio de Janeiro, Rio Grande do Sul, Rondônia, Roraima, Santa Catarina, Sao Paulo, Tocantins; as well as to designated areas of Bahia State. Vaccination is also recommended for travellers visiting Iguazu Falls. Not recommended for travellers whose itineraries are limited to areas not listed above, including the cities of Fortaleza and Recife."
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/brazil",
+  "areas": [
+   "All areas in the states of Acre, Amapá, Amazonas, Rond&ocirc;nia, and Roraima",
+   "Present in the states of Maranh&atilde;o, Mato Grosso, and Pará, but rare cases in their capital cities (S&atilde;o Luis [capital of Maranh&atilde;o], Cuiabá [capital of Mato Grosso], Belém [capital of Pará])",
+   "Rare cases and sporadic foci of transmission in rural and forested areas in the states of Espírito Santo, Goiás, Minas Gerais, Mato Grosso do Sul, Piauí, Rio de Janeiro, S&atilde;o Paolo, and Tocantins",
+   "No malaria transmission in the cities of Brasília (the capital), Rio de Janeiro, or S&atilde;o Paolo",
+   "No malaria transmission at Iguaçu Falls"
+  ],
+  "prophylaxis": [
+   "Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine",
+   "Areas with rare cases: No chemoprophylaxis recommended (insect bite precautions and mosquito avoidance only)"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Recomendada a los viajeros que no estén vacunados, o no hayan pasado la enfermedad."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "chagas",
+   "quote": "Enfermedad de Chagas: Se transmite por insectos triatomineos hematófagos. Principalmente en áreas rurales donde vive en las paredes de viviendas de adobe. Riesgo para el viajero: Están expuestos cuando practican trekking, camping o utilizan viviendas de baja calidad. Precauciones: Usar mosquiteras sobres las camas de viviendas rurales y campamentos, así como el uso de insecticidas residuales en las viviendas."
+  },
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Brasil",
+  "updated": "2026-12-17",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Al organizar su viaje tenga en cuenta que los países en los que haga escala pueden tener condiciones sanitarias aplicables al tránsito aeroportuario. Asimismo, si va a ir en crucero puede que la compañía marítima tenga exigencias propias para el embarque, por lo que se recomienda consultar con la empresa con suficiente antelación."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda evitar áreas en las que se desarrollen manifestaciones políticas. Asimismo, se recomienda mantenerse informado cuando vaya a realizar un desplazamiento para evitar bloqueos producidos por manifestaciones."
+   },
+   {
+    "kind": "text",
+    "text": "Brasil es un país con un alto índice de criminalidad. Ciertas zonas del país y de las grandes ciudades deben ser evitadas. Las formas de violencia más común son el robo de teléfono móvil y los asaltos a mano armada en que se obliga a las víctimas a entregar objetos de valor o a retirar efectivo de un cajero automático. Para más información, consulte el apartado SEGURIDAD."
+   },
+   {
+    "kind": "text",
+    "text": "En Brasil existe alto riesgo de dengue, además de fiebre chikungunya y virus zika, especialmente en la época de lluvias. Se recomienda evitar picaduras usando repelente de mosquitos y ropa que minimice la piel expuesta, especialmente por la mañana y al atardecer."
+   },
+   {
+    "kind": "text",
+    "text": "Existen asimismo numerosos casos de fiebre amarilla en varios estados y malaria en el Amazonas por lo que, siguiendo las indicaciones de la Organización Mundial de la Salud, es muy recomendable vacunarse antes de viajar a esas zonas y usar repelente de mosquitos."
+   },
+   {
+    "kind": "text",
+    "text": "Se han detectado casos de venta de bebidas alcohólicas contaminadas con Metanol en diferentes partes de Brasil. Consumir bebidas con Metanol puede tener consecuencias fatales para la salud. Se recomienda comprar alcohol únicamente en establecimientos de confianza y evitar cualquier tipo de bebidas de producción casera."
+   },
+   {
+    "kind": "text",
+    "text": "Si un menor viaja sin alguno de los progenitores, debe llevar siempre la autorización de aquel progenitor que no esté presente. Para más detalles, el apartado DOCUMENTACIÓN Y VISADOS."
+   },
+   {
+    "kind": "text",
+    "text": "El tráfico de drogas, incluidas las semillas, está penado con penas de 3 a 15 años de prisión. Además de la duración de la condena, conviene tener presente las muy duras condiciones de los centros penitenciarios de Brasil."
+   },
+   {
+    "kind": "text",
+    "text": "Conviene destacar la tolerancia cero con el alcohol al volante."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se recomienda encarecidamente que contrate un seguro médico de viaje con cobertura suficiente en Brasil durante toda su estancia, especialmente si van a practicarse deportes de riesgo. El seguro deberá incluir, entre otras prestaciones, la hospitalización e intervención quirúrgica, y la repatriación en caso necesario."
+   },
+   {
+    "kind": "text",
+    "text": "El dengue, fiebre chikungunya y virus Zika así como H1N1 son endémicos en el país. La incidencia aumenta significativamente durante la época de lluvias. En los estados del sureste (Río de Janeiro, Sã o Paulo y Minas Gerais) la temporada de lluvias va de enero a marzo. En la región amazónica, al norte, la temporada de lluvias empieza a mediados de octubre y termina entre marzo, al sur, y junio, al norte."
+   },
+   {
+    "kind": "text",
+    "text": "Aparte siguen reportándose casos de malaria, especialmente en la región amazónica. Se recomienda en todo caso precaución y tratar de prevenir las picaduras mediante el uso de repelentes y ropa que minimice la piel expuesta, especialmente por la mañana y al atardecer."
+   },
+   {
+    "kind": "text",
+    "text": "Además hay casos de fiebre amarilla en varios estados. La Organización Mundial de la Salud ha extendido el amplio territorio de Brasil considerado zona de riesgo, que ahora incluye todo el estado de São Paulo, también la capital São Paulo, áreas urbanas y área costera del Estado. Ante el número de casos se considera muy recomendable vacunarse antes de viajar a Brasil, muy especialmente si se tiene previsto visitar el norte del país o los estados de Minas Gerais, Río de Janeiro, São Paulo, Rio Grande do Sul, Parana, Mato Grosso, Mato Grosso do Sul, Goiás o el Distrito Federal, incluida la capital Brasilia y zonas urbanas circundantes."
+   },
+   {
+    "kind": "text",
+    "text": "Se recuerda que las autoridades sanitarias brasileñas exigen el certificado de vacunación contra la fiebre amarilla a la llegada al país a los viajeros procedentes de varios países, entre ellos, Bolivia, Colombia, Ecuador, Perú y Venezuela."
+   },
+   {
+    "kind": "text",
+    "text": "Si se tiene programado viajar a otro país latinoamericano tras la estancia en Brasil, debe verificarse si el país de destino exige estar vacunado contra la fiebre amarilla procediendo de Brasil. La vacuna necesita 10 días para ser efectiva. En el momento actual las existencias en Brasil de vacunas contra la fiebre amarilla son escasas, por lo que la vacunación allí puede resultar difícil."
+   },
+   {
+    "kind": "text",
+    "text": "Por otro lado, es conveniente tomar precauciones evitando el consumo de agua del grifo. A la hora de consumir verduras y frutas, debe comprobarse que éstas hayan sido lavadas y desinfectadas adecuadamente."
+   },
+   {
+    "kind": "text",
+    "text": "Se han detectado casos de venta bebidas alcohólicas contaminadas con Metanol en diferentes partes de Brasil. Consumir bebidas con Metanol puede tener consecuencias fatales para la salud. Se recomienda comprar alcohol únicamente en establecimientos de confianza y evitar cualquier tipo de bebidas de producción casera."
+   },
+   {
+    "kind": "text",
+    "text": "Además, está prohibido bañarse en muchas playas de los Estados de Santa Catarina y São Paulo a causa de la contaminación, mientras que otras presentan algunos problemas, por lo que se recomienda informarse al respecto previamente."
+   },
+   {
+    "kind": "text",
+    "text": "La entrada de medicamentos podrá ser objeto de fiscalización sanitaria. Para más información consulte el apartado \"Restricciones Aduaneras\" en \"Otros\"."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda a los viajeros visitar la página web de Sanidad Exterior para consejos al viajero e información sobre los centros de vacunación internacional en España."
+   },
+   {
+    "kind": "text",
+    "text": "Asimismo, puede solicitar cita previa en España para cualquiera de los Centros de Vacunación Internacional de Sanidad Exterior en su web."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Se han producido casos de fiebre amarilla en varios estados por lo que se recomienda vacunarse antes de viajar a Brasil, muy especialmente si se tiene previsto visitar el norte del país o los estados de Minas Gerais, Río de Janeiro, São Paulo, Rio Grande do Sul, Paraná, Mato Grosso, Mato Grosso do Sul, Amazonas, Goiás o el Distrito Federal."
+   },
+   {
+    "kind": "text",
+    "text": "Además, Brasil exige el certificado internacional de vacunación o profilaxis para el ingreso en el país solamente en el caso de proceder de uno de los países considerados como de riesgo de transmisión de fiebre amarilla en los 90 días antes del viaje a Brasil. Entre ellos se incluyen Bolivia, Colombia, Ecuador, Perú y Venezuela. España no se considera país de riesgo en este sentido. Si se tiene programado viajar a otro país latinoamericano tras la estancia en Brasil, debe verificarse si el país de destino exige estar vacunado contra la fiebre amarilla procediendo de Brasil. La vacuna necesita 10 días para ser efectiva."
+   },
+   {
+    "kind": "text",
+    "text": "Si se quiere visitar la región amazónica, el Pantanal o el interior del nordeste, es recomendable tomar precauciones contra el paludismo. Para mayor seguridad, especialmente en estas zonas mencionadas, se recomienda también vacunarse contra la hepatitis, sarampión y rubeola."
+   },
+   {
+    "kind": "text",
+    "text": "Es conveniente que los menores que vayan a residir a Brasil sean vacunados contra la tuberculosis y el sarampión, enfermedades que tienen una incidencia particularmente intensa en el país. Hay que destacar que existe un excelente programa de vacunación infantil gratuito para las vacunas obligatorias."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web"
+   }
+  ]
+ }
+}

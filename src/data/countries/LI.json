@@ -1,0 +1,161 @@
+{
+ "iso": "LI",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": null,
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Liechtenstein",
+  "updated": "2025-07-09",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de estas recomendaciones de viaje, especialmente las indicaciones relativas a condiciones de Seguridad y Sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "Se aconseja inscribirse en el Consulado General en Zúrich si la estancia es superior a 30 días, avisando del regreso a España por correo o personalmente"
+   },
+   {
+    "kind": "heading",
+    "text": "Condiciones generales de entrada"
+   },
+   {
+    "kind": "text",
+    "text": "En el caso de ciudadanos españoles y ciudadanos de otros países de la Unión Europea (UE), de manera general sólo se requiere presentación de DNI o pasaporte para estancias hasta 90 días. Las condiciones generales de entrada para ciudadanos UE pueden consultarse en el siguiente enlace."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "Asistencia sanitaria y seguros"
+   },
+   {
+    "kind": "text",
+    "text": "En caso de incidente, la atención sanitaria, más allá de la asistencia primaria, se prestará previsiblemente en la vecina Suiza."
+   },
+   {
+    "kind": "text",
+    "text": "La atención sanitaria es buena. Los turistas titulares del derecho a la asistencia sanitaria y beneficiarios a su cargo que cumplan los requisitos exigidos por la legislación española deberán, antes de desplazarse a Liechtenstein, obtener la correspondiente Tarjeta Sanitaria Europea (TSE)."
+   },
+   {
+    "kind": "text",
+    "text": "Esta tarjeta es individual y certifica el derecho de su titular a recibir las prestaciones sanitarias que sean necesarias desde un punto de vista médico, durante su estancia temporal en Suiza y el Principado de Liechtenstein, teniendo en cuenta la naturaleza de las prestaciones y la duración prevista de la estancia."
+   },
+   {
+    "kind": "text",
+    "text": "El período de validez de la Tarjeta Sanitaria Europea es de dos años y consta en la misma su fecha de caducidad."
+   },
+   {
+    "kind": "text",
+    "text": "La asistencia sanitaria se recibirá en igualdad de condiciones con los asegurados del país al que se desplaza. En algunos casos, se deberá asumir una cantidad fija o un porcentaje de los gastos derivados de la asistencia sanitaria, al igual que los nacionales del Estado al que se desplaza. Estos importes no son reintegrables."
+   },
+   {
+    "kind": "text",
+    "text": "La TSE puede solicitarse por internet, a través de la Sede Electrónica de la Seguridad Social o, cuando sea necesario aportar la documentación que acredite el derecho a exportar las prestaciones sanitarias, dirigiéndose a los Centros de Atención e información de la Seguridad Social (CAISS), solicitando cita previa al CAISS elegido o en las Direcciones Provinciales o Locales del Instituto Social de la Marina (ISM). Cuando no sea posible la emisión de la TSE, o si su desplazamiento es inminente, podrá solicitar el Certificado Provisional Sustitutorio de la TSE. Este certificado es individual y acredita el derecho de su titular a recibir prestaciones sanitarias en las mismas condiciones que la TSE, desde el inicio hasta el fin de su validez, cuyas fechas constan en el propio certificado."
+   },
+   {
+    "kind": "text",
+    "text": "Se aconseja contratar un seguro médico y de viaje, que cubra las contingencias no incluidas en la TSE, dado el alto coste de los gastos médicos en Suiza y Liechtenstein. En caso de actividades de montaña o deportes de invierno, conviene que el seguro cubra explícitamente los eventuales gastos de rescate y evacuación."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información sobre asistencia sanitaria a turistas no residentes, consulte la información proporcionada por la Consejería de Trabajo y Seguridad Social de la Embajada de España en el siguiente enlace."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "item",
+    "text": "Obligatorias: Ninguna fuera del calendario español."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Ninguna. En el caso de practicar actividades como el senderismo, se puede valorar la oportunidad de vacunarse contra la encefalitis europea (transmitida por garrapatas que viven en la maleza)."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la siguiente página web."
+   },
+   {
+    "kind": "heading",
+    "text": "Calidad de la atención médica"
+   },
+   {
+    "kind": "text",
+    "text": "Buena; al nivel de los países de su entorno."
+   },
+   {
+    "kind": "heading",
+    "text": "Principales hospitales"
+   },
+   {
+    "kind": "item",
+    "text": "Landesspital Liechtenstein: Heiligkreuz 25, FL-9490 Vaduz. Tel.: +423 235 44 11. Fax +423 235 44 44. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Spital Grabs (Suiza): Spitalstrasse 44, 9472 Grabs. Tel.: +41 81 772 51 11. Notfall +41 81 772 54 50. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "LKH Feldkirch (Austria): Carinagasse 47, A-6807 Feldkirch. Tel.: +43 5522 303-0. Página web"
+   },
+   {
+    "kind": "text",
+    "text": "Para mayor información consulte el sitio web de Sanidad Exterior."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "No se precisa ninguna vacuna añadida a las españolas."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ]
+ }
+}

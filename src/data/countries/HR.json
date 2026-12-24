@@ -1,0 +1,247 @@
+{
+ "iso": "HR",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Croacia",
+  "updated": "2026-06-01",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS. ES MUY RECOMENDABLE VIAJAR CON DNI Y PASAPORTE. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Croacia forma parte del espacio Shengen. La supresión de controles no exime a los viajeros de viajar siempre con su documentación válida y vigente. Los extranjeros residentes en España necesitarán viajar tanto con su documento de identidad y/o pasaporte, así como con su tarjeta de residencia en España válida y vigente."
+   },
+   {
+    "kind": "text",
+    "text": "Festival Ultra de Split: Reúne a más de 100.000 personas, generalmente adolescentes incluidos menores, entre los que se encuentran miles de españoles. Como en todo acontecimiento lúdico de masas, opera en Croacia una legislación especial mucho más restrictiva y estricta. Se aplica la Ley de Lucha contra los Desórdenes Públicos."
+   },
+   {
+    "kind": "text",
+    "text": "Todos los años se producen situaciones que afectan a españoles. Desde pérdida de documentación, lo que puede llegar a suponer cambio de planes de viaje de vuelta, a otras más complejas como consumo de drogas (tanto delito de faltas por pequeñas cantidades o vía penal en caso de mayor tenencia), hurtos, destrucción de propiedad privada, desacato a las autoridades locales y policía, sumisión química o incluso abusos sexuales que conllevan condenas penales y detenciones."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda leer atentamente las recomendaciones de viaje en la pestaña “Otros\"."
+   },
+   {
+    "kind": "text",
+    "text": "Zona de Tráfico Restringido en ciudades: Cada vez son más las ciudades que imponen condiciones severas para el acceso en vehículo al centro de las ciudades y se imponen cuantiosas multas. En DUBROVNIK desde el 1 de abril al 30 de noviembre no está permitido circular en zonas del casco urbano antiguo si no se posee un Permiso Municipal de Circulación que se obtiene en casos muy restringidos como residentes o acceso a hoteles. El acceso puede conllevar multas de 300 euros (con coche privado) o de 1.600 euros si se accede con coche de alquiler (al considerarse un coche de empresa) que cargan en las tarjetas. Extremen por favor las precauciones en el acceso y sigan las normas de tráfico local. Es preferible acceder a estas zonas a pie o en transporte público."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Por lo general, el sistema sanitario en Croacia es bueno, con especialistas bien formados y disponibilidad de medicinas y equipos médicos, aunque las infraestructuras de los hospitales son frecuentemente inferiores a las existentes en España. Los hospitales permiten un horario de visitas más o menos flexible, dependiendo del diagnóstico y del personal hospitalario, pero los hospitales no permiten pasar la noche acompañando a familiares enfermos en planta."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de emergencia sanitaria, el teléfono de asistencia centralizada es el (+385) 112, que le pondrá en comunicación con los servicios que necesite en ese momento. También puede contactar al teléfono de atención urgente (SAMU) marcando el (+385) 194. Ambas líneas suelen contar con operadores que hablan el inglés."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "No se requiere de ninguna vacuna específica para viajar a Croacia. Para más información, consulte la página web del Ministerio de Sanidad español:"
+   },
+   {
+    "kind": "heading",
+    "text": "Seguro de viaje privado y Tarjeta Sanitaria Europea"
+   },
+   {
+    "kind": "text",
+    "text": "Resulta altamente recomendable disponer de un seguro de atención médica válido lo más amplio posible, que cubra todas las posibles incidencias médicas durante la estancia en Croacia."
+   },
+   {
+    "kind": "text",
+    "text": "La Tarjeta Sanitaria Europea (TSE), garantiza la asistencia a cargo de la Seguridad Social española para tratamientos imprevistos o de emergencia, aunque pudiendo estar sujeta a una modalidad de copago (ver más abajo). Para informarse sobre la obtención de la TSE, las condiciones de uso y la cobertura de la misma, se recomienda que consulte el siguiente enlace del Ministerio de Inclusión, Seguridad Social y Migraciones:"
+   },
+   {
+    "kind": "text",
+    "text": "No obstante, debe tenerse en cuenta que la TSE no cubre todas las eventualidades, tales como el traslado a España en ambulancias o en aviones medicalizados, las estancias de familiares o cambios del plan de viaje de regreso, las cuales podrían acarrear costes muy elevados, motivo por el cual se aconseja considerar la posibilidad de contratar la cobertura de seguros de viaje privados."
+   },
+   {
+    "kind": "text",
+    "text": "Los tratamientos regulares imprescindibles (diálisis, etc.) han de ser programados y acordados con las autoridades médicas locales antes del inicio del viaje y forman parte de las prestaciones cubiertas por la TSE."
+   },
+   {
+    "kind": "heading",
+    "text": "Copago en servicios de asistencia médica"
+   },
+   {
+    "kind": "text",
+    "text": "La asistencia médica, aun cuando esté cubierta por la TSE, lleva implícito un copago que debe ser abonado por el usuario antes de salir del centro médico (en efectivo en kunas o con tarjeta de crédito/débito) en las mismas condiciones que los ciudadanos croatas. Consulte con su Servicio Sanitario autonómico la posibilidad de reembolso de dicho copago."
+   },
+   {
+    "kind": "heading",
+    "text": "Medicamentos y recetas e informes médicos"
+   },
+   {
+    "kind": "text",
+    "text": "Es importante llevar consigo las recetas o informes médicos de aquellas personas que estén siguiendo un tratamiento, con el fin de justificar la tenencia -o la adquisición - de los medicamentos correspondientes. Es muy especialmente importante traer informes médicos o recetas que justifiquen la tenencia de tranquilizantes o ansiolíticos, que en Croacia tienen la consideración de estupefacientes y por tanto su uso o tenencia puede verse sujeta al pago de multas (ver apartado aduanas)."
+   },
+   {
+    "kind": "heading",
+    "text": "Principales hospitales y centros médicos"
+   },
+   {
+    "kind": "text",
+    "text": "Se indica a continuación el nombre y teléfono de contacto de algunos de los principales hospitales públicos de Croacia:"
+   },
+   {
+    "kind": "text",
+    "text": "- Hospital Policlínico Dubrava (Zagreb). Tel. +385-1-2902 444"
+   },
+   {
+    "kind": "text",
+    "text": "- Hospital Policlínico Rebro (Zagreb). Tel. +385-a-2388 888"
+   },
+   {
+    "kind": "text",
+    "text": "- Hospital Policlínico Salata (Zagreb). Tel. +385-1-4552.333; 2368 986;"
+   },
+   {
+    "kind": "text",
+    "text": "- Hospital Clínico Sestre Milosrdnice (Zagreb). c/ Vinogradska, 29. Tel. +385-1-3787111"
+   },
+   {
+    "kind": "text",
+    "text": "- Hospital Ginecológico Petrova (Zagreb). Tel. +385-1-4604.646"
+   },
+   {
+    "kind": "text",
+    "text": "- Hospital Infantil Especializado (Zagreb). C/Klaiceva, 16. Tel. +385-1-4600111"
+   },
+   {
+    "kind": "text",
+    "text": "- Hospital General (Dubrovnik). Tel. +385-20-431.777"
+   },
+   {
+    "kind": "text",
+    "text": "- Hospital General (Split), Tel. +385-21-556.111"
+   },
+   {
+    "kind": "text",
+    "text": "- Hospital General (Zadar), Tel. +385-23-505 505"
+   },
+   {
+    "kind": "text",
+    "text": "- Hospital General (Rijeka), Tel. +385-51-658.111"
+   },
+   {
+    "kind": "text",
+    "text": "- Hospital General (Osijek), Tel. +385-1-31-511.511"
+   },
+   {
+    "kind": "text",
+    "text": "- Hospital General (Pula), Tel. +385-52-214.433"
+   },
+   {
+    "kind": "text",
+    "text": "- Ambulatorio (Opatija), Tel. +385-51-271.227"
+   },
+   {
+    "kind": "text",
+    "text": "- Ambulatorio (Umag), Tel. + 385-52-702.222."
+   },
+   {
+    "kind": "text",
+    "text": "En cada uno de estos hospitales hay un servicio de asistencia de urgencias las 24 horas del día."
+   },
+   {
+    "kind": "text",
+    "text": "Existe, asimismo, la posibilidad de recurrir al servicio de médicos o policlínicas privadas. Se relacionan a continuación varios que tienen experiencia con la atención a extranjeros:"
+   },
+   {
+    "kind": "text",
+    "text": "- Dª. Gordana Stajminger, médico de cabecera, c/ Opaticka, 8, en Zagreb. Tel. +385-1-4569751 (habla inglés)."
+   },
+   {
+    "kind": "text",
+    "text": "- Policlínica Privada Dr. Bates Svetice 15 Zagreb"
+   },
+   {
+    "kind": "text",
+    "text": "Medicina General y otras Especialidades (horario de 7:00 a 21:30 horas)"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono: +385-1-2338000"
+   },
+   {
+    "kind": "text",
+    "text": "E-mail: info@poliklinika-bates.hr"
+   },
+   {
+    "kind": "heading",
+    "text": "Farmacias"
+   },
+   {
+    "kind": "text",
+    "text": "Farmacias abiertas las 24 horas en Zagreb en:"
+   },
+   {
+    "kind": "text",
+    "text": "- Trg. Bana Jelacica (plaza central) nº 3"
+   },
+   {
+    "kind": "text",
+    "text": "- Calle llica Nº 43. Tel. +385-1-4848450"
+   }
+  ],
+  "entry": []
+ }
+}

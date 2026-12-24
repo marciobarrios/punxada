@@ -1,0 +1,109 @@
+{
+ "iso": "WS",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2020,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Samoa",
+  "updated": "2025-03-05",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Puede también contactar con la Embajada de España en Wellington a través del correo electrónico emb.wellington@maec.es o, en caso de necesitar respuesta urgente, a través del teléfono de emergencia (+6421836725)."
+   },
+   {
+    "kind": "heading",
+    "text": "Otra información importante"
+   },
+   {
+    "kind": "text",
+    "text": "Al igual que en otros muchos países de la zona, las autoridades tienen una política muy estricta sobre importación de plantas, frutas, verduras o vegetales, así como tierra, animales o productos animales. Por ello se recomienda prestar especial atención a las instrucciones e indicaciones de los servicios de aduanas para evitar inconvenientes."
+   },
+   {
+    "kind": "text",
+    "text": "Es conveniente contratar un seguro médico, cuya cobertura sea lo más amplia posible e incluya la repatriación en caso de accidente, enfermedad o deceso. Las condiciones sanitarias no son equiparables a las españolas por lo que en casos de gravedad es necesario el traslado a otros países como Australia o Nueva Zelanda, para recibir tratamiento. Además, la distancia con España hace que el tipo y número de emergencias sea potencialmente mayor y más grave."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias no son comparables a las españolas, por lo que, en algunos casos, es necesario el traslado a otros países, como Australia y Nueva Zelanda, para recibir tratamiento. Se recomienda contar con un seguro médico que cubra estas eventualidades."
+   },
+   {
+    "kind": "text",
+    "text": "El sistema de salud de Samoa, comparado con otros países del Pacífico, es relativamente bueno, pero el acceso a servicios de salud disminuye a medida que el visitante se aleja de las ciudades. Los hospitales públicos brindan servicios de pago a visitantes, aunque las demoras en la atención pueden ser prolongadas. Los medicamentos comunes están habitualmente disponibles, pero se recomienda llevar suficientes medicamentos para el consumo propio durante el viaje."
+   },
+   {
+    "kind": "text",
+    "text": "El principal hospital es el Tupua Tamasese Meaole Hospital, ubicado en Apia, que es también la sede del Ministerio de Sanidad (teléfono 21 212)."
+   },
+   {
+    "kind": "text",
+    "text": "En general, las instalaciones y el personal son adecuados para las enfermedades y tratamientos de rutina, pero son limitados en rango de cobertura y disponibilidad. Todos los extranjeros deben pagar si son asistidos en Samoa."
+   },
+   {
+    "kind": "text",
+    "text": "Existe riesgo de contraer la fiebre del dengue, y recientemente se ha alertado sobre casos confirmados de zika, por lo que conviene adoptar precauciones contra las picaduras de mosquito. El uso de repelentes, cubrir las extremidades y el uso de mosquiteras es altamente recomendable. Dado que el virus de zika puede acarrear malformaciones cerebrales en los fetos durante el período de gestación, se recomienda a mujeres embarazadas consultar con su médico antes de decidir si visitar el país."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda hervir el agua antes de beberla, o beber solamente agua embotellada. También se deberá evitar hielo en las bebidas y comer verduras o alimentos sin cocinar. Deberá visitarse inmediatamente al médico en caso de fiebre o diarrea."
+   },
+   {
+    "kind": "text",
+    "text": "En cuanto a las vacunas, aunque no hay ninguna obligatoria, se recomiendan la de la hepatitis A y la del tifus para prevenir contraerlas en caso de ingesta de comida o bebidas intoxicadas, así como la de la Hepatitis B. Es obligatoria la vacuna contra la fiebre amarilla para viajeros procedentes de países donde existe esa enfermedad. Se aconseja consultar, antes de viajar, con el centro de vacunación internacional de su lugar de procedencia, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Por último, se informa de que los estándares de seguridad de los “turoperadores\", especialmente en lo referente a deportes de aventuras y viajes entre islas, no siempre son los adecuados. En particular, no existen cámaras de descompresión para problemas derivados de la práctica del submarinismo, de modo que, en casos graves, deberá procederse a la evacuación."
+   }
+  ],
+  "entry": []
+ }
+}

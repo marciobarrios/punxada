@@ -1,0 +1,3024 @@
+[
+ {
+  "id": "sanidad-exterior-barcelona",
+  "community": "Catalunya",
+  "province": "Barcelona",
+  "name": "Sanidad Exterior Barcelona",
+  "unit": "Centro de Vacunación Internacional",
+  "address": "Carrer de Bergara, 12, 1a planta",
+  "city": "08002 Barcelona",
+  "phones": [
+   "93 520 96 63"
+  ],
+  "email": "cvi.barcelona@correo.gob.es",
+  "hours": {
+   "ca": "De dilluns a divendres, de 9 a 14 h. A l'estiu l'horari pot canviar.",
+   "es": "De lunes a viernes, de 9 a 14 h. En verano el horario puede cambiar."
+  },
+  "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+  "website": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/catalunya/servicios/sanidad",
+  "fee": {
+   "ca": "Taxa única de 19,46 € per pauta vacunal completa.",
+   "es": "Tasa única de 19,46 € por pauta vacunal completa."
+  },
+  "notes": {
+   "ca": "Cal cita prèvia.",
+   "es": "Es necesaria cita previa."
+  },
+  "yellowFever": true,
+  "checked": {
+   "status": "confirmed",
+   "on": "2026-12-24",
+   "source": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/"
+  }
+ },
+ {
+  "id": "drassanes-vall-dhebron",
+  "community": "Catalunya",
+  "province": "Barcelona",
+  "name": "Drassanes Vall d'Hebron",
+  "unit": "Unitat de Salut Internacional",
+  "address": "Carrer de Sant Oleguer, 17, 1r pis",
+  "city": "08001 Barcelona",
+  "phones": [
+   "93 489 44 08"
+  ],
+  "email": "ccee.drassanes@vallhebron.cat",
+  "hours": {
+   "ca": "Cites: de dilluns a divendres, de 8 a 19.30 h.",
+   "es": "Citas: de lunes a viernes, de 8 a 19.30 h."
+  },
+  "bookingUrl": "https://ecap.ics.gencat.cat/VacunacioInternacionalInternet/Identificacio.aspx",
+  "website": "https://hospital.vallhebron.com/en/about-us/centers/local-specialist-centres/drassanes-vall-dhebron-centre-international-health-and-infectious-diseases",
+  "fee": {
+   "ca": "Visita 60 €, administració de vacunes 45 €, taxa de vacunació obligatòria (febre groga) 19,46 €, visita urgent 140 € (no a tots els centres). Menors de 14 anys exempts.",
+   "es": "Visita 60 €, administración de vacunas 45 €, tasa de vacunación obligatoria (fiebre amarilla) 19,46 €, visita urgente 140 € (no en todos los centros). Menores de 14 años exentos."
+  },
+  "notes": {
+   "ca": "Cal cita prèvia; es recomana demanar-la almenys un mes abans del viatge.",
+   "es": "Es necesaria cita previa; se recomienda pedirla al menos un mes antes del viaje."
+  },
+  "yellowFever": true,
+  "checked": {
+   "status": "changed",
+   "on": "2026-12-24",
+   "source": "https://hospital.vallhebron.com/en/about-us/centers/local-specialist-centres/drassanes-vall-dhebron-centre-international-health-and-infectious-diseases"
+  }
+ },
+ {
+  "id": "hospital-bellvitge",
+  "community": "Catalunya",
+  "province": "Barcelona",
+  "name": "Hospital Universitari de Bellvitge",
+  "unit": "Centre de Salut Internacional",
+  "address": "Feixa Llarga, s/n",
+  "city": "08907 L'Hospitalet de Llobregat",
+  "phones": [
+   "933 268 901",
+   "93 260 75 57"
+  ],
+  "email": "vacunes@bellvitgehospital.cat",
+  "hours": {
+   "ca": "De dilluns a divendres, de 8 a 14 h; dilluns també de 15.15 a 18 h.",
+   "es": "De lunes a viernes, de 8 a 14 h; los lunes también de 15.15 a 18 h."
+  },
+  "bookingUrl": "https://bellvitgehospital.cat/node/5298",
+  "website": "https://bellvitgehospital.cat/index.php/ca/atencio-al-viatger",
+  "fee": {
+   "ca": "Visita 60 €, administració de vacunes 45 €, taxa de vacunació obligatòria (febre groga) 19,46 €, visita urgent 140 € (no a tots els centres). Menors de 14 anys exempts.",
+   "es": "Visita 60 €, administración de vacunas 45 €, tasa de vacunación obligatoria (fiebre amarilla) 19,46 €, visita urgente 140 € (no en todos los centros). Menores de 14 años exentos."
+  },
+  "notes": {
+   "ca": "Cal cita prèvia.",
+   "es": "Es necesaria cita previa."
+  },
+  "yellowFever": true,
+  "checked": {
+   "status": "changed",
+   "on": "2026-12-24",
+   "source": "https://bellvitgehospital.cat/index.php/ca/atencio-al-viatger"
+  }
+ },
+ {
+  "id": "hospital-clinic-savi",
+  "community": "Catalunya",
+  "province": "Barcelona",
+  "name": "Hospital Clínic",
+  "unit": "Servei d'Atenció al Viatger Internacional (SAVI)",
+  "address": "Carrer de Casanova, 150, baixos",
+  "city": "08036 Barcelona",
+  "phones": [
+   "93 227 93 00"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "Atenció telefònica: de dilluns a divendres, de 8.30 a 15 h.",
+   "es": "Atención telefónica: de lunes a viernes, de 8.30 a 15 h."
+  },
+  "bookingUrl": "https://savi.clinic.cat/es",
+  "website": "https://www.clinicbarcelona.org/ca/servei-atencio-al-viatger-internacional",
+  "fee": {
+   "ca": "2026: visita 37 €, visita i vacunació 60 €, taxa de febre groga 20 €. 2027: 40 €, 65 € i 20 €. S'aplica la tarifa del dia de la visita.",
+   "es": "2026: visita 37 €, visita y vacunación 60 €, tasa de fiebre amarilla 20 €. 2027: 40 €, 65 € y 20 €. Se aplica la tarifa del día de la visita."
+  },
+  "notes": {
+   "ca": "Cal cita prèvia, idealment 4-6 setmanes abans del viatge. La visita pot ser presencial o en línia.",
+   "es": "Es necesaria cita previa, idealmente 4-6 semanas antes del viaje. La visita puede ser presencial o en línea."
+  },
+  "yellowFever": true,
+  "checked": {
+   "status": "changed",
+   "on": "2026-12-24",
+   "source": "https://savi.clinic.cat/es"
+  }
+ },
+ {
+  "id": "parc-tauli-sabadell",
+  "community": "Catalunya",
+  "province": "Barcelona",
+  "name": "Parc Taulí",
+  "unit": "Unitat de Salut Internacional i Consell al Viatger",
+  "address": "Parc Taulí, s/n, Edifici Taulí Nou, planta baixa, sala 0F",
+  "city": "08208 Sabadell",
+  "phones": [
+   "93 723 10 10"
+  ],
+  "email": "atencioviatger@tauli.cat",
+  "hours": {
+   "ca": "Taulells 7 i 8: de 8.30 a 16.30 h.",
+   "es": "Mostradores 7 y 8: de 8.30 a 16.30 h."
+  },
+  "bookingUrl": null,
+  "website": "https://www.tauli.cat/organitzacio-assistencial/serveis-i-unitats/malalties-infeccioses/salut-internacional-i-consell-al-viatger",
+  "fee": {
+   "ca": "Visita completa (visita i vacunes) 55 €; menors de 18 anys 35 €; només visita 35 €; taxa de febre groga 20 €.",
+   "es": "Visita completa (visita y vacunas) 55 €; menores de 18 años 35 €; solo visita 35 €; tasa de fiebre amarilla 20 €."
+  },
+  "notes": {
+   "ca": "Cal cita prèvia (opció 1 i després 1). En demanar-la, indiqueu el país de destinació.",
+   "es": "Es necesaria cita previa (opción 1 y después 1). Al pedirla, indique el país de destino."
+  },
+  "yellowFever": true,
+  "checked": {
+   "status": "changed",
+   "on": "2026-12-24",
+   "source": "https://www.tauli.cat/organitzacio-assistencial/serveis-i-unitats/malalties-infeccioses/salut-internacional-i-consell-al-viatger"
+  }
+ },
+ {
+  "id": "usi-metropolitana-nord-badalona",
+  "community": "Catalunya",
+  "province": "Barcelona",
+  "name": "CAP La Salut",
+  "unit": "Unitat de Salut Internacional Metropolitana Nord",
+  "address": "Passatge dels Encants, s/n",
+  "city": "08914 Badalona",
+  "phones": [
+   "93 462 86 13",
+   "93 392 22 13"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "Programació: de dilluns a divendres, de 8 a 22 h. Atenció: dilluns, dimarts, dijous i divendres, de 9 a 14 h.",
+   "es": "Programación: de lunes a viernes, de 8 a 22 h. Atención: lunes, martes, jueves y viernes, de 9 a 14 h."
+  },
+  "bookingUrl": "https://ecap.ics.gencat.cat/VacunacioInternacionalInternet/Identificacio.aspx",
+  "website": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
+  "fee": {
+   "ca": "Visita 60 €, administració de vacunes 45 €, taxa de vacunació obligatòria (febre groga) 19,46 €, visita urgent 140 € (no a tots els centres). Menors de 14 anys exempts.",
+   "es": "Visita 60 €, administración de vacunas 45 €, tasa de vacunación obligatoria (fiebre amarilla) 19,46 €, visita urgente 140 € (no en todos los centros). Menores de 14 años exentos."
+  },
+  "notes": {
+   "ca": "Cal cita prèvia.",
+   "es": "Es necesaria cita previa."
+  },
+  "yellowFever": true,
+  "checked": {
+   "status": "changed",
+   "on": "2026-12-24",
+   "source": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/"
+  }
+ },
+ {
+  "id": "cap-osona-vic",
+  "community": "Catalunya",
+  "province": "Barcelona",
+  "name": "CAP Osona",
+  "unit": "Unitat de Salut Internacional Osona",
+  "address": "Plaça de la Divina Pastora, 6",
+  "city": "08500 Vic",
+  "phones": [
+   "93 326 89 01"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "Programació: de dilluns a divendres, de 8 a 22 h.",
+   "es": "Programación: de lunes a viernes, de 8 a 22 h."
+  },
+  "bookingUrl": "https://ecap.ics.gencat.cat/VacunacioInternacionalInternet/Identificacio.aspx",
+  "website": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
+  "fee": {
+   "ca": "Visita 60 €, administració de vacunes 45 €, taxa de vacunació obligatòria (febre groga) 19,46 €, visita urgent 140 € (no a tots els centres). Menors de 14 anys exempts.",
+   "es": "Visita 60 €, administración de vacunas 45 €, tasa de vacunación obligatoria (fiebre amarilla) 19,46 €, visita urgente 140 € (no en todos los centros). Menores de 14 años exentos."
+  },
+  "notes": {
+   "ca": "Cal cita prèvia.",
+   "es": "Es necesaria cita previa."
+  },
+  "yellowFever": true,
+  "checked": {
+   "status": "confirmed",
+   "on": "2026-12-24",
+   "source": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/"
+  }
+ },
+ {
+  "id": "hospital-terrassa",
+  "community": "Catalunya",
+  "province": "Barcelona",
+  "name": "Hospital de Terrassa",
+  "unit": "Unitat de Salut Internacional",
+  "address": "Carretera de Torrebonica, s/n",
+  "city": "08227 Terrassa",
+  "phones": [
+   "93 700 36 79",
+   "93 736 87 73"
+  ],
+  "email": "salutimes@cst.cat",
+  "hours": {
+   "ca": "Programació: de dilluns a divendres, de 9.30 a 18.30 h. Atenció: dilluns i dimecres, de 15 a 19 h.",
+   "es": "Programación: de lunes a viernes, de 9.30 a 18.30 h. Atención: lunes y miércoles, de 15 a 19 h."
+  },
+  "bookingUrl": "https://salutimes.cat/instruccions-cita-online/",
+  "website": "https://salutimes.cat/unitat-de-salut-internacional/",
+  "fee": {
+   "ca": "Primera visita 40 € (a partir de 15 anys), 30 € (menors de 15), gratuïta (menors de 5); revacunació amb infermeria 15 €.",
+   "es": "Primera visita 40 € (a partir de 15 años), 30 € (menores de 15), gratuita (menores de 5); revacunación con enfermería 15 €."
+  },
+  "notes": {
+   "ca": "Cal cita prèvia, 4-6 setmanes abans. Abans de la visita cal enviar el qüestionari del viatger a smutues@cst.cat.",
+   "es": "Es necesaria cita previa, 4-6 semanas antes. Antes de la visita hay que enviar el cuestionario del viajero a smutues@cst.cat."
+  },
+  "yellowFever": true,
+  "checked": {
+   "status": "changed",
+   "on": "2026-12-24",
+   "source": "https://cst.cat/preguntes-frequents/"
+  }
+ },
+ {
+  "id": "hospital-del-mar",
+  "community": "Catalunya",
+  "province": "Barcelona",
+  "name": "Hospital del Mar",
+  "unit": "Unitat d'Atenció al Viatger",
+  "address": "Passeig Marítim, 25-29, edifici A (consultes externes), despatxos 28-31",
+  "city": "08003 Barcelona",
+  "phones": [
+   "93 248 38 82"
+  ],
+  "email": "atencioalviatger@hmar.cat",
+  "hours": {
+   "ca": "De dilluns a dijous, de 15 a 20 h. Telèfon: de 15 a 18.30 h.",
+   "es": "De lunes a jueves, de 15 a 20 h. Teléfono: de 15 a 18.30 h."
+  },
+  "bookingUrl": null,
+  "website": "https://www.parcdesalutmar.cat/en/usuaris/atencio-viatger-vacunes/",
+  "fee": {
+   "ca": "Visita 40,55 €; visita i vacuna 57,05 €; visita i febre groga 63,30 €; visita i vacunes amb febre groga 76,25 €; visita urgent i vacuna 132,70 €.",
+   "es": "Visita 40,55 €; visita y vacuna 57,05 €; visita y fiebre amarilla 63,30 €; visita y vacunas con fiebre amarilla 76,25 €; visita urgente y vacuna 132,70 €."
+  },
+  "notes": {
+   "ca": "Cal cita prèvia. Atén tothom, visqui on visqui.",
+   "es": "Es necesaria cita previa. Atiende a cualquier persona, viva donde viva."
+  },
+  "yellowFever": true,
+  "checked": {
+   "status": "changed",
+   "on": "2026-12-24",
+   "source": "https://www.parcdesalutmar.cat/en/usuaris/atencio-viatger-vacunes/"
+  }
+ },
+ {
+  "id": "hospital-santa-caterina-salt",
+  "community": "Catalunya",
+  "province": "Girona",
+  "name": "Hospital Santa Caterina",
+  "unit": "Unitat de Salut Internacional",
+  "address": "Parc Hospitalari Martí i Julià, C/ Dr. Castany, s/n",
+  "city": "17190 Salt",
+  "phones": [
+   "972 18 25 00"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "Visites: de dilluns a divendres, de 9 a 19 h.",
+   "es": "Visitas: de lunes a viernes, de 9 a 19 h."
+  },
+  "bookingUrl": "http://www.ias.cat/ca/contacta/1059",
+  "website": "https://www.ias.cat/ca/contingut/hospital/641",
+  "fee": {
+   "ca": "Visita 60 €, vacunes recomanades 45 €, febre groga 19,50 €, visita urgent 140 €. En visites familiars, els menors de 18 anys només paguen l'injectable.",
+   "es": "Visita 60 €, vacunas recomendadas 45 €, fiebre amarilla 19,50 €, visita urgente 140 €. En visitas familiares, los menores de 18 años solo pagan el inyectable."
+  },
+  "notes": {
+   "ca": "La cita només es demana amb el formulari web. El telèfon (ext. 1254) és només per a dubtes posteriors a la vacunació i d'agenda. Urgent: menys de 10 dies abans del viatge.",
+   "es": "La cita solo se pide con el formulario web. El teléfono (ext. 1254) es solo para dudas posteriores a la vacunación y de agenda. Urgente: menos de 10 días antes del viaje."
+  },
+  "yellowFever": true,
+  "checked": {
+   "status": "changed",
+   "on": "2026-12-24",
+   "source": "https://www.ias.cat/ca/contingut/hospital/641"
+  }
+ },
+ {
+  "id": "espai-salut-lleida",
+  "community": "Catalunya",
+  "province": "Lleida",
+  "name": "Espai Salut",
+  "unit": "Centre de Vacunacions Internacionals",
+  "address": "Avinguda de les Garrigues, 21",
+  "city": "25001 Lleida",
+  "phones": [
+   "973 03 22 86"
+  ],
+  "email": "espaisalut.lleida.ics@gencat.cat",
+  "hours": {
+   "ca": "Dilluns, dimarts, dimecres i divendres, de 8 a 15 h; dijous, de 8 a 20 h.",
+   "es": "Lunes, martes, miércoles y viernes, de 8 a 15 h; jueves, de 8 a 20 h."
+  },
+  "bookingUrl": "https://ecap.ics.gencat.cat/VacunacioInternacionalInternet/Identificacio.aspx",
+  "website": "https://icsgsslleidapirineu.cat/atencio-primaria-i-comunitat-lleida/centre-vacunacions-internacionals-lleida",
+  "fee": {
+   "ca": "Visita 60 €, administració de vacunes 45 €, taxa de vacunació obligatòria (febre groga) 19,46 €, visita urgent 140 € (no a tots els centres). Menors de 14 anys exempts.",
+   "es": "Visita 60 €, administración de vacunas 45 €, tasa de vacunación obligatoria (fiebre amarilla) 19,46 €, visita urgente 140 € (no en todos los centros). Menores de 14 años exentos."
+  },
+  "notes": {
+   "ca": "Cal cita prèvia, idealment 4-6 setmanes abans del viatge.",
+   "es": "Es necesaria cita previa, idealmente 4-6 semanas antes del viaje."
+  },
+  "yellowFever": true,
+  "checked": {
+   "status": "changed",
+   "on": "2026-12-24",
+   "source": "https://icsgsslleidapirineu.cat/atencio-primaria-i-comunitat-lleida/centre-vacunacions-internacionals-lleida"
+  }
+ },
+ {
+  "id": "sanidad-exterior-tarragona",
+  "community": "Catalunya",
+  "province": "Tarragona",
+  "name": "Sanidad Exterior Tarragona",
+  "unit": "Centro de Vacunación Internacional",
+  "address": "Plaça Imperial Tàrraco, 4, 3a planta",
+  "city": "43005 Tarragona",
+  "phones": [
+   "977 99 90 80",
+   "977 99 90 84"
+  ],
+  "email": "cvi.tarragona@correo.gob.es",
+  "hours": {
+   "ca": "De dilluns a divendres, de 9 a 14 h.",
+   "es": "De lunes a viernes, de 9 a 14 h."
+  },
+  "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+  "website": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
+  "fee": {
+   "ca": "Taxa única de 19,46 € per pauta vacunal completa.",
+   "es": "Tasa única de 19,46 € por pauta vacunal completa."
+  },
+  "notes": {
+   "ca": "Cal cita prèvia.",
+   "es": "Es necesaria cita previa."
+  },
+  "yellowFever": true,
+  "checked": {
+   "status": "changed",
+   "on": "2026-12-24",
+   "source": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/"
+  }
+ },
+ {
+  "id": "usi-terres-ebre-tortosa",
+  "community": "Catalunya",
+  "province": "Tarragona",
+  "name": "Hospital Verge de la Cinta",
+  "unit": "Unitat de Salut Internacional Terres de l'Ebre",
+  "address": "Carrer de les Esplanetes, 14",
+  "city": "43500 Tortosa",
+  "phones": [
+   "93 326 89 01",
+   "977 51 92 53"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "Programació: de dilluns a divendres, de 8 a 15 h. Atenció: dimarts, dimecres i divendres, de 9 a 14 h.",
+   "es": "Programación: de lunes a viernes, de 8 a 15 h. Atención: martes, miércoles y viernes, de 9 a 14 h."
+  },
+  "bookingUrl": "https://ecap.ics.gencat.cat/VacunacioInternacionalInternet/Identificacio.aspx",
+  "website": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
+  "fee": {
+   "ca": "Visita 60 €, administració de vacunes 45 €, taxa de vacunació obligatòria (febre groga) 19,46 €, visita urgent 140 € (no a tots els centres). Menors de 14 anys exempts.",
+   "es": "Visita 60 €, administración de vacunas 45 €, tasa de vacunación obligatoria (fiebre amarilla) 19,46 €, visita urgente 140 € (no en todos los centros). Menores de 14 años exentos."
+  },
+  "notes": {
+   "ca": "Cal cita prèvia.",
+   "es": "Es necesaria cita previa."
+  },
+  "yellowFever": true,
+  "checked": {
+   "status": "changed",
+   "on": "2026-12-24",
+   "source": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/"
+  }
+ },
+ {
+  "id": "usi-anoia-vilanova-del-cami",
+  "community": "Catalunya",
+  "province": "Barcelona",
+  "name": "CAP Vilanova del Camí",
+  "unit": "Unitat de Salut Internacional Anoia",
+  "address": "Carretera de la Pobla, 74",
+  "city": "08788 Vilanova del Camí",
+  "phones": [
+   "93 326 89 01"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "Programació: de dilluns a divendres, de 8 a 22 h.",
+   "es": "Programación: de lunes a viernes, de 8 a 22 h."
+  },
+  "bookingUrl": null,
+  "website": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
+  "fee": null,
+  "notes": {
+   "ca": "Cal cita prèvia.",
+   "es": "Es necesaria cita previa."
+  },
+  "yellowFever": false,
+  "checked": {
+   "status": "missing",
+   "on": "2026-12-24",
+   "source": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/"
+  }
+ },
+ {
+  "id": "usi-metropolitana-sud-gornal",
+  "community": "Catalunya",
+  "province": "Barcelona",
+  "name": "CAP Gornal",
+  "unit": "Unitat de Salut Internacional Metropolitana Sud",
+  "address": "Carrer dels Joncs, 20-26",
+  "city": "08902 L'Hospitalet de Llobregat",
+  "phones": [
+   "93 326 89 01"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "Atenció: de 9 a 13 h i de 15 a 19 h. Programació: de dilluns a divendres, de 8 a 20 h.",
+   "es": "Atención: de 9 a 13 h y de 15 a 19 h. Programación: de lunes a viernes, de 8 a 20 h."
+  },
+  "bookingUrl": null,
+  "website": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
+  "fee": null,
+  "notes": {
+   "ca": "Cal cita prèvia.",
+   "es": "Es necesaria cita previa."
+  },
+  "yellowFever": false,
+  "checked": {
+   "status": "missing",
+   "on": "2026-12-24",
+   "source": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/"
+  }
+ },
+ {
+  "id": "usi-bages-bergueda-manresa",
+  "community": "Catalunya",
+  "province": "Barcelona",
+  "name": "CAP Bages",
+  "unit": "Unitat de Salut Internacional Bages-Berguedà",
+  "address": "Carrer de Soler i March, 6",
+  "city": "08242 Manresa",
+  "phones": [
+   "93 326 89 01"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "Programació: de dilluns a divendres, de 8 a 20 h.",
+   "es": "Programación: de lunes a viernes, de 8 a 20 h."
+  },
+  "bookingUrl": null,
+  "website": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
+  "fee": null,
+  "notes": {
+   "ca": "Cal cita prèvia.",
+   "es": "Es necesaria cita previa."
+  },
+  "yellowFever": false,
+  "checked": {
+   "status": "missing",
+   "on": "2026-12-24",
+   "source": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/"
+  }
+ },
+ {
+  "id": "capi-baix-a-mar-vilanova",
+  "community": "Catalunya",
+  "province": "Barcelona",
+  "name": "CAPI Baix-a-Mar",
+  "unit": "Unitat de Salut Internacional",
+  "address": "Plaça Boleranys, 5",
+  "city": "08800 Vilanova i la Geltrú",
+  "phones": [
+   "93 810 05 15"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "Programació: de dilluns a divendres, de 8 a 20 h.",
+   "es": "Programación: de lunes a viernes, de 8 a 20 h."
+  },
+  "bookingUrl": null,
+  "website": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
+  "fee": null,
+  "notes": {
+   "ca": "Cal cita prèvia.",
+   "es": "Es necesaria cita previa."
+  },
+  "yellowFever": false,
+  "checked": {
+   "status": "missing",
+   "on": "2026-12-24",
+   "source": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/"
+  }
+ },
+ {
+  "id": "hospital-olot",
+  "community": "Catalunya",
+  "province": "Girona",
+  "name": "Hospital d'Olot",
+  "unit": "Consells i vacunacions a viatgers internacionals",
+  "address": "Avinguda dels Països Catalans, 86",
+  "city": "17800 Olot",
+  "phones": [
+   "972 26 18 00"
+  ],
+  "email": "vacunes@hospiolot.cat",
+  "hours": {
+   "ca": "Telèfon: de dilluns a divendres, de 9 a 16 h.",
+   "es": "Teléfono: de lunes a viernes, de 9 a 16 h."
+  },
+  "bookingUrl": "https://hospiolot.com/contacte-per-a-vacunacions/",
+  "website": "https://hospiolot.com/consells-i-vacunacions-a-viatgers-internacionals/",
+  "fee": {
+   "ca": "Primera visita sense vacunes 35 €, amb vacunes 60 €, urgent 80 €, menors de 14 anys 20 €.",
+   "es": "Primera visita sin vacunas 35 €, con vacunas 60 €, urgente 80 €, menores de 14 años 20 €."
+  },
+  "notes": {
+   "ca": "Cal cita prèvia.",
+   "es": "Es necesaria cita previa."
+  },
+  "yellowFever": false,
+  "checked": {
+   "status": "missing",
+   "on": "2026-12-24",
+   "source": "https://hospiolot.com/consells-i-vacunacions-a-viatgers-internacionals/"
+  }
+ },
+ {
+  "id": "almeria-dependencia-del-area-de-sanidad-y-politica-social-de-la-subdelegacion-del-gobierno-en-almeria-sanidad-exterior-0",
+  "community": "Andalucía",
+  "province": "Almería",
+  "name": "Dependencia del Área de Sanidad y Política Social de la Subdelegación del Gobierno en Almería - Sanidad Exterior",
+  "unit": null,
+  "address": "C/ Hermanos Machado, 23",
+  "city": "04004 Almería",
+  "phones": [
+   "950 75 94 18"
+  ],
+  "email": "sanidad.almeria@correo.gob.es",
+  "hours": {
+   "ca": "de 9:00 h a 14:00 h",
+   "es": "de 9:00 h a 14:00 h"
+  },
+  "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "almeria-hospital-universitario-torrecardenas-1",
+  "community": "Andalucía",
+  "province": "Almería",
+  "name": "Hospital Universitario Torrecárdenas",
+  "unit": null,
+  "address": "Centro de Vacunación Internacional (CVI) en el Servicio de Medicina Preventiva, C/ Hermandad de donantes de sangre, s/n",
+  "city": "04009 Almería",
+  "phones": [
+   "Salud Responde: 955 54 50 60"
+  ],
+  "email": null,
+  "hours": null,
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "cadiz-sanidad-exterior-2",
+  "community": "Andalucía",
+  "province": "Cádiz",
+  "name": "Sanidad Exterior",
+  "unit": "Centro de Vacunación de Cádiz",
+  "address": "C/ Acacias, 15",
+  "city": "11007 Cadiz",
+  "phones": [
+   "956 98 92 24"
+  ],
+  "email": "vacunacion_internacional.cadiz@correo.gob.es",
+  "hours": {
+   "ca": "de 9:00 h a 14:00 h",
+   "es": "de 9:00 h a 14:00 h"
+  },
+  "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "cadiz-hospital-jerez-de-la-frontera-3",
+  "community": "Andalucía",
+  "province": "Cádiz",
+  "name": "Hospital Jerez de la Frontera",
+  "unit": null,
+  "address": "Centro de Vacunación Internacional (CVI) en el Servicio de Medicina Preventiva y Salud Pública, Planta (-2) del Edificio Materno Infantil, Ronda de Circunvalación s/n",
+  "city": "11407 Jerez de la Frontera (Cádiz)",
+  "phones": [
+   "Salud Responde: 955 54 50 60"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "Martes y jueves de 11:30h a 14:30 horas",
+   "es": "Martes y jueves de 11:30h a 14:30 horas"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "cadiz-sanidad-exterior-algeciras-4",
+  "community": "Andalucía",
+  "province": "Cádiz",
+  "name": "Sanidad Exterior Algeciras",
+  "unit": null,
+  "address": "Muelle Juan Carlos I, s/n, Edificio PIF",
+  "city": "11201 Algeciras (Cádiz)",
+  "phones": [
+   "956 98 90 45"
+  ],
+  "email": "sanidad.algeciras.cadiz@correo.gob.es",
+  "hours": {
+   "ca": "de 9:00 h a 14:00 h",
+   "es": "de 9:00 h a 14:00 h"
+  },
+  "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "cordoba-hospital-reina-sofia-5",
+  "community": "Andalucía",
+  "province": "Córdoba",
+  "name": "Hospital Reina Sofía",
+  "unit": null,
+  "address": "Centro de Vacunación Internacional (CVI) en el Servicio de Medicina Preventiva y Salud Pública, Avda. Menéndez Pidal, s/n",
+  "city": "14004 Córdoba",
+  "phones": [
+   "Salud Responde: 955 54 50 60"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "Martes de 09:00h a 14:00 horas",
+   "es": "Martes de 09:00h a 14:00 horas"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "granada-hospital-universitario-virgen-de-las-nieves-6",
+  "community": "Andalucía",
+  "province": "Granada",
+  "name": "Hospital Universitario Virgen de las Nieves",
+  "unit": null,
+  "address": "Centro de Vacunación Internacional (CVI) del Servicio de Medicina Preventiva, Avda. Fuerzas Armadas, nº 2",
+  "city": "18014 Granada",
+  "phones": [
+   "Salud Responde: 955 54 50 60"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "Lunes a viernes de 8:30 h a 14:00 h",
+   "es": "Lunes a viernes de 8:30 h a 14:00 h"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "huelva-sanidad-exterior-7",
+  "community": "Andalucía",
+  "province": "Huelva",
+  "name": "Sanidad Exterior",
+  "unit": null,
+  "address": "C/ Sanlúcar de Barrameda, 9 (Planta baja), (Se accede por la Avenida de Hispanoamérica)",
+  "city": "21001 Huelva",
+  "phones": [
+   "959 75 90 50"
+  ],
+  "email": "todos_sanidad.huelva@correo.gob.es",
+  "hours": {
+   "ca": "de 9:00 h a 14:00 h",
+   "es": "de 9:00 h a 14:00 h"
+  },
+  "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "huelva-hospital-juan-ramon-jimenez-8",
+  "community": "Andalucía",
+  "province": "Huelva",
+  "name": "Hospital Juan Ramón Jiménez",
+  "unit": null,
+  "address": "Centro de Vacunación Internacional (CVI) del Servicio de Medicina Preventiva, Ronda norte, s/n",
+  "city": "21005 Huelva",
+  "phones": [
+   "Salud Responde: 955 54 50 60"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "Martes y miércoles de 15:00 a 20:00 horas",
+   "es": "Martes y miércoles de 15:00 a 20:00 horas"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "jaen-hospital-universitario-de-jaen-9",
+  "community": "Andalucía",
+  "province": "Jaén",
+  "name": "Hospital Universitario de Jaén",
+  "unit": null,
+  "address": "Centro de Vacunación Internacional (CVI) del Servicio de Medicina Preventiva, Hospital Neuro Traumatológico (Hospital Universitario de Jaén), planta (-1), Carretera Bailén-Motril, s/n",
+  "city": "23009 Jaén",
+  "phones": [
+   "Salud Responde: 955 54 50 60"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "Lunes a viernes de 09:00 a 14:00 horas",
+   "es": "Lunes a viernes de 09:00 a 14:00 horas"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "malaga-sanidad-exterior-10",
+  "community": "Andalucía",
+  "province": "Málaga",
+  "name": "Sanidad Exterior",
+  "unit": null,
+  "address": "Recinto del Puerto. Muelle 3, Edificio de la Estación Marítima (Local EM/E03)",
+  "city": "29001 Málaga",
+  "phones": [
+   "952 98 94 80 / 81 / 82"
+  ],
+  "email": "centrodevacunacion.malaga@correo.gob.es",
+  "hours": {
+   "ca": "de 9:00 h a 14:00 h",
+   "es": "de 9:00 h a 14:00 h"
+  },
+  "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "malaga-hospital-regional-universitario-de-malaga-11",
+  "community": "Andalucía",
+  "province": "Málaga",
+  "name": "Hospital Regional Universitario de Málaga",
+  "unit": null,
+  "address": "Centro de Vacunación Internacional (CVI) del Servicio de Medicina Preventiva, HRU de Málaga. Pabellón A. Planta 4, Avda. de Carlos Haya, 84",
+  "city": "29002 Málaga",
+  "phones": [
+   "Salud Responde: 955 54 50 60"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "Viernes de 09:00 a 10:40 horas y de 11:30 a 14:10 (Citas cada 20 minutos)",
+   "es": "Viernes de 09:00 a 10:40 horas y de 11:30 a 14:10 (Citas cada 20 minutos)"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "malaga-hospital-virgen-de-la-victoria-12",
+  "community": "Andalucía",
+  "province": "Málaga",
+  "name": "Hospital Virgen de la Victoria",
+  "unit": null,
+  "address": "Centro de Vacunación Internacional (CVI) del Servicio de Medicina Preventiva, Campus Universitario de Teatinos s/n",
+  "city": "29010 Málaga",
+  "phones": [
+   "Salud Responde: 955 54 50 60"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "Viernes de 09:00 a 13:00 horas",
+   "es": "Viernes de 09:00 a 13:00 horas"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "sevilla-sanidad-exterior-13",
+  "community": "Andalucía",
+  "province": "Sevilla",
+  "name": "Sanidad Exterior",
+  "unit": null,
+  "address": "C/ Chaves Rey, nº 4",
+  "city": "41012 Sevilla",
+  "phones": [
+   "955 56 90 08 y 955 56 93 55"
+  ],
+  "email": "sanidadexterior_chs.sevilla@correo.gob.es",
+  "hours": {
+   "ca": "de 9:00 h a 14:00 h",
+   "es": "de 9:00 h a 14:00 h"
+  },
+  "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "sevilla-hospital-universitario-virgen-de-la-macarena-14",
+  "community": "Andalucía",
+  "province": "Sevilla",
+  "name": "Hospital Universitario Virgen de la Macarena",
+  "unit": null,
+  "address": "Centro de Vacunación Internacional (CVI) en el Servicio de Medicina Preventiva (zona Anexa a Policlínico), Avenida Doctor Fedriani, 3",
+  "city": "41009 Sevilla",
+  "phones": [
+   "Salud Responde: 955 54 50 60"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "Miércoles de 09:00 a 9:30 horas, con última cita a las 09:00",
+   "es": "Miércoles de 09:00 a 9:30 horas, con última cita a las 09:00"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "sevilla-hospital-universitario-nuestra-senora-de-valme-15",
+  "community": "Andalucía",
+  "province": "Sevilla",
+  "name": "Hospital Universitario Nuestra Señora de Valme",
+  "unit": null,
+  "address": "Centro de Vacunación Internacional (CVI) en el Servicio de Medicina Preventiva, Ctra. de Cádiz Km. 548,9",
+  "city": "41014 Sevilla",
+  "phones": [
+   "Salud Responde: 955 54 50 60"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "Jueves de 9:30 a 13:30 horas",
+   "es": "Jueves de 9:30 a 13:30 horas"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "huesca-servicio-provincial-de-sanidad-de-huesca-16",
+  "community": "Aragón",
+  "province": "Huesca",
+  "name": "Servicio Provincial de Sanidad de Huesca",
+  "unit": "Subdirección Provincial de Salud Pública de Huesca",
+  "address": "Avenida del Parque, 30",
+  "city": "22003 Huesca",
+  "phones": [
+   "974 29 33 88 - Centralita 974 29 32 00"
+  ],
+  "email": null,
+  "hours": null,
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "teruel-servicio-provincial-de-sanidad-de-teruel-17",
+  "community": "Aragón",
+  "province": "Teruel",
+  "name": "Servicio Provincial de Sanidad de Teruel",
+  "unit": "Subdirección Provincial de Salud Pública de Teruel",
+  "address": "C/ Tres de Abril, 1",
+  "city": "44002 Teruel",
+  "phones": [
+   "978 64 11 57"
+  ],
+  "email": null,
+  "hours": null,
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "zaragoza-servicio-provincial-de-sanidad-de-zaragoza-18",
+  "community": "Aragón",
+  "province": "Zaragoza",
+  "name": "Servicio Provincial de Sanidad de Zaragoza",
+  "unit": "Subdirección Provincial de Salud Pública de Zaragoza",
+  "address": "C/ Ramón y Cajal, 68",
+  "city": "50004 Zaragoza",
+  "phones": [
+   "976 71 50 00"
+  ],
+  "email": null,
+  "hours": null,
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "las-palmas-sanidad-exterior-19",
+  "community": "Canarias",
+  "province": "Las Palmas",
+  "name": "Sanidad Exterior",
+  "unit": null,
+  "address": "C/ Juan Dominguez Pérez s/n (Acceso al Cebadal)",
+  "city": "35008 Las Palmas de Gran Canaria",
+  "phones": [
+   "928 999 110 / 928 999 111"
+  ],
+  "email": "cvi.laspalmas@correo.gob.es",
+  "hours": {
+   "ca": "de 9:00 h a 14:00 h",
+   "es": "de 9:00 h a 14:00 h"
+  },
+  "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "santa-cruz-de-tenerife-sanidad-exterior-20",
+  "community": "Canarias",
+  "province": "Santa Cruz de Tenerife",
+  "name": "Sanidad Exterior",
+  "unit": null,
+  "address": "Rambla Santa Cruz, 169",
+  "city": "38001 Santa Cruz de Tenerife",
+  "phones": [
+   "922 99 92 10"
+  ],
+  "email": "cvi.sctenerife@correo.gob.es",
+  "hours": {
+   "ca": "de 9:00 h a 14:00 h",
+   "es": "de 9:00 h a 14:00 h"
+  },
+  "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "cantabria-edificio-de-sanidad-exterior-en-santander-21",
+  "community": "Cantabria",
+  "province": "Cantabria",
+  "name": "Edificio de Sanidad Exterior en Santander",
+  "unit": null,
+  "address": "(Interior del Recinto Portuario), C/ Antonio López, 3",
+  "city": "39009 Santander",
+  "phones": [
+   "942 99 90 62 / 70"
+  ],
+  "email": "cvi.cantabria@correo.gob.es",
+  "hours": {
+   "ca": "de 9:00 h a 14:00 h",
+   "es": "de 9:00 h a 14:00 h"
+  },
+  "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "albacete-hospital-general-de-albacete-22",
+  "community": "Castilla-La Mancha",
+  "province": "Albacete",
+  "name": "Hospital General de Albacete",
+  "unit": null,
+  "address": "C/ Hermanos Falcó, 37",
+  "city": "02006 Albacete",
+  "phones": [
+   "967 59 71 00 / 967 59 72 58"
+  ],
+  "email": null,
+  "hours": null,
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "ciudad-real-hospital-general-de-ciudad-real-23",
+  "community": "Castilla-La Mancha",
+  "province": "Ciudad Real",
+  "name": "Hospital General de Ciudad Real",
+  "unit": null,
+  "address": "C/ Obispo Rafael Torija, s/n",
+  "city": "13005 Ciudad Real",
+  "phones": [
+   "926 27 80 00, ext: 78886"
+  ],
+  "email": null,
+  "hours": null,
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "ciudad-real-complejo-hospitalario-general-la-mancha-centro-24",
+  "community": "Castilla-La Mancha",
+  "province": "Ciudad Real",
+  "name": "Complejo Hospitalario General La Mancha-Centro",
+  "unit": null,
+  "address": "Avda. Constitución, 3",
+  "city": "13600 Álcazar de San Juan - Ciudad Real",
+  "phones": [
+   "926 58 05 00 - 900 25 25 25 - 926 54 77 00"
+  ],
+  "email": null,
+  "hours": null,
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "cuenca-hospital-virgen-de-la-luz-25",
+  "community": "Castilla-La Mancha",
+  "province": "Cuenca",
+  "name": "Hospital Virgen de La Luz",
+  "unit": null,
+  "address": "C/ Hermandad Donantes de Sangre, 1",
+  "city": "16002 Cuenca",
+  "phones": [
+   "969 17 99 00"
+  ],
+  "email": null,
+  "hours": null,
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "guadalajara-hospital-universitario-de-guadalajara-26",
+  "community": "Castilla-La Mancha",
+  "province": "Guadalajara",
+  "name": "Hospital Universitario de Guadalajara",
+  "unit": null,
+  "address": "Avda. Donantes de Sangre s/n (2ª planta del Edificio de Hospitalizacion. Servicio de Medicina Preventiva)",
+  "city": "19002 Guadalajara",
+  "phones": [],
+  "email": null,
+  "hours": null,
+  "bookingUrl": "http://hugu.sescam.jccm.es/vacunacioninternacional",
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "toledo-hospital-nuestra-senora-del-prado-27",
+  "community": "Castilla-La Mancha",
+  "province": "Toledo",
+  "name": "Hospital Nuestra Señora del Prado",
+  "unit": null,
+  "address": "Carretera Madrid-Extremadura km. 114",
+  "city": "45600 Talavera de la Reina - Toledo",
+  "phones": [],
+  "email": "citasvacunas.gaita@sescam.jccm.es",
+  "hours": null,
+  "bookingUrl": null,
+  "website": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=sriRi8jBR0u9fPKAbpqWU_m-ZW0_P6VDhmXWKSY4cetUM0RNVVlMQUJDQ1VWVU5FOFVBUVFTTlRFVy4u&route=shorturl",
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "toledo-hospital-universitario-de-toledo-28",
+  "community": "Castilla-La Mancha",
+  "province": "Toledo",
+  "name": "Hospital Universitario de Toledo",
+  "unit": null,
+  "address": "Avenida del Río Guadiana",
+  "city": "45007 Toledo",
+  "phones": [
+   "925 269 200, extensiones 44098 y 44100"
+  ],
+  "email": null,
+  "hours": null,
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "avila-servicio-territorial-de-sanidad-y-bienestar-social-29",
+  "community": "Castilla y León",
+  "province": "Ávila",
+  "name": "Servicio Territorial de Sanidad y Bienestar Social",
+  "unit": null,
+  "address": "C/ San Juan de la Cruz, 28",
+  "city": "05001 Avila",
+  "phones": [
+   "920 064 500"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "de petición de cita: 9:00 a 11:00",
+   "es": "de petición de cita: 9:00 a 11:00"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "burgos-servicio-territorial-de-sanidad-y-bienestar-social-30",
+  "community": "Castilla y León",
+  "province": "Burgos",
+  "name": "Servicio Territorial de Sanidad y Bienestar Social",
+  "unit": null,
+  "address": "Paseo Sierra de Atapuerca, 4",
+  "city": "09004 Burgos",
+  "phones": [
+   "947 105 021"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "de petición de cita: 9:00 a 12:00",
+   "es": "de petición de cita: 9:00 a 12:00"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "leon-servicio-territorial-de-sanidad-y-bienester-social-31",
+  "community": "Castilla y León",
+  "province": "León",
+  "name": "Servicio Territorial de Sanidad y Bienester Social",
+  "unit": null,
+  "address": "Edificio de \"usos múltiples\" de la Junta de Castilla y León, 2ª planta, Av. Peregrinos, s/n",
+  "city": "24008 León",
+  "phones": [
+   "987 296 380"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "de petición de cita: 9:00 a 14:00. de vacunación: 9:00 a 10:30",
+   "es": "de petición de cita: 9:00 a 14:00. de vacunación: 9:00 a 10:30"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "palencia-servicio-territorial-de-sanidad-y-bienestar-social-32",
+  "community": "Castilla y León",
+  "province": "Palencia",
+  "name": "Servicio Territorial de Sanidad y Bienestar Social",
+  "unit": null,
+  "address": "Avda. Casado del Alisal, 32",
+  "city": "34001 Palencia",
+  "phones": [
+   "979 715 437"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "de petición de cita: 9:00 a 11:00",
+   "es": "de petición de cita: 9:00 a 11:00"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "salamanca-servicio-territorial-de-sanidad-y-bienestar-social-33",
+  "community": "Castilla y León",
+  "province": "Salamanca",
+  "name": "Servicio Territorial de Sanidad y Bienestar Social",
+  "unit": null,
+  "address": "Edificio ESAUM, C/ Príncipe de Vergara, 53-71",
+  "city": "37003 Salamanca",
+  "phones": [
+   "923 296 885",
+   "923 296 022 - ext.: 851818 y 851792"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "de petición de cita: 9:00 a 14:00",
+   "es": "de petición de cita: 9:00 a 14:00"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "segovia-servicio-territorial-de-sanidad-y-bienestar-social-34",
+  "community": "Castilla y León",
+  "province": "Segovia",
+  "name": "Servicio Territorial de Sanidad y Bienestar Social",
+  "unit": null,
+  "address": "Avda. Juan Carlos I, 3",
+  "city": "40005 Segovia",
+  "phones": [
+   "921 417 101"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "9:00 a 11:30",
+   "es": "9:00 a 11:30"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "soria-servicio-territorial-de-sanidad-y-bienestar-social-35",
+  "community": "Castilla y León",
+  "province": "Soria",
+  "name": "Servicio Territorial de Sanidad y Bienestar Social",
+  "unit": null,
+  "address": "C/ Nicolás Rabal, 7",
+  "city": "42003 Soria",
+  "phones": [
+   "975 23 66 00"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "de petición de cita: 9:00 a 14:00",
+   "es": "de petición de cita: 9:00 a 14:00"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "valladolid-servicio-territorial-de-sanidad-y-bienestar-social-36",
+  "community": "Castilla y León",
+  "province": "Valladolid",
+  "name": "Servicio Territorial de Sanidad y Bienestar Social",
+  "unit": null,
+  "address": "Avda. Ramón y Cajal, 6",
+  "city": "47011 Valladolid",
+  "phones": [
+   "983 412 327",
+   "983 413 760"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "de petición de cita: 11:00 a 14:00. de vacunación: 9:00 a 12:00",
+   "es": "de petición de cita: 11:00 a 14:00. de vacunación: 9:00 a 12:00"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "valladolid-servicio-de-medicina-preventiva-y-salud-publica-37",
+  "community": "Castilla y León",
+  "province": "Valladolid",
+  "name": "Servicio de Medicina Preventiva y Salud Pública",
+  "unit": "Hospital Clínico Universitario de Valladolid",
+  "address": "Avda. Ramón y Cajal, 3",
+  "city": "47003 Valladolid",
+  "phones": [
+   "983 420 000 Extensión: 86498"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "de petición de cita: 9:00 a 11:00",
+   "es": "de petición de cita: 9:00 a 11:00"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "zamora-servicio-territorial-de-sanidad-y-bienestar-social-38",
+  "community": "Castilla y León",
+  "province": "Zamora",
+  "name": "Servicio Territorial de Sanidad y Bienestar Social",
+  "unit": null,
+  "address": "Plaza de Alemania, 1",
+  "city": "49014 Zamora",
+  "phones": [
+   "980 547 442"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "de petición de cita: 9:00 a 14:00",
+   "es": "de petición de cita: 9:00 a 14:00"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "madrid-sanidad-exterior-39",
+  "community": "Comunidad de Madrid",
+  "province": "Madrid",
+  "name": "Sanidad Exterior",
+  "unit": null,
+  "address": "C/ Francisco Silvela, 57 1ª planta",
+  "city": "28028 Madrid",
+  "phones": [
+   "91 272 94 41 / 42 / 43 (en horario de 9 horas a 14 horas de lunes a viernes)"
+  ],
+  "email": "vacui.fcosil.madrid@correo.gob.es",
+  "hours": {
+   "ca": "de 9:00 h a 14:00 h",
+   "es": "de 9:00 h a 14:00 h"
+  },
+  "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "madrid-hospital-la-paz-carlos-iii-40",
+  "community": "Comunidad de Madrid",
+  "province": "Madrid",
+  "name": "Hospital La Paz/Carlos III",
+  "unit": null,
+  "address": "C/ Sinesio Delgado, 10",
+  "city": "28029 Madrid",
+  "phones": [
+   "914532672 / 2780"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "de 8:00 a 14:00 horas",
+   "es": "de 8:00 a 14:00 horas"
+  },
+  "bookingUrl": null,
+  "website": "http://www.comunidad.madrid/servicios/salud/vacunacion-consejos-sanitarios-viajeros",
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "madrid-centro-monografico-de-salud-internacional-ayuntamiento-de-madrid-41",
+  "community": "Comunidad de Madrid",
+  "province": "Madrid",
+  "name": "Centro Monográfico de Salud Internacional. Ayuntamiento de Madrid",
+  "unit": null,
+  "address": "C/ Montesa, 22, Edificio A, planta baja, 010 (para llamadas procedentes del municipio de Madrid)",
+  "city": "28006 Madrid",
+  "phones": [
+   "914 800 010 (para llamadas procedentes de municipios de fuera de Madrid capital)"
+  ],
+  "email": "msconsultadelviajero@madrid.es",
+  "hours": null,
+  "bookingUrl": null,
+  "website": "https://sede.madrid.es/portal/site/tramites/menuitem.62876cb64654a55e2dbd7003a8a409a0/?vgnextoid=b5dd6a7a556f6210VgnVCM1000000b205a0aRCRD&vgnextchannel=ae29a38813180210VgnVCM100000c90da8c0RCRD",
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "madrid-hospital-12-de-octubre-de-madrid-42",
+  "community": "Comunidad de Madrid",
+  "province": "Madrid",
+  "name": "Hospital 12 de octubre de Madrid",
+  "unit": null,
+  "address": "Unidad de Vacunación y Consejo al Viajero, Servicio de Medicina Preventiva, Centro de Actividades Ambulatorias, Planta 6ª  Bloque C, Avda. de Córdoba, s/n",
+  "city": "28041 Madrid",
+  "phones": [
+   "de concertación de Cita Previa: 91 779 26 59"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "de solicitud: lunes a viernes, 9 a 13 horas. lunes a viernes, 8:30-13:30 horas",
+   "es": "de solicitud: lunes a viernes, 9 a 13 horas. lunes a viernes, 8:30-13:30 horas"
+  },
+  "bookingUrl": null,
+  "website": "http://www.comunidad.madrid/servicios/salud/vacunacion-consejos-sanitarios-viajeros",
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "madrid-centro-de-vacunacion-internacional-de-la-comunidad-de-madrid-43",
+  "community": "Comunidad de Madrid",
+  "province": "Madrid",
+  "name": "Centro de Vacunación Internacional de la Comunidad de Madrid",
+  "unit": null,
+  "address": "C/ General Oraá, 15",
+  "city": "28006 Madrid",
+  "phones": [
+   ": 91 411 11 40"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "de lunes a viernes de 9 a 14 horas y de 15 a 20 horas",
+   "es": "de lunes a viernes de 9 a 14 horas y de 15 a 20 horas"
+  },
+  "bookingUrl": null,
+  "website": "http://www.comunidad.madrid/servicios/salud/vacunacion-consejos-sanitarios-viajeros",
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "madrid-hospital-universitario-de-mostoles-44",
+  "community": "Comunidad de Madrid",
+  "province": "Madrid",
+  "name": "Hospital Universitario de Móstoles",
+  "unit": null,
+  "address": "Servicio de Medicina Preventiva, C/ Dr. Luis Montes s/n",
+  "city": "28935 Móstoles",
+  "phones": [
+   "91 664 80 81 (en horario de 9 a 14 horas)"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "de lunes a viernes de 11:30 a 13:00 horas",
+   "es": "de lunes a viernes de 11:30 a 13:00 horas"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "madrid-hospital-universitario-principe-de-asturias-45",
+  "community": "Comunidad de Madrid",
+  "province": "Madrid",
+  "name": "Hospital Universitario Príncipe de Asturias",
+  "unit": null,
+  "address": "Carretera Alcalá-Meco S/N, Planta baja, control D, junto a cafetería",
+  "city": "28805 Alcalá de Henares",
+  "phones": [
+   "918878100 ext:408323"
+  ],
+  "email": "vacunacioninternacional.hupa@salud.madrid.org",
+  "hours": {
+   "ca": "telefónica: de lunes a viernes de 9:00 a 14:00 horas",
+   "es": "telefónica: de lunes a viernes de 9:00 a 14:00 horas"
+  },
+  "bookingUrl": "https://vacunacioninternacional.sanidadmadrid.org/Acceso/servicio.aspx",
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "navarra-sanidad-exterior-46",
+  "community": "Navarra",
+  "province": "Navarra",
+  "name": "Sanidad Exterior",
+  "unit": "Delegación del Gobierno en Navarra",
+  "address": "Plaza Merindades, s/n",
+  "city": "31071 Pamplona",
+  "phones": [
+   "948 97 93 10 (Horario: de 9,00h a 14,00h, de lunes a viernes. Salvo del 1 de mayo al 31 de agosto, que será de 08:15 a 14:30 h.)"
+  ],
+  "email": "cvi.pamplona@correo.gob.es",
+  "hours": {
+   "ca": "de 9:00 h a 14:00 h",
+   "es": "de 9:00 h a 14:00 h"
+  },
+  "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "alicante-sanidad-exterior-47",
+  "community": "Comunidad Valenciana",
+  "province": "Alicante",
+  "name": "Sanidad Exterior",
+  "unit": null,
+  "address": "Planta baja del Edificio de La Confederación Hidrográfica del Júcar",
+  "city": "Plaza de San Juan de Dios, 3 - 03010. Alicante",
+  "phones": [
+   "965 019 440 / 41"
+  ],
+  "email": "vacunas.alicante@correo.gob.es",
+  "hours": {
+   "ca": "de 9:00 h a 14:00 h",
+   "es": "de 9:00 h a 14:00 h"
+  },
+  "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "alicante-hospital-virgen-de-los-lirios-alcoy-48",
+  "community": "Comunidad Valenciana",
+  "province": "Alicante",
+  "name": "Hospital Virgen de los Lirios Alcoy",
+  "unit": "Servicio de Medicina Preventiva",
+  "address": "Planta baja, junto al laboratorio",
+  "city": "Polígono de Caramanchel, s/n. 03804 Alcoy (Alicante)",
+  "phones": [
+   "686 360 132"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "para solicitar cita previa: lunes a viernes de 8:30 a 14:00h.. consulta: lunes, miércoles y jueves de 10:00 a 11:00h. y de 12:00 a 13:00h.",
+   "es": "para solicitar cita previa: lunes a viernes de 8:30 a 14:00h.. consulta: lunes, miércoles y jueves de 10:00 a 11:00h. y de 12:00 a 13:00h."
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "alicante-hospital-marina-baixa-vila-joiosa-49",
+  "community": "Comunidad Valenciana",
+  "province": "Alicante",
+  "name": "Hospital Marina Baixa Vila Joiosa",
+  "unit": "Servicio de Medicina Preventiva",
+  "address": "Edificio consultas externas, 1ª planta, consulta 223",
+  "city": "Avda. Alcalde en Jaume Botella Mayor,7. 03570 Vila Joiosa (Alicante)",
+  "phones": [
+   "966 907 310"
+  ],
+  "email": "preventiva_dsmb@gva.es",
+  "hours": {
+   "ca": "para solicitar cita previa: lunes a viernes de 8:30 a 10:00h.. consulta: miércoles de 9:00 a 11:00 h.",
+   "es": "para solicitar cita previa: lunes a viernes de 8:30 a 10:00h.. consulta: miércoles de 9:00 a 11:00 h."
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "alicante-hospital-de-denia-50",
+  "community": "Comunidad Valenciana",
+  "province": "Alicante",
+  "name": "Hospital de Denia",
+  "unit": "Servicio de Medicina Preventiva",
+  "address": "Planta 0, letra A, al lado de la capilla",
+  "city": "Partida Beniadlà, s/n. 03700 Denia (Alicante)",
+  "phones": [
+   "966 42 90 00"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "para solicitar cita previa: lunes a viernes de 9:00 a 14:00h.. consulta: jueves de 09:00 a 13:00h.",
+   "es": "para solicitar cita previa: lunes a viernes de 9:00 a 14:00h.. consulta: jueves de 09:00 a 13:00h."
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "alicante-hospital-universitario-san-juan-alicante-51",
+  "community": "Comunidad Valenciana",
+  "province": "Alicante",
+  "name": "Hospital Universitario San Juan Alicante",
+  "unit": "Servicio de Medicina Preventiva. 1ª planta SUR",
+  "address": "",
+  "city": "Ctra Alicante-Valencia s/n. 03550 - Sant Joan d'Alacant (Alicante)",
+  "phones": [
+   "965 169 587"
+  ],
+  "email": "cvi_husju@gva.es",
+  "hours": {
+   "ca": "para solicitar cita previa: lunes a viernes de 9:00 a 12:00h.. consulta: TODO EL AÑO: miércoles de 9:00 a 13:50 h. / JULIO y AGOSTO: martes de 9:00 a 13:50 h.",
+   "es": "para solicitar cita previa: lunes a viernes de 9:00 a 12:00h.. consulta: TODO EL AÑO: miércoles de 9:00 a 13:50 h. / JULIO y AGOSTO: martes de 9:00 a 13:50 h."
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "alicante-hospital-general-universitario-virgen-de-la-salud-de-elda-52",
+  "community": "Comunidad Valenciana",
+  "province": "Alicante",
+  "name": "Hospital General Universitario Virgen de la Salud de Elda",
+  "unit": "Servicio de Medicina Preventiva. Unidad de vacunación no sistemática",
+  "address": "Edificio I. Planta baja",
+  "city": "Carretera Elda-Sax s/n. 03600 - Elda, Alicante",
+  "phones": [
+   "966 410 732 / 966 410 734"
+  ],
+  "email": "mpreventiva_elda@gva.es",
+  "hours": {
+   "ca": "para solicitar cita previa: lunes a viernes de 8:00 a 15:00h.. consulta: miércoles de 8:30 a 13:15 h.",
+   "es": "para solicitar cita previa: lunes a viernes de 8:00 a 15:00h.. consulta: miércoles de 8:30 a 13:15 h."
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "alicante-hospital-general-universitario-dr-balmis-de-alicante-53",
+  "community": "Comunidad Valenciana",
+  "province": "Alicante",
+  "name": "Hospital General Universitario Dr. Balmis de Alicante",
+  "unit": null,
+  "address": "Servicio de Medicina Preventiva. Planta baja del edificio principal (torre C)",
+  "city": "Avenida Pintor Baeza, 12. 03010 - Alicante",
+  "phones": [
+   "965 933 346"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "para solicitar cita previa: lunes a viernes de 9:00 a 10:30 h y de 13:30 a 14:30 h.. consulta: lunes, miércoles y viernes de 9:00 a 10:00 h. / Martes y jueves de 12:00 a 13:00 h.",
+   "es": "para solicitar cita previa: lunes a viernes de 9:00 a 10:30 h y de 13:30 a 14:30 h.. consulta: lunes, miércoles y viernes de 9:00 a 10:00 h. / Martes y jueves de 12:00 a 13:00 h."
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "alicante-hospital-general-universitario-de-elx-54",
+  "community": "Comunidad Valenciana",
+  "province": "Alicante",
+  "name": "Hospital General Universitario de Elx",
+  "unit": "Unidad de Enfermedades Infecciosas - Hospital de Día",
+  "address": "Servicio de Medicina Preventiva. Edificio Anexo 2. 1ª Planta",
+  "city": "Camí de l'Amazara, 11. 03203 - Elx",
+  "phones": [
+   "966 616 754",
+   "966 616 147"
+  ],
+  "email": "preventiva_elx@gva.es",
+  "hours": {
+   "ca": "consulta: lunes a viernes de 12:30 a 14:00 h.. para solicitar cita previa: lunes a viernes de 12:30 a 15:00h.. consulta: lunes a viernes de 12:30 a 14:00 h.",
+   "es": "consulta: lunes a viernes de 12:30 a 14:00 h.. para solicitar cita previa: lunes a viernes de 12:30 a 15:00h.. consulta: lunes a viernes de 12:30 a 14:00 h."
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "alicante-hospital-comarcal-de-la-vega-baja-orihuela-55",
+  "community": "Comunidad Valenciana",
+  "province": "Alicante",
+  "name": "Hospital Comarcal de la Vega Baja Orihuela",
+  "unit": null,
+  "address": "Servicio de Medicina Preventiva",
+  "city": "Ctra. Orihuela-Almoradi, km. 8 03314 - Orihuela",
+  "phones": [
+   "965 749 165"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "para solicitar cita previa: lunes, martes y jueves de 11:00 a 13:00 h.. consulta: lunes, martes y jueves de 11:00 a 13:00 h.",
+   "es": "para solicitar cita previa: lunes, martes y jueves de 11:00 a 13:00 h.. consulta: lunes, martes y jueves de 11:00 a 13:00 h."
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "alicante-hospital-universitario-del-vinalopo-56",
+  "community": "Comunidad Valenciana",
+  "province": "Alicante",
+  "name": "Hospital Universitario del Vinalopó",
+  "unit": null,
+  "address": "Servicio de Medicina Preventiva. Planta Baja, consultas 78 y 79",
+  "city": "C/ Tonico Sansano Mora, 14. 03293 - Elche, Alicante",
+  "phones": [
+   "966 679 595"
+  ],
+  "email": "vacunainternacional@vinaloposalud.com",
+  "hours": {
+   "ca": "consulta: lunes, martes, jueves y viernes de 12:00 a 14:00 h.",
+   "es": "consulta: lunes, martes, jueves y viernes de 12:00 a 14:00 h."
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "castellon-sanidad-exterior-57",
+  "community": "Comunidad Valenciana",
+  "province": "Castellón",
+  "name": "Sanidad Exterior",
+  "unit": null,
+  "address": "",
+  "city": "C/ Escultor Viciano, 2 (2ª planta) - 12002. Castellón",
+  "phones": [
+   "964 75 93 53 / 54"
+  ],
+  "email": "sanidad_vacunas.castellon@correo.gob.es",
+  "hours": {
+   "ca": "de 9:00 h a 14:00 h",
+   "es": "de 9:00 h a 14:00 h"
+  },
+  "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "castellon-hospital-de-vinaros-58",
+  "community": "Comunidad Valenciana",
+  "province": "Castellón",
+  "name": "Hospital de Vinaròs",
+  "unit": "Servicio de Medicina Preventiva",
+  "address": "Planta baja, consulta 20",
+  "city": "Avda. Gil de Atrocillo, s/n 12500 - Vinaròs (Castellón)",
+  "phones": [
+   "964 477 287"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "para solicitar cita previa: lunes y miércoles de 09:00 a 11:00 horas. consulta: lunes y miércoles de 09:00 a 11:00 horas",
+   "es": "para solicitar cita previa: lunes y miércoles de 09:00 a 11:00 horas. consulta: lunes y miércoles de 09:00 a 11:00 horas"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "castellon-hospital-general-universitario-de-castellon-59",
+  "community": "Comunidad Valenciana",
+  "province": "Castellón",
+  "name": "Hospital General Universitario de Castellón",
+  "unit": "Servicio de Medicina Preventiva y Calidad Asistencial",
+  "address": "(2ª planta edificio de Escuela Universitaria de Enfermería)",
+  "city": "Avenida Benicassim s/n, 12004 - Castellón",
+  "phones": [
+   "964 725 049"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "para solicitar cita previa: de lunes a viernes de 09:00 a 14:00 horas. consulta: martes, miércoles y viernes de 9:00 a 11:30 horas",
+   "es": "para solicitar cita previa: de lunes a viernes de 09:00 a 14:00 horas. consulta: martes, miércoles y viernes de 9:00 a 11:30 horas"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "castellon-hospital-universitario-de-la-plana-60",
+  "community": "Comunidad Valenciana",
+  "province": "Castellón",
+  "name": "Hospital Universitario de la Plana",
+  "unit": "Unidad de Medicina Preventiva",
+  "address": "Planta Baja, Zona A (pasillo central)",
+  "city": "Ctra. Vila Real a Burriana, Km 0.5 (12540 - Villareal, Castellón)",
+  "phones": [
+   "964 399 792"
+  ],
+  "email": "hlp_preventiva@gva.es",
+  "hours": {
+   "ca": "para solicitar cita previa: lunes a viernes de 09:00 a 14:00 horas. consulta: miércoles 8:30 a 14:00 h.",
+   "es": "para solicitar cita previa: lunes a viernes de 09:00 a 14:00 horas. consulta: miércoles 8:30 a 14:00 h."
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "valencia-sanidad-exterior-61",
+  "community": "Comunidad Valenciana",
+  "province": "Valencia",
+  "name": "Sanidad Exterior",
+  "unit": null,
+  "address": "Delegación del Gobierno en la Comunitat Valencia (Centro de Vacunación Internacional)",
+  "city": "C/ de los Maestres, 2 - 46003. Valencia",
+  "phones": [
+   "963 07 97 00/17 (Centralita) y 963 07 97 18"
+  ],
+  "email": "comunicaciones_sanidad.valencia@correo.gob.es",
+  "hours": {
+   "ca": "de 9:00 h a 14:00 h",
+   "es": "de 9:00 h a 14:00 h"
+  },
+  "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "valencia-hospital-general-de-sagunto-62",
+  "community": "Comunidad Valenciana",
+  "province": "Valencia",
+  "name": "Hospital General de Sagunto",
+  "unit": "Unidad de Medicina Preventiva y Calidad",
+  "address": "Planta Baja (Pasillo Consultas Externas)",
+  "city": "Avd. Ramón y Cajal, s/n. 46520 - Sagunto (Valencia)",
+  "phones": [
+   "962 339 400"
+  ],
+  "email": "cvi_hsa@gva.es",
+  "hours": {
+   "ca": "para solicitar cita previa: lunes a viernes de 08:30 a 14:30 horas. consulta: lunes y miércoles de 8:30 a 10:30 h. / jueves 15:00 a 19:00 h.",
+   "es": "para solicitar cita previa: lunes a viernes de 08:30 a 14:30 horas. consulta: lunes y miércoles de 8:30 a 10:30 h. / jueves 15:00 a 19:00 h."
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "valencia-departamento-de-salud-clinico-malvarrosa-63",
+  "community": "Comunidad Valenciana",
+  "province": "Valencia",
+  "name": "Departamento de Salud Clínico - Malvarrosa",
+  "unit": "Hospital Malvarrosa",
+  "address": "Unidad de Medicina Preventiva, Planta baja Edificio D Laboratorio",
+  "city": "C/ Isabel de Villena nº 2. 46011 - Valencia",
+  "phones": [
+   "961 925 447"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "para solicitar cita previa: lunes a viernes de 10:00 a 14:00 horas. consulta: miércoles y viernes de 08:30 a 14:00 horas",
+   "es": "para solicitar cita previa: lunes a viernes de 10:00 a 14:00 horas. consulta: miércoles y viernes de 08:30 a 14:00 horas"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "valencia-hospital-arnau-de-vilanova-64",
+  "community": "Comunidad Valenciana",
+  "province": "Valencia",
+  "name": "Hospital Arnau de Vilanova",
+  "unit": "Unidad Medicina Preventiva",
+  "address": "8ª planta Edificio hospitalización. Despachos 824, 825, 826",
+  "city": "C/ San Climent, 12. 46015 - Valencia",
+  "phones": [
+   "961 976 130"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "para solicitar cita previa: lunes a viernes de 09:00 a 11:00 horas. consulta: miércoles de 08:30 a 10:30 horas",
+   "es": "para solicitar cita previa: lunes a viernes de 09:00 a 11:00 horas. consulta: miércoles de 08:30 a 10:30 horas"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "valencia-hospital-lliria-65",
+  "community": "Comunidad Valenciana",
+  "province": "Valencia",
+  "name": "Hospital Llíria",
+  "unit": "Unidad Medicina Preventiva",
+  "address": "Planta baja, pasillo de Rx. Consultas 12 y 13",
+  "city": "Paratge Cabeçó de l´Àguila CV-35 salida 29. 46160 Llíria, Valencia",
+  "phones": [
+   "961 976 130"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "para solicitar cita previa: lunes a viernes de 09:00 a 11:00 horas. consulta: jueves de 09:30 a 11:30 horas",
+   "es": "para solicitar cita previa: lunes a viernes de 09:00 a 11:00 horas. consulta: jueves de 09:30 a 11:30 horas"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "valencia-hospital-universitario-y-politecnico-la-fe-de-valencia-66",
+  "community": "Comunidad Valenciana",
+  "province": "Valencia",
+  "name": "Hospital Universitario y Politécnico La Fe de Valencia",
+  "unit": "Centro de Especialidades Ricardo Trenor",
+  "address": "",
+  "city": "Calle Alboraya, 21. 2º piso, consultas 7 y 9. 46010 Valencia",
+  "phones": [
+   "961 244 772"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "para solicitar cita previa: miércoles de 9:00 a 13:00 h.. de consulta: lunes y jueves de 8:30 a 14:00 h.",
+   "es": "para solicitar cita previa: miércoles de 9:00 a 13:00 h.. de consulta: lunes y jueves de 8:30 a 14:00 h."
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "valencia-hospital-general-de-requena-67",
+  "community": "Comunidad Valenciana",
+  "province": "Valencia",
+  "name": "Hospital General de Requena",
+  "unit": "Servicio de Medicina Preventiva",
+  "address": "",
+  "city": "Paraje Casablanca s/n. 46340 Requena (Valencia)",
+  "phones": [
+   "649 623 144"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "para solicitar cita previa: lunes a viernes de 14:00 a 15:00 h.. de consulta: viernes de 8:30 a 11:00 y de 12:00 a 14:00 h.",
+   "es": "para solicitar cita previa: lunes a viernes de 14:00 a 15:00 h.. de consulta: viernes de 8:30 a 11:00 y de 12:00 a 14:00 h."
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "valencia-hospital-general-universitario-de-valencia-68",
+  "community": "Comunidad Valenciana",
+  "province": "Valencia",
+  "name": "Hospital General Universitario de Valencia",
+  "unit": null,
+  "address": "",
+  "city": "Avenida Tres Cruces, 2. 46014 - Valencia",
+  "phones": [
+   "963 131 933"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "para solicitar cita previa: lunes y jueves de 9:30 a 12:30 h.. consulta: lunes, martes, miércoles y jueves de 9:00 a 14:00 horas",
+   "es": "para solicitar cita previa: lunes y jueves de 9:30 a 12:30 h.. consulta: lunes, martes, miércoles y jueves de 9:00 a 14:00 horas"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "valencia-hospital-universitario-doctor-peset-69",
+  "community": "Comunidad Valenciana",
+  "province": "Valencia",
+  "name": "Hospital Universitario Doctor Peset",
+  "unit": "Servicio de Medicina Preventiva y Salud Pública",
+  "address": "Pabellón de Consultas externas. Planta 1ª (junto a la pasarela)",
+  "city": "Avenida Gaspar Aguilar, 90. 46017. Valencia",
+  "phones": [
+   "963 189 172"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "para solicitar cita previa: lunes a viernes de 12:30 a 14:30 h.. consulta: miércoles y jueves de 8:30 a 14:00 h.",
+   "es": "para solicitar cita previa: lunes a viernes de 12:30 a 14:30 h.. consulta: miércoles y jueves de 8:30 a 14:00 h."
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "valencia-hospital-universitari-de-la-ribera-alzira-70",
+  "community": "Comunidad Valenciana",
+  "province": "Valencia",
+  "name": "Hospital Universitari de La Ribera, Alzira",
+  "unit": "Servicio de Medicina Preventiva y Salud Pública. 4ª planta",
+  "address": "",
+  "city": "Km. 1, Ctra. Corbera 46600 Alzira (Valencia)",
+  "phones": [
+   "962 542 842"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "para solicitar cita previa: lunes a viernes de 08:30 a 14:00 h.. consulta: martes y miércoles de 15:00 a 17:30 h.",
+   "es": "para solicitar cita previa: lunes a viernes de 08:30 a 14:00 h.. consulta: martes y miércoles de 15:00 a 17:30 h."
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "valencia-hospital-san-francisco-de-borja-de-gandia-71",
+  "community": "Comunidad Valenciana",
+  "province": "Valencia",
+  "name": "Hospital San Francisco de Borja de Gandía",
+  "unit": "Servicio de Medicina Preventiva",
+  "address": "Planta baja, Edificio C",
+  "city": "Avda. de la Medicina, 6. 46702 Gandía (Valencia)",
+  "phones": [
+   "962 849 700"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "para solicitar cita previa: lunes a viernes de 12:00 a 13:00 h.. consulta: jueves de 12:00 a 13:00 h.",
+   "es": "para solicitar cita previa: lunes a viernes de 12:00 a 13:00 h.. consulta: jueves de 12:00 a 13:00 h."
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "valencia-hospital-lluis-alcanyis-de-xativa-72",
+  "community": "Comunidad Valenciana",
+  "province": "Valencia",
+  "name": "Hospital Lluís Alcanyís de Xàtiva",
+  "unit": "Servicio de Medicina Preventiva",
+  "address": "Planta Primera - Consultas Externas",
+  "city": "Ctra. Xàtiva - Silla, Km 2. 46800 - Xàtiva (Valencia)",
+  "phones": [
+   "962 289 388"
+  ],
+  "email": "dsxo-preventiva@gva.es",
+  "hours": {
+   "ca": "para solicitar cita previa: lunes a viernes de 9:00 a 14:30h.. consulta: miércoles de 9:00 a 11:00 h.",
+   "es": "para solicitar cita previa: lunes a viernes de 9:00 a 14:30h.. consulta: miércoles de 9:00 a 11:00 h."
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "valencia-hospital-de-manises-73",
+  "community": "Comunidad Valenciana",
+  "province": "Valencia",
+  "name": "Hospital de Manises",
+  "unit": "Centro de Especialidades de Mislata (antiguo Hospital Militar)",
+  "address": "Consulta de Vacunación Internacional, Planta 0, Consulta 8",
+  "city": "C/ Dolores Ibarruri, 3. 46920 Mislata (Valencia)",
+  "phones": [
+   "961 968 800. Extensión 7"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "para solicitar cita previa: lunes a viernes de 08:00 a 10:30 h.. consulta: jueves de 09:00 a 14:00 h.",
+   "es": "para solicitar cita previa: lunes a viernes de 08:00 a 10:30 h.. consulta: jueves de 09:00 a 14:00 h."
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "badajoz-sanidad-exterior-74",
+  "community": "Extremadura",
+  "province": "Badajoz",
+  "name": "Sanidad Exterior",
+  "unit": null,
+  "address": "Avda. de Europa, nº 1 - 2ª planta",
+  "city": "06071 Badajoz",
+  "phones": [
+   "924 979 410",
+   "924 979 566 - 924 979 445"
+  ],
+  "email": "cvi.badajoz@correo.gob.es",
+  "hours": {
+   "ca": "de 9:00 h a 14:00 h",
+   "es": "de 9:00 h a 14:00 h"
+  },
+  "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "badajoz-area-de-salud-de-badajoz-75",
+  "community": "Extremadura",
+  "province": "Badajoz",
+  "name": "Área de Salud de Badajoz",
+  "unit": null,
+  "address": "Hospital Perpetuo Socorro, Dirección de Salud del Área de Badajoz, Dirección de Salud de Área, Unidad de Epidemiología. 7ª Planta, Avd. Damián Téllez La Fuente, s/n",
+  "city": "06010 Badajoz",
+  "phones": [
+   "924215233 / 924515227 / 924215261 / 924216454",
+   "de información: 924215261 / 924215222 / 924215239"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "lunes, martes, miércoles, jueves y viernes de 8.00 a 10.30 horas",
+   "es": "lunes, martes, miércoles, jueves y viernes de 8.00 a 10.30 horas"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "badajoz-area-de-salud-de-merida-76",
+  "community": "Extremadura",
+  "province": "Badajoz",
+  "name": "Área de Salud de Mérida",
+  "unit": null,
+  "address": "Hospital de Mérida, Dirección de Salud, C/ Antonio Campos Hoyos, nº 26",
+  "city": "06800 Mérida (Badajoz)",
+  "phones": [
+   "924382435"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "miércoles de 12:00 a 14:30 horas",
+   "es": "miércoles de 12:00 a 14:30 horas"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "badajoz-area-de-salud-de-don-benito-villanueva-77",
+  "community": "Extremadura",
+  "province": "Badajoz",
+  "name": "Área de Salud de Don Benito-Villanueva",
+  "unit": null,
+  "address": "Dirección de Salud de Área, Edificio Ambulatorio, Avda. Vegas Altas, 133",
+  "city": "06400 Don Benito (Badajoz)",
+  "phones": [
+   "924386800 ext. 86971, 86994, 88673"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "jueves de 9:30 a 13:30 horas",
+   "es": "jueves de 9:30 a 13:30 horas"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "badajoz-area-de-salud-de-zafra-llerena-78",
+  "community": "Extremadura",
+  "province": "Badajoz",
+  "name": "Area de Salud de Zafra-Llerena",
+  "unit": null,
+  "address": "Hospital de Zafra, Consulta externa Endocrinología, Ctra. Badajoz – Granada, s/n",
+  "city": "06300 Zafra (Badajoz)",
+  "phones": [
+   "699409141"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "y para cita previa: lunes a viernes de 12:30 a 14:30 horas. de consultas: miércoles de 16:30 a 19:30 horas",
+   "es": "y para cita previa: lunes a viernes de 12:30 a 14:30 horas. de consultas: miércoles de 16:30 a 19:30 horas"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "caceres-area-de-salud-de-caceres-79",
+  "community": "Extremadura",
+  "province": "Cáceres",
+  "name": "Área de Salud de Cáceres",
+  "unit": null,
+  "address": "Dirección de Salud de Área, Avd. Hernán Cortes, nº 1",
+  "city": "10001 Cáceres",
+  "phones": [
+   "927 00 42 03"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "martes y jueves de 9:00 a 13:00 horas",
+   "es": "martes y jueves de 9:00 a 13:00 horas"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "caceres-area-de-salud-de-coria-80",
+  "community": "Extremadura",
+  "province": "Cáceres",
+  "name": "Área de Salud de Coria",
+  "unit": null,
+  "address": "Hospital Ciudad de Coria, Dirección de Salud de Área, Avd. Cervantes, nº 75",
+  "city": "10800 Coria (Cáceres)",
+  "phones": [
+   "927149227 extensión 77196 y 77197"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "lunes, martes, jueves y viernes de 9:00 a 14:00 horas",
+   "es": "lunes, martes, jueves y viernes de 9:00 a 14:00 horas"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "caceres-area-de-salud-de-navalmoral-de-la-mata-81",
+  "community": "Extremadura",
+  "province": "Cáceres",
+  "name": "Área de Salud de Navalmoral de la Mata",
+  "unit": null,
+  "address": "Hospital Campo Arañuelo, Direccion de Salud de Área, Calle Tomás Yuste, s/n",
+  "city": "10300 Navalmoral de la Mata (Cáceres)",
+  "phones": [
+   "927538252 ext. 58953, 57428, 57429"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "Consulta presencial: de lunes y viernes de 9:00 a 12:30 horas",
+   "es": "Consulta presencial: de lunes y viernes de 9:00 a 12:30 horas"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "caceres-area-de-salud-de-plasencia-82",
+  "community": "Extremadura",
+  "province": "Cáceres",
+  "name": "Área de Salud de Plasencia",
+  "unit": null,
+  "address": "Gerencia de Área Salud, Edificio Polivalente, C/ Profesor Julio Antonio Sánchez Prieto, s/n",
+  "city": "10600 Plasencia (Cáceres)",
+  "phones": [
+   "927428368"
+  ],
+  "email": null,
+  "hours": {
+   "ca": "martes, miércoles y jueves de 8:30 a 10:00 h y de 12:30 a 14:30 horas",
+   "es": "martes, miércoles y jueves de 8:30 a 10:00 h y de 12:30 a 14:30 horas"
+  },
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "a-coruna-sanidad-exterior-83",
+  "community": "Galicia",
+  "province": "A Coruña",
+  "name": "Sanidad Exterior",
+  "unit": null,
+  "address": "C/ Durán Lóriga, 3 - 5ª Planta",
+  "city": "15003 A Coruña",
+  "phones": [
+   "981 989 570 / 71"
+  ],
+  "email": "comunicaciones_sanidad.acoruna@correo.gob.es",
+  "hours": {
+   "ca": "de 9:00 h a 14:00 h",
+   "es": "de 9:00 h a 14:00 h"
+  },
+  "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "a-coruna-complejo-hospitalario-universitario-a-coruna-84",
+  "community": "Galicia",
+  "province": "A Coruña",
+  "name": "Complejo Hospitalario Universitario A Coruña",
+  "unit": null,
+  "address": "Servicio de Medicina Preventiva, Lugar As Xubias de Arriba, 84",
+  "city": "15006 A Coruña",
+  "phones": [
+   "981 17 80 38"
+  ],
+  "email": null,
+  "hours": null,
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "a-coruna-complejo-hospitalario-universitario-de-santiago-de-compostela-85",
+  "community": "Galicia",
+  "province": "A Coruña",
+  "name": "Complejo Hospitalario Universitario de Santiago de Compostela",
+  "unit": null,
+  "address": "Servicio de Medicina Preventiva, Rúa da Choupana s/n",
+  "city": "15706 Santiago de Compostela - A Coruña",
+  "phones": [
+   "981 95 00 37 / 90"
+  ],
+  "email": null,
+  "hours": null,
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "a-coruna-hospital-arquitecto-marcide-86",
+  "community": "Galicia",
+  "province": "A Coruña",
+  "name": "Hospital Arquitecto Marcide",
+  "unit": null,
+  "address": "Servicio de Medicina Preventiva, Avda. Residencia, s/n",
+  "city": "15405 Ferrol - A Coruña",
+  "phones": [
+   "981 33 40 35"
+  ],
+  "email": null,
+  "hours": null,
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "a-coruna-hospital-virxen-da-xunqueira-87",
+  "community": "Galicia",
+  "province": "A Coruña",
+  "name": "Hospital Virxen Da Xunqueira",
+  "unit": null,
+  "address": "Servicio de Medicina Preventiva, Paseo do Alcalde Pepe Sánchez, 7",
+  "city": "15270 Cee - A Coruña",
+  "phones": [
+   "981 70 60 10"
+  ],
+  "email": null,
+  "hours": null,
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "lugo-lugo-88",
+  "community": "Galicia",
+  "province": "Lugo",
+  "name": "Lugo",
+  "unit": null,
+  "address": "Hospital Universitario Lucus Augusti. Complexo Hospitalario Universitario de Lugo, Servicio de Medicina Preventiva, Rúa Ulises Romero, 1",
+  "city": "27003 Lugo",
+  "phones": [
+   "982 29 52 18 / 982 29 66 08"
+  ],
+  "email": null,
+  "hours": null,
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "lugo-lugo-burela-89",
+  "community": "Galicia",
+  "province": "Lugo",
+  "name": "Lugo - Burela",
+  "unit": null,
+  "address": "Hospital Da Mariña, Servicio de Medicina Preventiva, C/ Médico Vior, s/n",
+  "city": "27880 Burela (Lugo)",
+  "phones": [
+   "982 58 99 00"
+  ],
+  "email": null,
+  "hours": null,
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "lugo-lugo-monforte-de-lemos-90",
+  "community": "Galicia",
+  "province": "Lugo",
+  "name": "Lugo - Monforte de Lemos",
+  "unit": null,
+  "address": "Hospital Comarcal de Monforte, Servicio de Medicina Preventiva, Rúa Corredoira, s/n",
+  "city": "27400 Monforte de Lemos (Lugo)",
+  "phones": [
+   "982 417 924 / 982 417 988"
+  ],
+  "email": null,
+  "hours": null,
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "ourense-complejo-hospitalario-de-ourense-91",
+  "community": "Galicia",
+  "province": "Ourense",
+  "name": "Complejo Hospitalario de Ourense",
+  "unit": null,
+  "address": "Servicio de Medicina Preventiva, Rua Ramón Puga, 52-54",
+  "city": "32005 Ourense",
+  "phones": [
+   "988 38 55 29"
+  ],
+  "email": null,
+  "hours": null,
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "pontevedra-complejo-hospitalario-de-pontevedra-92",
+  "community": "Galicia",
+  "province": "Pontevedra",
+  "name": "Complejo Hospitalario de Pontevedra",
+  "unit": null,
+  "address": "Servicio de Medicina Preventiva, Rúa Mourente, s/n",
+  "city": "36002 Pontevedra",
+  "phones": [
+   "986 80 00 08"
+  ],
+  "email": null,
+  "hours": null,
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "pontevedra-pontevedra-vilagarcia-de-arousa-93",
+  "community": "Galicia",
+  "province": "Pontevedra",
+  "name": "Pontevedra - Vilagarcia de Arousa",
+  "unit": null,
+  "address": "Hospital Do Salnes, Servicio de Medicina Preventiva, Rúa Hospital do Salnés, 30",
+  "city": "36000 Vilagarcía de Arousa",
+  "phones": [
+   "986 56 80 64"
+  ],
+  "email": null,
+  "hours": null,
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "pontevedra-sanidad-exterior-vigo-94",
+  "community": "Galicia",
+  "province": "Pontevedra",
+  "name": "Sanidad Exterior Vigo",
+  "unit": null,
+  "address": "Estación Marítima del Puerto de Vigo, s/n",
+  "city": "36201 Vigo (Pontevedra)",
+  "phones": [
+   "986 98 91 51 / 52"
+  ],
+  "email": "medico.pontevedra@correo.gob.es",
+  "hours": {
+   "ca": "de 9:00 h a 14:00 h",
+   "es": "de 9:00 h a 14:00 h"
+  },
+  "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "pontevedra-vigo-complexo-hospitalario-de-vigo-95",
+  "community": "Galicia",
+  "province": "Pontevedra",
+  "name": "Vigo - Complexo Hospitalario de Vigo",
+  "unit": null,
+  "address": "Hospital Alvaro Cunqueiro, Servicio de Medicina Preventiva, Estrada Clara Campoamor, 341. Babio. Beade",
+  "city": "36312 Vigo (Pontevedra)",
+  "phones": [
+   "986 81 11 11 / 986 82 55 00"
+  ],
+  "email": null,
+  "hours": null,
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "pontevedra-vigo-complexo-hospitalario-de-vigo-96",
+  "community": "Galicia",
+  "province": "Pontevedra",
+  "name": "Vigo - Complexo Hospitalario de Vigo",
+  "unit": null,
+  "address": "Hospital Meixoeiro, Servicio de Medicina Preventiva, R/ Meixoeiro, s/n",
+  "city": "36200 Vigo (Pontevedra)",
+  "phones": [
+   "986 81 17 62"
+  ],
+  "email": null,
+  "hours": null,
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "mallorca-sanidad-exterior-97",
+  "community": "Illes Balears",
+  "province": "Mallorca",
+  "name": "Sanidad Exterior",
+  "unit": null,
+  "address": "C/ Muelle Viejo, 7",
+  "city": "07001 Palma de Mallorca",
+  "phones": [
+   "971 989 265",
+   "971 989 251/252/253 (consulta médica) - 971 989 255 (consulta de enfermería)"
+  ],
+  "email": "inspeccionsanidad.illesbalears@correo.gob.es",
+  "hours": {
+   "ca": "de 9:00 h a 14:00 h",
+   "es": "de 9:00 h a 14:00 h"
+  },
+  "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+  "website": null,
+  "fee": null,
+  "notes": {
+   "ca": "La cita online sólo está disponible para el CVI de Palma de Mallorca. Las citas para los CVI de Menorca e Ibiza sólo se pueden solicitar por teléfono.",
+   "es": "La cita online sólo está disponible para el CVI de Palma de Mallorca. Las citas para los CVI de Menorca e Ibiza sólo se pueden solicitar por teléfono."
+  },
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "menorca-centro-insular-de-sanidad-de-menorca-98",
+  "community": "Illes Balears",
+  "province": "Menorca",
+  "name": "Centro Insular de Sanidad de Menorca",
+  "unit": null,
+  "address": "Avda. José Mª Cuadrado, 17",
+  "city": "07703 Mahón (Menorca)",
+  "phones": [
+   "971 36 04 26 y 971 36 87 03"
+  ],
+  "email": null,
+  "hours": null,
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "eivissa-conselleria-de-salut-99",
+  "community": "Illes Balears",
+  "province": "Eivissa",
+  "name": "Conselleria de Salut",
+  "unit": null,
+  "address": "Vía Romana, 81",
+  "city": "07800 Ibiza",
+  "phones": [
+   "971 177 067"
+  ],
+  "email": null,
+  "hours": null,
+  "bookingUrl": null,
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "la-rioja-sanidad-exterior-en-logrono-100",
+  "community": "La Rioja",
+  "province": "La Rioja",
+  "name": "Sanidad Exterior en Logroño",
+  "unit": null,
+  "address": "C/ Pérez Galdós, 29",
+  "city": "26071 Logroño",
+  "phones": [
+   "941 75 92 28 / 82"
+  ],
+  "email": "cvi.larioja@correo.gob.es",
+  "hours": {
+   "ca": "de 9:00 h a 14:00 h",
+   "es": "de 9:00 h a 14:00 h"
+  },
+  "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "bizkaia-sanidad-exterior-101",
+  "community": "Euskadi",
+  "province": "Bizkaia",
+  "name": "Sanidad Exterior",
+  "unit": "Dependencia de Sanidad de la Subdelegación del Gobierno en Bizkaia",
+  "address": "Centro de Vacunación Internacional de Bizkaia, Calle Barroeta Aldamar, 1",
+  "city": "48001 Bilbao (Bizkaia)",
+  "phones": [
+   "94 450 90 20 (Centralita) (de lunes a viernes de 9:00 a 14:00 horas)"
+  ],
+  "email": "cvi.bizkaia@correo.gob.es",
+  "hours": {
+   "ca": "de 9:00 h a 14:00 h",
+   "es": "de 9:00 h a 14:00 h"
+  },
+  "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "gipuzkoa-sanidad-exterior-102",
+  "community": "Euskadi",
+  "province": "Gipuzkoa",
+  "name": "Sanidad Exterior",
+  "unit": null,
+  "address": "Plaza Pío XII, s/n (Edificio de la Subdelegación del Gobierno en Guipúzcoa)",
+  "city": "20010 San Sebastián",
+  "phones": [
+   "943 989 346 / 49",
+   "943 989 000 (Centralita Subdelegación)"
+  ],
+  "email": "citapreviacvi.gipuzkoa@correo.gob.es",
+  "hours": null,
+  "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+  "website": null,
+  "fee": null,
+  "notes": {
+   "ca": "Horario de atención al público: de 9:00 h a 14:00 horas. El CVI de San Sebastián permanecerá cerrado desde el 23/11/2026 hasta el 04/12/2026, ambos inclusive.",
+   "es": "Horario de atención al público: de 9:00 h a 14:00 horas. El CVI de San Sebastián permanecerá cerrado desde el 23/11/2026 hasta el 04/12/2026, ambos inclusive."
+  },
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "araba-sanidad-exterior-103",
+  "community": "Euskadi",
+  "province": "Araba",
+  "name": "Sanidad Exterior",
+  "unit": null,
+  "address": "C/ Olaguibel, nº 1 (Edificio de la Subdelegación del Gobierno en Álava)",
+  "city": "01071 Vitoria-Gasteiz",
+  "phones": [
+   "945 759 406"
+  ],
+  "email": "cvi.alava@correo.gob.es",
+  "hours": {
+   "ca": "de 9:00 h a 14:00 h. telefónica y presencial: de 9:00 a 14:00 h",
+   "es": "de 9:00 h a 14:00 h. telefónica y presencial: de 9:00 a 14:00 h"
+  },
+  "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "asturias-sanidad-exterior-104",
+  "community": "Asturias",
+  "province": "Asturias",
+  "name": "Sanidad Exterior",
+  "unit": null,
+  "address": "Almirante Claudio Alvargonzález, 30",
+  "city": "33201 Gijón (Asturias)",
+  "phones": [
+   "984 76 94 10 (Horario de 9 a 14 h)"
+  ],
+  "email": "sanidad_gijon.asturias@correo.gob.es",
+  "hours": {
+   "ca": "de 9:00 h a 14:00 h",
+   "es": "de 9:00 h a 14:00 h"
+  },
+  "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "murcia-sanidad-exterior-105",
+  "community": "Murcia",
+  "province": "Murcia",
+  "name": "Sanidad Exterior",
+  "unit": null,
+  "address": "Paseo Teniente Flomesta, S/N, Delegación del Gobierno",
+  "city": "30001 Murcia",
+  "phones": [
+   "968989421 y 968989422"
+  ],
+  "email": "admon_sanidad.murcia@correo.gob.es",
+  "hours": {
+   "ca": "de 9:00 h a 14:00 h",
+   "es": "de 9:00 h a 14:00 h"
+  },
+  "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "murcia-sanidad-exterior-centro-de-vacunacion-internacional-de-cartagena-106",
+  "community": "Murcia",
+  "province": "Murcia",
+  "name": "Sanidad Exterior (Centro de Vacunación Internacional de Cartagena)",
+  "unit": null,
+  "address": "Plaza San Agustín nº 3 (Edificio Consejería Sanidad)",
+  "city": "30201 Cartagena (Murcia)",
+  "phones": [
+   "968 98 10 00 / 02"
+  ],
+  "email": "admon_sanidad.cartagena@correo.gob.es",
+  "hours": {
+   "ca": "de 9:00 h a 14:00 h",
+   "es": "de 9:00 h a 14:00 h"
+  },
+  "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "ceuta-sanidad-exterior-107",
+  "community": "Ceuta",
+  "province": "Ceuta",
+  "name": "Sanidad Exterior",
+  "unit": null,
+  "address": "Muelle Cañonero Dato, s/n, Estación Marítima. Local 9",
+  "city": "51001 Ceuta",
+  "phones": [
+   "956 98 44 37 / 38 / 39"
+  ],
+  "email": "comunicaciones_sanidad.ceuta@correo.gob.es",
+  "hours": {
+   "ca": "de 9:00 h a 14:00 h",
+   "es": "de 9:00 h a 14:00 h"
+  },
+  "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ },
+ {
+  "id": "melilla-sanidad-exterior-108",
+  "community": "Melilla",
+  "province": "Melilla",
+  "name": "Sanidad Exterior",
+  "unit": null,
+  "address": "Avda. de la Marina Española, 3",
+  "city": "52001 Melilla",
+  "phones": [
+   "952 99 11 68 / 69"
+  ],
+  "email": "vacui.sanidad.melilla@correo.gob.es",
+  "hours": {
+   "ca": "de 9:00 h a 14:00 h",
+   "es": "de 9:00 h a 14:00 h"
+  },
+  "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+  "website": null,
+  "fee": null,
+  "notes": null,
+  "yellowFever": null,
+  "checked": null
+ }
+]

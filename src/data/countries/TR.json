@@ -1,0 +1,275 @@
+{
+ "iso": "TR",
+ "malaria": {
+  "year": 2018,
+  "before": false,
+  "quote": "Local malaria transmission has been interrupted; no locally-acquired cases have been reported since 2010. There is no malaria risk in the country. WHO recommended prevention in risk areas: none",
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "zero",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "flu",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se aconseja la vacunación frente a la gripe."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Turqu%C3%ADa",
+  "updated": "2026-04-17",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "Se recomienda viajar con precaución especialmente en determinadas zonas fronterizas, si se utiliza transporte terrestre y comprobar antes de hacerlo, si existen restricciones de circulación por cuestiones de seguridad impuestas por las autoridades turcas. En la actualidad, no hay ninguna zona del territorio de Turquía sujeto a restricciones de circulación, pero si hay fronteras cerradas por vía terrestre."
+   },
+   {
+    "kind": "heading",
+    "text": "SE RECOMIENDA CONSULTAR EL PRESENTE APARTADO Y LOS DE SEGURIDAD Y SANIDAD DE ESTAS RECOMENDACIONES DE VIAJE."
+   },
+   {
+    "kind": "text",
+    "text": "El espacio aéreo se encuentra abierto con normalidad."
+   },
+   {
+    "kind": "text",
+    "text": "Debido a la crisis actual en Oriente Medio, la situación en los espacios aéreos y aeropuertos de destino de la región del Golfo y de Oriente Medio puede afectar a los vuelos con destino a estos países e incluso Asia. Por ello, es muy importante que antes de emprender el viaje comprueben debidamente la situación de los espacios aéreos de destino, así como el estado de su reserva con la compañía aérea con la que haya adquirido su vuelo hacia los mismos. Estambul, y en general Turquía es un importante hub de tránsito para vuelos hacia estas regiones por lo que antes de salir, es aconsejable compruebe el estado de sus vuelos."
+   },
+   {
+    "kind": "text",
+    "text": "En relación con los desplazamientos terrestres por carretera, se recuerda que, a día de hoy, los pasos fronterizos de Turquía abiertos son:"
+   },
+   {
+    "kind": "item",
+    "text": "Con Irán los de Gürbulak, Esendere, y Kapiköy;"
+   },
+   {
+    "kind": "item",
+    "text": "Con Irak, Derecik/Zet, Habur y Üzümlu;"
+   },
+   {
+    "kind": "item",
+    "text": "Con Siria, Cilvegözü, Yayladağı, Öncüpinar, Karkamış, Kumlu, Elbeyli (Çobanbey), Ceylanpınar y Akçakale."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda que las personas que vayan a entrar en Turquía por carretera a través de estos puestos contacten con la Embajada de España en Ankara para comprobar si además del pasaporte en vigor es necesaria alguna notificación adicional a las autoridades turcas o si se ha producido alguna variación a corto plazo sobre estos puestos fronterizos."
+   },
+   {
+    "kind": "text",
+    "text": "Si se proviene por carretera desde estas fronteras, los aeropuertos comerciales en Turquía más cercanos a Irán, Irak y Siria son los aeropuertos de Van y de Diyarbakır, que operan con normalidad y que cuentan con vuelos a Estambul y Ankara, desde donde hay conexiones directas con España. También, dependiendo de los puestos fronterizos usados, los aeropuertos de Gaziantep, Sanliurfa y Mardin tienen vuelos diarios para llegar a principales ciudades en Turquía con conexión a España,"
+   },
+   {
+    "kind": "text",
+    "text": "Como se ha señalado anteriormente, teniendo en cuenta la inestabilidad de la región mediterránea sur como consecuencia del conflicto en Gaza e Israel, y situación de conflicto en Irán que afecta a todo Oriente Medio, así como la posición central de Turquía en la región, se recomienda a los ciudadanos españoles, residentes y turistas, que permanezcan alerta tanto en los desplazamientos que realicen, como en las zonas turísticas y y eviten en lo posible las manifestaciones y aglomeraciones de personas especialmente en zonas como centros turísticos -por ejemplo en Estambul, las concentraciones en plazas como Taksim-.Se recuerdan que los teléfonos de emergencia consular en caso de necesidad grave y urgente son:"
+   },
+   {
+    "kind": "text",
+    "text": "Consulado General Estambul:"
+   },
+   {
+    "kind": "item",
+    "text": "Si marca desde un teléfono turco: 0532 547 49 43"
+   },
+   {
+    "kind": "item",
+    "text": "Si marca desde España: +90 532 547 49 43"
+   },
+   {
+    "kind": "text",
+    "text": "Sección Consular Embajada de España en Ankara:"
+   },
+   {
+    "kind": "item",
+    "text": "Si marca desde un teléfono turco: 0533 397 69 07"
+   },
+   {
+    "kind": "item",
+    "text": "Si marca desde España: +90 533 397 69 07"
+   },
+   {
+    "kind": "text",
+    "text": "Los atentados terroristas de los que ha sido víctima Turquía en el pasado, o aquellos que dirigidos a terceros países Se pueden producir en su territorio, hacen necesario reiterar las recomendaciones anteriores de alerta y medidas de precaución. Es de destacar que las autoridades turcas han reforzado las medidas de seguridad y vigilancia en los lugares de culto y los centros turísticos en ciudades como Estambul, por lo que se recomienda se sigan las instrucciones que se den por estas autoridades."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda mantenerse informado sobre la evolución de los acontecimientos a través de los medios de comunicación y de las redes sociales del MAEC y de la Embajada de España en Turquía, especialmente su red X ( (@EmbEspTurquia) así como de los posibles cambios en estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "A través de su perfil de en la Red X, la Embajada de España en Turquía (@EmbEspTurquia) seguirá ofreciendo información y alertas puntuales en caso de necesidad."
+   },
+   {
+    "kind": "text",
+    "text": "Turquía, al igual que otros países no es ajena a los fenómenos y catástrofes naturales. Algunas de sus regiones se encuentran situadas en zonas de riesgo sísmico elevado. Conviene si se desplaza a las mismas, conozca la individualizada planificación en los propios centros de alojamiento y estancia para estas situaciones."
+   },
+   {
+    "kind": "heading",
+    "text": "Mensajes importantes"
+   },
+   {
+    "kind": "text",
+    "text": "Caza en Turquía. En caso de realizar un viaje organizado a Turquía para cazar con una empresa turca del sector, se recomienda comprobar con antelación la solvencia y calidad de los servicios prestados por la empresa y, en todo caso, cumplir estrictamente toda la normativa aplicable a la actividad cinegética, en particular las normas de seguridad, y viajar provisto de un seguro médico y de responsabilidad civil que cubra en caso de cualquier imprevisto."
+   },
+   {
+    "kind": "text",
+    "text": "Varios grupos de cazadores han tenido que hacer frente a complejos procesos judiciales en Turquía."
+   },
+   {
+    "kind": "heading",
+    "text": "Comportamiento"
+   },
+   {
+    "kind": "text",
+    "text": "Cabe señalar enfáticamente que los símbolos nacionales turcos (bandera, retratos del fundador de la República y del actual presidente, etc) son especialmente respetados en este país. Los ultrajes a los mismos acarrean una sanción penal que puede conllevar condenas a prisión."
+   },
+   {
+    "kind": "text",
+    "text": "Se recuerda asimismo que la aplicación del Código Penal es estricta en Turquía. Pequeños hurtos pueden traer como consecuencia multas y otras sanciones, así como la prohibición de abandonar el país hasta que no se celebre el correspondiente juicio. Las penas se pueden agravar por elementos como la nocturnidad o que el hurto se produzca en un lugar público, por lo que es muy aconsejable ni siquiera recoger algo sin dueño aparente."
+   },
+   {
+    "kind": "text",
+    "text": "Se recuerda también la prohibición de hacer fotografías sin su consentimiento a las personas en Turquía. Conforme al Código Penal turco es un delito de violación de la intimidad con penas de hasta un año de prisión."
+   },
+   {
+    "kind": "text",
+    "text": "En el pasado, se han recibido denuncias de nacionales españoles que son objeto de abusos por parte de personas que tratan de establecer relaciones cordiales con ellos en Estambul. Estas situaciones se suelen dar en torno a la plaza de Taksim y la zona turística de la ciudad como Sultanahmet."
+   },
+   {
+    "kind": "text",
+    "text": "Normalmente se limitan al pago de facturas exorbitantes, pero también en ocasiones han dado lugar a agresiones, robos y sedación por lo que se recomienda actuar con prudencia y se recuerda que estos hechos han de denunciarse ante la policía turca para todo tipo de trámites posteriores."
+   },
+   {
+    "kind": "heading",
+    "text": "Turismo sanitario"
+   },
+   {
+    "kind": "text",
+    "text": "Dicho término se refiere a aquellos turistas que deciden recibir tratamiento médico o quirúrgico en el extranjero, en este caso, en Turquía. Se recomienda encarecidamente la lectura de este párrafo en el apartado de “Sanidad\" de estas recomendaciones de Viaje."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "Turismo sanitario"
+   },
+   {
+    "kind": "text",
+    "text": "Respecto a las condiciones sanitarias de Turquía son, en general, aceptables y el país cuenta con una buena red de clínicas privadas en las zonas turísticas y urbanizadas, y con tratamientos y técnicas de última generación."
+   },
+   {
+    "kind": "text",
+    "text": "Turismo sanitario se refiere a aquellos turistas que deciden recibir tratamiento médico o quirúrgico en el extranjero, en este caso, en Turquía. En este país la gran mayoría de turistas españoles que se desplazan por este motivo lo hacen para recibir tratamientos de tipo plástico y estética (cirugía gástrica, implantes capilares, etc)."
+   },
+   {
+    "kind": "text",
+    "text": "El nivel de las instalaciones hospitalarias y de los tratamientos, especialmente los plásticos o estéticos, varía de manera muy relevante dentro del propio país, desde los más avanzados hasta muy precarios, por lo que se recomienda encarecidamente a todos aquellos que estén considerando desplazarse para recibir tratamiento que analicen cuidadosamente tanto a los establecimientos como a los facultativos que vayan a realizar la operación, y que sean conscientes de que las agencias que ofrecen este tipo de servicios lo hacen por interés económico, por lo que han de valorarlas con ese pensamiento muy presente."
+   },
+   {
+    "kind": "text",
+    "text": "Nos consta que en los últimos tiempos varios ciudadanos españoles han fallecido como consecuencia de someterse a intervenciones quirúrgicas de tipo plástico en Turquía, y que otros tantos sufren graves secuelas. Otras embajadas de países cercanos informan ininterrumpidamente de parecidas experiencias."
+   },
+   {
+    "kind": "text",
+    "text": "Por tanto, en caso de viajar a Turquía para someterse a un tratamiento de este tipo, se reitera enfáticamente recomendar la máxima precaución y comprobar el nivel de calidad del centro y los facultativos elegidos."
+   },
+   {
+    "kind": "text",
+    "text": "Las autoridades sanitarias turcas disponen de un correo electrónico de contacto, atendido en inglés y turco, en el que informan sobre dudas sobre los hospitales, tratamientos, facultativos y agencias y al que se puede dirigir también cualquier reclamación o denuncia: support.ht@saglik.gov.tr"
+   },
+   {
+    "kind": "text",
+    "text": "Es conveniente contratar antes del desplazamiento un seguro médico que cubra los gastos médicos y la repatriación médica."
+   },
+   {
+    "kind": "text",
+    "text": "En el caso de llevar a cabo actividades de riesgo (submarinismo, viajes en globo, parapente, escalada, actividades relacionadas con el mundo del motor, actividades náuticas de cualquier clase, etc) es conveniente informarse sobre si el clausulado de la póliza suscrita en España cubre tales actividades o bien es necesario contratar un seguro adicional para tales actividades."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de viajar sin seguro, o con uno que no cubra tales actividades, los gastos de hospitalización, tratamiento médico y eventual evacuación a España han de ser asumidos por el paciente y pueden llegar a ser muy elevados."
+   },
+   {
+    "kind": "text",
+    "text": "En Turquía no se practican incineraciones, por lo tanto, es conveniente que el seguro médico cubra, en caso de fallecimiento del asegurado, o bien la repatriación o bien la inhumación de los restos mortales."
+   },
+   {
+    "kind": "text",
+    "text": "Las enfermedades más comunes en Turquía son las transmitidas por los alimentos y el agua: fiebres tifoideas y paratíficas, hepatitis vírica, siendo en verano cuando se registra un notorio incremento en los trastornos gastrointestinales."
+   },
+   {
+    "kind": "text",
+    "text": "En el consumo de alimentos deben observarse ciertas precauciones, especialmente en verano. Es conveniente hervir las verduras o lavarlas con una gota de lejía de uso alimentario si se consumen crudas. Se recomienda igualmente tener prudencia con el consumo de pescado en zonas no costeras durante los meses de verano.se recomienda utilizar exclusivamente agua mineral embotellada para beber. Evítese, igualmente, el consumo de cubitos de hielo si no se tiene la certeza de que han sido preparados con agua mineral embotellada."
+   },
+   {
+    "kind": "text",
+    "text": "Aunque ya no existe un numero llamativo de perros callejeros que pudieran atacar a las personas, tras las medidas adoptadas por el Gobierno turco, si se encuentra alguno, se aconseja alejarse de él, no tener contacto y en caso de mordedura, acudir a un centro médico urgente. En Ankara se administra suero antirrábico en el centro médico del Hospital de la Universidad de Ankara (Ankara Universitesi Hastanesi):"
+   },
+   {
+    "kind": "heading",
+    "text": "ANKARA ÜNIVERSITESI TIP FAKÜLTESI CEBECI ARAŞTIRMA VE UYGULAMA HASTANESI"
+   },
+   {
+    "kind": "text",
+    "text": "SBÜ Ankara Eğitim ve Araştırma Hastanesi"
+   },
+   {
+    "kind": "text",
+    "text": "Sakarya Mh. Ulucanlar Cd. No: 89 Altındağ / ANKARA"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono: 0.312 595 30 00"
+   },
+   {
+    "kind": "text",
+    "text": "En el pasado, se han dado casos de gripe aviar por lo que estas autoridades recomiendan consultar, antes de viajar, la página web del Ministerio de Sanidad, Servicios Sociales e Igualdad y la de la Organización Mundial de la Salud (OMS)."
+   },
+   {
+    "kind": "text",
+    "text": "Se han producido casos aislados de muerte a causa de la fiebre hemorrágica de Crimea-Congo, en especial en la zona de Anatolia Central y la costa del Mar Negro. Los alrededores de Estambul y de Ankara así como Antalya también se encuentran en zona de riesgo. El virus se transmite por las picaduras de las garrapatas Hyalomma marginatum, mediante el contacto con sangre o tejidos de ganado infectado, por medio de la saliva o sangre entre humanos. Se trata de una enfermedad endémica en zonas de África, Asia y Europa. Las autoridades sanitarias turcas afirman que el reciente aumento de las temperaturas en el país ha favorecido el incremento de garrapatas y, en consecuencia, el número de infecciones. Se recomienda las precauciones habituales, como las mosquiteras o los productos repelentes sobre la piel o la ropa, evitar zonas donde las garrapatas sean más activas, y buscarlas con cierta asiduidad en la piel o la ropa."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": []
+ }
+}

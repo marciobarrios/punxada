@@ -1,0 +1,172 @@
+{
+ "iso": "AE",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over, arriving from countries at risk for yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of countries at risk for yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "certified",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Emiratos+%C3%81rabes+Unidos",
+  "updated": "2026-12-09",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "LA REGIÓN DE ORIENTE PRÓXIMO SE ENCUENTRA AFECTADA POR UN CONFLICTO DE ALCANCE REGIONAL."
+   },
+   {
+    "kind": "heading",
+    "text": "SE ACONSEJA APLAZAR SU VIAJE A EAU SALVO QUE SEA NECESARIO. EL ESPACIO AÉREO SE ENCUENTRA ABIERTO."
+   },
+   {
+    "kind": "text",
+    "text": "En el contexto de la inestabilidad por el conflicto regional, en el que los aeropuertos Internacionales de Dubái y Abu Dhabi fueron objeto de ataques en el mes de marzo de 2026, los vuelos están sujetos a modificaciones sin previo aviso. Las fronteras terrestres con Omán y Arabia Saudí permanecen abiertas. Para los ciudadanos españoles que se encuentren en EAU y deseen salir del país, se recuerda que actualmente el espacio aéreo se mantiene abierto y existen opciones de vuelos comerciales disponibles."
+   },
+   {
+    "kind": "text",
+    "text": "Se ruega inscribirse en el Registro consular de la Embajada de España en EAU como transeúnte, en el caso de ciudadanos no residentes."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda leer con atención el resto de estas recomendaciones de viaje y consultar para actualización la cuenta de la Embajada de España en EAU en la red X (@EmbEspEAU)."
+   },
+   {
+    "kind": "text",
+    "text": "Ante la situación actual de tensión regional, se recomiendan las siguientes consignas de seguridad a los ciudadanos/as españoles que se encuentren en EAU:"
+   },
+   {
+    "kind": "item",
+    "text": "Mantenerse informado acerca de la evolución de la situación."
+   },
+   {
+    "kind": "item",
+    "text": "Evitar los lugares donde se puedan producir aglomeraciones, manifestaciones y protestas."
+   },
+   {
+    "kind": "item",
+    "text": "Hallarse en todo momento debidamente documentado e informado."
+   },
+   {
+    "kind": "item",
+    "text": "Si sigue un tratamiento médico, proveerse de medicinas suficientes."
+   },
+   {
+    "kind": "item",
+    "text": "Llevar, si es posible, un teléfono móvil para realizar llamadas a familiares, la agencia de viajes contratada y a la Embajada de España en EAU."
+   },
+   {
+    "kind": "text",
+    "text": "Se recuerda que el teléfono de emergencia+971 506120260 está operativo las 24 horas."
+   },
+   {
+    "kind": "text",
+    "text": "Emiratos Árabes Unidos (EAU) es un país internamente estable y seguro. Si bien a día de hoy la probabilidad es muy baja, debido a la inestabilidad regional no pueden descartarse por completo, como en ningún país del mundo, ataques terroristas aleatorios, manifestaciones, protestas, disturbios o actos de violencia."
+   },
+   {
+    "kind": "text",
+    "text": "A partir del 6 de junio de 2026, como consecuencia del brote de ébola en ciertos países africanos, Emiratos Árabes Unidos aplica restricciones a ciudadanos procedentes de Sudán del Sur y República Democrática del Congo. No se permitirá la entrada de viajeros procedentes de estos países a menos que hayan pasado 21 días fuera de ellos antes de ingresar en Emiratos."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda encarecidamente la contratación de un seguro de viaje completo antes de viajar a EAU. Los servicios médicos son de buena calidad, pero el sistema sanitario es privado, por lo que cualquier atención médica implica un alto coste económico."
+   },
+   {
+    "kind": "text",
+    "text": "Esporádicamente pueden producirse fenómenos meteorológicos de entidad, que pueden afectar a las comunicaciones tanto dentro del país como con el exterior. Los aeropuertos de Dubái y Abu Dhabi son dos de los principales nudos de comunicaciones internacionales y la Embajada de España en Abu Dhabi no puede hacerse cargo de cambios de vuelo o reservas de hotel, así como de hacer frente a posibles gastos de manutención derivados de dichos retrasos y cancelaciones. En este tipo de casos, póngase en contacto con su seguro de viaje y/o con su compañía aérea."
+   },
+   {
+    "kind": "text",
+    "text": "EAU es un país tolerante, multicultural y diverso. No obstante, se deben respetar y prestar atención a la normativa local, así como a las costumbres religiosas y sociales locales. La nacionalidad española no impide que, en caso de cometer un delito, sea de aplicación la ley emiratí. La posesión, consumo o tráfico de drogas, los delitos financieros o la grabación de vídeos sin permiso a empleados públicos o terceros y a infraestructuras militares y oficiales son delitos especialmente graves y conllevan condenas a largas sentencias de cárcel, elevadas multas y/o prohibiciones de salida del país. No está permitido entrar en el país con sustancias derivadas del CBD."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de detención, tiene derecho a comunicar su situación a la Embajada a través del teléfono de emergencia consular (+971 50 612 0260 desde fuera de EAU y 0506120260 desde un teléfono de EAU). Se ha tenido constancia de dificultades de detenidos para comunicarse con sus respectivas Embajadas en EAU. De conformidad con los convenios internacionales de los que es parte EAU, en caso de detención tiene derecho a solicitar ponerse en contacto con la Embajada."
+   },
+   {
+    "kind": "text",
+    "text": "Debe tenerse muy en cuenta que el sistema institucional, legal y judicial de EAU tiene unos procedimientos y estándares distintos y, en algunos aspectos, no homologables a los españoles."
+   },
+   {
+    "kind": "text",
+    "text": "Las autoridades emiratíes cuentan con la capacidad legal y técnica para supervisar el contenido publicado en redes sociales y otros medios electrónicos, con el fin de velar por el cumplimiento de la normativa, costumbres y usos locales."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se recomienda encarecidamente la contratación de un seguro de viaje antes de desplazarse a EAU. En el país no existe un sistema público de salud, por lo que cualquier prueba o tratamiento médico tiene un coste muy elevado."
+   },
+   {
+    "kind": "text",
+    "text": "La atención médica en los EAU es de buena calidad y, en general, comparable a la atención médica de cualquier país de Europa occidental. Los laboratorios de diagnóstico y especialistas están disponibles en casi todos los campos de la medicina. Los hospitales están bien equipados y los médicos suelen hablar inglés."
+   },
+   {
+    "kind": "text",
+    "text": "En el siguiente enlace oficial puede buscar hospitales, clínicas y centros de atención médica en EAU: Find a healthcare facility | The Official Portal of the UAE Government."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información sobre el sistema sanitario en EAU, puede consultar la web del Ministerio de Sanidad emiratí: Home | Ministry of Health and Prevention - UAE."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de necesidad, es posible contactar directamente con los servicios locales de atención sanitaria: (+971) 8001717 para SEHA Abu Dhabi y (+971) 800342 para SEHA Dubái. Desde un teléfono emiratí puede llamarse al 998 para solicitar una ambulancia de emergencia. Ciertos medicamentos de uso habitual y extendido en la Unión Europea tienen una estricta regulación en EAU y su tenencia sin autorización médica o importación puede estar prohibida e, incluso, penada. Por ello, se recomienda consultar la información sobre medicamentos restringidos en el siguiente enlace oficial del Gobierno de EAU: Controlled medicines | The Official Portal of the UAE Government. Existe la posibilidad de solicitar autorización del Ministerio de Sanidad de EAU para la importación de medicamentos restringidos en EAU (Issue of Permit to Import Medicines for Personal Use | Ministry of Health and Prevention - UAE). Puede ponerse en contacto con el Ministerio de Sanidad de EAU a través del siguiente correo electrónico: info@mohap.gov.ae."
+   },
+   {
+    "kind": "text",
+    "text": "En todo caso, la mayoría de medicamentos disponibles en España también están disponibles en hospitales y farmacias del EAU previa receta de un médico local."
+   },
+   {
+    "kind": "text",
+    "text": "Para obtener información actualizada sobre posibles brotes de enfermedades contagiosas y las condiciones de salubridad en el país, se puede consultar la página web de la OMS"
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Obligatorias: Se exige certificado de vacunación contra la fiebre amarilla a los viajeros a partir de los 9 meses de edad procedentes de países con riesgo de transmisión de la enfermedad y a los que hayan transitado durante más de 12 horas por un aeropuerto de un país con riesgo de transmisión de la enfermedad."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: ninguna"
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, pueden consultarse las siguientes páginas web: Sanidad exterior y La salud también viaja."
+   }
+  ]
+ }
+}

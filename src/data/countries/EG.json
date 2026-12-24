@@ -1,0 +1,291 @@
+{
+ "iso": "EG",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "Very limited malaria risk due to P. falciparum and P. vivax may exist from June through October in El Faiyûm Governorate. No indigenous cases have been reported since 1998. WHO recommended prevention: none",
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": "Polio vaccination is requested regardless of age and vaccination status; proof of receipt of a dose of oral polio vaccine (bOPV) or inactivated poliovirus vaccine (IPV) in the form of an international vaccination certificate, as specified in Annex 6 of the IHR, issued within the previous 12 months and at least 4 weeks before departure is required for travellers arriving from Afghanistan, Indonesia, Myanmar, Nigeria, Pakistan, Papua New Guinea and Somalia to apply for an entry visa. Proof of receipt of a dose of bOPV or IPV in the form of an international vaccination certificate, as specified in Annex 6 of the IHR, issued within the previous 12 months and at least 4 weeks before departure is required from all travellers arriving from Angola, Benin, Cameroon, Central African Republic, China, Democratic Republic of the Congo, Ethiopia, Ghana, Kenya, Mozambique, Niger and Philippines.",
+ "who": {
+  "status": "certified",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Egipto",
+  "updated": "2026-10-19",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "Egipto es un país que tiene actualmente un buen nivel de seguridad general, con una mejora notable durante los últimos años. No obstante, y ante los acontecimientos que están teniendo lugar en la región, conviene hacer las siguientes precisiones:"
+   },
+   {
+    "kind": "text",
+    "text": "En un entorno marcado por el conflicto regional, se informa que la situación en Egipto permanece estable, no habiéndose emitido ninguna alerta de seguridad. El espacio aéreo permanece abierto y los aeropuertos operan con normalidad, los vuelos a España no se han visto afectados. Se recomienda mantenerse informado a través de las autoridades locales y de los canales oficiales de la Embajada: redes sociales (Instagram y X: @EmbEspEgipto, Facebook) y la página web oficial."
+   },
+   {
+    "kind": "text",
+    "text": "Por otro lado, y debido a la situación en Gaza, se recomienda no viajar a la zona fronteriza de este territorio con Egipto, así como a toda la zona norte del Sinaí, en particular la más cercana a Israel, incluyendo la ciudad de Taba. Además, es preciso tener en cuenta que, en caso de querer viajar por razones justificadas a la zona norte del Sinaí, es necesario obtener la autorización previa de las autoridades egipcias."
+   },
+   {
+    "kind": "text",
+    "text": "Para el resto del país, se recomienda seguir con atención las normas básicas de precaución en todo momento."
+   },
+   {
+    "kind": "text",
+    "text": "El derecho de manifestación en Egipto está sujeto a la obtención de una autorización previa. La experiencia con la llamada “Marcha a Gaza\" de 2025 puso de manifiesto que el ejercicio del derecho de manifestación por ciudadanos extranjeros está severamente restringido, así como la filmación, grabación, realización de entrevistas o recogida de testimonios de opinión a ciudadanos locales."
+   },
+   {
+    "kind": "text",
+    "text": "La seguridad nacional de Egipto controla con gran celo este tipo de actividades, y, si son realizadas por extranjeros, conlleva la deportación del ciudadano extranjero, con el correspondiente arresto domiciliario, hotelero o en comisaría hasta el momento de la deportación aeroportuaria."
+   },
+   {
+    "kind": "text",
+    "text": "Se pone de relieve que la deportación de un ciudadano extranjero conlleva la imposibilidad de regreso al país de forma definitiva."
+   },
+   {
+    "kind": "heading",
+    "text": "Condiciones de entrada en Egipto. Información general."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda que los viajes en Egipto por turismo se realicen por las zonas y centros turísticos de:"
+   },
+   {
+    "kind": "item",
+    "text": "El Cairo"
+   },
+   {
+    "kind": "item",
+    "text": "Alejandría y El Alamein (costa norte mediterránea)"
+   },
+   {
+    "kind": "item",
+    "text": "Luxor"
+   },
+   {
+    "kind": "item",
+    "text": "Asuán"
+   },
+   {
+    "kind": "item",
+    "text": "la costa continental africana del mar Rojo"
+   },
+   {
+    "kind": "item",
+    "text": "Sharm el Sheij, siendo muy recomendable acceder por vía aérea."
+   },
+   {
+    "kind": "text",
+    "text": "En todo caso, se recomienda utilizar preferiblemente los servicios de una agencia de viajes y limitar en lo posible los desplazamientos por carretera, en particular en la península del Sinaí. No es infrecuente que las autoridades egipcias realicen controles aleatorios en vías terrestres de la documentación de autos y viajeros, llegando en algunos casos a escoltarlos en determinados desplazamientos. Se desaconsejan completamente los viajes de aventura y turismo por cuenta propia a lugares remotos."
+   },
+   {
+    "kind": "text",
+    "text": "Asimismo, es muy recomendable informarse sobre las condiciones generales del contrato suscrito con la agencia de viajes en el caso de paquetes organizados, debido a la existencia en ocasiones de estándares distintos respecto de los ofrecidos en el marco de la Unión Europea."
+   },
+   {
+    "kind": "text",
+    "text": "En los últimos años no ha habido ningún atentado terrorista contra objetivos turísticos en Egipto, dada la notable mejora de la seguridad. No obstante, como en cualquier otro país del mundo, no puede descartarse por completo el riesgo de atentado terrorista."
+   },
+   {
+    "kind": "text",
+    "text": "Las fronteras con Libia y Sudán sufren cierres y aperturas intermitentes para viajeros extranjeros, por lo que se desaconseja especialmente intentar su cruce."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se recomienda encarecidamente la suscripción de un seguro médico. Ver más arriba las recomendaciones relativas a vacunas."
+   },
+   {
+    "kind": "text",
+    "text": "Debido a las condiciones de salubridad en Egipto, se recomienda:"
+   },
+   {
+    "kind": "text",
+    "text": "- Evitar beber agua del grifo. Vigilar los alimentos y bebidas que se consuman para evitar la ingesta de agua del grifo (por ejemplo, a través de cubitos de hielo) o comida contaminada y la aparición de cuadros de indisposición intestinal."
+   },
+   {
+    "kind": "text",
+    "text": "- Tener cuidado con la limpieza e higiene de vasos, botellas y boquillas de las tradicionales pipas de agua a efectos de evitar contraer hepatitis."
+   },
+   {
+    "kind": "text",
+    "text": "- No entrar en contacto con mercados de venta de animales, granjas avícolas u otros lugares en los que pueda haber aves al haberse confirmado en el pasado casos de gripe aviar."
+   },
+   {
+    "kind": "text",
+    "text": "- Al haberse detectado casos de esquistosomiasis por la presencia de bilharzia, parásito que habita en canales y aguas estancadas o fangosas, particularmente, en algunos puntos del Nilo y que puede generar un grave riesgo de infección cutánea u ocular, evitar el baño y caminar descalzo por las zonas contaminadas. No obstante, las playas egipcias, por el contrario, presentan por lo general buenas condiciones de salubridad."
+   },
+   {
+    "kind": "text",
+    "text": "- En el caso de personas diabéticas, prestar especial atención debido al elevado uso de azúcares en las comidas y bebidas locales."
+   },
+   {
+    "kind": "text",
+    "text": "- Para aquellas personas que tengan problemas respiratorios, alérgicos o asmáticos, no permanecer en El Cairo durante largo tiempo, debido al elevado nivel de polución ambiental existente. Se han certificado hospitalizaciones y fallecimientos por motivos coronarios o respiratorios de turistas españoles de avanzada edad en visita a Egipto."
+   },
+   {
+    "kind": "text",
+    "text": "-Desde 2015, se han detectado algunos casos de dengue, principalmente en la costa del Mar Rojo. Se recomienda ir provisto de un producto anti-mosquitos eficaz."
+   },
+   {
+    "kind": "text",
+    "text": "-Leer las recomendaciones en materia de prevención del Ministerio de Sanidad, disponibles en este enlace."
+   },
+   {
+    "kind": "text",
+    "text": "-Consultar la página del Ministerio de Sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "El tratamiento sanitario en Egipto reúne unos niveles aceptables para el tratamiento de dolencias leves. Sin embargo, para casos graves y/o que requieran cirugía, lo más recomendable es ser atendido en España."
+   },
+   {
+    "kind": "text",
+    "text": "Los centros sanitarios exigen a menudo el pago por adelantado y los costes por los servicios prestados suelen ser muy elevados. La Embajada no puede ofrecer fianza alguna. Por lo tanto, se recomienda especialmente suscribir una póliza de seguro médico de viaje antes de viajar a Egipto. Es también recomendable viajar con tarjeta de crédito en caso de que fuera necesario abonar urgentemente facturas médicas."
+   },
+   {
+    "kind": "heading",
+    "text": "Principales centros sanitarios:"
+   },
+   {
+    "kind": "heading",
+    "text": "El Cairo:"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital German Seoudi, Joseph Tito St., Nozha, Heliopolis. Tel.: 2 26252400"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Al Salam. 3, Syria St., Mohandessin. Tel: 2 33030502"
+   },
+   {
+    "kind": "item",
+    "text": "AXA OneHealth Medical Center. Nile City Towers Mall, 1º piso, Nile Cornich y O1 Mall, 1º piso, Mohamed Naguib Axis, New Cairo. Tlfs: 15292/+201203291337/+201203218987. Web."
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Dar El Fouad. 26th July St., Ciudad del 6 de Octubre. Tel: 2 3835-6030/6040"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Al Salam International, Corniche el Maadi, Maadi. Tel. 2 25240250"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Cleopatra Almaza: 39 Cleopatra St, Salah Eldin Square, Heliopolis, Cairo, Egypt Teléfonos: 02 24143931 - 02 24178206 Email: cleopatra@cleopatrahospital.com"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Cleopatra Maadi: Corniche El Nil P.O. Box 533 Maadi 11728 Número de emergencias 24 horas: 02 25240212 Teléfono: 02 - 25240022 - Fax: 02 – 25240343 Email: cob@nilebadrawi.com"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Cleopatra Heliopolis: 49 Alexandria St. - Heliopolis, Cairo"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Cleopatra Roxy Sq: 4 Abou Ebaid El Bakry St. Off Ghernata St., Roxy, Heliopolis, Cairo Teléfono: 02 - 24509800/7600/7500 Email: info@cairomc.com"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Cleopatra Mohandeseen: 3, 5 Bahr El Ghazal St.، MOHANDESEEN، Giza, Giza Governorate Teléfono: 02 33044901 Email: info@AlShoroukHospital.com"
+   },
+   {
+    "kind": "heading",
+    "text": "Alejandría:"
+   },
+   {
+    "kind": "text",
+    "text": "• Andalucía Hospital, Calle 7 Mohamed Mohamed Motawea (perpendicular a la Calle Sultan Hussein) El Shalalat, teléfono 16781 para citas y emergencias. Fax: 3 48 36 365."
+   },
+   {
+    "kind": "text",
+    "text": "• Salama Hospital, Calle 7 Mohamed Mohamed Motawea (perpendicular a la Calle Sultan Hussein) El Shalalat, teléfono 16781 para citas y emergencias. Otros teléfonos: 3 487 9999 -Fax: 3 48 36 365."
+   },
+   {
+    "kind": "text",
+    "text": "• AVC (recomendado para traumatología y diabetes): Smouha, calle 14 de mayo, enfrente de la mezquita FAROS. Teléfonos: 3 385 6432 / 6427 / 6426"
+   },
+   {
+    "kind": "text",
+    "text": "• Hospital Alemán. 56, Abdel Salam Aaref, Glym. Tel: 3 584 1806- 3584 0757"
+   },
+   {
+    "kind": "heading",
+    "text": "Hurghada:"
+   },
+   {
+    "kind": "text",
+    "text": "• Hospital de El-Gouna. Tel: 65-3580-011/12"
+   },
+   {
+    "kind": "text",
+    "text": "• Hospital General de Hurghada. Tel: 65-3549 698"
+   },
+   {
+    "kind": "heading",
+    "text": "Luxor:"
+   },
+   {
+    "kind": "text",
+    "text": "• Hospital internacional. Televisión St. Tel: 95-228 0192/3 - 95-237 2025"
+   },
+   {
+    "kind": "heading",
+    "text": "Sharm el Sheikh:"
+   },
+   {
+    "kind": "text",
+    "text": "• Hospital internacional de Sharm el Sheikh. El Salam Road, El Nour District. Tel: 69-366 0893/4/5"
+   },
+   {
+    "kind": "text",
+    "text": "• Sinai Clinic. 2B Banks Street, Hadaba. Tel.: 69-3666850/1/2/3."
+   }
+  ],
+  "entry": []
+ }
+}

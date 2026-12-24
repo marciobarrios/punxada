@@ -1,0 +1,138 @@
+{
+ "iso": "CY",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Chipre",
+  "updated": "2026-10-05",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A LOS VIAJES A ESTE PAÍS. Con respecto a la Zona Ocupada, consulte la información específica contenida en los apartados de “Documentación y Visados” y “Seguridad” de estas Recomendaciones de Viaje."
+   },
+   {
+    "kind": "heading",
+    "text": "Situación en Oriente Medio"
+   },
+   {
+    "kind": "text",
+    "text": "En estos momentos la actividad civil en Chipre se desarrolla con normalidad y la tensión regional vinculada al conflicto en Irán se ha reducido. Ello no obsta para que, dada la ubicación de la isla, pueda surgir algún conflicto asociado a Oriente Próximo."
+   },
+   {
+    "kind": "text",
+    "text": "De manera general, se recomienda a los españoles en Chipre, tanto residentes como visitantes, mantenerse siempre informados por fuentes oficiales, seguir instrucciones de las autoridades locales y evitar concentraciones y la proximidad a bases o infraestructuras sensibles."
+   },
+   {
+    "kind": "text",
+    "text": "En concreto, y de manera especial para los españoles que estén en Chipre de visita, se recomienda revisar con suficiente antelación rutas, billetes y estado de sus vuelos por posibles cambios, y registrar su viaje en el Registro de Viajeros."
+   },
+   {
+    "kind": "text",
+    "text": "Para emergencias directas y graves de salud, accidente, riesgo para la vida o delito en curso, pónganse en contacto con los servicios de emergencias locales llamando al 112 para obtener asistencia inmediata de policía, ambulancias, bomberos o protección civil. En caso de emergencia que afecte a su integridad o seguridad o situaciones graves que afecten a un ciudadano español (detención, fallecimiento, desaparición, catástrofe, expedición de documentos urgentes en situación de emergencia, etc.), contacten con la Embajada de España en Nicosia a través del teléfono de emergencia consular +357 99 581 953 en funcionamiento 24/7."
+   },
+   {
+    "kind": "heading",
+    "text": "Zona Ocupada del Norte de la Isla"
+   },
+   {
+    "kind": "text",
+    "text": "Desde la invasión de 1974 el Norte de Chipre se encuentra ocupado por el ejército turco, habiéndose establecido una línea de demarcación de 185 km. entre ambos frentes, que delimitan una Zona de Amortiguación –también denominada “Línea Verde\"– en la que está desplegada la Misión de Naciones Unidas (NNUU) UNFICYP, que actúa como fuerza de interposición. En 1983, las autoridades de dicha zona proclamaron la autodenominada “República Turca del Norte de Chipre\" (“RTNC\"), que no tiene reconocimiento internacional."
+   },
+   {
+    "kind": "text",
+    "text": "La política oficial de NNUU, Unión Europea (UE) y España es que únicamente existe un solo Chipre, con un único gobierno legítimo, el de la República de Chipre, aunque no controle el Norte de la isla. Se trata de una situación excepcional que plantea múltiples problemas a los ciudadanos chipriotas de ambos lados y a los visitantes. Para intentar dar respuesta a algunos de estos, la UE dictó el llamado Reglamento de la Línea Verde (Reglamento 866/2004 del Consejo de 29 de abril de 2004 sobre un régimen conforme al artículo 2 del Protocolo 10 del Acta de Adhesión), que entre otras cuestiones regula el cruce de personas y mercancías a través de la línea de demarcación."
+   },
+   {
+    "kind": "text",
+    "text": "Se aconseja a todo ciudadano que quiera desplazarse al Norte de la isla, que lea las siguientes indicaciones y en caso de duda consulte a esta Embajada. Asimismo, se recuerda que esta Embajada no puede mantener contacto con las “autoridades\" de la Zona Ocupada, lo que limita en gran medida las posibilidades de prestar asistencia consular en caso de que un ciudadano, que se encuentre en esa zona, pueda necesitarla."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Para obtener información actualizada de la situación sanitaria en Chipre, puede consultar las siguientes páginas web:"
+   },
+   {
+    "kind": "item",
+    "text": "En inglés: https://www.pio.gov.cy/en/"
+   },
+   {
+    "kind": "item",
+    "text": "En griego: https://www.pio.gov.cy/covid-19"
+   },
+   {
+    "kind": "text",
+    "text": "Las autoridades sanitarias españolas tienen información actualizada en la página web del Ministerio de Sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "Es indispensable contratar un seguro de atención médica válido y se recomienda que sea lo más amplio posible. No existen especiales riesgos sanitarios en el país, pero la calidad de la atención médica pública es ostensiblemente inferior a la española, por lo que si se produce una incidencia médica grave puede ser necesaria la evacuación médica."
+   },
+   {
+    "kind": "text",
+    "text": "Los españoles que estén cubiertos por el régimen de la Seguridad Social española y deseen viajar a la República de Chipre deberán obtener previamente la Tarjeta Sanitaria Europea. No obstante, se advierte que dicha tarjeta no es válida en el norte de la isla (la autodenominada \"RTNC\")."
+   },
+   {
+    "kind": "text",
+    "text": "Remítase al apartado “Otros” para datos de contacto de los hospitales más relevantes de la Isla."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Obligatorias: No es necesaria ninguna vacuna, salvo que se venga de un país con epidemia oficialmente declarada."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: Ninguna."
+   },
+   {
+    "kind": "text",
+    "text": "Se aconseja leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ]
+ }
+}

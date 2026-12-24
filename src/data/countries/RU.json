@@ -1,0 +1,176 @@
+{
+ "iso": "RU",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "japaneseEncephalitis",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda la vacunación de encefalitis japonesa en algunas zonas rurales del país, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  },
+  {
+   "id": "tickEncephalitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda la vacunación de encefalitis por garrapatas en algunas zonas rurales del país, si van a visitar o trabajar en zonas boscosas, campos o pastos, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  },
+  {
+   "id": "flu",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se aconseja la vacunación frente a la gripe."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Rusia",
+  "updated": "2026-06-08",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "La Embajada de España en Moscú y los Consulados Generales de España en Moscú y San Petersburgo están siguiendo con atención el desarrollo de la situación en la Federación Rusa."
+   },
+   {
+    "kind": "text",
+    "text": "Tras el cierre del espacio aéreo español y europeo y la importante reducción de conexiones aéreas entre Rusia y terceros países, y dadas las dificultades derivadas de las decisiones tomadas por la comunidad internacional y que ya están dificultando o alterando las transferencias bancarias o el uso de tarjetas de crédito o débito, se recomienda valorar no viajar a la Federación de Rusia."
+   },
+   {
+    "kind": "text",
+    "text": "Asimismo, se recomienda a todas las personas de nacionalidad española que se encuentren en la Federación de Rusia que valoren la posibilidad de abandonar temporalmente el país por los medios comerciales aún disponibles."
+   },
+   {
+    "kind": "text",
+    "text": "Desde el inicio de la guerra en Ucrania las autoridades rusas han aprobado una serie de normas castigando con penas de hasta 15 años de prisión cualquier manifestación o declaración pública, incluido en medios sociales, que critique la \"operación militar especial\" o ponga en duda la labor o el éxito del Ejército ruso en Ucrania. Ya se han dado casos de extranjeros imputados por violar dicha normativa, por lo que se recomienda la máxima prudencia a los españoles en territorio ruso."
+   },
+   {
+    "kind": "text",
+    "text": "Si decidiera viajar a Rusia, al cruzar la frontera pueden someterle a un interrogatorio, tomarle huellas dactilares y una muestra de ADN, así como revisar su teléfono u otros dispositivos. Estos controles pueden prolongarse durante varias horas."
+   },
+   {
+    "kind": "text",
+    "text": "En Rusia, las manifestaciones de afecto en público entre personas del mismo sexo pueden ser mal aceptadas socialmente e incluso pueden acarrear penas que van de multas hasta la detención y deportación."
+   },
+   {
+    "kind": "heading",
+    "text": "Gestación subrogada"
+   },
+   {
+    "kind": "text",
+    "text": "En aplicación de lo dispuesto en la Ley Federal N.º 538, de fecha 19 de diciembre de 2022, por la que se modifican diversos actos legislativos, queda expresamente prohibido el acceso a la gestación subrogada por parte de ciudadanos extranjeros. Para más información consulte el siguiente enlace."
+   },
+   {
+    "kind": "text",
+    "text": "IMPORTANTE: Todas las tarjetas de los sistemas Visa, Mastercard y American Express NO funcionan en Rusia para realizar pagos, retirar dinero o cualquier otra operación."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "CLINICAS Y HOSPITALES DE RECONOCIDO PRESTIGIO"
+   },
+   {
+    "kind": "text",
+    "text": "1.MEDSI Clinics – Prospekt Mira, 26, build.6, Moscú"
+   },
+   {
+    "kind": "text",
+    "text": "2.MEDICINA Medical Center – 2nd Tverskoy-Yamskoy lane, 10, Moscú"
+   },
+   {
+    "kind": "text",
+    "text": "3.K+31 Clinics Network – 1st Kolobovskiy lane 4, Moscú"
+   },
+   {
+    "kind": "text",
+    "text": "4.HADASSA – Bolshoy Bulvar, 46с2, Skolkovo (Moscú)"
+   },
+   {
+    "kind": "text",
+    "text": "5.MEDINCENTR (Glav UPDK) – 4 Dobryninskiy, 4"
+   },
+   {
+    "kind": "text",
+    "text": "dip@medin.ru"
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones y atención sanitarias en la Federación de Rusia pueden variar considerablemente según la región y no siempre están a la altura de los estándares occidentales. Los centros de atención médica privada exigen el previo pago o garantía de los tratamientos médicos que van a dispensar. Por ello, se recomienda al viajero contratar un seguro médico de viaje completo que contemple todo el espectro de asistencia médica durante su estancia, así como la repatriación en caso necesario."
+   },
+   {
+    "kind": "heading",
+    "text": "Narcóticos"
+   },
+   {
+    "kind": "text",
+    "text": "La legislación rusa es muy severa en cuanto a la tenencia de drogas, ya sea para consumo propio o para su venta. La tolerancia es cero en cuanto a la entrada en el país de psicotrópicos y sustancias narcóticas y sus precursores en cualquier forma, incluidas plantas que contienen estas sustancias o sus partes. No se permite ninguna cantidad de estas sustancias aunque ésta sea ínfima. Las penas de privación de la libertad que contempla el código penal ruso son muy duras."
+   },
+   {
+    "kind": "text",
+    "text": "El Capítulo 25 del Código Penal de la Federación de Rusia contiene la tipificación de los delitos relacionados con la fabricación, consumo, importación y venta de estupefacientes."
+   },
+   {
+    "kind": "heading",
+    "text": "Medicamentos"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda a los viajeros que necesiten medicación que viajen con ella para evitar tener que recurrir al mercado local. Estos viajeros deberán llevar consigo documentación que justifique su necesidad. Si se trata de sustancias psicotrópicas, narcóticos o sus precursores, el viajero deberá declararlas y llevar consigo un informe médico traducido al ruso en el que estos medicamentos estén indicados. Algunos medicamentos, aparentemente inofensivos, como por ejemplo jarabes para la tos (que contengan codeína) pueden llevar en su composición sustancias de obligada declaración. Consulte con su médico si los medicamentos que necesita llevan algunas de estas sustancias."
+   },
+   {
+    "kind": "text",
+    "text": "Lea detenidamente el siguiente documento que contiene la lista de sustancias consideradas narcóticas o psicotrópicas en Rusia (Decreto No. 681 del Gobierno de la Federación Rusa el 30 de junio de 1998)."
+   },
+   {
+    "kind": "text",
+    "text": "Si los medicamentos que necesita el viajero no pertenecen a estos grupos farmacológicos, bastará con una receta médica traducida al ruso en que conste su principio activo, su nombre genérico así como las dosis y la frecuencia de su consumo."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "No existen obligaciones específicas de vacunación para viajar a la Federación de Rusia"
+   }
+  ]
+ }
+}

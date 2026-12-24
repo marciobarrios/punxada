@@ -1,0 +1,168 @@
+{
+ "iso": "ZA",
+ "malaria": {
+  "year": 2020,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the low-altitude areas of Mpumalanga Province (including the Kruger National Park), Limpopo Province, and north-eastern KwaZulu- Natal Province. Risk is highest from October through May. WHO recommended prevention in risk areas: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Sud%C3%A1frica",
+  "updated": "2026-12-09",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA EXTREMAR LAS PRECAUCIONES AL VIAJAR Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS. Se aconseja leer con atención el resto de estas Recomendaciones de Viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Si bien las autoridades sudafricanas se esfuerzan en la protección los turistas, es preciso tener en cuenta que existe un muy alto grado de delincuencia, en ocasiones violenta, que ha ido en aumento en los últimos años."
+   },
+   {
+    "kind": "text",
+    "text": "Por favor, póngase en contacto con el Consulado de Sudáfrica en Madrid para cualquier duda sobre visados, obligatoriedad y vigencia de los mismos, así como otros requisitos de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda contactar con la aerolínea con el fin de asegurarse que cumple con todos los requisitos y protocolos sanitarios exigidos por la propia aerolínea y/o por los países de tránsito, en su caso."
+   },
+   {
+    "kind": "text",
+    "text": "Asimismo, se recomienda que se guíe por los comunicados oficiales del gobierno sudafricano respecto a los viajes internacionales con destino a Sudáfrica y a los requisitos para viajeros. Podrá encontrar esta información en la página web del Ministerio del Interior y del Gobierno sudafricano."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "La medicina privada en Sudáfrica es excelente, pero muy cara, por lo que es de todo punto imprescindible contratar un seguro de viaje lo más completo posible, que cubra, durante toda su estancia en el país, los gastos médicos y una eventual evacuación médica a España."
+   },
+   {
+    "kind": "heading",
+    "text": "Malaria"
+   },
+   {
+    "kind": "text",
+    "text": "La malaria se encuentra en áreas limitadas de Sudáfrica, principalmente las zonas bajas (por debajo de 1.000 metros) de las provincias de Limpopo (incluyendo el parque nacional de Kruger), Mpumalanga y KwaZulu-Natal. Se pueden producir casos de infección en las provincias de North West y Northern Cape, a lo largo de los ríos Molopo y Orange."
+   },
+   {
+    "kind": "heading",
+    "text": "VIH/SIDA"
+   },
+   {
+    "kind": "text",
+    "text": "El número de infectados en Sudáfrica por el VIH es muy elevado, por lo que se debe, en su caso, tomar las precauciones necesarias."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información visite el siguiente enlace y en este enlace."
+   },
+   {
+    "kind": "heading",
+    "text": "Picadura de garrapata"
+   },
+   {
+    "kind": "text",
+    "text": "En Sudáfrica, varias especies de garrapatas son peligrosas por su capacidad de transmitir enfermedades graves (fiebre africana por picadura de garrapata, cowdriosis y babesiosis). Se recomienda tomar precauciones para evitar las picaduras, como llevar ropa protectora y usar repelente de insectos. Si sospecha tiene una picadura de garrapata, acuda rápidamente al médico."
+   },
+   {
+    "kind": "heading",
+    "text": "Principales hospitales"
+   },
+   {
+    "kind": "text",
+    "text": "Gauteng"
+   },
+   {
+    "kind": "item",
+    "text": "Mediclinic Sandton: Cnr Main Road & Peter Place, Bryanston, 2021. Tel: +27 11 709 2000. Fax: +27 11 463 3126. Correo electrónico: hospmngrsandt@mediclinic.co.za. Emergency Number: +27 11 706 7710 / 11"
+   },
+   {
+    "kind": "item",
+    "text": "Mediclinic morningside: Cnr Rivonia & Hill Roads, Sandton, 2057. Teléfono: +27 11 282 5000. Correo electrónico: morningside.bookings@mediclinic.co.za. Emergency Number: +27 11 282 5126/5127"
+   },
+   {
+    "kind": "text",
+    "text": "Pretoria East NetCare Hospital. Netcare Road Pretoria 0181"
+   },
+   {
+    "kind": "text",
+    "text": "Tel: +27 12 422 2300. Incluye atención en caso de emergencia."
+   },
+   {
+    "kind": "text",
+    "text": "Correo electrónico: customercarepretoriaeast@netcare.co.za"
+   },
+   {
+    "kind": "text",
+    "text": "Western Cape"
+   },
+   {
+    "kind": "item",
+    "text": "Netcare Christian Barnard Memorial Hospital, 25 D.F. Malan St, Foreshore, Cape Town, 8001. Urgencias: +27 82911. Centralita: +27 21 441 0000."
+   },
+   {
+    "kind": "text",
+    "text": "Cape Town Mediclinic"
+   },
+   {
+    "kind": "item",
+    "text": "21 Hof Street. Oranjezicht. Cape Town 8001. Urgencias: +27 214645555. Centralita: +27 214645500."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Obligatorias: Las autoridades confirman que aquellos viajeros que provengan de países o zonas afectados por la FIEBRE AMARILLA deberán presentar el certificado de vacunación para ser aceptados en territorio sudafricano."
+   },
+   {
+    "kind": "text",
+    "text": "Puede encontrar más información en la página web de la Organización Mundial de la Salud y en este enlace."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ]
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "iso": "ET",
+ "malaria": {
+  "year": 2020,
+  "before": false,
+  "quote": "Malaria risk due to approximately 60% P. falciparum and 40% P. vivax exists throughout the year in the entire country below 2000 m. P. vivax resistance to chloroquine reported. There is no malaria risk in Addis Ababa. WHO recommended prevention in risk areas: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": 12,
+  "advice": "someAreas",
+  "atRisk": true,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: yes Recommended for all travellers aged 9 months or over, except as mentioned below. Generally not recommended for travellers whose itineraries are limited to Afar and Somali provinces."
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/ethiopia",
+  "areas": [
+   "All areas <2,500 m (<8,200 ft) elevation"
+  ],
+  "prophylaxis": [
+   "All areas <2,500m (8,200 ft) elevation, including Addis Ababa: Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "polio",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna a las personas no inmunizadas previamente y en viajes a zonas de prevalecía de esta enfermedad."
+  },
+  {
+   "id": "meningitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta recomendada si va a mantener un contacto estrecho con la población, en lugares masificados donde se producen aglomeraciones, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  },
+  {
+   "id": "cholera",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta indicada en viajeros con alto riesgo, sanitarios y personal de ayuda humanitaria y en estrecho contacto con la población."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  },
+  {
+   "id": "schistosomiasis",
+   "quote": "Esquistosomiasis: Se adquiere por contacto con agua dulce que contiene larvas que penetran en la piel. Riesgo para el viajero: al nadar, lavar, vadear en aguas dulces contaminadas. Precauciones: Evitar el contacto directo con agua dulce potencialmente contaminada. En caso de exposición accidental, secar enérgicamente la piel."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Etiop%C3%ADa",
+  "updated": "2026-11-23",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "SE DESACONSEJAN LOS VIAJES TURISTICOS"
+   },
+   {
+    "kind": "heading",
+    "text": "Seguridad:"
+   },
+   {
+    "kind": "text",
+    "text": "ENFRENTAMIENTOS EN NORTE DEL PAÍS: Desde el 20 de septiembre de 2026, se ha producido un grave deterioro de la situación de seguridad en las regiones de Tigray, Amhara y Afar donde se vienen registrando intensos combates en varias de las localidades que han afectado al normal funcionamiento de los aeropuertos.. Cualquier viaje a estas regiones está desaconsejado y, en caso de encontrarse ya en dichas zonas, se ruega que extreme las precauciones. A lo anterior se añaden varios ataques con drones a instalaciones de seguridad en distintas partes del país, incluido en Addis Abeba. Se aconseja mantenerse alejado de las mismas."
+   },
+   {
+    "kind": "text",
+    "text": "La situación general de seguridad en varias regiones de Etiopía se ha venido deteriorando progresivamente durante los últimos años, y especialmente desde mediados de 2023. Además de los conflictos internos en curso, que afectan a amplias zonas del país, no cabe descartar la posibilidad de atentados terroristas y secuestros e incluso de eventuales actividades violentas contra ciudadanos extranjeros que pueden derivar en trágicos desenlaces como el que provocó la muerte por disparos de un ciudadano español el 20 de mayo de 2024 en el valle del Omo o la muerte de dos ciudadanos turcos en enero de 2026 en la misma región."
+   },
+   {
+    "kind": "text",
+    "text": "En todo caso y de forma específica, se desaconseja absolutamente desplazarse por cualquier motivo a las regiones de Tigray, Amhara, Afar, Oromía, Somali, Gambela (donde rige un toque de queda nocturno, vid. infra), Benishangul Gumuz y Estados de Etiopía Central, sudoccidental y meridional. Lo anterior incluye los centros turísticos de Lalibela y Gondar, en la región de Amhara."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda asimismo no desplazarse absolutamente por ningún motivo a ningún punto del territorio etíope fronterizo con Eritrea, Sudán, Sudán del Sur, Kenia y Somalia."
+   },
+   {
+    "kind": "text",
+    "text": "Los ciudadanos españoles que se encuentren en Etiopía deberán extremar las precauciones y comunicar a esta Embajada su presencia en el país (preferentemente a través del Registro de Viajeros). Se recomienda encarecidamente no acercarse a instalaciones militares y evitar concentraciones o aglomeraciones."
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono de emergencia consular: +251 911 219 403 (línea de emergencia disponible las 24 horas del día exclusivamente para ciudadanos españoles que se encuentren en situaciones graves y urgentes)."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "Vacunas:"
+   },
+   {
+    "kind": "item",
+    "text": "Obligatorias: se exige el certificado internacional de vacunación contra la Fiebre Amarilla a los viajeros mayores de un año, procedentes de países con riesgo de transmisión de la fiebre. Aunque no es habitual, si se viene de un país sin riesgo, las autoridades de inmigración pueden exigir a cualquier viajero la presentación de la cartilla actualizada con esta vacuna en el momento de entrar en el país, por lo que se recomienda viajar siempre con ella."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: es conveniente tener actualizado el calendario oficial de vacunaciones. Pueden ser recomendables otras vacunas, cuya prescripción deberá realizarse de forma personalizada en cualquiera de los Centros de Vacunación Internacional autorizados. Se recomienda consultar la sección sobre vacunaciones internacionales de la Guía para viajeros del Ministerio de Sanidad en el siguiente enlace."
+   },
+   {
+    "kind": "text",
+    "text": "Servicios médicos y hospitalarios: los servicios médicos y hospitalarios son muy insuficientes y se encuentran centralizados principalmente en la capital del país y las ciudades más pobladas. Esto entraña un notable riesgo, especialmente en el caso de sufrir una emergencia médica grave, ya que es difícil que se pueda recibir la atención médica requerida en el tiempo preciso o que sea posible una evacuación médica."
+   },
+   {
+    "kind": "text",
+    "text": "Únicamente los hospitales privados están en disposición de proporcionar una atención básica mínima. En caso de emergencia grave, se recomienda acudir a la Nordic Clinic, en Addis Abeba."
+   },
+   {
+    "kind": "text",
+    "text": "Seguro médico con repatriación aérea medicalizada: como se ha señalado al inicio de estas recomendaciones, es imprescindible viajar siempre con un seguro de viaje que cubra todos los gastos médicos durante la estancia en el país y que, en todo caso, incluya la repatriación aérea medicalizada a España o a un tercer país."
+   },
+   {
+    "kind": "text",
+    "text": "Cardiopatía e insuficiencia pulmonar: es importante tener en cuenta que, gran parte del territorio de Etiopía, se encuentra en una meseta a gran altura. Su capital, Addis Abeba, está ubicada a 2.400 metros sobre el nivel del mar. Los mecanismos fisiológicos compensatorios que facilitan residir a esa altura tardan meses en desarrollarse. Hasta que estos tengan lugar, las personas con cardiopatías o insuficiencias del aparato respiratorio corren grave riesgo de descompensación debida a la hipoxia (falta de oxígeno) reinante. En caso de sufrir estas dolencias debe consultar a su médico antes de iniciar el viaje."
+   },
+   {
+    "kind": "heading",
+    "text": "Posibles enfermedades:"
+   },
+   {
+    "kind": "item",
+    "text": "Malaria y dengue: son enfermedades extendidas en zonas con una altitud inferior a los 2.000 metros, pero no existe riesgo en la capital Addis Abeba, que se encuentra por encima de esa altitud, ni en la mayor parte del llamado “Circuito histórico” que comprende Gondar, Axum y Lalibela (pero no así Bahir Dar)."
+   },
+   {
+    "kind": "item",
+    "text": "Tuberculosis, meningitis, sarampión y tifus: son enfermedades endémicas, si bien se dan sobre todo en la población local cuando las condiciones de higiene no cubren los mínimos indispensables."
+   },
+   {
+    "kind": "item",
+    "text": "Cólera: actualmente existen brotes de cólera en algunas zonas de las regiones de Somali, Oromía y, desde julio de 2024, también en Amhara. Las recientes inundaciones han agravado este problema. Se transmite generalmente por la ingesta de agua contaminada o de alimentos crudos o mal cocinados. Se recomienda beber siempre agua embotelladas y precintada."
+   },
+   {
+    "kind": "item",
+    "text": "Fiebre amarilla: en los últimos años, se han producido varios casos de fiebre amarilla en las proximidades particularmente en la frontera con Kenia."
+   },
+   {
+    "kind": "item",
+    "text": "Rabia y tétanos: ambas son enfermedades muy presentes en Etiopía, especialmente debido a la presencia de animales salvajes en todo el territorio del país, incluyendo en los centros urbanos. Se recomienda contar con la vacunación de ambas enfermedades."
+   },
+   {
+    "kind": "item",
+    "text": "Enfermedades de Transmisión Sexual: teniendo en cuenta los altos índices de personas portadoras de diversas enfermedades de transmisión sexual, entre ellas VIH/SIDA, se recomienda adoptar todas las medidas de precaución necesarias y evitar los comportamientos de riesgo. En caso de tener que recurrir a una inyección, se debe exigir que el material estéril se abra delante del paciente. Deben evitarse las transfusiones de sangre salvo en caso de extrema necesidad."
+   },
+   {
+    "kind": "item",
+    "text": "Virus de Marburgo: en noviembre de 2025, las autoridades sanitarias etíopes detectaron un brote del virus de Marburgo en la ciudad de Jinka, en la Región Estatal del Sur de Etiopía. El brote se declaró extinto en enero de 2026, pero se recomienda adoptar todas las medidas de precaución necesarias y siempre seguir las recomendaciones de las autoridades sanitarias."
+   },
+   {
+    "kind": "item",
+    "text": "Brote de ébola en República Democrática del Congo (mayo 2026): la transmisión transfronteriza de la epidemia de ébola supone un riesgo en el país debido al alto tránsito del aeropuerto internacional de Bole considerado hub aeroportuario internacional, por lo que se recomienda adoptar todas las medidas de precaución necesarias"
+   },
+   {
+    "kind": "item",
+    "text": "Otras enfermedades: las enfermedades más comunes entre viajeros y expatriados son las gastrointestinales. Se debe tener especial precaución con los alimentos y el agua que se ingiere. Se recomienda consumir únicamente agua mineral embotellada, así como verduras hervidas o desinfectadas, evitar siempre los alimentos crudos/no cocinados, y lavarse las manos regularmente. A estas se suman otros riesgos derivados de las condiciones climáticas extremas, en determinadas zonas del país, que pueden suponer un riesgo grave para la salud de determinadas personas (golpes de calor, hipotermia, mal de altura, etc.), o derivados de los niveles de contaminación y polvo en suspensión contaminación, que resultan particularmente altos en la capital."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web"
+   }
+  ],
+  "entry": []
+ }
+}

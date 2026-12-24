@@ -1,0 +1,151 @@
+{
+ "iso": "NA",
+ "malaria": {
+  "year": 2018,
+  "before": false,
+  "quote": "Malaria risk due to P. falciparum exists from November through June in the following regions: Ohangwena, Omaheke, Omusati, Oshana, Oshikoto and Otjozondjupa. Risk exists throughout the year along the Kunene river in Kunene Region, the Zambezi river in Zambezi Region, and the Okavango river in Kavango regions (West and East). WHO recommended prevention in risk areas: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "cholera",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta indicada en viajeros con alto riesgo, sanitarios y personal de ayuda humanitaria y en estrecho contacto con la población."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "schistosomiasis",
+   "quote": "Esquistosomiasis: Se adquiere por contacto con agua dulce que contiene larvas que penetran en la piel. Riesgo para el viajero: al nadar, lavar, vadear en aguas dulces contaminadas. Precauciones: Evitar el contacto directo con agua dulce potencialmente contaminada. En caso de exposición accidental, secar enérgicamente la piel."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Namibia",
+  "updated": "2026-12-02",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS."
+   },
+   {
+    "kind": "text",
+    "text": "Las autoridades sanitarias namibias declararon la existencia de un brote de viruela del mono en 2025, así como de fiebre hemorrágica Crimea-Congo. Desde 2025 y en 2026 han existido brotes de polio, cólera y sarampión. Por ello, se recomienda tomar precauciones y seguir las indicaciones de las autoridades sanitarias."
+   },
+   {
+    "kind": "text",
+    "text": "Las autoridades namibias anunciaron que los nacionales de 33 Estados, incluido España, necesitan un visado para estancias cortas (más información en el apartado Documentación)."
+   },
+   {
+    "kind": "text",
+    "text": "Es necesario el carnet de conducir internacional. Infórmese de las recomendaciones para los coches y en carretera y vaya bien equipado."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Seguro médico: En la capital Windhoek existen buenos médicos y hospitales privados bien equipados, no es el caso de otras ciudades del país. Por ello, se recomienda contratar un seguro médico de amplia cobertura que incluya el traslado en avión medicalizado hasta la capital o hasta España. Para los casos en los que la compañía de seguros no disponga de contraparte local o no pueda realizar en el momento los pagos requeridos, se recomienda viajar con una tarjeta de crédito con un límite diario elevado que permita hacer frente al pago por adelantado de un traslado de urgencia en ambulancia o avioneta. No existe convenio de asistencia sanitaria pública. El gasto en asistencia médica en caso de accidente grave puede superar fácilmente los seis mil euros."
+   },
+   {
+    "kind": "text",
+    "text": "Cabe señalar que en ocasiones se ha exigido la presentación de este seguro antes de montar en el avión por parte de la aerolínea Lufthansa."
+   },
+   {
+    "kind": "text",
+    "text": "El teléfono de las ambulancias es 211111 (en Windhoek) y 10111 (en el resto del país)."
+   },
+   {
+    "kind": "text",
+    "text": "Accidentes de tráfico: El número mayor de casos de atención médica y hospitalización por parte de visitantes y turistas corresponde no a enfermedades sino a accidentes (véase el apartado correspondiente a conducción de vehículos)."
+   },
+   {
+    "kind": "text",
+    "text": "Enfermedades tropicales: En Namibia hay menos peligro de contraer las enfermedades tropicales habituales que en otros países de África. No obstante, hay que señalar la incidencia de la malaria en el norte del país, sobre todo en la temporada de lluvias (de diciembre a abril), por lo que si se pretende viajar a esa zona es recomendable el tratamiento profiláctico."
+   },
+   {
+    "kind": "text",
+    "text": "Alta incidencia VIH: Hay una alta tasa de infecciones por VIH, por lo que se recomiendan especiales precauciones en este sentido."
+   },
+   {
+    "kind": "text",
+    "text": "Otras recomendaciones: Aunque el agua corriente es potable, se recomienda se extremen las medidas higiénicas una vez en el país, en especial el lavado de manos con jabón, el lavado previo de frutas y verduras y evitar tomar agua no embotellada. Cada cierto tiempo se registran brotes de enfermedades como la hepatitis E y varios casos de cólera y fiebre hemorrágica Crimea-Congo (FHCC) con víctimas mortales. Asimismo, se ha detectado algún caso de listeriosis, por lo que se recomienda extremar las precauciones a la hora de consumir productos cárnicos procesados como embutidos y charcutería."
+   },
+   {
+    "kind": "heading",
+    "text": "Enlaces de interés:"
+   },
+   {
+    "kind": "item",
+    "text": "Página web de Sanidad Exterior"
+   },
+   {
+    "kind": "item",
+    "text": "Página web de la Organización Mundial de la Salud"
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: desde el 15 de julio de 2016 es obligatorio presentar el certificado de vacunación contra la fiebre amarilla, en el caso de viajeros procedentes de países con riesgo de transmisión de esta enfermedad."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: difteria, fiebre tifoidea, hepatitis A, tétanos y polio. Se recomienda realizar la profilaxis antimalárica y vacunarse contra la fiebre amarilla si se va a visitar el norte de Namibia, especialmente la región de Zambeze. En algunos casos también puede ser recomendable vacunarse contra la tuberculosis, cólera, dengue, hepatitis B, rabia, sarampión, rubeola y paperas."
+   }
+  ]
+ }
+}

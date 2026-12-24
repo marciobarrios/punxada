@@ -1,0 +1,148 @@
+{
+ "iso": "RO",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "flu",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se aconseja la vacunación frente a la gripe."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Ruman%C3%ADa",
+  "updated": "2026-12-23",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS."
+   },
+   {
+    "kind": "text",
+    "text": "Rumanía forma parte de la Unión Europea y, desde el 1 de enero de 2025, del espacio Schengen a todos los efectos, por lo que no se practican controles sistemáticos en las fronteras interiores. Para entrar en el país basta un DNI o pasaporte español en vigor y no se exige visado ni vacuna alguna. La atención sanitaria pública requiere la Tarjeta Sanitaria Europea; el país sigue registrando una incidencia de sarampión superior a la media europea, por lo que conviene verificar la pauta de vacunación triple vírica antes de viajar. Se aconseja precaución frente a los hurtos en zonas turísticas y ante la presencia de osos en las rutas de montaña. En el norte y el este de la provincia de Tulcea, junto a la frontera con Ucrania, se recomienda atender las alertas RO-ALERT que se emiten por la presencia de drones."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de estas recomendaciones de viaje y consultar los perfiles de la Embajada de España en Bucarest en Facebook, X e Instagram."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se subraya la conveniencia de contratar un seguro de atención médica válido y de la mayor cobertura posible, que ampare todas las incidencias que puedan producirse durante el viaje, incluida la repatriación sanitaria y el traslado de restos mortales."
+   },
+   {
+    "kind": "text",
+    "text": "Para acceder al sistema público de salud en Rumanía, el ciudadano español o comunitario deberá disponer de la Tarjeta Sanitaria Europea (TSE), que puede obtenerse en España en cualquier Centro de Atención e Información de la Seguridad Social o a través de su sede electrónica. La TSE da derecho a recibir las prestaciones sanitarias necesarias durante la estancia en las mismas condiciones que los ciudadanos rumanos. Quien no disponga de ella deberá abonar las consultas médicas, los medicamentos y los gastos hospitalarios."
+   },
+   {
+    "kind": "text",
+    "text": "El sistema público de salud rumano padece una escasez crónica de recursos y, aunque cuenta con buenos profesionales, sus instalaciones y medios son en general más limitados que los de Europa occidental. La red sanitaria privada se ha ampliado considerablemente y cuenta con más de un centenar de centros; entre los grupos más extendidos figuran Sanador, Regina Maria, Medicover, Euroclinic y Ponderas en Bucarest, Arcadia en Iași, Onco Card en Brașov y Nova Vita en Târgu Mureș. El acceso a estos centros exige, por lo general, disponer de un seguro médico privado de viaje."
+   },
+   {
+    "kind": "heading",
+    "text": "Principales hospitales de referencia"
+   },
+   {
+    "kind": "item",
+    "text": "Spitalul Clinic de Urgență București (Floreasca). Calea Floreasca 8, sector 1, Bucarest. Teléfono: +40 21 599 23 00 / +40 31 620 05 00. Principal hospital de urgencias del país."
+   },
+   {
+    "kind": "item",
+    "text": "Spitalul Universitar de Urgență București. Splaiul Independenței 169, sector 5, Bucarest. Teléfono: +40 21 318 05 19."
+   },
+   {
+    "kind": "item",
+    "text": "Spitalul Clinic de Urgență «Bagdasar-Arseni». Șos. Berceni 12, sector 4, Bucarest. Teléfono: +40 21 334 30 25. Referencia en neurocirugía y politraumatismos."
+   },
+   {
+    "kind": "item",
+    "text": "Institutul Național de Boli Infecțioase «Prof. Dr. Matei Balș». Str. Dr. Calistrat Grozovici 1, sector 2, Bucarest. Teléfono: +40 21 201 09 80. Enfermedades infecciosas y vacunación antirrábica."
+   },
+   {
+    "kind": "item",
+    "text": "Spitalul Clinic de Urgență pentru Copii «Grigore Alexandrescu». Bd. Iancu de Hunedoara 30-32, sector 1, Bucarest. Teléfono: +40 21 316 93 66. Urgencias pediátricas."
+   },
+   {
+    "kind": "heading",
+    "text": "Riesgos sanitarios y vacunación"
+   },
+   {
+    "kind": "text",
+    "text": "Rumanía ha registrado en los últimos años el mayor número de casos de sarampión de la Unión Europea, con más de 35.000 casos confirmados y 30 fallecimientos entre 2023 y 2025, según el Instituto Nacional de Salud Pública."
+   },
+   {
+    "kind": "text",
+    "text": "Las autoridades dieron por concluida en septiembre de 2024 la epidemia nacional declarada en diciembre de 2023, pero el país sigue notificando casos, con una tasa que en el último año casi triplica la media europea. Se recomienda encarecidamente a todos los viajeros verificar antes del desplazamiento que disponen de la pauta completa de vacunación con triple vírica (sarampión, rubéola y parotiditis) y, en caso contrario, consultar a su médico de atención primaria. La recomendación es especialmente relevante para los menores, las personas nacidas después de 1970 sin antecedentes de vacunación o enfermedad y las mujeres en edad fértil."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda asimismo mantener actualizado el calendario oficial de vacunaciones y, en particular, la vacunación frente al tétanos. Puede valorarse con el médico la vacunación frente a la hepatitis A y B en estancias prolongadas, y frente a la encefalitis transmitida por garrapatas en caso de actividades al aire libre en zonas boscosas o de montaña. Entre la primavera y el otoño se registran en todo el país casos de fiebre del Nilo Occidental, transmitida por mosquitos y para la que no existe vacuna, por lo que conviene protegerse frente a sus picaduras. En caso de mordedura de animal, debe acudirse de inmediato a un centro sanitario para valorar la profilaxis antirrábica."
+   },
+   {
+    "kind": "text",
+    "text": "Las farmacias suelen estar bien provistas. Algunos medicamentos solo se dispensan con receta. Se aconseja que, en caso de seguir un tratamiento específico, se lleve suficiente medicación en el equipaje de mano, junto con el informe médico o la receta, para evitar problemas en caso de extravío del equipaje o de no encontrar el tratamiento en las farmacias rumanas."
+   },
+   {
+    "kind": "text",
+    "text": "El agua de la red es potable en las ciudades, si bien, para consumos prolongados y a fin de evitar trastornos gastrointestinales, es preferible beber agua embotellada."
+   },
+   {
+    "kind": "text",
+    "text": "Puede obtenerse información sanitaria adicional en el portal de Sanidad Exterior del Ministerio de Sanidad y en el de la Organización Mundial de la Salud."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "No se exige ninguna vacuna como requisito de entrada en Rumanía."
+   },
+   {
+    "kind": "text",
+    "text": "Las vacunaciones recomendadas por motivos sanitarios, que no condicionan la entrada, se detallan en el apartado de Sanidad. Para más información puede consultarse la página de recomendaciones sanitarias por países del Ministerio de Sanidad y la de la Organización Mundial de la Salud."
+   }
+  ]
+ }
+}

@@ -1,0 +1,209 @@
+{
+ "iso": "CL",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Chile",
+  "updated": "2026-09-04",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS."
+   },
+   {
+    "kind": "heading",
+    "text": "AVISO IMPORTANTE"
+   },
+   {
+    "kind": "text",
+    "text": "Recomendaciones de seguridad para el alojamiento de estudiantes"
+   },
+   {
+    "kind": "text",
+    "text": "Si usted es un estudiante de intercambio, le recordamos importancia de verificar minuciosamente las plataformas, páginas web o corredurías a través de las cuales se gestiona el alquiler de viviendas o habitaciones."
+   },
+   {
+    "kind": "text",
+    "text": "Se han detectado diversas incidencias y problemas, incluso estafas, con intermediarios no autorizados o plataformas poco fiables, que han afectado muy negativamente a los estudiantes."
+   },
+   {
+    "kind": "text",
+    "text": "Para evitar situaciones de vulnerabilidad, se aconseja encarecidamente actuar con cautela y seguir estas pautas básicas de prevención:"
+   },
+   {
+    "kind": "text",
+    "text": "•Verificar la reputación: Busque opiniones, valoraciones independientes y reseñas en internet sobre la página web o la correduría antes de facilitar cualquier dato personal."
+   },
+   {
+    "kind": "text",
+    "text": "•Comprobar la identidad: Asegúrese de que la empresa detrás de la web cuenta con un soporte físico, datos fiscales claros, un teléfono de contacto operativo y canales de atención reales."
+   },
+   {
+    "kind": "text",
+    "text": "•Desconfiar de las urgencias: No se deje presionar por mensajes que exijan pagos inmediatos para \"no perder la reserva\" en plataformas que no conozca."
+   },
+   {
+    "kind": "text",
+    "text": "•Pagos seguros: Evitar enviar dinero en efectivo o realizar transferencias bancarias directas a cuentas particulares si la plataforma o correduría no ofrece un sistema de pago intermedio o garantías legales claras."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de recomendaciones de viaje."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "A) ASISTENCIA SANITARIA:"
+   },
+   {
+    "kind": "text",
+    "text": "En Chile hay asistencia sanitaria privada y pública. Esta última está atribuida al Fondo Nacional de Salud (FONASA), mientras que la privada es gestionada por la Instituciones de Salud Privadas (ISAPRES), las cuales disponen de diferentes planes de salud con distintos precios. El asegurado puede aportar cantidades suplementarias mensualmente para mejorar su plan de salud."
+   },
+   {
+    "kind": "text",
+    "text": "Todas las prestaciones tienen “copago establecido\", excepto en los tramos de FONASA para personas sin recursos o con escasos recursos."
+   },
+   {
+    "kind": "text",
+    "text": "La cotización legal para salud la deben efectuar obligatoriamente los trabajadores y pensionados para financiar las prestaciones de salud. Las cotizaciones para salud de los afiliados al FONASA y a una ISAPRE deberán ser declaradas y pagadas en dicha institución por el empleador, entidad encargada del pago de la pensión, trabajador independiente o imponente voluntario, según sea el caso."
+   },
+   {
+    "kind": "heading",
+    "text": "Convenio de Seguridad Social España-Chile"
+   },
+   {
+    "kind": "text",
+    "text": "Los ciudadanos españoles afiliados a la Seguridad Social de nuestro país, pueden hacer uso de las prestaciones sanitarias incluidas en el Convenio bilateral de Seguridad Social España-Chile."
+   },
+   {
+    "kind": "text",
+    "text": "Tanto si va a desplazarse temporalmente como si pretende trasladar su residencia a Chile, podrá exportar el derecho a asistencia sanitaria, si lo tiene reconocido en España como trabajador, pensionista o beneficiario de los anteriores y tiene nacionalidad española o chilena."
+   },
+   {
+    "kind": "text",
+    "text": "En ningún caso podrá exportar el derecho si es pensionista en la modalidad no contributiva, ha agotado la prestación o el subsidio de desempleo, es perceptor de la Renta Activa de Inserción, asegurado por límite de rentas, titular del Seguro Escolar, pensionista retornado, afectado por el Síndrome Tóxico, perceptor de la LISMI, o familiar residente en España de asegurados en otro Estado."
+   },
+   {
+    "kind": "text",
+    "text": "Para recibir prestaciones sanitarias en Chile, deberá solicitar en los Centros de Atención e Información de la Seguridad Social (CAISS), el formulario que corresponda según la situación de que se trate con el fin de que se emita documento acreditativo del derecho a asistencia sanitaria pública chilena. FONASA, a su vez, deberá validarlo para que quede registrado en el sistema. Este trámite debe realizarse antes de acudir a cualquier hospital para que tenga efecto el convenio."
+   },
+   {
+    "kind": "text",
+    "text": "Las prestaciones sanitarias se recibirán en igualdad de condiciones con los asegurados en Chile. La cobertura sanitaria general para los extranjeros se limita a las urgencias en establecimientos públicos. Más información en www.minsal.cl y llamando al 600 360 7777, Ministerio de Salud de Chile."
+   },
+   {
+    "kind": "heading",
+    "text": "B) PRINCIPALES HOSPITALES"
+   },
+   {
+    "kind": "text",
+    "text": "Los hospitales privados son de excelente calidad, pero de costo elevado si no se dispone de una cobertura de seguro concertada con alguno de ellos. Entre ellos, en Santiago destacan los siguientes:"
+   },
+   {
+    "kind": "text",
+    "text": "• Clínica Alemana: (56 2) 2210 1111"
+   },
+   {
+    "kind": "text",
+    "text": "• Clínica Las Condes: (56 2) 2610 4000"
+   },
+   {
+    "kind": "text",
+    "text": "• Clínica Santa María: (56 2) 2913 0000"
+   },
+   {
+    "kind": "text",
+    "text": "• Indisa: (56 2) 2362 5555"
+   },
+   {
+    "kind": "text",
+    "text": "Conviene tener en cuenta que dada la geografía de Chile la asistencia sanitaria en sus regiones más remotas puede presentar carencias severas o incluso no ser accesible."
+   },
+   {
+    "kind": "heading",
+    "text": "C) PRECAUCIONES SANITARIAS"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda hacer uso de repelentes, mosquiteras y ropa clara si se viaja a Isla de Pascua, único lugar hasta la fecha en Chile donde se ha tenido conocimiento de la existencia del mosquito aedes, transmisor de zika y de dengue. Se recomienda asimismo que las mujeres embarazadas extremen las precauciones si deben viajar a esta isla."
+   },
+   {
+    "kind": "text",
+    "text": "Se han incrementado los casos de infección por hantavirus provocados por el ratón silvestre de cola larga, fundamentalmente en zonas rurales."
+   },
+   {
+    "kind": "text",
+    "text": "El agua corriente no presenta problemas de potabilidad."
+   },
+   {
+    "kind": "text",
+    "text": "Chile no enfrenta, en la actualidad, riesgos sanitarios que no puedan atenderse siguiendo recomendaciones ordinarias de prudencia."
+   },
+   {
+    "kind": "text",
+    "text": "En Santiago la contaminación ambiental es muy alta, desde finales de abril a primeros de septiembre. Es muy aconsejable utilizar protector solar para actividades al aire libre siempre."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas:"
+   },
+   {
+    "kind": "text",
+    "text": "Obligatorias: Ninguna."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: Ninguna."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": []
+ }
+}

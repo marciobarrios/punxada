@@ -1,0 +1,113 @@
+{
+ "iso": "SC",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": 0,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from countries with risk of yellow fever transmission, and for travellers having transited through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Seychelles",
+  "updated": "2026-07-28",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "heading",
+    "text": "Situación política y de seguridad"
+   },
+   {
+    "kind": "text",
+    "text": "En los últimos años, varias embarcaciones de diversas nacionalidades han sido objeto de ataques de piratas en aguas territoriales de Seychelles, con toma de rehenes. Ante la amenaza que constituyen estos ataques para la seguridad de la navegación por el archipiélago, se desaconseja la navegación en aguas de la Zona Económica Exclusiva de Seychelles (consulte el apartado de “Seguridad”)."
+   },
+   {
+    "kind": "text",
+    "text": "La Embajada de España en Etiopía está acreditada ante la República de Seychelles, aunque existe un Consulado Honorario en Seychelles. Si requiere asistencia consular, consulte los números de contacto en la sección “Dirección y teléfonos de interés” de esta página. Debe tener en cuenta que la posibilidad de asistencia en Seychelles por parte de la Embajada de España en Etiopía y del Consulado Honorario es limitada."
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono de emergencia consular: +251 911 219 403 (línea de emergencia disponible las 24 horas del día exclusivamente para aquellos ciudadanos españoles bajo situaciones graves y urgentes)."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "Obligatorias: las autoridades locales pueden exigir el certificado de vacunación contra la fiebre amarilla. Se exige a los viajeros mayores de un año que procedan de zonas de riesgo, incluyendo los pasajeros que hayan efectuado escalas aéreas en terceros países. Igualmente, para viajeros provenientes de zonas donde la poliomielitis sea endémica o epidémica podrá exigirse un certificado de vacunación."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: Es conveniente tener actualizado el calendario oficial de vacunaciones. Pueden ser recomendables otras vacunas, cuya prescripción deberá realizarse de forma personalizada en cualquiera de los Centros de Vacunación Internacional autorizados. Se recomienda actualizar la vacunación de difteria, tétanos y poliomielitis y, en niños, contra rubéola, paperas y sarampión. También son deseables las vacunas antituberculosas y antivirales contra la hepatitis A y B así como la vacuna contra el chikungunya y el dengue."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Servicios médicos y hospitalarios: los servicios médicos y hospitalarios son limitados y se encuentran centralizados principalmente en la capital del país, Victoria. Esto puede comportar un importante riesgo en el caso de sufrir un accidente de tráfico u otra emergencia médica grave -particularmente cuando se producen fuera de la isla principal, Mahe-, ya que es difícil que el accidentado en estado grave pueda acceder a la atención médica requerida en el tiempo necesario."
+   },
+   {
+    "kind": "text",
+    "text": "Seguro médico con repatriación aérea medicalizada: se recomienda viajar siempre con un seguro de viaje que cubra todos los gastos médicos durante la estancia en el país y que, en todo caso, incluya la repatriación aérea medicalizada a España o a un tercer país. En caso de no disponer de un seguro de asistencia médica y precisar atención medicalizada, las autoridades de Seychelles deniegan la atención médica al paciente, incluso en casos de urgencia vital."
+   },
+   {
+    "kind": "text",
+    "text": "Enfermedades gastrointestinales: cabe señalar que las enfermedades más comunes entre viajeros y expatriados son las gastrointestinales. Debe tenerse especial precaución con los alimentos y el agua que se ingiere. Se recomienda consumir agua mineral embotellada y lavar frutas y verduras con agua potable."
+   },
+   {
+    "kind": "text",
+    "text": "Enfermedades tropicales: aunque en los últimos años no han vuelto a detectarse focos de relevancia de las enfermedades tropicales Chikungunya y Dengue, conviene evitar, en la medida de lo posible, las picaduras de mosquitos infectados a través del uso de repelentes, particularmente durante la salida y la puesta del sol."
+   },
+   {
+    "kind": "text",
+    "text": "Otros: a estos riesgos se suman otros derivados de las condiciones climáticas severas en todas las zonas del país que pueden suponer un riesgo grave para la salud de determinadas personas (golpes de calor, hipotermia, etc.). Conviene igualmente traer sus propios productos de protección solar y medicinas debido a la puntual escasez y los altos precios de estos productos en las islas."
+   }
+  ],
+  "entry": []
+ }
+}

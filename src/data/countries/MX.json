@@ -1,0 +1,215 @@
+{
+ "iso": "MX",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "Malaria risk due almost exclusively to P. vivax exists intermittently throughout the year in some rural areas that are not often visited by tourists. These areas are located in the states of Campeche, Chiapas, Chihuahua and Sinaloa. WHO recommended prevention in risk areas: A",
+  "level": "bites",
+  "types": [
+   "A"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=M%C3%A9xico",
+  "updated": "2026-11-18",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "SE RECOMIENDA VIAJAR CON EXTREMA PRECAUCIÓN Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de estas Recomendaciones de viaje."
+   },
+   {
+    "kind": "heading",
+    "text": "Riesgos naturales"
+   },
+   {
+    "kind": "text",
+    "text": "Debido a su situación geográfica, México es un país sujeto a diversos riesgos derivados de fenómenos naturales, entre los que destacan los huracanes, los seísmos y las erupciones volcánicas."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información sobre los riesgos asociados a los fenómenos naturales, se recomienda leer el apartado “OTROS\" de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "heading",
+    "text": "Salud"
+   },
+   {
+    "kind": "text",
+    "text": "Es necesario prestar atención a determinadas enfermedades presentes en el país como los virus del Dengue, el Chikungunya y el Zika. Para más información se recomienda leer el apartado de SANIDAD."
+   },
+   {
+    "kind": "text",
+    "text": "No existe convenio de seguridad social con México en materia de atención sanitaria, por lo que ES IMPRESCINDIBLE VIAJAR CON SEGURO MÉDICO, lo más amplio posible si se desea contar con una cobertura médica similar a la española. Se recomienda leer el apartado de SANIDAD."
+   },
+   {
+    "kind": "heading",
+    "text": "Seguridad"
+   },
+   {
+    "kind": "text",
+    "text": "La situación de inseguridad que atraviesa México, especialmente, pero no únicamente, en los estados del norte del país, debe ser tenida en cuenta por quienes tengan previsto viajar a este país y por los ciudadanos españoles residentes en el mismo. Más información en el apartado SEGURIDAD."
+   },
+   {
+    "kind": "heading",
+    "text": "Visados"
+   },
+   {
+    "kind": "text",
+    "text": "Las personas que viajen por motivos turísticos a México no requieren de visado. No obstante, tanto en éste y, particularmente en los demás casos de desplazamientos a México, se sugiere leer cuidadosamente el apartado DOCUMENTACIÓN Y VISADOS."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "La atención sanitaria en el país es desigual."
+   },
+   {
+    "kind": "text",
+    "text": "La atención médica privada es cara, siendo habitual que se requiera un depósito previo, incluso disponiendo de un seguro médico. Posteriormente, corresponde a la compañía aseguradora reembolsar al interesado los gastos ya pagados. Es por ello ABSOLUTAMENTE INDISPENSABLE VIAJAR PROVISTO DE UN SEGURO LO MÁS AMPLIO POSIBLE, con cobertura extensiva de gastos médicos durante toda la estancia y que incluya la repatriación o evacuación médica a España."
+   },
+   {
+    "kind": "text",
+    "text": "En México, los turistas españoles no están cubiertos por la seguridad social española. Se recuerda que el viaje se realiza siempre por cuenta y riesgo del viajero, y que todos los gastos derivados de la hospitalización, la repatriación de heridos o el traslado de cadáveres corren a cargo del particular."
+   },
+   {
+    "kind": "text",
+    "text": "Existen buenos hospitales privados en las capitales de los Estados y principales ciudades. En el caso de Ciudad de México hay varios hospitales privados con excelente equipamiento y cuadros médicos (aunque caros): Hospital Español, Hospitales Ángeles, Hospital Inglés (o ABC). En Monterrey, se recomienda acudir a Christus Muguerza, San José, OCA y Zambrano."
+   },
+   {
+    "kind": "text",
+    "text": "En el caso de Cancún y zonas turísticas próximas, el hospital privado recomendado es Hospitén."
+   },
+   {
+    "kind": "text",
+    "text": "En Guadalajara, los hospitales recomendados son: San Javier, Puerta de Hierro, San José Valle Real y Los Ángeles del Carmen."
+   },
+   {
+    "kind": "text",
+    "text": "En general, las condiciones sanitarias en el país son relativamente buenas, si bien se recomienda beber siempre agua embotellada, evitar las comidas en puestos callejeros y desinfectar bien frutas y verduras."
+   },
+   {
+    "kind": "text",
+    "text": "En Ciudad de México y Monterrey se presentan con frecuencia elevados índices de contaminación atmosférica."
+   },
+   {
+    "kind": "text",
+    "text": "La Ciudad de México se encuentra a unos 2.300 metros sobre el nivel del mar, lo que puede afectar a personas que sufren cardiopatías o afecciones respiratorias."
+   },
+   {
+    "kind": "text",
+    "text": "Ante situaciones graves y problemas específicos que pueda encontrar en México, puede dirigirse a los siguientes correos:"
+   },
+   {
+    "kind": "text",
+    "text": "Consulado General de España en Ciudad de México:"
+   },
+   {
+    "kind": "text",
+    "text": "cog.mexico.info@maec.es"
+   },
+   {
+    "kind": "text",
+    "text": "Consulado General de España en Guadalajara: cog.guadalajara@maec.es"
+   },
+   {
+    "kind": "text",
+    "text": "Consulado General de España en Monterrey: cg.monterrey@maec.es"
+   },
+   {
+    "kind": "heading",
+    "text": "Zika, Chikungunya y Dengue"
+   },
+   {
+    "kind": "text",
+    "text": "Las infecciones por los virus del Dengue, el Chikungunya y el Zika, sobre todo durante los meses de más calor y lluvias, pueden darse en gran parte de los países americanos. No son normalmente enfermedades mortales, aunque implican riesgos diversos, en especial para personas con su sistema inmunológico debilitado, embarazadas, niños o ancianos."
+   },
+   {
+    "kind": "text",
+    "text": "En México incide especialmente en época de lluvias (mayo a noviembre), especialmente en los estados de Chiapas, Oaxaca, Guerrero, Tabasco y Veracruz, y menos intensamente en Nuevo León, Jalisco, Michoacán, Yucatán, Nayarit y Sinaloa."
+   },
+   {
+    "kind": "text",
+    "text": "La OMS ha alertado sobre riesgos en la salud del feto en caso de que embarazadas contraigan el Zika y existen evidencias de su transmisión por vía sexual. Para más información, recomendamos consultar la web de la OMS y la página de Sanidad Exterior del Ministerio de Sanidad, y que se tengan en cuentas medidas de prevención y autoprotección, tales como:"
+   },
+   {
+    "kind": "text",
+    "text": "Utilizar camisas de manga larga y pantalones largos."
+   },
+   {
+    "kind": "text",
+    "text": "Utilizar repelentes de insectos"
+   },
+   {
+    "kind": "text",
+    "text": "Evitar lugares y horarios propensos a la proliferación de mosquitos en la medida de lo posible."
+   },
+   {
+    "kind": "text",
+    "text": "Tapar todo recipiente en el que se almacene agua y botellas de refrescos."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "•Obligatorias: Ninguna"
+   },
+   {
+    "kind": "text",
+    "text": "•Recomendadas: Ninguna"
+   }
+  ]
+ }
+}

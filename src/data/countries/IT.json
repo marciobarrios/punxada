@@ -1,0 +1,136 @@
+{
+ "iso": "IT",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Italia",
+  "updated": "2026-12-23",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Italia tiene regiones con riesgo sísmico importante. Es recomendable consultar atentamente la información de Protección Civil antes de realizar el viaje, especialmente si viaja a las regiones de Umbría, Lacio, Las Marcas, Los Abruzos y Campania."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Con carácter general, los viajeros son responsables de las eventuales consecuencias de su decisión de viajar. La capacidad del Ministerio de Asuntos Exteriores, Unión Europea y Cooperación y de la red de Embajadas y Consulados de España de prestar asistencia consular de emergencia es limitada, se aplica exclusivamente a viajeros españoles en el exterior y no puede, en ningún caso, suplir las capacidades de otros sistemas nacionales de salud, exigir excepciones a las normativas de terceros países, facilitar o sufragar la eventual prolongación de estancias en el exterior, sean voluntarias o forzosas, ni reemplazar el funcionamiento de las agencias de viajes o de las compañías de transporte."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Riesgos sanitarios y Sistema de salud italiano: Italia dispone de un sistema de salud avanzado y no presenta riesgos sanitarios distintos de los registrados en España."
+   },
+   {
+    "kind": "text",
+    "text": "Tarjeta Sanitaria Europea: Se recomienda a quienes vayan a viajar a Italia que soliciten la Tarjeta Sanitaria Europea. La Tarjeta Sanitaria Europea (TSE) es un documento que acredita el derecho de la persona titular de la misma a obtener atención médica durante cualquier estancia temporal en los países de la Unión Europea, Espacio Económico Europeo, Reino Unido o Suiza. Su validez está indicada en la propia TSE y suele ser de 2 años."
+   },
+   {
+    "kind": "text",
+    "text": "La TSE puede cubrir cualquier viaje que hagamos por motivos de trabajo, estudios o turismo, pero no tendrá validez si el viaje se efectúa con la única intención de recibir asistencia sanitaria. Presentando la Tarjeta Sanitaria Europea, se tiene derecho a recibir atención médica pública en Italia, con las mismas condiciones, prestaciones y, eventualmente, el mismo coste que los ciudadanos asegurados de ese mismo país. La TSE, por tanto, no garantiza la total gratuidad de los tratamientos médicos en Italia. Las prestaciones médicas gratuitas en Italia operan en los ámbitos de la Medicina general y Pediatría; Urgencias y Emergencias; Hospitalización en caso de emergencias o necesidades médicas críticas, y Maternidad y Pediatría, aunque no todas las prestaciones en estos ámbitos son gratuitas."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información sobre prestaciones sanitarias cubiertas y los posibles copagos (ticket) según la normativa vigente en Italia, consulta aquí."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de encontrarse ya en Italia sin la tarjeta, se puede solicitar un certificado provisional sustitutorio siguiendo las indicaciones del siguiente enlace: Tarjeta sanitaria europea y certificado provisional sustitutorio."
+   },
+   {
+    "kind": "text",
+    "text": "Seguro: la TSE no cubre una atención médica privada o los costes de regreso al país de origen en caso de enfermedad o accidente, que tienen que ser abonados en su caso por el propio interesado. Por esta razón, se recuerda la importancia de contratar un seguro de viaje que cubra estas contingencias."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de viajeros en cruceos que toquen o arriben a puertos italianos es altamente recomendable que gocen de un seguro de cobertura de repatriación medicalizada, ya que, en caso de siniestro a bordo, serán desembarcados para ser tratados en el puerto más próximo y no se garantiza habitualmente por las compañías navieras, ni sus seguros, su regreso convaleciente al punto de origen de dicho viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Covid-19: No hay en vigor medidas restrictivas, pero se mantienen, en forma de recomendaciones, una serie de medidas para la contención de su difusión (Normativa circular 25613 del Ministerio de Sanidad de 11 de agosto de 2023) para aquellas personas con diagnóstico confirmado de Covid-19."
+   },
+   {
+    "kind": "text",
+    "text": "Para mayor información se recomienda también remitirse a las siguientes páginas web:"
+   },
+   {
+    "kind": "text",
+    "text": "Consulado General de España en Roma"
+   },
+   {
+    "kind": "text",
+    "text": "Consulado General de España en Milán"
+   },
+   {
+    "kind": "text",
+    "text": "Consulado General de España en Nápoles"
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Ninguna."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Ninguna."
+   },
+   {
+    "kind": "text",
+    "text": "Es conveniente tener actualizado el calendario oficial de vacunaciones. Pueden ser recomendables otras vacunas, cuya prescripción deberá realizarse de forma personalizada en cualquiera de los Centros de Vacunación Internacional autorizados."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, puede consultarse la web del Ministerio de Sanidad"
+   }
+  ]
+ }
+}

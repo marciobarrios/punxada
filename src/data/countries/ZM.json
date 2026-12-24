@@ -1,0 +1,178 @@
+{
+ "iso": "ZM",
+ "malaria": {
+  "year": 2018,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": true
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": 12,
+  "advice": "rarely",
+  "atRisk": false,
+  "year": 2018,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: in general, no Generally not recommended for travellers going to the following areas: the entire North West and Western provinces. Not recommended for all other areas not listed above."
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "cholera",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta indicada en viajeros con alto riesgo, sanitarios y personal de ayuda humanitaria y en estrecho contacto con la población."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Zambia",
+  "updated": "2026-06-09",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "heading",
+    "text": "Entrada en Zambia"
+   },
+   {
+    "kind": "text",
+    "text": "Antes de viajar a Zambia se recomienda registrarse en el “Registro de viajeros” de la página web del Ministerio de Asuntos Exteriores, Unión Europea y Cooperación, además de ponerse en contacto con la Embajada de España en Harare (emb.harare@maec.es ), con objeto de informar sobre las fechas e itinerario previsto, así como de facilitar un teléfono de contacto."
+   },
+   {
+    "kind": "heading",
+    "text": "Visados"
+   },
+   {
+    "kind": "text",
+    "text": "Para entrar en Zambia no se necesita visado."
+   },
+   {
+    "kind": "heading",
+    "text": "Sanidad"
+   },
+   {
+    "kind": "text",
+    "text": "Antes de viajar a Zambia, se recomienda la contratación de seguro médico."
+   },
+   {
+    "kind": "text",
+    "text": "Ante el brote de ébola declarado en la región, las autoridades zambianas han reforzado las medidas de vigilancia sanitaria, especialmente en los puntos fronterizos con República Democrática del Congo y Angola. Aunque actualmente no se han detectado casos en Zambia, se recomienda seguir las indicaciones de las autoridades sanitarias locales, extremar las medidas de higiene y consultar las actualizaciones de la Organización Mundial de la Salud (OMS) antes y durante el viaje."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de traer medicamentos para uso personal, se recomienda traer la prescripción médica con la consiguiente traducción para evitar sorpresas en el aeropuerto."
+   },
+   {
+    "kind": "text",
+    "text": "Hay malaria en zonas de baja altitud, especialmente, durante la época de lluvias (de noviembre a abril). Por ello, se recomienda consultar antes del viaje la página web del Ministerio de Sanidad."
+   },
+   {
+    "kind": "heading",
+    "text": "Seguridad"
+   },
+   {
+    "kind": "text",
+    "text": "En agosto de 2026 se celebrarán elecciones generales en Zambia, por lo que se aconseja extremar las precauciones, evitando aglomeraciones y manifestaciones que puedan resultar un riesgo para la seguridad."
+   },
+   {
+    "kind": "text",
+    "text": "Conviene extremar las precauciones contra robos y fraudes, especialmente en aeropuertos y estaciones de autobuses en ciudades como Lusaka y Livingstone."
+   },
+   {
+    "kind": "text",
+    "text": "Debido al deterioro de las carreteras en ciudades y centros urbanos, y a las malas prácticas de circulación, se recomienda extremar las precauciones y no conducir de noche."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Ante el brote de ébola declarado en la región, las autoridades zambianas han reforzado las medidas de vigilancia sanitaria, especialmente en los puntos fronterizos con República Democrática del Congo y Angola. Aunque actualmente no se han detectado casos en Zambia, se recomienda seguir las indicaciones de las autoridades sanitarias locales, extremar las medidas de higiene y consultar las actualizaciones de la Organización Mundial de la Salud (OMS) antes y durante el viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias del país son muy precarias y el sistema público de salud es muy deficiente, tanto por la carencia de medios como de personal cualificado. La atención médica y hospitalaria sólo es recomendable para dolencias menores; para el resto de los casos es preferible acudir a una clínica privada (como Premium medical Services, CrossRoads Medical Center, etc.)."
+   },
+   {
+    "kind": "text",
+    "text": "La atención médica privada se paga por adelantado. Por eso, se recomienda llevar dinero en efectivo (dólares americanos) en previsión de que no acepten tarjetas internacionales de crédito/débito. Para evitar sorpresas, se recomienda viajar con un seguro médico de amplia cobertura que incluya traslado de emergencia a otro país."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de emergencia médica se recomienda llamar a MARS (Medical Air Rescue Services): (+265) 123 66 44."
+   },
+   {
+    "kind": "text",
+    "text": "Aunque el agua oficialmente es potable, se recomienda beber agua embotellada y evitar el agua del grifo."
+   },
+   {
+    "kind": "text",
+    "text": "En relación con las vacunas, no se exige la cartilla internacional de vacunación pero, en caso de viajar desde alguno de los países con riesgo de transmisión de la fiebre amarilla –excepto en el caso de los bebés menores de un año--, le podrán solicitar el certificado de vacunación correspondiente."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, puede consultarse la página web del Ministerio de Sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "Del mismo modo, se recomienda visitar la página web relativa a Zambia de la Organización Mundial de la Salud."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "No se exige certificado de enfermedades tropicales (“cartilla amarilla”), si bien es recomendable la vacunación de algunas de ellas."
+   },
+   {
+    "kind": "item",
+    "text": "Obligatorias: Ninguna. Sin embargo, todos aquellos que viajen desde alguno de los países con riesgo de transmisión de la fiebre amarilla –excepto en el caso de los bebés menores de un año--, deberán presentar el certificado de vacunación correspondiente."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Cólera (vacuna oral), tifus, tétanos-difteria y hepatitis A. La prescripción de estas vacunas deberá realizarse de forma personalizada en cualquiera de los Centros de Vacunación Internacional autorizados en España. Se recomienda consultar los servicios de Sanidad Exterior de la respectiva Comunidad Autónoma, así como la página web del Ministerio de Sanidad."
+   }
+  ]
+ }
+}

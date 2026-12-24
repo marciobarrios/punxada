@@ -1,0 +1,87 @@
+{
+ "iso": "TV",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2019,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Tuvalu",
+  "updated": "2026-12-22",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Los vuelos disponibles con destino a Tuvalu desde Fiyi son escasos. Las aerolíneas que operan en lso Estados insulares del Pacífico cancelan o retrasan frecuentemente sus vuelos. Es importante tener esto en cuenta a la hora de preparar itinerarios, que deberán incluir cierto grado de flexibilidad ante cancelaciones o retrasos imprevistos."
+   },
+   {
+    "kind": "text",
+    "text": "Es aconsejable que los viajeros informen al Consulado General de España en Sídney de su estancia en este país (ver abajo, Direcciones y teléfonos de interés)."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Debe tenerse en cuenta que el dengue está presente en Tuvalu."
+   },
+   {
+    "kind": "text",
+    "text": "Las prestaciones sanitarias tienen las limitaciones de un país de escasa población y dimensiones y muy aislado. En todas las Islas del Pacífico es imprescindible contratar un seguro médico de viaje de amplia cobertura y que incluya gastos de repatriación."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "Obligatorias: Ninguna."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: Ninguna."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": []
+ }
+}

@@ -1,0 +1,217 @@
+{
+ "iso": "MW",
+ "malaria": {
+  "year": 2018,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": true
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "cholera",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta indicada en viajeros con alto riesgo, sanitarios y personal de ayuda humanitaria y en estrecho contacto con la población."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "schistosomiasis",
+   "quote": "Esquistosomiasis: Se adquiere por contacto con agua dulce que contiene larvas que penetran en la piel. Riesgo para el viajero: al nadar, lavar, vadear en aguas dulces contaminadas. Precauciones: Evitar el contacto directo con agua dulce potencialmente contaminada. En caso de exposición accidental, secar enérgicamente la piel."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Malawi",
+  "updated": "2026-06-09",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "heading",
+    "text": "Entrada en Malawi"
+   },
+   {
+    "kind": "text",
+    "text": "Antes de viajar a Malaui se recomienda registrarse en el “Registro de viajeros” de la página web del Ministerio de Asuntos Exteriores, Unión Europea y Cooperación, además de ponerse en contacto con la Embajada de España en Harare (emb.harare@maec.es), con objeto de informar sobre las fechas e itinerario previsto, así como de facilitar un teléfono de contacto."
+   },
+   {
+    "kind": "heading",
+    "text": "Visados"
+   },
+   {
+    "kind": "text",
+    "text": "Para entrar en Malaui es necesario visado. El precio del visado es de US$50 para una única entrada. Puede sacarse online a través de la siguiente página web. El pago es con tarjeta y el sistema en ocasiones da problemas."
+   },
+   {
+    "kind": "text",
+    "text": "IMPORTANTE Los viajeros españoles que vayan a realizar actividades de voluntariado con ONG necesitan un permiso de trabajo previo a su llegada. Pueden consultar los requisitos en el siguiente link."
+   },
+   {
+    "kind": "text",
+    "text": "No disponer de este permiso constituye un delito en Malaui y puede conllevar la detención o expulsión del voluntario, así como consecuencias negativas para la ONG."
+   },
+   {
+    "kind": "heading",
+    "text": "Introducción de material para donación o distribución"
+   },
+   {
+    "kind": "text",
+    "text": "Los viajeros que transporten material escolar, medicamentos u otros bienes destinados a donación, distribución o uso por terceros deben informarse previamente sobre los requisitos aduaneros aplicables. Las autoridades aduaneras pueden exigir documentación acreditativa del destino de dichos bienes, así como el pago de aranceles e impuestos de importación. La introducción de cantidades que excedan claramente el uso personal puede dar lugar a inspecciones aduaneras, retenciones temporales o la exigencia de los correspondientes trámites de importación."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunación"
+   },
+   {
+    "kind": "text",
+    "text": "No se exige el certificado de vacunación si bien es recomendable vacunarse contra algunas enfermedades (ver apartado “Vacunas”)."
+   },
+   {
+    "kind": "heading",
+    "text": "Sanidad"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda consultar la evolución de la situación epidemiológica regional, especialmente en relación con brotes de enfermedades hemorrágicas víricas en países vecinos."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de viajar a Malaui, se recomienda la contratación de un seguro médico que cubra repatriaciones, ya que ante enfermedades o traumatismos graves suele ser necesaria la evacuación a Sudáfrica."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de traer medicamentos para uso personal, se recomienda traer la prescripción médica con la consiguiente traducción, para evitar sorpresas en el aeropuerto."
+   },
+   {
+    "kind": "text",
+    "text": "Hay malaria en casi todo el país, especialmente, durante la época de lluvias (de noviembre a abril). Por ello, se recomienda consultar antes del viaje la página web del Ministerio de Sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "Más información en el apartado “Sanidad\"."
+   },
+   {
+    "kind": "heading",
+    "text": "Seguridad"
+   },
+   {
+    "kind": "text",
+    "text": "Conviene extremar las precauciones contra robos y fraudes, especialmente en aeropuertos y estaciones de autobuses en ciudades como Lilongüe y Blantyre."
+   },
+   {
+    "kind": "text",
+    "text": "Es previsible el empeoramiento de las calzadas en zonas urbanas y de las carreteras entre ciudades, sobre todo en época de lluvias (de noviembre a abril). En esta época se recomienda extremar las precauciones."
+   },
+   {
+    "kind": "text",
+    "text": "Debido al mal estado o a la ausencia de alumbrado público, se recomienda no conducir de noche."
+   },
+   {
+    "kind": "text",
+    "text": "Asimismo se recomienda evitar manifestaciones, actos o concentraciones políticas, así como fotografiar a las fuerzas de policía o de seguridad. También está expresamente prohibido tomar fotografías de los edificios que albergan instituciones o autoridades públicas –como la Casa del Jefe del Estado, los Ministerios o cárceles."
+   },
+   {
+    "kind": "text",
+    "text": "Podrá encontrar información actualizada en la página web de la Embajada, así como en las cuentas de X (@EmbEspZimbabwe) y Facebook(@Embajada de España en Zimbabue)."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de emergencia consular, el teléfono de la Embajada está disponible 24 horas del día, siete días a la semana: (+263) 772 436 620."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias del país son muy precarias y el sistema público de salud es muy deficiente, tanto por la carencia de medios como de personal cualificado. La atención médica y hospitalaria sólo es recomendable para dolencias menores; para el resto de los casos es preferible acudir a una clínica privada."
+   },
+   {
+    "kind": "text",
+    "text": "La atención médica privada se paga por adelantado. Pese a que actualmente la mayoría de clínicas privadas acepta el pago con tarjeta de débito/crédito internacional, es recomendable llevar también dinero en efectivo (dólares americanos). Para evitar sorpresas, se recomienda viajar con un seguro médico de amplia cobertura que incluya traslado de emergencia a otro país."
+   },
+   {
+    "kind": "text",
+    "text": "Para patologías graves o traumatismos complejos suele ser necesaria la evacuación médica a Sudáfrica."
+   },
+   {
+    "kind": "text",
+    "text": "Aunque el agua oficialmente es potable, se recomienda beber agua embotellada y evitar el agua del grifo."
+   },
+   {
+    "kind": "text",
+    "text": "Hay riesgo de contraer malaria en todo el país y esquistosomiasis (bilharzia) en el lago Malaui. En las zonas de Vwaza Marsh, Bua River y Kasungu se han detectado casos de tripanosomiasis africana provocados por picadura de mosca tse-tsé (enfermedad del sueño)."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, puede consultarse la página web del Ministerio de Sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "Del mismo modo, también puede consultarse la página web de la Organización Mundial de la Salud."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Ninguna. Sin embargo, todas las personas que viajen desde alguno de los países con riesgo de transmisión de la fiebre amarilla –excepto los bebés de menos de un año-- deberán presentar el certificado de vacunación correspondiente."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Cólera (vacuna oral), tifus, tétanos-difteria y hepatitis A. La prescripción de estas vacunas deberá realizarse de forma personalizada en cualquiera de los Centros de Vacunación Internacional autorizados en España. Se recomienda consultar los servicios de Sanidad Exterior de la respectiva Comunidad Autónoma, así como la página web del Ministerio de Sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ]
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "iso": "SE",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "tickEncephalitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda la vacunación de encefalitis por garrapatas en algunas zonas rurales del país, si van a visitar o trabajar en zonas boscosas, campos o pastos, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Suecia",
+  "updated": "2026-12-04",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda, antes de realizar el viaje al extranjero, registrar sus datos en el Registro de viajeros informático de este Ministerio, para facilitar la atención de eventuales situaciones de emergencia o necesidad."
+   },
+   {
+    "kind": "text",
+    "text": "Es muy importante obtener una Tarjeta Sanitaria Europea o un seguro de viaje con cobertura médica para cubrir posibles enfermedades o accidentes, ya que no hay un convenio entre Suecia y España que implique asistencia sanitaria gratuita recíproca."
+   },
+   {
+    "kind": "text",
+    "text": "Se recuerda, si necesita contactar los servicios suecos de emergencias en Suecia, debe llamar al 112."
+   },
+   {
+    "kind": "text",
+    "text": "La legislación sueca en materia de protección de instalaciones sensibles prohíbe expresamente fotografiar, grabar, dibujar o utilizar drones sobre los denominados «objetos protegidos». En el actual contexto de seguridad, las autoridades aplican esta normativa con especial rigor. La prohibición afecta a edificios e instalaciones debidamente protegidos y señalizados, generalmente mediante carteles amarillos. Se recomienda abstenerse de realizar cualquier tipo de registro visual en sus proximidades y, en ningún caso, fotografiar o grabar dichas instalaciones, ya que estas conductas pueden dar lugar a la intervención policial, detención y, en determinados casos, sanciones penales que pueden incluir pena de prisión."
+   },
+   {
+    "kind": "text",
+    "text": "La alerta terrorista oficial se sitúa en un nivel de 3 en una escala de 5."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias en Suecia son muy buenas, sin presencia destacable de enfermedades endémicas. La calidad de los servicios sanitarios y atención médica es buena."
+   },
+   {
+    "kind": "text",
+    "text": "Se subraya la necesidad de obtener una Tarjeta Sanitaria Europea o un seguro de viaje con cobertura médica para cubrir posibles enfermedades o accidentes, ya que no existe convenio específico entre Suecia y España que implique asistencia sanitaria gratuita recíproca, más allá de la legislación de la UE. Tenga presente que los hospitales públicos suecos cobran una media de 240 € por consulta a todo aquel que no presente dicha Tarjeta Sanitaria Europea o un seguro de viaje con cobertura médica. El coste de internamientos o intervenciones puede también llegar a ser muy elevado si no se dispone de éstos."
+   },
+   {
+    "kind": "text",
+    "text": "En verano, especialmente en los meses de junio y julio, la visita al norte del país puede plantear problemas a personas especialmente sensibles a las picaduras de insectos, por lo que se aconseja llevar repelente antimosquitos y ropa que proteja piernas, tobillos y brazos"
+   },
+   {
+    "kind": "text",
+    "text": "En invierno, el duro clima, sobre todo en la mitad norte del país, hace necesario proveerse de ropa y calzado adecuados."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas y riesgos sanitarios"
+   },
+   {
+    "kind": "text",
+    "text": "En verano, especialmente en los meses de junio y julio, la visita al norte del país puede plantear problemas a personas especialmente sensibles a las picaduras de insectos, por lo que se aconseja llevar repelente antimosquitos y ropa que proteja piernas, tobillos y brazos."
+   },
+   {
+    "kind": "text",
+    "text": "En invierno, el duro clima, sobre todo en la mitad norte del país, hace necesario proveerse de ropa y calzado adecuados."
+   },
+   {
+    "kind": "text",
+    "text": "Es recomendable vacunarse contra la encefalitis transmitida por garrapatas (TBE) si se va a pasar tiempo en zonas rurales o boscosas, especialmente en el norte del país."
+   },
+   {
+    "kind": "text",
+    "text": "Prevención frente a las garrapatas: Además de la vacunación contra la TBE, se recomienda adoptar las siguientes medidas preventivas frente a otros riesgos asociados a la picadura de garrapatas, como la enfermedad de Lyme:"
+   },
+   {
+    "kind": "item",
+    "text": "Cubrir brazos y piernas al pasear por zonas forestales o de vegetación alta, especialmente entre abril y octubre."
+   },
+   {
+    "kind": "item",
+    "text": "Aplicar repelente cutáneo en las zonas expuestas."
+   },
+   {
+    "kind": "item",
+    "text": "Revisar minuciosamente el cuerpo al finalizar cualquier excursión por la naturaleza."
+   },
+   {
+    "kind": "item",
+    "text": "En caso de encontrar una garrapata adherida, extraerla con unas pinzas finas lo antes posible y sin rotaciones. Si aparecen síntomas (fiebre, erupciones cutáneas, dolor articular), acudir a un médico."
+   },
+   {
+    "kind": "heading",
+    "text": "Medicamentos y farmacias"
+   },
+   {
+    "kind": "text",
+    "text": "Numerosos medicamentos que en España se dispensan sin receta solo están disponibles con prescripción médica en Suecia. Se recomienda viajar con una cantidad suficiente de los medicamentos habituales y llevar consigo la receta o un informe médico que justifique su posesión en caso de control. Para verificar la legalidad de un medicamento en Suecia, puede consultarse el organismo regulador sueco Läkemedelsverket (lakemedelsverket.se)."
+   },
+   {
+    "kind": "text",
+    "text": "Las farmacias (Apotek) tienen un horario comercial habitual. Las principales ciudades cuentan con farmacias de guardia abiertas fuera de horario regular."
+   },
+   {
+    "kind": "text",
+    "text": "Los viajeros que residan en Suecia en los meses de otoño e invierno (de octubre a marzo aproximadamente) deben tener en cuenta que la escasa horas de luz solar pueden provocar una reducción significativa de los niveles de vitamina D en el organismo, ya que la piel no puede sintetizarla de forma eficiente con la radiación solar disponible a estas latitudes. Se recomienda consultar con el médico de cabecera antes del viaje sobre la conveniencia de tomar suplementos específicos de vitamina D. Una dieta rica en pescado azul (salmón, caballa, arenque), huevos y lácteos enriquecidos contribuye también a mantener los niveles adecuados. La falta prolongada de luz puede asimismo afectar al estado de ánimo, generar fatiga o alteraciones del sueño. Ante estos síntomas persistentes, se recomienda consultar al médico."
+   },
+   {
+    "kind": "heading",
+    "text": "Atención sanitaria no urgente"
+   },
+   {
+    "kind": "text",
+    "text": "Para obtener orientación médica en situaciones no urgentes, las autoridades suecas disponen de un servicio telefónico de atención al paciente, el 1177, disponible las 24 horas. El operador puede proporcionar consejo médico y, si es necesario, derivar al usuario al centro de salud más adecuado. La asistencia en inglés está generalmente disponible."
+   },
+   {
+    "kind": "text",
+    "text": "Para consultas presenciales no urgentes, se puede acudir a un centro de atención primaria (Vårdcentral) o a las urgencias hospitalarias (Akutmottagning). Se recomienda llevar siempre el pasaporte o DNI."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: ninguna."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: es recomendable, si se va a hacer camping o a estar en frecuente contacto con la naturaleza sobre todo en el norte del país, vacunarse contra la encefalitis transmitida por garrapatas (FSMEV o TBE). La vacuna es fácilmente adquirible en numerosos puntos del país o en España y se suministra por un precio asequible."
+   }
+  ]
+ }
+}

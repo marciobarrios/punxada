@@ -1,0 +1,326 @@
+{
+ "iso": "NG",
+ "malaria": {
+  "year": 2020,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": true
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": 0,
+  "advice": "yes",
+  "atRisk": true,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over arriving from countries with risk of yellow fever transmission, and for travellers having transited through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: yes"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "polio",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna a las personas no inmunizadas previamente y en viajes a zonas de prevalecía de esta enfermedad."
+  },
+  {
+   "id": "meningitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta recomendada si va a mantener un contacto estrecho con la población, en lugares masificados donde se producen aglomeraciones, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  },
+  {
+   "id": "cholera",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta indicada en viajeros con alto riesgo, sanitarios y personal de ayuda humanitaria y en estrecho contacto con la población."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  },
+  {
+   "id": "schistosomiasis",
+   "quote": "Esquistosomiasis: Se adquiere por contacto con agua dulce que contiene larvas que penetran en la piel. Riesgo para el viajero: al nadar, lavar, vadear en aguas dulces contaminadas. Precauciones: Evitar el contacto directo con agua dulce potencialmente contaminada. En caso de exposición accidental, secar enérgicamente la piel."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Nigeria",
+  "updated": "2026-12-17",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "EL PRÓXIMO 16 DE ENERO SE CELEBRAN ELECCIONES PRESIDENCIALES Y LEGISLATIVAS. EL PRÓXIMO 6 DE FEBRERO SE CELEBRAN ELECCIONES ESTATALES. Estas citas electorales vendrán acompañadas de restricciones a la circulación de vehículos y personas. En este contexto electoral, pueden producirse episodios de violencia entre grupos políticos rivales. Se recomienda encarecidamente la lectura de estas recomendaciones de viaje, especialmente el apartado relativo a “seguridad”."
+   },
+   {
+    "kind": "heading",
+    "text": "NIGERIA ES UN PAÍS DE RIESGO MUY ALTO DESDE EL PUNTO DE VISTA DE LA SEGURIDAD."
+   },
+   {
+    "kind": "heading",
+    "text": "SE DESACONSEJA EL VIAJE SALVO POR RAZONES QUE LO HAGAN NECESARIO. EN TODO CASO, SE DEBERÁN EVITAR DETERMINADAS ZONAS."
+   },
+   {
+    "kind": "text",
+    "text": "EXISTE RIESGO DE ATENTADOS, SECUESTROS Y ELEVADOS NIVELES DE INSEGURIDAD CIUDADANA EN MUCHAS ZONAS DE NIGERIA, incluidas zonas anteriormente consideradas seguras, como es el caso de la capital, Abuja. Durante los últimos años se han producido frecuentes ataques terroristas, principalmente en la mitad Norte, pero el problema se ha extendido en la actualidad hacia el Noroeste y el Centro del país."
+   },
+   {
+    "kind": "text",
+    "text": "En todo caso, ninguna zona de Nigeria está exenta de riesgos para la seguridad y esta circunstancia debe ser, por tanto, un elemento de primordial atención para los españoles en Nigeria. Además, Nigeria mantiene un espacio de libre circulación de personas compartido con países vecinos donde también existen importantes amenazas de seguridad."
+   },
+   {
+    "kind": "text",
+    "text": "En el caso en que el viaje a Nigeria sea necesario, se recomienda extremar las medidas de precaución, y particularmente la inscripción en el Registro de Viajeros del Ministerio de Asuntos Exteriores, Unión Europea y Cooperación, observar estas Recomendaciones de Viaje y mantenerse en contacto con el Consulado General de España en Lagos (si viaja al sur de Nigeria) y la Embajada de España en Abuja (si viaja al centro o norte de Nigeria), tomando nota del teléfono de emergencia:"
+   },
+   {
+    "kind": "item",
+    "text": "Teléfono de Emergencia del Consulado general de España en Lagos (si viaja a alguno de los estados del sur de Nigeria: Abia, Delta, Imo, Osun, Akwa Ibom, Ebonyi, Kwara, Oyo, Anambra, Edo, Lagos, Rivers, Bayelsa, Ekiti, Ogun, Cross Rivers, Enugu y Ondo): +234 (0) 80 33 60 16 58."
+   },
+   {
+    "kind": "item",
+    "text": "Teléfono de Emergencia de la Embajada de España en Abuja (si viaja a alguno de los estados del centro y norte de Nigeria: Adamawa, Benue, Kogi, Nasarawa, Niger, Plateau, Taraba, Bauchi, Borno, Gombe, Jigawa Kaduna, Kano, Katsina, Kebbi, Sokoto, Yobe y Zamfara, así como en el Territorio Capital Federal-Abuja): +234 (0) 80 3450 2007."
+   },
+   {
+    "kind": "text",
+    "text": "Rogamos tengan en cuenta que se trata de un teléfono de emergencia, operativo las 24 horas del día, pero exclusivamente para atender asuntos urgentes y de gravedad que afecten a personas de nacionalidad española."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de viajar a Nigeria deberá tener en cuenta otros factores, como la necesidad de visado o la obligación de vacunarse, que puede consultar en los apartados siguientes de estas recomendaciones de viaje."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias en Nigeria no son equiparables a las de los países europeos por lo que se recomienda viajar a Nigeria con un seguro médico en vigor lo más amplio posible que cubra posibles problemas de salud y necesidades de repatriación."
+   },
+   {
+    "kind": "text",
+    "text": "Además de la vacuna obligatoria contra la fiebre amarilla, antes de viajar se recomienda vacunarse contra hepatitis A y B, tétanos, fiebre tifoidea y meningitis."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda consumir agua embotellada incluso para la limpieza bucal para evitar la transmisión de posibles enfermedades."
+   },
+   {
+    "kind": "text",
+    "text": "Se debe evitar el baño en aguas estancadas por la posibilidad de transmisión de enfermedades y presencia de filarias."
+   },
+   {
+    "kind": "text",
+    "text": "Se aconseja tomar medidas de prevención contra las picaduras de insectos."
+   },
+   {
+    "kind": "text",
+    "text": "Se desaconseja fuertemente comer en puestos callejeros."
+   },
+   {
+    "kind": "text",
+    "text": "Existe una fuerte incidencia de la malaria (paludismo) por lo que se recomienda tomar tratamiento preventivo antes, durante y después del viaje y el uso de repelente de insectos, especialmente al amanecer y al atardecer, así como en lugares húmedos. La detección y tratamiento de la malaria en las clínicas del país, sin embargo, es más rápida y fiable que en un centro sanitario no especializado de un país desarrollado."
+   },
+   {
+    "kind": "text",
+    "text": "Nigeria tiene un nivel de prevalencia de VIH/SIDA relativamente alto, por lo que se recomienda adoptar las debidas precauciones ante cualquier actividad que entrañe riesgo de contagio."
+   },
+   {
+    "kind": "text",
+    "text": "Los centros sanitarios presentan limitaciones por lo que en caso de enfermedad grave se aconseja la evacuación."
+   },
+   {
+    "kind": "text",
+    "text": "Se han registrado brotes de fiebre Lassa. Entre el 1 de enero de 2026 y el 18 de mayo del mismo año el Centro de Control de Enfermedades de Nigeria ha contabilizado 191 muertes por fiebre Lassa (cifra un 5% superior a la de las mismas fechas de 2025). Como medidas de prevención se recomienda extremar las medidas de higiene, incrementar las precauciones en el manejo de alimentos, ya que las ratas son transmisoras de la enfermedad y evitar el contacto con otros enfermos."
+   },
+   {
+    "kind": "text",
+    "text": "El 07/12/26 Nigeria fue declarado libre de ébola por la Organización Mundial de la Salud."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar con su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "heading",
+    "text": "Principales hospitales"
+   },
+   {
+    "kind": "text",
+    "text": "Nota: La Embajada de España en Nigeria no asume, en ningún caso, ninguna responsabilidad en relación a los servicios prestados en los hospitales y centros referenciados a continuación:"
+   },
+   {
+    "kind": "heading",
+    "text": "Abuja"
+   },
+   {
+    "kind": "item",
+    "text": "Turkish Nizamiye Hospital: Plot 113 Sector S Cadastral Zone Life Camp, Abuja 08166666023/ 092915175 +234 805 633 94 44. Página web: https://nizamiye.ng/"
+   },
+   {
+    "kind": "item",
+    "text": "NISA Premier Hospital: 15-17 Alex Ekwueme Way, Jabi. Correo electrónico: info@nisa.com.ng. Página web https://nisa.com.ng/ Teléfono: 08174209999"
+   },
+   {
+    "kind": "item",
+    "text": "Abuja Clinics: Nº 22, Amazon Street, off Alvan Ikoku way, Minister's Hill"
+   },
+   {
+    "kind": "item",
+    "text": "African Medical Centre of Excellence: Apo-Kabusa Road, Wumba District. 08035847865"
+   },
+   {
+    "kind": "item",
+    "text": "Maitama, Abuja. Página web. Correo electrónico: info@abujaclinics.com. Teléfono: 08036650436."
+   },
+   {
+    "kind": "item",
+    "text": "St François Medical Centre: Plot 501, Bangui Street, Wuse II. Teléfono: 08138832650."
+   },
+   {
+    "kind": "item",
+    "text": "National Hospital: Plot 132, Central District. Teléfono: 092342688 / 2348447 / 2342693 / 08062832204 / 08070455551"
+   },
+   {
+    "kind": "item",
+    "text": "Diff Hospital: 6, Udi Hills Close, Aso Drive, Maitama. Correo electrónico: info@diffhospital. Teléfono: 092905998/092906387"
+   },
+   {
+    "kind": "heading",
+    "text": "Enugu"
+   },
+   {
+    "kind": "item",
+    "text": "Niger Foundation Hospital: 5 Presidential Close, Independence Layout, Enugu. Teléfono: 07065693009. Correo electrónico: info@nfh.org.ng; Página web."
+   },
+   {
+    "kind": "heading",
+    "text": "Lagos"
+   },
+   {
+    "kind": "item",
+    "text": "First Cardiology Consultants (Cardiología): 20A Thompson Avenue Ikoyi Teléfono con Whassap: 0916 984 9161"
+   },
+   {
+    "kind": "item",
+    "text": "Correo electrónico: info@firstcardiology.org; Página web."
+   },
+   {
+    "kind": "item",
+    "text": "Iwosan Lagoon Hospitals: Página web. www.lagoonhospitals.com/book-appointment/"
+   },
+   {
+    "kind": "item",
+    "text": "97/101 Obafemi Awolowo Way así como 91, Adeniyi Jones, Ikeja: Teléfono: 07086393027 Emergencias: 09139352779"
+   },
+   {
+    "kind": "item",
+    "text": "17B Bourdillon Road, Ikoyi: Teléfono: 0708 060 9000; 07086393027 Emergencias: 09139352779"
+   },
+   {
+    "kind": "item",
+    "text": "11A Idejo St., Off Adeola Odeku St., Victoria Island. Teléfono: 09139383461 Emergencias:09139352779. Citas: appointments@lagoonhospitals.com"
+   },
+   {
+    "kind": "item",
+    "text": "Reddington Hospital: 12, Idowu Martins St., Victoria Island. Teléfono: 0916 535 9679; 012715340 Correo electrónico: info@reddingtonhospital.com Web: www.reddingtonhospital.com"
+   },
+   {
+    "kind": "item",
+    "text": "St. Nicholas Hospital: 57, Campbell St., Lagos Island. Teléfono: 0802-2908484/0803-5251295/., 02012800820, 02012800281, 02012800822, 02012800823 Correo electrónico: info@saintnicholashospital.com"
+   },
+   {
+    "kind": "item",
+    "text": "The Premier Specialists' Medical Centre 7, Ogalade Close, Off Ologun Agbeje St., Victoria Island. Teléfono: - 09087379662; 08022924956 Emergencia: 08106219466 Correo electrónico: info@thepremiermedical.com; Página web."
+   },
+   {
+    "kind": "item",
+    "text": "Cedar Crest Hospital: 238a Muri Okunola Street, off Ajose Adeogun Street, Victoria Island, Lagos. Teléfono: –0707 487 1238. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Coptic Hospital: Plot 21 Abila Abiodun Oniru Road, Victoria Island, Lagos. Teléfono: 0903 981 5570."
+   },
+   {
+    "kind": "item",
+    "text": "Euracare Multi Specialist Hospital: cnr, 293 Younis Bashorun Street, Jide Oki Street, Victoria Island, Lagos. Teléfono: +234 909 444 4413 Página web. Correo electrónico."
+   },
+   {
+    "kind": "item",
+    "text": "Provita Clinic: 1 Akin Adesola Street, Victoria Island, Lagos. Teléfono: +234 805 555 3074; Correo electrónico; Página web."
+   },
+   {
+    "kind": "heading",
+    "text": "Kaduna"
+   },
+   {
+    "kind": "item",
+    "text": "St. Gerard's Hospital: Kachia Road, Kaduna South, Nigeria. Teléfono: 09053964046"
+   },
+   {
+    "kind": "item",
+    "text": "09053964050. 08033558614, 08035134531. Correo electrónico; Página web. Persona contacto: Medical Director, Dr. Shurkuk Cletus Bako"
+   },
+   {
+    "kind": "heading",
+    "text": "Kano"
+   },
+   {
+    "kind": "item",
+    "text": "Nigerian Lebanese Hospital Kano: No 2 Mission Road, Bompai Kano, Nigeria. Teléfono: 08030559949. Correo electrónico: Persona de contacto: Director General, Muhammad A.Abubakar"
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, puede consultar las siguientes páginas web:"
+   },
+   {
+    "kind": "text",
+    "text": "https://www.mscbs.gob.es/profesionales/saludPaises.do?metodo=verDetallePais"
+   },
+   {
+    "kind": "text",
+    "text": "https://www.who.int/"
+   }
+  ],
+  "entry": []
+ }
+}

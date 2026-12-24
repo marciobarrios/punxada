@@ -1,0 +1,132 @@
+{
+ "iso": "RS",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2013,
+  "before": true,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  },
+  {
+   "id": "tickEncephalitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda la vacunación de encefalitis por garrapatas en algunas zonas rurales del país, si van a visitar o trabajar en zonas boscosas, campos o pastos, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Serbia",
+  "updated": "2024-05-10",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA EXTREMAR LA PRECAUCIÓN EN ALGUNAS ZONAS. Serbia es, en términos generales, un país seguro, pero se recomienda extremar las precauciones si se viaja a Kosovo*."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de estas recomendaciones de viaje. Son especialmente importantes los apartados “Documentación y visados\" y “Seguridad\", para evitar los problemas más comunes al entrar al país o durante su estancia."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "Seguro de viaje"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda contratar un seguro de viaje con cobertura sanitaria lo más amplia posible. La tarjeta sanitaria europea NO tiene cobertura en Serbia."
+   },
+   {
+    "kind": "text",
+    "text": "Esta Embajada NO puede hacerse cargo de ningún gasto médico."
+   },
+   {
+    "kind": "heading",
+    "text": "Red sanitaria"
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias, los medios materiales y la formación del personal médico en Serbia son generalmente buenas, aunque no alcanzan los más altos estándares europeos, especialmente en el ámbito rural. No existen carencias de productos farmacéuticos, excepto, en ocasiones, en las zonas más rurales."
+   },
+   {
+    "kind": "heading",
+    "text": "Calidad del aire"
+   },
+   {
+    "kind": "text",
+    "text": "En invierno, la contaminación en Belgrado se dispara hasta niveles que pueden ser perjudiciales para la salud, especialmente en personas sensibles."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Obligatorias: Ninguna."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: es conveniente tener actualizado el calendario oficial de vacunaciones. Pueden ser recomendables otras vacunas, cuya prescripción deberá realizarse de forma personalizada en cualquiera de los Centros de Vacunación Internacional autorizados. Para más información, consulte la siguiente página web del Ministerio de Sanidad."
+   },
+   {
+    "kind": "heading",
+    "text": "Otras recomendaciones:"
+   },
+   {
+    "kind": "text",
+    "text": "Tenga en cuenta que Serbia no reconoce las zonas de paso con Kosovo* como “fronteras internacionales\". Por tanto, se denegará la entrada a Serbia desde territorio controlado por las autodenominadas autoridades kosovares si no se cuenta con un sello previo de entrada a Serbia en el pasaporte. Si no se ha entrado previamente por Serbia, deberá viajar a través de un tercer país, siendo la ruta más frecuente a través de Macedonia del Norte."
+   },
+   {
+    "kind": "text",
+    "text": "Además, las autoridades serbias tampoco reconocen los sellos de entrada estampados por las autodenominadas autoridades kosovares como “Republika e Kosovës\", y es posible que denieguen la entrada a cualquiera que porte uno de estos sellos en su pasaporte, aunque tengan también el correspondiente sello serbio. Por ello, se recomienda ir siempre provisto también del DNI."
+   }
+  ]
+ }
+}

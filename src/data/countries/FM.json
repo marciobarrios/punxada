@@ -1,0 +1,147 @@
+{
+ "iso": "FM",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2013,
+  "before": true,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Micronesia",
+  "updated": "2026-04-08",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. LEA CON DETENIMIENTO ESTAS RECOMENDACIONES DE VIAJE."
+   },
+   {
+    "kind": "heading",
+    "text": "LOS ESPAÑOLES NO NECESITAN VISADO PARA UNA ESTANCIA, SIN FINALIDAD LABORAL, DE HASTA 30 DÍAS, SIEMPRE QUE SE DISPONGA DE UN BILLETE DE SALIDA A OTRO PAÍS."
+   },
+   {
+    "kind": "text",
+    "text": "Para la entrada al país, es obligatorio tener un registro de llegada y salida de inmigración y un formulario de aduanas que serán distribuidos por la aerolínea. Deben cumplimentar los formularios antes de la llegada."
+   },
+   {
+    "kind": "text",
+    "text": "Existen aún restos de explosivos de la Segunda Guerra Mundial que pueden ser peligrosos en caso de manipulación."
+   },
+   {
+    "kind": "text",
+    "text": "Es importante protegerse de los mosquitos día y noche. Son frecuentes las epidemias por virus zika y dengue transmitidos por mosquitos."
+   },
+   {
+    "kind": "heading",
+    "text": "SE ACONSEJA ENCARECIDAMENTE LA CONTRATACIÓN DE UN SEGURO MÉDICO DE VIAJE LO MÁS AMPLIO POSIBLE, QUE INCLUYA LA REPATRIACIÓN MÉDICA."
+   },
+   {
+    "kind": "heading",
+    "text": "LOS DESPLAZAMIENTOS INTERNOS ESTÁN LIMITADOS."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda encarecidamente consultar la información oficial de las autoridades de los EFM sobre requisitos de entrada al país antes de emprender el viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información y permisos de entrada, póngase en contacto con:"
+   },
+   {
+    "kind": "text",
+    "text": "División de Inmigración en Pohnpei"
+   },
+   {
+    "kind": "text",
+    "text": "Tel. (691) 320 5844; (691) 320 2605 / Fax (691) 320 7250; (691) 320 6240"
+   },
+   {
+    "kind": "text",
+    "text": "Correo electrónico: imhq@mail.fm"
+   },
+   {
+    "kind": "text",
+    "text": "Ministerio de Sanidad"
+   },
+   {
+    "kind": "text",
+    "text": "PS70, Palikir, Pohnpei State, FM 96941"
+   },
+   {
+    "kind": "text",
+    "text": "Tel.: (691) 320-2872 / Fax: (691) 320-5263"
+   },
+   {
+    "kind": "text",
+    "text": "Página web"
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "SE ACONSEJA encarecidamente la contratación de un seguro médico de viaje lo más amplio posible, que incluya la repatriación médica. Se desaconseja viajar a la región si tiene afecciones de salud severas o necesidad de medicación frecuente. El régimen de atención sanitaria de la Seguridad Social española no es aplicable en Micronesia."
+   },
+   {
+    "kind": "text",
+    "text": "Los medios sanitarios y farmacéuticos en las cuatro islas son muy limitados. Los doctores en los hospitales esperan que se les pague en efectivo."
+   },
+   {
+    "kind": "text",
+    "text": "Para servicios de emergencia en Micronesia, llame 911."
+   },
+   {
+    "kind": "text",
+    "text": "Protéjase de los mosquitos. Son frecuentes las epidemias de dengue y zika."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": []
+ }
+}

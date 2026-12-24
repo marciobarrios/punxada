@@ -1,0 +1,261 @@
+{
+ "iso": "VN",
+ "malaria": {
+  "year": 2019,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists in the entire country, excluding urban centres, the Red River delta, the Mekong delta, and the coastal plain areas of central Viet Nam. High-risk areas are the highland areas below 1500 m south of 18˚N, notably in the four central highlands provinces of Dak Lak, Dak Nong, Gia Lai and Kon Tum; in Binh Phuoc Province; and in the western parts of the coastal provinces of Khanh Hoa, Ninh Thuan, Quang Nam and Quang Tri. Resistance to mefloquine has been reported. WHO recommended prevention in risk areas: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2019,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  },
+  {
+   "id": "japaneseEncephalitis",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda la vacunación de encefalitis japonesa en algunas zonas rurales del país, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  },
+  {
+   "id": "flu",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se aconseja la vacunación frente a la gripe."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Vietnam",
+  "updated": "2025-07-09",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Se sugiere leer con atención el resto de las recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Condiciones de entrada en el país (consultar también el apartado de “Documentación y Visados”)"
+   },
+   {
+    "kind": "text",
+    "text": "Desde el 15 de marzo de 2025, de conformidad con la Resolución nº44/NQ-CP de fecha 7/3/2025 y con validez hasta 14/3/2028, los ciudadanos españoles pueden entrar en Vietnam sin necesidad de visado por un período no superior a 45 días a partir de la fecha de entrada, con independencia del tipo de pasaporte o motivo de entrada, siempre que el pasaporte tenga una validez mínima de 6 meses."
+   },
+   {
+    "kind": "heading",
+    "text": "Requisitos de entrada en Vietnam"
+   },
+   {
+    "kind": "item",
+    "text": "Para estancias de hasta 45 días: desde el 15 de agosto de 2023, los ciudadanos españoles podrán entrar en Vietnam sin necesidad de visado por un período no superior a 45 días a partir de la fecha de entrada, con independencia del tipo de pasaporte o motivo de entrada, siempre que el pasaporte tenga una validez mínima de 6 meses."
+   },
+   {
+    "kind": "item",
+    "text": "Para estancias superiores a 45 días (o en caso de no contar con un pasaporte con una vigencia mínima de 6 meses): Es necesario tramitar un visado ante las autoridades vietnamitas, de acuerdo con las normas correspondientes a cada categoría de visado."
+   },
+   {
+    "kind": "text",
+    "text": "Para conocer las condiciones de cada tipo de visado, corresponderá al interesado contactar directamente con las autoridades vietnamitas, únicas autoridades competentes para proporcionar información completa sobre dichos visados."
+   },
+   {
+    "kind": "text",
+    "text": "Esta Embajada no puede dar asesoramiento en relación con los requisitos específicos de cada visado, al ser competencia exclusiva de las autoridades de Vietnam. Para ello sugerimos dirigirse a la Embajada de Vietnam en España (ver datos de contacto más abajo) o a las autoridades vietnamitas competentes."
+   },
+   {
+    "kind": "heading",
+    "text": "Condiciones de estancia en el país"
+   },
+   {
+    "kind": "text",
+    "text": "Las autoridades vietnamitas son las únicas competentes en materia de autorización de entrada, salida, estancia y residencia en Vietnam y sus políticas y decisiones en esta materia son soberanas. Se recuerda que las personas que se encuentran en territorio vietnamita, con independencia de su nacionalidad, están sujetas a las leyes y decisiones de las autoridades vietnamitas."
+   },
+   {
+    "kind": "text",
+    "text": "En el país se recomienda extremar las medidas para proteger su salud, seguir en todo caso las recomendaciones de las autoridades locales, cuyo incumplimiento podría ser seriamente penalizado, y estar provisto de un seguro sanitario que pueda hacer frente a todo tipo de gastos derivados de accidentes o enfermedades. El sistema sanitario en Vietnam no es coincidente con el sistema sanitario de España ni de los países de nuestro entorno."
+   },
+   {
+    "kind": "text",
+    "text": "Los anuncios oficiales de la Dirección General de Inmigración de Vietnam pueden consultarse en inglés en este enlace (con versiones en vietnamita e inglés)."
+   },
+   {
+    "kind": "heading",
+    "text": "Respecto de la legislación local"
+   },
+   {
+    "kind": "text",
+    "text": "La normativa vietnamita puede diferir de la española en muchos aspectos, por lo que se recomienda informarse al respecto y respetarla escrupulosamente."
+   },
+   {
+    "kind": "heading",
+    "text": "Nota sobre adopciones internacionales en Vietnam"
+   },
+   {
+    "kind": "text",
+    "text": "Con motivo de la entrada en vigor del nuevo Reglamento de Extranjería en España el pasado 20 de mayo de 2025, se recomienda a las familias adoptantes prestar especial atención al apartado \"Otros\" de estas Recomendaciones de Viaje."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "La información sobre las vacunas obligatorias para la entrada en el país y las recomendadas se encuentra en el apartado \"Documentación\"."
+   },
+   {
+    "kind": "text",
+    "text": "La Tarjeta Sanitaria Europea no es válida ni operativa en Vietnam. El sistema sanitario vietnamita no es equiparable al europeo/español, especialmente fuera de las dos principales ciudades, Hanoi y Ciudad Ho Chi Minh."
+   },
+   {
+    "kind": "text",
+    "text": "Dado que los gastos de hospitalización o tratamiento médico han de ser asumidos por el paciente y pueden llegar a ser muy elevados, es importante contratar un seguro médico que asegure la plena cobertura en caso de enfermedad o accidente durante el viaje, incluida la evacuación en un avión medicalizado."
+   },
+   {
+    "kind": "heading",
+    "text": "Enfermedades"
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias son deficientes en muchos casos, por lo que se recomienda beber agua embotellada, extremar el cuidado en el consumo de hielo en lugares públicos y lavar y desinfectar cuidadosamente las frutas, verduras y otros alimentos destinados a su consumo crudo."
+   },
+   {
+    "kind": "text",
+    "text": "Las enfermedades más comunes son la fiebre tifoidea, el dengue y la diarrea común, debidas a la poca salubridad en alimentos y agua."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda consultar la página web de la Organización Mundial de la Salud y del Ministerio de Sanidad y Consumo. Se aconseja asimismo consultar esta página con regularidad por si se produjeran brotes de alguna enfermedad."
+   },
+   {
+    "kind": "text",
+    "text": "Por otra parte, en algunas épocas del año, especialmente en la estación de lluvias (entre junio y octubre), se registra mayor incidencia de enfermedades provocadas por la picadura de insectos, tales como la encefalitis japonesa y la malaria. El dengue es enfermedad endémica en Vietnam, para la que no existe tratamiento específico por lo que se recomienda vestir con pantalón y manga larga en la medida de lo posible y utilizar mucha protección anti-mosquitos durante su estancia en el país. La fiebre del dengue presenta los siguientes síntomas: náuseas, vómitos, pérdida de apetito, fiebre alta y fuertes dolores de cabeza. En casos extremos y raros adopta la variedad de “dengue hemorrágico\" que puede llegar a producir la muerte."
+   },
+   {
+    "kind": "text",
+    "text": "Es fundamental por ello adoptar determinadas precauciones: evitar, si es posible, salir entre el anochecer y el amanecer, pues los mosquitos pican habitualmente durante este período; si se sale por la noche llevar ropa con manga larga y pantalones largos y evitar los colores oscuros que atraen a los mosquitos. La medida profiláctica más efectiva es impregnar las partes expuestas del cuerpo con un repelente que contenga N, N-dietil-meta-toluamida (DEET) o Ftalato de dimetilo, siguiendo las recomendaciones del fabricante, en particular en lo que se refiere a niños pequeños. Por la duración de su efecto y la facilidad de aplicación, se recomiendan las cremas con una concentración de DEET mayor de 30 %."
+   },
+   {
+    "kind": "text",
+    "text": "Con distinta intensidad, según los años, hay brotes de Gripe Aviar en Vietnam. Se trata, habitualmente, de casos aislados de contagio en zonas rurales donde el contacto directo con aves es más frecuente. Existe tratamiento para las distintas variantes del virus, si bien algunas son más complejas que otras."
+   },
+   {
+    "kind": "text",
+    "text": "La probabilidad de contagio de aves a personas o entre personas es muy reducida y se restringe en general a zonas rurales o suburbanas donde hay pequeñas granjas familiares sin medidas profilácticas y en las que se da un contacto directo y frecuente con las aves."
+   },
+   {
+    "kind": "text",
+    "text": "La adopción de una serie de prácticas preventivas sencillas reduce al mínimo la posibilidad de contagio: lavarse frecuentemente las manos, no llevarlas a la nariz, boca u ojos sin un previo lavado y desinfectar con alcohol en caso de contacto con aves. Se recomienda en todo caso no ingerir pollo u otras aves que no hayan sido bien cocinados."
+   },
+   {
+    "kind": "text",
+    "text": "Finalmente, en caso de síntomas semejantes inicialmente a los de la gripe común debe acudirse inmediatamente a un centro médico."
+   },
+   {
+    "kind": "heading",
+    "text": "Virus Zika"
+   },
+   {
+    "kind": "text",
+    "text": "El Zika es endémico en Vietnam, especialmente en el sur del país, y particularmente en la ciudad de Ho Chi Minh. La OMS recomienda a todos los viajeros, y muy en especial a mujeres embarazadas o que pudieran estarlo, que extremen las medidas profilácticas para evitar la picadura del mosquito, particularmente el uso de ropa adecuada y de mosquiteras y sobre todo el uso de repelentes eficaces. Se recomiendan las cremas o sprays con una concentración de DEET mayor de 30 %. Este tipo de repelentes, adecuados a las condiciones del país, son mucho más accesibles en el mercado local que en España."
+   },
+   {
+    "kind": "heading",
+    "text": "Otras circunstancias sanitarias"
+   },
+   {
+    "kind": "text",
+    "text": "El vino de arroz que se vende sin etiquetar suele ser peligroso para la salud e, incluso, letal. Se recomienda evitar el consumo de vino de arroz casero o de origen desconocido. Se recomienda precaución si se toma comida en puestos callejeros."
+   },
+   {
+    "kind": "heading",
+    "text": "Infraestructura sanitaria"
+   },
+   {
+    "kind": "text",
+    "text": "El equipamiento hospitalario en Vietnam es muy básico, y es recomendable viajar a Bangkok o Singapur para dolencias médica serias, por lo que es imprescindible viajar con un seguro médico que cubra todo tipo de gastos, incluidos los de traslado médico."
+   },
+   {
+    "kind": "text",
+    "text": "Puede consultar una lista de hospitales internacionales y locales aquí: Hospitales en Vietnam.pdf."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información consulta la página web oficial del Ministerio de Sanidad de Vietnam, la Oficina en Vietnam de la Organización Mundial de la Salud y el Ministerio de Sanidad de España."
+   },
+   {
+    "kind": "text",
+    "text": "Para llamadas desde Vietnam deberá omitirse 0084 y marcar 0 en su lugar."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Obligatorias: Ninguna. Aunque la última legislación aplicable a partir del 15.03.22 no hace referencia explícita a la obligatoriedad de la vacuna del COVID19, no es descartable que esta pueda solicitársele en algún momento por entidades públicas o privadas, por lo que estar en posesión de un certificado de vacunación actualizado podría facilitar su estancia en Vietnam en algunos supuestos. Debe tener en cuenta que durante su estancia en Vietnam está en todo momento sometido al criterio de las autoridades sanitarias vietnamitas."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: El Ministerio de Sanidad y Consumo, en consonancia con la OMS, solicita certificado de vacunación contra la Fiebre Amarilla a los viajeros mayores de un año, procedentes de países con riesgo de transmisión de la fiebre amarilla. A su vez, añade una serie de vacunas recomendadas, entre las que se encuentran la Hepatitis A y B, el Tétanos-Polio, la Fiebre tifoidea y la Encefalitis japonesa y la Gripe, para el caso de estancias largas."
+   },
+   {
+    "kind": "text",
+    "text": "Es conveniente tener actualizado el calendario oficial de vacunaciones y pueden ser recomendables otras vacunas, cuya prescripción deberá realizarse de forma personalizada en cualquiera de los Centros de Vacunación Internacional autorizados."
+   },
+   {
+    "kind": "text",
+    "text": "En cuanto a la malaria, y en consonancia con la OMS, existe riesgo de paludismo en las zonas rurales del país y la prevención recomendada en dichas zonas de riesgo es de Tipo IV."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la siguiente página web oficial del Ministerio de Sanidad, Servicios Sociales e Igualdad."
+   }
+  ]
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "iso": "NO",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Noruega",
+  "updated": "2026-12-09",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se recomienda que antes de viajar se tramite ante la Seguridad Social española la Tarjeta Sanitaria Europea, lo que le permitirá recibir asistencia sanitaria de urgencia en las mismas condiciones que los residentes en Noruega. Se informa de que en Noruega existe el copago sanitario incluso en atención de emergencia."
+   },
+   {
+    "kind": "text",
+    "text": "Por esta razón se advierte que las personas que necesiten asistencia médica en Noruega estarán sujetas a un pago inicial por las consultas al igual que los nacionales noruegos y los residentes en Noruega. Los servicios de laboratorios y de radiografía están también sujetos a dicho pago."
+   },
+   {
+    "kind": "text",
+    "text": "La cantidad a pagar (franquicia) es una parte menor del valor total del servicio prestado. Se puede esperar pagar un mínimo de entre 20 y 30 euros por visita médica. Las medicinas se pagan en su totalidad."
+   },
+   {
+    "kind": "text",
+    "text": "Las personas que no tengan consigo la Tarjeta Sanitaria Europea, y usen los servicios públicos de medicina general, deberán adelantar la totalidad de los servicios prestados, siendo estos servicios de un costo muy elevado en Noruega."
+   },
+   {
+    "kind": "text",
+    "text": "Si se van a realizar deportes de aventura u otras actividades de riesgo, se recomienda tomar todas las precauciones pertinentes, verificar la información sobre las condiciones climáticas y la contratación de un seguro privado que incluya, entre otras cosas, cobertura por repatriación y salvamento en regiones montañosas o, en su caso, marítimas."
+   },
+   {
+    "kind": "item",
+    "text": "Ambulancias: 113 ó 22117080"
+   },
+   {
+    "kind": "item",
+    "text": "Hospitales regionales:"
+   },
+   {
+    "kind": "item",
+    "text": "Rikshospitalet, Oslo (nacional): 23070000"
+   },
+   {
+    "kind": "item",
+    "text": "Ulleval Sykehus, Oslo: 22118080"
+   },
+   {
+    "kind": "item",
+    "text": "Haukeland Regionsykehus, Bergen: 55298060"
+   },
+   {
+    "kind": "item",
+    "text": "Regionsykehuset i Trondheim: 73998000"
+   },
+   {
+    "kind": "item",
+    "text": "Regionsykehuset i Tromso: 77.626000"
+   },
+   {
+    "kind": "item",
+    "text": "Clínicas privadas:"
+   },
+   {
+    "kind": "item",
+    "text": "Lovisenberg Diakonsykehus - Lovisenberggt, 17 - 0456 Oslo - Tel. 23225000"
+   },
+   {
+    "kind": "item",
+    "text": "Volvat - Borgenveien 2 A - 0370 Oslo - Tel.: 22.95.75.00"
+   },
+   {
+    "kind": "item",
+    "text": "Omnia clinic. Frederik Stangs gt. 11-13, 0264. Tel. 22541000"
+   },
+   {
+    "kind": "item",
+    "text": "Cruz Roja (privada) - Frederik Stangs gt."
+   },
+   {
+    "kind": "heading",
+    "text": "Importante"
+   },
+   {
+    "kind": "text",
+    "text": "En Oslo no se puede acudir directamente de urgencias a un hospital público, hay que acudir al único centro de urgencias centralizado, el \"Oslo legevakt\", situado en Trondheimsveien 233, 0586, Oslo. Tel: 116 117, donde, si lo estiman necesario, refieren el caso a las unidades de urgencia de los hospitales."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: No se exigen vacunas a personas de países europeos o personas que hayan permanecido 14 días en países europeos antes de su llegada a Noruega."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Ninguna."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ]
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "iso": "AU",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from countries with risk of yellow fever transmission, and with the exception of Galápagos Islands in Ecuador, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission and with the same exception as mentioned above. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "japaneseEncephalitis",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda la vacunación de encefalitis japonesa en algunas zonas rurales del país, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Australia",
+  "updated": "2026-05-12",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "La red sanitaria en general es buena, pero no se presta asistencia universal gratuita, siendo necesario el pago."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda encarecidamente contratar un seguro médico de viaje de amplia cobertura que incluya gastos de repatriación y, si es necesario, accidentes por practicar deportes de riesgo."
+   },
+   {
+    "kind": "text",
+    "text": "La asistencia privada a menudo exige el pago antes de realizar las prestaciones médicas necesarias, lo que plantea serios problemas en caso de accidentes u otras emergencias."
+   },
+   {
+    "kind": "text",
+    "text": "Debido a su situación geográfica y la intensa radiación solar, Australia es el país con una mayor incidencia de cáncer de piel, por lo que se recomienda el uso de protectores solares con un +50 SPF y cubrirse en la medida de lo posible."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas:"
+   },
+   {
+    "kind": "text",
+    "text": "Obligatorias: Las autoridades australianas solicitan un certificado de vacunación internacional contra la fiebre amarilla a los viajeros mayores de un año que lleguen a Australia y que hayan pernoctado al menos una noche en un país designado como “país de riesgo\" por las autoridades australianas. Si el viajero no presentara dicho certificado, un oficial de bioseguridad hará entrega al viajero de una “Yellow Fever Action Card\", que contendrá información sobre la enfermedad. Para más información consultar el siguiente enlace."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: es conveniente tener actualizado el calendario oficial de vacunaciones. Pueden ser recomendables otras vacunas, cuya prescripción deberá realizarse de forma personalizada en cualquiera de los Centros de Vacunación Internacional autorizados."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": []
+ }
+}

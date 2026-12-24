@@ -1,0 +1,139 @@
+{
+ "iso": "IL",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2019,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Israel",
+  "updated": "2026-12-11",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "LA REGIÓN DE ORIENTE PRÓXIMO SE ENCUENTRA AFECTADA POR UN CONFLICTO DE ALCANCE REGIONAL. SE DESACONSEJA COMPLETAMENTE VIAJAR A ISRAEL."
+   },
+   {
+    "kind": "heading",
+    "text": "EL ESPACIO AÉREO SE ENCUENTRA ABIERTO."
+   },
+   {
+    "kind": "text",
+    "text": "En el contexto de la inestabilidad por el conflicto regional, los vuelos están sujetos a modificaciones sin previo aviso. Las fronteras terrestres permanecen abiertas con Egipto y Jordania. Para los ciudadanos españoles que se encuentren en Israel que deseen salir del país, existen opciones de vuelos comerciales activos."
+   },
+   {
+    "kind": "text",
+    "text": "Se ruega inscribirse en el Registro consular de la Embajada de España en Israel como transeúnte en el caso de ciudadanos no residentes."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda leer con atención el resto de estas recomendaciones de viaje y consultar para actualización la cuenta de la Embajada de España en Israel en la red X (@EmbEspIsrael)."
+   },
+   {
+    "kind": "text",
+    "text": "Ante la situación actual de tensión regional, se recomiendan las siguientes consignas de seguridad a los ciudadanos/as españoles que se encuentren en Israel:"
+   },
+   {
+    "kind": "text",
+    "text": "• Mantenerse informado acerca de la evolución de la situación."
+   },
+   {
+    "kind": "text",
+    "text": "• Evitar los lugares donde se puedan producir aglomeraciones, manifestaciones y protestas."
+   },
+   {
+    "kind": "text",
+    "text": "• Hallarse en todo momento debidamente documentado e informado."
+   },
+   {
+    "kind": "text",
+    "text": "• Si sigue un tratamiento médico, proveerse de medicinas suficientes."
+   },
+   {
+    "kind": "text",
+    "text": "• Llevar, si es posible, un teléfono móvil para realizar llamadas a familiares, la agencia de viajes contratada y a la Embajada de España en Israel."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "En las semanas previas a la redacción de estas recomendaciones se han detectado 104 casos de fiebre del Nilo Occidental, fundamentalmente en la zona centro de Israel. Ello ha implicado 68 hospitalizaciones y ha causado 8 víctimas mortales. Las recomendaciones de este Ministerio de Sanidad se orientan fundamentalmente a evitar picaduras de mosquito, el agente transmisor de esta enfermedad a los humanos. Por tanto, se recomienda el uso de repelentes en general, no salir al exterior en horas crepusculares y utilizar mosquiteras y otros métodos de barrera."
+   },
+   {
+    "kind": "text",
+    "text": "Se extiende también por el país el temor a la llegada del Dengue, enfermedad que se ha detectado recientemente en áreas de Egipto cercanas a Israel."
+   },
+   {
+    "kind": "text",
+    "text": "A continuación se detallan los requisitos de profilaxis COVID para la entrada y salida del país, así como para la permanencia en el mismo."
+   },
+   {
+    "kind": "text",
+    "text": "Entrada en Israel: Ya no es necesaria para entrar en Israel la cumplimentación de ningún formulario COVID online con anterioridad al viaje. Pueden viajar al país tanto las personas vacunadas como las no vacunadas. NO es necesario aportar prueba PCR o de antígenos antes del embarque. Tampoco es necesario estar en posesión de ningún seguro médico con cobertura específica contra el COVID."
+   },
+   {
+    "kind": "text",
+    "text": "Salida de Israel: No se requiere ya para entrar en España la cumplimentación del formulario de salud pública on-line. Para vuelos desde Israel a otros destinos, consulte las condiciones establecidas por las autoridades del país al que se dirija. Si hace escala intermedia, debe consultar también las condiciones establecidas por los países de tránsito. En el enlace encontrará una lista de hospitales en los que realizar pruebas COVID, caso de ser necesarias en el país al que se dirija."
+   },
+   {
+    "kind": "text",
+    "text": "Estancia en Israel: El acceso a locales y eventos públicos, ha dejado de requerir la sistemática presentación de un “Green Pass\". Las personas que desarrollen síntomas de la enfermedad deben ponerse en contacto de forma inmediata con el teléfono 101 de la Estrella Roja de David (equivalente de la Cruz Roja)."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "item",
+    "text": "Obligatorias: Ninguna."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Las mismas que en España.Los principales hospitales de Tel Aviv son el Tel Aviv Sourasky Medical Center-Ichilov y el Centro Médico Tel HaShomer."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Puede consultar información relevante en la página de Sanidad Exterior. También puede consultar el link a Israel en la página de la Organización Mundial de la Salud (OMS)."
+   }
+  ],
+  "entry": []
+ }
+}

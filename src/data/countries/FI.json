@@ -1,0 +1,154 @@
+{
+ "iso": "FI",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2020,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "tickEncephalitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda la vacunación de encefalitis por garrapatas en algunas zonas rurales del país, si van a visitar o trabajar en zonas boscosas, campos o pastos, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Finlandia",
+  "updated": "2026-06-08",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "No hay restricciones específicas relativas a viajes a este país. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "Información sobre COVID-19"
+   },
+   {
+    "kind": "text",
+    "text": "El Instituto Nacional de Salud y Bienestar de Finlandia (THL, Terveyden ja hyvinvoinnin laitos) supervisa la situación del coronavirus (COVID-19) a nivel internacional y nacional en Finlandia y publica información actualizada en su sitio web de forma continua."
+   },
+   {
+    "kind": "text",
+    "text": "Puede consultar asimismo información general sobre COVID-19 en la página web del Ministerio de Sanidad de España."
+   },
+   {
+    "kind": "heading",
+    "text": "Otra información de interés"
+   },
+   {
+    "kind": "text",
+    "text": "Durante los meses de verano, especialmente en junio y julio, si se viaja al norte del país o a zonas próximas a lagos y bosques, es recomendable tomar medidas de precaución para evitar o mitigar las picaduras de insectos, puesto que algunos de ellos pueden ser vectores de transmisión de enfermedades. Las picaduras de garrapata son bastante habituales y pueden llegar a transmitir enfermedades graves, por lo que se recomienda el uso de repelentes y revisar bien piel y ropa tras paseos por el campo o zonas verdes."
+   },
+   {
+    "kind": "text",
+    "text": "Finlandia es un país de gran extensión y baja densidad de población, con lo que fuera de los núcleos urbanos, puede haber grandes distancias al centro de salud más próximo."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda obtener una Tarjeta Sanitaria Europea o un seguro médico lo más amplio posible, que asegure la plena cobertura en caso de enfermedad o accidente durante el viaje. Si se va a practicar deportes de riesgo, siempre es aconsejable estar provisto de un seguro que cubra suficientemente las posibles consecuencias."
+   },
+   {
+    "kind": "text",
+    "text": "Los ciudadanos españoles cubiertos por la seguridad social española que deseen recibir asistencia sanitaria en Finlandia durante su estancia deben contar con la tarjeta sanitaria europea en vigor, no siendo suficiente con presentar la tarjeta de la seguridad social española. Es, por tanto, muy recomendable haber solicitado previamente la tarjeta en España antes de desplazarse a Finlandia. Puede obtenerla a través de la Sede Electrónica de la Seguridad Social."
+   },
+   {
+    "kind": "text",
+    "text": "En el caso de que haya viajado sin ella y se la requieran, deberá obtener un Certificado Provisional Sustitutorio. Las instrucciones para solicitarlo se detallan aquí. De lo contrario, es posible que le reclamen el pago por adelantado de los costes sanitarios, aunque suele ser práctica habitual conceder un plazo de subsanación para aportar los datos de la tarjeta sanitaria europea o del seguro médico privado del cual sea beneficiario el interesado."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de no contar con tarjeta sanitaria europea ni certificado provisional sustitutorio, el coste de atención médica, internamientos o intervenciones puede ser muy elevado si no se dispone de seguro médico, por lo que se aconseja que se contrate un seguro lo más amplio posible antes de iniciar su viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Recuerde que en Finlandia la sanidad pública cobra una pequeña cantidad a los usuarios, sean finlandeses o extranjeros, por los servicios prestados."
+   },
+   {
+    "kind": "text",
+    "text": "En este enlace encontrará información básica en inglés sobre el sistema nacional finlandés de salud y sobre la asistencia sanitaria a visitantes."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información sobre la sanidad en Finlandia, le sugerimos que consulte la página web de Sanidad Exterior, así como la de la Organización Mundial de la Salud."
+   },
+   {
+    "kind": "text",
+    "text": "Las personas que viajen a Finlandia como turistas y que requieran de una medicación específica deben tener en cuenta que existen algunas restricciones a las importaciones de medicamentos en función del tipo de medicamento y del país desde el que se viaja a Finlandia. Para más información, consulte aquí las páginas web de la Aduana de Finlandia - Medicamentos."
+   },
+   {
+    "kind": "heading",
+    "text": "Centros de Salud y Hospitales en Finlandia"
+   },
+   {
+    "kind": "text",
+    "text": "Si necesita acudir a un hospital, debe saber que existe atención tanto pública como privada. La Embajada no puede recomendarle un establecimiento sanitario en concreto. Si dispone de un seguro médico o de viaje, contacte con su compañía de seguros para que le indique a qué centro hospitalario o de salud debe acudir."
+   },
+   {
+    "kind": "text",
+    "text": "Los servicios hospitalarios públicos finlandeses dependen de entidades municipales y regionales. Si precisa acudir a uno de ellos, consulte nuestra sección \"En caso de emergencia\"."
+   },
+   {
+    "kind": "text",
+    "text": "Tenga en cuenta que, en la mayor parte de los casos, será necesario que avise por teléfono previamente de que necesita acudir al servicio de urgencias."
+   },
+   {
+    "kind": "text",
+    "text": "Si no encuentra información sobre su hospital más cercano, puede llamar al número de información gratuita 118."
+   },
+   {
+    "kind": "text",
+    "text": "Si necesita una ambulancia, llame al número de emergencias 112. La llamada es gratuita y hay atención en inglés. A través de este número se puede acceder, además, a los servicios de la policía."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: ninguna."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Es conveniente tener actualizado el calendario oficial de vacunaciones. Pueden ser recomendables otras vacunas, cuya prescripción deberá realizarse de forma personalizada en cualquiera de los Centros de Vacunación Internacional autorizados."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la siguiente página web Ministerio de Sanidad - Vacunaciones."
+   }
+  ]
+ }
+}

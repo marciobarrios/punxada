@@ -1,0 +1,99 @@
+{
+ "iso": "VU",
+ "malaria": {
+  "year": 2019,
+  "before": false,
+  "quote": "Low to moderate malaria risk due predominantly to P. vivax exists throughout the year in most of the country. P. vivax resistance to chloroquine has been reported. Malaria risk due to P. falciparum is still present. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Vanuatu",
+  "updated": "2026-12-22",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Es aconsejable que los viajeros informen al Consulado General en Sídney de su estancia en el país (ver abajo, Direcciones y teléfonos de interés)."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Existe riesgo de malaria y de dengue."
+   },
+   {
+    "kind": "text",
+    "text": "Las prestaciones sanitarias son limitadas, por lo que se recomienda contratar un seguro médico de viaje de amplia cobertura y que incluya gastos de repatriación. Ante una complicación conviene ser evacuado."
+   },
+   {
+    "kind": "text",
+    "text": "Los turistas interesados en practicar submarinismo deben ser conscientes de que sólo existe una cámara de descompresión en Vanuatu, situada en Port Vila. La mayoría de los lugares de buceo se encuentran en otras islas y pueden transcurrir varias horas hasta llegar a estos servicios en caso de accidente."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "Obligatorias: ninguna."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: tratamiento profiláctico para la malaria, siendo conveniente tener actualizado el calendario oficial de vacunaciones."
+   },
+   {
+    "kind": "text",
+    "text": "Pueden ser recomendables algunas vacunas, cuya prescripción deberá realizarse de forma personalizada en cualquiera de los centros de vacunación internacional autorizados."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": []
+ }
+}

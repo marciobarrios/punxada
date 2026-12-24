@@ -1,0 +1,131 @@
+{
+ "iso": "GB",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Reino+Unido",
+  "updated": "2026-05-06",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "ATENCIÓN: Desde el 2 de abril 2025, todos los ciudadanos españoles (incluidos menores), que no tengan un visado o residencia legal en el Reino Unido (EUSS, Indefinite leave to remain) necesitan una autorización de viaje electrónica ETA (Electronic Travel Authorisation) para viajar a Reino Unido por turismo, negocios u otras visitas de menos de seis meses. También necesitan una ETA los que hagan escala en el Reino Unido y tengan que volver a facturar el equipaje y/o pasar control fronterizo (tránsito landside). Solamente NO se necesita ETA para tránsitos que no impliquen paso por control fronterizo (tránsito airside), lo que solo sucede en los aeropuertos de Heathrow (T4) y Mánchester. Consulte con su aerolínea si no está seguro."
+   },
+   {
+    "kind": "text",
+    "text": "La ETA es obligatoria desde el 2 de abril de 2025, pero a partir del 25 de febrero de 2026, su aplicación es más estricta: no basta con presentar la solicitud y no se permite el embarque sin una autorización aprobada previamente."
+   },
+   {
+    "kind": "text",
+    "text": "La ETA se tramita de forma electrónica y deberá obtenerse antes de viajar al Reino Unido a través de gov.uk/app. Deberá realizarse la solicitud con el mismo pasaporte con el que se vaya a realizar el viaje. Para más información, consulte este enlace."
+   },
+   {
+    "kind": "text",
+    "text": "Han proliferado plataformas de pago que ofrecen servicios “premium” para obtener la ETA a precios muy elevados, en algunos casos fraudulentas y que ni siquiera completan el trámite. La ETA puede obtenerse de forma sencilla abonando únicamente la tasa oficial, ya sea a través de la aplicación o en el sitio oficial gov.uk."
+   },
+   {
+    "kind": "text",
+    "text": "ATENCIÓN RESIDENTES (VISADO o EUSS): Todos los titulares de visados electrónicos deben crear una cuenta UKVI en la plataforma eVisas si aún no lo han hecho. Asimismo, todas las personas —incluidas aquellas con settled o pre-settled status (EUSS)— deben verificar que sus datos son correctos y vincular su documento de viaje en vigor a su visado electrónico."
+   },
+   {
+    "kind": "text",
+    "text": "Quienes no hayan vinculado su pasaporte o documento(s) de viaje vigente a su visado electrónico pueden sufrir inconvenientes y retrasos, además de estar sujetos a controles adicionales para confirmar su situación migratoria en el Reino Unido."
+   },
+   {
+    "kind": "text",
+    "text": "ATENCIÓN DOBLE NACIONALIDAD ESPAÑOLA-BRITÁNICA/IRLANDESA: En caso de doble nacionalidad española y británica o irlandesa, se deberá regresar a Reino Unido con el pasaporte británico. Solo en el caso en que el doble nacional haya sido titular de permiso de residencia digital con base en el EU Settlement Scheme antes de obtener la nacionalidad británica podrá seguir haciendo uso únicamente de su pasaporte español. Los doble nacionales español-británico, además, en defecto de pasaporte, pueden presentar un certificate of entitlement en vigor. Más información a través del siguiente enlace."
+   },
+   {
+    "kind": "text",
+    "text": "En estos momentos existe la amenaza de huelgas y movilizaciones en diversos sectores, en particular en el transporte, que pueden afectar a los viajeros. Se recomienda planificar cualquier viaje con antelación y consultar con la línea aérea el estado de los vuelos."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda planificar cualquier viaje con antelación y consultar las páginas web de trenes, autobuses y metro."
+   },
+   {
+    "kind": "text",
+    "text": "Todos los ciudadanos de la UE que deseen entrar en el Reino Unido (incluidos los ciudadanos que hagan escala en este país) deberán viajar con su pasaporte en vigor. El DNI ha dejado de ser válido como documento de viaje para entrar en el Reino Unido. Solo aquellas personas que hayan solicitado el “EU Settlement Scheme\" y posean el settled o el pre-settled status o estén esperando la resolución de su solicitud, podrán seguir utilizando el DNI si es el documento que tienen vinculado a su perfil digital."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información consulte el siguiente enlace, también puede encontrar más información sobre el uso del DNI para entrar en el Reino Unido a través del siguiente enlace."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Puede utilizar su Tarjeta Sanitaria Europea en Reino Unido. La Tarjeta Sanitaria Europea (TSE) no es válida cuando el desplazamiento tenga la finalidad de recibir tratamiento médico, ni sustituye a las coberturas normalmente incluidas en los seguros de viaje. Tenga en cuenta que la Tarjeta sanitaria Europea te permite recibir la atención necesaria de acuerdo con la normativa y criterios médicos que se emplean en el Reino Unido."
+   },
+   {
+    "kind": "text",
+    "text": "Puede consultar más información en la página de la Seguridad Social española o en la página web del gobierno británico."
+   },
+   {
+    "kind": "text",
+    "text": "Se incluyen a continuación los enlaces a los buscadores de hospitales del NHS (NationalHealthService):"
+   },
+   {
+    "kind": "item",
+    "text": "Inglaterra"
+   },
+   {
+    "kind": "item",
+    "text": "Escocia"
+   },
+   {
+    "kind": "item",
+    "text": "Irlanda del Norte"
+   },
+   {
+    "kind": "item",
+    "text": "Gales"
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": []
+ }
+}

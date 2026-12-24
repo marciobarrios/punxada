@@ -1,0 +1,294 @@
+{
+ "iso": "GN",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": true
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": null,
+  "advice": "yes",
+  "atRisk": true,
+  "year": 2019,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over arriving from countries with risk of yellow fever transmission. WHO vaccination recommendation: yes"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "polio",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna a las personas no inmunizadas previamente y en viajes a zonas de prevalecía de esta enfermedad."
+  },
+  {
+   "id": "meningitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta recomendada si va a mantener un contacto estrecho con la población, en lugares masificados donde se producen aglomeraciones, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  },
+  {
+   "id": "cholera",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta indicada en viajeros con alto riesgo, sanitarios y personal de ayuda humanitaria y en estrecho contacto con la población."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  },
+  {
+   "id": "schistosomiasis",
+   "quote": "Esquistosomiasis: Se adquiere por contacto con agua dulce que contiene larvas que penetran en la piel. Riesgo para el viajero: al nadar, lavar, vadear en aguas dulces contaminadas. Precauciones: Evitar el contacto directo con agua dulce potencialmente contaminada. En caso de exposición accidental, secar enérgicamente la piel."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Guinea",
+  "updated": "2026-11-25",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS"
+   },
+   {
+    "kind": "text",
+    "text": "Con carácter general, el clima político en Guinea siempre puede revestir tensión y volatilidad."
+   },
+   {
+    "kind": "text",
+    "text": "En los últimos meses, la situación de seguridad se ha mantenido relativamente estable en Conakri y en el resto del país. En todo caso, se recomienda a la ciudadanía que se encuentre en Guinea que guarde cautela y vigilancia durante los desplazamientos y que evite su presencia en manifestaciones o concentraciones de personas, particularmente en vísperas de citas electorales."
+   },
+   {
+    "kind": "text",
+    "text": "El aeropuerto y las conexiones aéreas funcionan con normalidad. No obstante, no pueden descartarse cierres puntuales del espacio aéreo y de las conexiones por tierra y por mar con ocasión de las mencionadas citas electorales, por lo que conviene seguir las actualizaciones al respecto, que podrían conocerse con reducida anticipación."
+   },
+   {
+    "kind": "text",
+    "text": "En los últimos meses se ha reforzado la presencia de vehículos militares y policiales y de efectivos de las fuerzas y cuerpos de seguridad, así como los controles e inspecciones a la ciudadanía. En este contexto, se han producido retenciones temporales de ciudadanos extranjeros por parte de la policía o la gendarmería, particularmente cuando existen dudas o sospechas sobre el objeto de su presencia en el país. Se recomienda llevar siempre consigo la documentación original en vigor y estar en disposición de explicar de forma clara y coherente el motivo de la estancia, el itinerario previsto, el lugar de alojamiento y, en su caso, la actividad profesional, comercial, periodística, humanitaria o de cooperación que se esté desarrollando. Se recomienda abstenerse de desplazarse por la noche en la capital, particularmente a pie."
+   },
+   {
+    "kind": "text",
+    "text": "En determinados períodos de tiempo, particularmente tras la explosión y el consiguiente incendio acaecidos el 18 de diciembre de 2023 en el depósito central de la Sociedad Guineana de Petróleo (SPG), situado en la península de Kaloum, en el centro de la capital, puede producirse escasez de carburante. Se recomienda tomar las correspondientes precauciones en este sentido."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda mantenerse informado de la situación por los medios de comunicación y de las redes sociales, particularmente a través de los perfiles de las autoridades locales y del de la Embajada (@EmbEspGuinea, en la red social X). No obstante, dado que las conexiones a la red son, en ocasiones, dificultosas o intermitentes, se recomienda descargar previamente la información y los contenidos indispensables, como los mapas, las principales direcciones y contactos de utilidad o estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Conviene tener en cuenta la presencia de enfermedades endémicas, como la malaria. Se recomienda leer con atención el apartado de Sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer atentamente el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "heading",
+    "text": "Condiciones sanitarias"
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias son extremadamente deficientes y las posibilidades de atención sanitaria de mínima calidad y fiabilidad son muy escasas, especialmente fuera de la capital."
+   },
+   {
+    "kind": "text",
+    "text": "Resulta imprescindible contratar antes del viaje un seguro médico de cobertura internacional que incluya una posible repatriación."
+   },
+   {
+    "kind": "heading",
+    "text": "Situación política y de seguridad"
+   },
+   {
+    "kind": "text",
+    "text": "De manera esporádica se registran episodios de desórdenes públicos, en el curso de alguno de los cuales se pueden producir incidentes violentos. En cualquier caso, y dado que los episodios de violencia o de protesta por otros motivos en Conakri o en otras ciudades pueden reproducirse, se recomienda estar pendiente de los medios de comunicación."
+   },
+   {
+    "kind": "text",
+    "text": "Por ello, de modo general se recomienda viajar con precaución, obteniendo información de la situación de la ruta y de los eventuales destinos antes de cada desplazamiento."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda abstenerse de desplazamientos en horarios nocturnos, especialmente las vías interurbanas o fuera de las vías principales en zonas urbanas, así como por zonas en las que se produzcan o se prevean, desórdenes públicos."
+   },
+   {
+    "kind": "text",
+    "text": "Igualmente, se recomienda viajar con precaución al interior del país, así como abstenerse de hacerlo por las regiones fronterizas y de interés militar, debiendo informarse el viajero de las eventuales restricciones de acceso y tránsito por ellas."
+   },
+   {
+    "kind": "text",
+    "text": "Se ruega leer con atención el apartado relativo a las condiciones de seguridad."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de necesidad, el número de teléfono de emergencia consular, operativo durante las 24 horas, es +224 664 33 54 93."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "Ébola"
+   },
+   {
+    "kind": "text",
+    "text": "En febrero de 2021, el Gobierno de Guinea declaró un nuevo de brote de Ébola en la comunidad rural de Gouecke, en la región de Nzérékoré (Guinea Forestal), al sudeste del país, que fue oficialmente erradicado en junio del mismo año."
+   },
+   {
+    "kind": "text",
+    "text": "En todo caso, resulta fundamental observar las precauciones sanitarias y medidas de higiene, como el lavado de manos frecuente y el mantenimiento de la distancia social. Estas medidas preventivas se han reforzado en Guinea tras el brote registrado en octubre de 2026 en la República Democrática del Congo. Si ha viajado a un área en el que existía un brote del virus Ébola, es importante que vigile su salud y posibles síntomas durante los 21 días posteriores al viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información sobre los síntomas y formas de prevención, puede visitar la siguiente página de la Organización Mundial de la Salud."
+   },
+   {
+    "kind": "heading",
+    "text": "Mpox"
+   },
+   {
+    "kind": "text",
+    "text": "Tras la declaración de la mpox por parte de la Organización Mundial de la Salud como emergencia de salud pública de importancia internacional el 14 de agosto de 2024, la Agencia Nacional de Seguridad Sanitaria y el Ministerio de Sanidad e Higiene Pública de Guinea instaron a la población a mantener la calma sin dejar de permanecer alerta."
+   },
+   {
+    "kind": "text",
+    "text": "Debido al aumento de los contagios registrado en julio de 2025, se reforzaron las medidas tomadas por las autoridades guineanas. Se recomienda mantener la precaución, evitar el contacto directo con personas que presenten sintomatología (i.e. erupciones cutáneas, fiebre, tos o cefalea), higienizar las manos con regularidad y aumentar las medidas preventivas y barrera. Asimismo, en caso de que se sospeche haber contraído la enfermedad, se recomienda a la ciudadanía consultar las estructuras y los procedimientos sanitarios y/o llamar al número 115 para obtener ayuda y asesoramiento."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda consultar la información disponible sobre el asunto en el sitio web del Ministerio de Sanidad."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "item",
+    "text": "Obligatorias: Fiebre amarilla. El certificado internacional de vacunación contra la fiebre amarilla es obligatorio y exigido a la llegada."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Hepatitis A y B, meningitis, difteria-tétanos-tosferina y fiebres tifoideas."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "heading",
+    "text": "Condiciones generales"
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias son extremadamente deficientes y las posibilidades de atención sanitaria de una mínima calidad y fiabilidad son muy escasas, especialmente fuera de la capital y en el interior del país."
+   },
+   {
+    "kind": "text",
+    "text": "Dado que en Guinea existen enfermedades endémicas, se recomienda seguir con atención las informaciones y recomendaciones sanitarias emitidas por las autoridades guineanas y la Organización Mundial de la Salud. Dado el carácter contagioso de muchas de estas enfermedades, conviene respetar en todo caso medidas rigurosas de higiene, especialmente el lavado frecuente de manos y evitar el contacto con personas afectadas."
+   },
+   {
+    "kind": "text",
+    "text": "Por otro lado, dado que el paludismo/malaria es endémico en el país, se recomienda disponer de un tratamiento preventivo y aplicar medidas profilácticas (repelente, prendas de manga larga). Dado que la disponibilidad local de medicamentos es muy reducida (especialmente en determinadas regiones), se aconseja igualmente llevar un botiquín lo más completo posible que incluya antipalúdicos. Ante la menor evidencia de síntomas, se recomienda encarecidamente acudir a un centro médico para realizar la prueba de paludismo."
+   },
+   {
+    "kind": "text",
+    "text": "La situación sanitaria se degrada durante la estación de las lluvias (de mayo a octubre). En esa época existe el peligro de contraer enfermedades infecciosas, especialmente el cólera, del que se han dado casos en diversos puntos del país, incluida la capital. En consecuencia, debe prestarse especial atención a las normas básicas de higiene, evitando la ingesta de agua no embotellada, así como el consumo de frutas y verduras que no hayan sido previamente desinfectadas."
+   },
+   {
+    "kind": "text",
+    "text": "La infraestructura sanitaria en todo el país es extremadamente deficiente. No obstante, en la capital, algunas clínicas privadas pueden proporcionar atención médica primaria para problemas que no revistan gravedad. Se puede señalar como clínica de referencia la Ambroise Paré, cuyo número de teléfono es +224 664 685 711 (Urgencias: +224 664 01 01 01 y +224 664 02 02 02)."
+   },
+   {
+    "kind": "text",
+    "text": "Son también clínicas de referencia:"
+   },
+   {
+    "kind": "item",
+    "text": "Centro Médico de la Embajada de Francia: +224 656 44 87 45 (para urgencias: 625 25 87 72. Más información."
+   },
+   {
+    "kind": "item",
+    "text": "Clínica Internacional: +224 654 05 55 55, contact@internationalclinicconakry.com"
+   },
+   {
+    "kind": "item",
+    "text": "Centro Médico Thermos: +224 664 63 15 59; +224 621 08 91 24"
+   },
+   {
+    "kind": "item",
+    "text": "Clínica Pasteur (Manquepas, Kaloum): +224 621 35 01 01, +224 664 26 98 53"
+   },
+   {
+    "kind": "item",
+    "text": "Laboratorio Médico Guineano-Alemán (Dixinn): Más información. +224655 08 2011, info@lga-guinee.com"
+   },
+   {
+    "kind": "item",
+    "text": "Dentista. Dr. Rim Ezzedine: +224 626575555. Résidence Le Corail. Block F, 205 (Camayenne)"
+   },
+   {
+    "kind": "item",
+    "text": "Dentista. Dr. Bah: +224 622002867 (Kaloum)"
+   },
+   {
+    "kind": "item",
+    "text": "Pediatra. Dr. Colin Saoudi. Centre Médical SOS (Camayenne, detrás del establecimiento de Super Bobo). Secretariía: +224 610 72 38 38"
+   },
+   {
+    "kind": "item",
+    "text": "Veterinario. Dr. M. Charles. +224 664 59 40 57 (con servicio a domicilio)"
+   },
+   {
+    "kind": "text",
+    "text": "Dadas las limitaciones mencionadas, resulta imprescindible contratar antes del viaje un seguro médico de cobertura internacional que incluya la repatriación."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de emergencia, se puede contactar con la Embajada de España llamando a su número de teléfono de emergencia consular (+224 664 33 54 93), operativo durante las 24 horas."
+   }
+  ],
+  "entry": []
+ }
+}

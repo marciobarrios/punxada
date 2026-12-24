@@ -1,0 +1,235 @@
+{
+ "iso": "CV",
+ "malaria": {
+  "year": 2020,
+  "before": false,
+  "quote": "Limited malaria risk due predominantly to P. falciparum exists from August through November in Santiago Island and in Boa Vista Island. WHO recommended prevention in risk areas: A",
+  "level": "bites",
+  "types": [
+   "A"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2020,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from countries with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "certified",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Cabo+Verde",
+  "updated": "2026-12-17",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Se sugiere leer con atención el resto de estas recomendaciones de viaje. Se recomienda leer con especial atención los apartados “Seguridad” y de “Sanidad” de esta Recomendación de Viaje."
+   },
+   {
+    "kind": "text",
+    "text": "El Gobierno de Cabo Verde autoriza a los ciudadanos extranjeros a visitar el país cumpliendo con ciertos requisitos de entrada que deben consultarse en la página www.ease.gov.cv."
+   },
+   {
+    "kind": "text",
+    "text": "En casos de que se produzca cualquier situación de emergencia que afecte a la salud o a la integridad personal de ciudadanos españoles que se encuentren en Cabo Verde, se recomienda utilizar el teléfono de emergencia consular de la Embajada: + 238 991 01 24."
+   },
+   {
+    "kind": "text",
+    "text": "Si viaja a Cabo Verde haciendo escala en un tercer país, consulte el apartado “Documentación y visados”."
+   },
+   {
+    "kind": "text",
+    "text": "Los controles son exhaustivos y rigurosos al entrar en el país por aeropuertos y puertos. El incumplimiento conlleva no poder entrar en Cabo Verde."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "La red sanitaria local es muy precaria en el conjunto del país comparada con la europea. Existen hospitales o centros de salud en los núcleos de población más importantes. Los centros de salud pueden resolver problemas menores, pero en muchos casos, para asuntos más graves, se recomienda acudir directamente al hospital, que según la gravedad del caso recomendará la evacuación aérea medicalizada a otro país."
+   },
+   {
+    "kind": "text",
+    "text": "Es fundamental disponer de seguro de viajes que incluya evacuación medicalizada intercontinental, asegurándose de que ésta sea de Cabo Verde hacia Europa, por si se necesitara traslado a España. Hay pólizas que ofrecen repatriación hacia otros países africanos cercanos a Cabo Verde, pero que es insuficiente para una evacuación medicalizada desde Cabo Verde a España. Esta recomendación es especialmente relevante para personas con riesgo de cardiopatías u otras condiciones de salud que puedan requerir atención especializada y recursos sanitarios avanzados."
+   },
+   {
+    "kind": "text",
+    "text": "Las farmacias más grandes suelen estar generalmente bien abastecidas de medicamentos habituales y básicos, con personal bien formado. A veces puede haber problemas con el abastecimiento de medicinas más especializadas, que pueden tardar semanas en llegar. Se aconseja al turista con medicación crónica o más especializada que para estancias en Cabo Verde haga acopio en su país de origen de sus medicinas habituales y reparta los medicamentos que use habitualmente entre la maleta de viaje y la bolsa de mano, para evitar su desabastecimiento en caso de pérdida o robo de equipaje."
+   },
+   {
+    "kind": "heading",
+    "text": "Enfermedades endémicas y virus"
+   },
+   {
+    "kind": "text",
+    "text": "A pesar de que el paludismo o malaria no es una enfermedad endémica en el país, pueden darse casos de malaria. Se recomienda por ello extremar las medidas de prevención y autoprotección."
+   },
+   {
+    "kind": "text",
+    "text": "Desde noviembre de 2023 existe un brote de dengue que continua activo. En julio de 2025 el Gobierno declaró por un periodo de 3 meses la “situación de contingencia” en el país, con el objeto de prevenir y mitigar el potencial riesgo de propagación de dengue y la reintroducción del paludismo. Se recomienda por tanto reforzar las medidas preventivas para evitar las picaduras de mosquitos."
+   },
+   {
+    "kind": "text",
+    "text": "Algunas medidas de autoprotección contra la malaria y el dengue son:"
+   },
+   {
+    "kind": "item",
+    "text": "Llevar vestimenta adecuada, con mangas largas y colores claros."
+   },
+   {
+    "kind": "item",
+    "text": "Utilizar repelentes, en especial al amanecer y al anochecer y usar mosquiteras."
+   },
+   {
+    "kind": "item",
+    "text": "Evitar lugares propensos a la proliferación de mosquitos, en general zonas y barrios con aguas estancadas."
+   },
+   {
+    "kind": "item",
+    "text": "Tapar todo recipiente en el que se almacene agua y otras bebidas."
+   },
+   {
+    "kind": "item",
+    "text": "Extremar la precaución con aquellos medicamentos anticoagulantes y anti plaquetarios"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda consultar la web de la Organización Mundial de la Salud (OMS), que cuenta con una sede en Cabo Verde."
+   },
+   {
+    "kind": "heading",
+    "text": "Medidas higiénicas"
+   },
+   {
+    "kind": "text",
+    "text": "Con el fin de minimizar el riesgo de diarreas, se recomiendan estrictas normas de higiene con los alimentos: lavarse las manos antes de comer, beber solamente agua embotellada, lavarse los dientes con agua embotellada, evitar los zumos naturales y cubitos de hielo, consumir fruta pelada y verdura lavada y desinfectada convenientemente, cocinar bien la carne y el pescado, ser precavido con las salsas y evitar los productos lácteos sin garantías higiénicas (quesos artesanales, principalmente). Enfermedades estomacales menores no son infrecuentes."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de diarrea, se recomienda reponer la pérdida de líquidos con una solución de agua y suero. En las farmacias locales pueden adquirirse paquetes de suero en polvo, aunque si se va a viajar a zonas apartadas, es aconsejable ir provisto de ellos."
+   },
+   {
+    "kind": "heading",
+    "text": "Centros médicos"
+   },
+   {
+    "kind": "text",
+    "text": "Santiago: Hospital Agostinho Neto (Praia). Largo Mártires Pidjiguti, Plateau. Tel: (00238) 333 76 50 / 260 21 69 (emergencias). Hospital Regional de Santiago Norte (Assomada). Achada Falcão. Tel: (00238) 265 76 00 / 265 76 05. Delegacia de Saúde do Tarrafal. Tel: (00238) 266 11 30. Hospital de Pedra Badejo (Sta. Cruz): (00238) 269 13 30. Delegacia de Saúde de Santa Catarina: (00 238) 265 111 86."
+   },
+   {
+    "kind": "text",
+    "text": "São Vicente: Hospital Dr. Baptista da Sousa (Largo Tarrafal - Mindelo). Tels: (00238) 232 73 55 (emergencias) / 231 18 79 / 231 21 22 / 231 28 40 / 333 30 71."
+   },
+   {
+    "kind": "text",
+    "text": "Santo Antao: Hospital da Ribeira Grande. Rua Agua. Tels: (00238) 221 11 30 (emergencias) / 221 14 82 / 221 26 52. Delegacia de Saúde de Porto Novo (00 238) 222 11 30. Delegacia de Saúde de Paúl. Tel: (00 238) 223 11 30 / 223 11 73. Delegacía de Saúde de Ponta do Sol. Tel: (00 238) 225 11 30 / 16 09."
+   },
+   {
+    "kind": "text",
+    "text": "São Nicolau: Delegacia de Saúde da Ribeira Brava. Rua São João. Tels: (00238) 235 11 30 (emergencias) / 235 18 94. Delegacia de Saúde do Tarrafal: (00 238) 236 11 30"
+   },
+   {
+    "kind": "text",
+    "text": "Sal: Hospital do Sal. Rua Albertino Fortes - Espargos. Tels: (00 238) 241 11 30 (emergencias) / 62 / 241 27 00. Delegacia de Saúde de Santa María (00 238) 242 11 30."
+   },
+   {
+    "kind": "text",
+    "text": "Boavista: Delegacia de Saúde do Sal Rei. Tel (00 238) 251 11 67 / 251 14 94 / 251 21 39."
+   },
+   {
+    "kind": "text",
+    "text": "Maio: Delegacia de Saúde da Vila de Maio. Tel: (00 238) 255 11 30 / 255 10 10"
+   },
+   {
+    "kind": "text",
+    "text": "Fogo: Delegacia de Saúde de São Filipe. Tel: (00238) 281 11 30 (emergencias) / 281 27 75 / 281 11 77 / 281 23 26 / 281 31 55. Hospital S. Francisco de Assis (Achada S. Filipe). Tel: (00238) 281 26 85. Delegacia de Saúde dos Mosteiros. Vila Igreja. Tel: (00238) 283 10 34 / 283 14 95."
+   },
+   {
+    "kind": "text",
+    "text": "Brava: Delegacia de Saúde da Brava. Nova Sintra. Tels: (00238) 285 11 30 / 285 17 06 / 285 13 05 / 285 13 05 / 285 14 02."
+   },
+   {
+    "kind": "text",
+    "text": "Praia: Centro Saúde Fazenda, Fazenda. +238 261 16 29. Centro Saúde Achada Santo António, Achada Santo Antonio, +238 262 39 70. Centro Saúde Tira Chapéu, +238 262 01 22. Centro Saúde Ponta de Água, +238 264 23 46. Centro Saúde Achada Grande Trás, +238 263 10 99."
+   },
+   {
+    "kind": "text",
+    "text": "Isla de Sao Vicente: Centro de Estágio, Mindelo. +238 232 85 28."
+   },
+   {
+    "kind": "text",
+    "text": "Isla de Sal: Delegacia de Saúde, Espargos, +238 241 12 56."
+   },
+   {
+    "kind": "text",
+    "text": "Este listado no es exhaustivo, se da a mero título informativo. Los centros de salud indicados no tienen relación ninguna con esta Embajada, y ésta no se responsabiliza de su funcionamiento."
+   },
+   {
+    "kind": "text",
+    "text": "Praia, Mindelo, Sao Filipe y Sal cuentan con establecimientos médicos privados, de pequeña dimensión, y que ofrecen servicios de consulta, de análisis clínicos y especialidades médicas. El diagnóstico de enfermedades puede tardar ya que en algunos centros médicos pequeños de islas turísticas, como Sal, los facultativos deben mandar las pruebas a Europa. En Praia, Mindelo, S. Filipe y Sal también pueden encontrarse clínicas odontológicas de un nivel aceptable. En el caso de emergencias médicas o dolencias más serias, se recomienda acudir a la red pública de centros de salud aunque esta es muy precaria comparada con Europa, o, tras decisión médica, la evacuación aérea medicalizada a Europa, que deberá ser pagada por el interesado o por su seguro de evacuación intercontinental que se aconseja vivamente contratar antes del viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web"
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Obligatorias: Ninguna vacuna es obligatoria."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: Fiebre amarilla, Hepatitis A y B, Fiebre Tifoidea y Tétanos-Difteria."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la siguiente página web:"
+   },
+   {
+    "kind": "text",
+    "text": "Ministerio de Sanidad - Áreas - La salud también viaja: Centros de Vacunación Internacional"
+   }
+  ]
+ }
+}

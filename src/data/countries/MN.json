@@ -1,0 +1,159 @@
+{
+ "iso": "MN",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "flu",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se aconseja la vacunación frente a la gripe."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Mongolia",
+  "updated": "2026-01-20",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Se sugiere leer con atención el resto de las recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "En la actualidad la entrada a Mongolia no está sujeta a restricciones sanitarias de ningún tipo."
+   },
+   {
+    "kind": "text",
+    "text": "Es imprescindible contratar un seguro médico de viaje que ofrezca amplias coberturas médicas para casos de accidentes graves e ingresos hospitalarios acaecidos durante la estancia en Mongolia."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda extremar las precauciones de cara a viajes y turismo de aventura fuera de centros urbanos que contemplen la visita a zonas desérticas, esteparias, montañosas y boscosas en las que la cobertura telefónica sea nula o limitada y la presencia de vida humana sea escasa o nula."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "El pasado 05/05/2023 decretó la Organización Mundial de la Salud el fin de la pandemia de COVID19."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "item",
+    "text": "Obligatorias: Ninguna."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Tétano, poliomielitis, fiebre tifoidea, hepatitis A, rabia, si la estancia supera los 3 meses: hepatitis B, tifus, meningitis (A/CW/Y), encefalitis FSME (Frühsommermeningoenzephalits)."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de visitar zonas fuera de la capital o de estancia prolongada es recomendable la vacuna contra la rabia."
+   },
+   {
+    "kind": "text",
+    "text": "La tuberculosis es todavía un problema de salud en Mongolia. Se detectan 200 nuevos casos y recaídas cada 100.000 habitantes. Las cifras siguen todavía altas."
+   },
+   {
+    "kind": "text",
+    "text": "Tenga especial cuidado con las picaduras de garrapatas que provocan enfermedades como la meningitis, especialmente en la zona norte fronteriza con Siberia. Para ello, use protección adecuada frente a las picaduras."
+   },
+   {
+    "kind": "text",
+    "text": "Cuide su higiene de manos, pies y boca para evitar infecciones por virus."
+   },
+   {
+    "kind": "text",
+    "text": "Tenga cuidado con el contacto de animales como ovejas, cabras, perros, camellos y en general con animales silvestres por riesgo de contraer la brucelosis y la rabia. En este sentido es muy recomendable vacunarse contra la rabia antes de la llegada a Mongolia."
+   },
+   {
+    "kind": "text",
+    "text": "Mongolia es uno de los pocos países en el que la peste es enfermedad endémica. Se transmite vía el consumo de marmotas enfermas."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la siguiente página web."
+   },
+   {
+    "kind": "text",
+    "text": "La atención médica es desigual según los centros, pudiendo ser precaria en zonas rurales. La sanidad no es gratuita y las facturas médicas pueden ser elevadas. Es altamente recomendable contar con un seguro médico de viaje que cubra la asistencia sanitaria durante la estancia, servicios de una ambulancia aérea, hospitalización, y repatriación del enfermo, así"
+   },
+   {
+    "kind": "text",
+    "text": "como de los familiares. En los hospitales se exige por adelantado, el pago del 80% de la asistencia médica, por lo que es necesario disponer de fondos económicos suficientes así como hacer uso del seguro médico. En caso de estar bajo tratamiento médico, se recomienda llevar la medicación necesaria para la estancia en Mongolia. No todas las medicinas occidentales están disponibles en Mongolia. De hecho, la mayoría de las medicinas, de venta en farmacias, provienen de la Federación de Rusia y de la RP China con lo que puede que no sea fácil identificar la medicación que el viajero necesite."
+   },
+   {
+    "kind": "text",
+    "text": "En Ulán Bator se registran regularmente índices de contaminación elevados, especialmente en invierno. Son especialmente vulnerables a la contaminación los ancianos, los niños y las personas que padezcan asma, bronquitis crónica, enfisema, insuficiencia cardíaca o cualquier otra enfermedad crónica respiratoria."
+   },
+   {
+    "kind": "text",
+    "text": "Evite consumir alimentos crudos o poco cocidos. Beba agua embotellada o que haya sido previamente hervida."
+   },
+   {
+    "kind": "heading",
+    "text": "Algunas direcciones de hospitales:"
+   },
+   {
+    "kind": "item",
+    "text": "SOS Medica Mongolia UB International Clinic Main Clinic: 4a Building, Big Ring Road, 15th Micro District, 7th Khoroo, Bayanzurkh District, Ulaanbaatar, Mongolia. Tel: +976-11-464-325/26/27. Tel emergencias: 91913122 (idioma mongol), 99110335 (idioma inglés). Correo electrónico: admin@sosmedica.mn | Página web"
+   },
+   {
+    "kind": "item",
+    "text": "SOS Medica Mongolia UB International Zaisan Branch: Khan Uul District, 1st khoroo, Zaisan Center, Second Floor, Ulaanbaatar, Mongolia. Horario de trabajo: Lunes – Viernes 9am – 6pm. Tel: 976-77114325. Correo electrónico: zaisan@sosmedica.mn"
+   },
+   {
+    "kind": "item",
+    "text": "Intermed Hospital: Chinggis Avenue 41, Khan-Uul District, 19. Uildver 17040, Ulán Bator. Tel: 00976 77011111. Página web"
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": []
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "iso": "KW",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Kuwait",
+  "updated": "2026-12-15",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "Se aconseja aplazar su viaje hasta nuevo aviso."
+   },
+   {
+    "kind": "text",
+    "text": "El espacio aéreo de Kuwait se encuentra abierto y el Aeropuerto Internacional de Kuwait retomó parcialmente sus operaciones desde el pasado 26 de abril."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda verificar el estado de su vuelo y comprobar las conexiones necesarias para llegar a su destino."
+   },
+   {
+    "kind": "text",
+    "text": "Las fronteras terrestres permanecen abiertas con Arabia Saudí, sin embargo extreme precauciones y compruebe frecuentemente el estado de sus vuelos, dado que se producen a diario disrupciones en los vuelos, como resultado de ataques en el territorio saudí."
+   },
+   {
+    "kind": "text",
+    "text": "Se ruega inscribirse en el Registro consular de la Embajada de España en Kuwait como transeúnte en el caso de ciudadanos no residentes."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda leer con atención el resto de estas recomendaciones de viaje y consultar las actualizaciones de la cuenta de la Embajada de España en Kuwait en la red X (@EmbajadaEspKUW)."
+   },
+   {
+    "kind": "text",
+    "text": "Ante la situación actual de tensión regional, se recomiendan las siguientes consignas de seguridad a los ciudadanos/as españoles que se encuentren en Kuwait:"
+   },
+   {
+    "kind": "item",
+    "text": "Mantenerse informado acerca de la evolución de la situación."
+   },
+   {
+    "kind": "item",
+    "text": "Evitar los lugares donde se puedan producir aglomeraciones, manifestaciones y protestas."
+   },
+   {
+    "kind": "item",
+    "text": "Hallarse en todo momento debidamente documentado e informado."
+   },
+   {
+    "kind": "item",
+    "text": "Si sigue un tratamiento médico, proveerse de medicinas suficientes."
+   },
+   {
+    "kind": "item",
+    "text": "Llevar, si es posible, un teléfono móvil para realizar llamadas a familiares, la agencia de viajes contratada y a la Embajada de España en Kuwait."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se recomienda consultar la página web del Ministerio de Sanidad y sus redes sociales."
+   },
+   {
+    "kind": "text",
+    "text": "En Kuwait hay un buen sistema sanitario público y privado, con varios hospitales y clínicas de calidad razonable. Si se dispone del permiso de residencia puede accederse al sistema público de salud, abonando unos precios especiales."
+   },
+   {
+    "kind": "text",
+    "text": "En cualquier caso, se recomienda contratar un seguro médico lo más amplio posible."
+   },
+   {
+    "kind": "text",
+    "text": "Aunque las condiciones de las playas han mejorado, se desaconseja el baño en las playas del área urbana."
+   },
+   {
+    "kind": "text",
+    "text": "Principales hospitales: consultar el apartado “Establecerse en Kuwait”. en la página web de la Embajada."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Desde el 1 de mayo 2022 se puede viajar a kuwait independientemente del estatus de vacunación contra la covid-19 de cada viajero y sin necesidad de prueba pcr, ni previa al viaje ni a la llegada a kuwait."
+   },
+   {
+    "kind": "text",
+    "text": "Sin embargo, para obtener la residencia las autoridades kuwaitíes exigen análisis de sangre y certificados médicos. No se conceden permisos a las personas que padecen o han padecido determinadas enfermedades contagiosas (SIDA, tuberculosis, hepatitis, etc.)."
+   },
+   {
+    "kind": "text",
+    "text": "En los colegios también se requieren certificados sobre vacunación de los estudiantes extranjeros. Los menores de 5 años han de estar vacunados contra la tuberculosis."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la siguiente página web."
+   }
+  ]
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "iso": "NL",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Pa%C3%ADses+Bajos",
+  "updated": "2026-11-27",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS"
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "Situación sanitaria"
+   },
+   {
+    "kind": "text",
+    "text": "En general, la situación sanitaria en Países Bajos es comparable a la de España. Las condiciones sanitarias del país son buenas. No obstante, debe tenerse en cuenta que el acceso a médicos especialistas y la prescripción de antibióticos están mucho más restringidos que en España. Se recomienda viajar con un seguro válido de atención médica."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, se puede consultar la página web de Sanidad Exterior y la ficha país que aparece en la página web de la Organización Mundial de la Salud."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda a quienes se trasladen a los Países Bajos por razones turísticas, viaje de negocios, asuntos particulares o de búsqueda de empleo, que lleven consigo la Tarjeta Sanitaria Europea (TSE), que expide la Seguridad Social de España. Con dicha tarjeta podrán ser atendidos en consultas médicas y hospitales, pagando las facturas correspondientes, que les serán reintegradas a su regreso a España. En caso de hospitalizaciones por enfermedades sobrevenidas durante el viaje, el titular de una TSE puede gestionar que la Seguridad Social de España se haga cargo del pago de los gastos de hospitalización de forma directa."
+   },
+   {
+    "kind": "text",
+    "text": "Quienes dispongan de la obligatoria cobertura médica deben tener en cuenta que en los Países Bajos toda consulta médica o tratamiento se efectúa a través del médico de cabecera o de familia, al que se acude para cualquier dolencia o enfermedad. El médico de cabecera determinará si prescribe él mismo el tratamiento o remite al paciente a un especialista o al hospital."
+   },
+   {
+    "kind": "text",
+    "text": "Número de teléfono para situaciones de emergencias sanitarias: 112."
+   },
+   {
+    "kind": "heading",
+    "text": "Principales hospitales de Ámsterdam:"
+   },
+   {
+    "kind": "item",
+    "text": "Amsterdam UMC (Hospital Universitario): De Boelelaan 1117, 1081 HV Amsterdam. Teléfono: +31 20 444 4444"
+   },
+   {
+    "kind": "item",
+    "text": "OLVG location West (Hospital General): Jan Tooropstraat 164, 1061 AE Amsterdam. Teléfono: +31 20 510 8911"
+   },
+   {
+    "kind": "item",
+    "text": "OLVG location Oost (Hospital General): Oosterpark 9, 1091 AC Amsterdam. Teléfono: +31 20 599 9111"
+   },
+   {
+    "kind": "item",
+    "text": "VUMC Antoni van Leeuwenhoekziekenhuis (Hospital Oncológico): Plesmanlaan 121, 1066 CX Amsterdam, Teléfono: +31 20 512 9111"
+   },
+   {
+    "kind": "heading",
+    "text": "Principales hospitales de La Haya:"
+   },
+   {
+    "kind": "item",
+    "text": "Haaglanden Medisch Centrum Westeinde: Lijnbaan 32, 2512 VA La Haya. Teléfono: +31 88 979 7900"
+   },
+   {
+    "kind": "item",
+    "text": "Hagaziekenhuis Leyweg: Els Borst-Eilersplein 275, 2545 AA La Haya. Teléfono: +31 70 210 0000"
+   },
+   {
+    "kind": "heading",
+    "text": "Principales hospitales de Róterdam:"
+   },
+   {
+    "kind": "item",
+    "text": "Ikazia Hospital Rotterdam: Montessoriweg 1, 3083 AN Róterdam. Teléfono: +31 10 297 50 00"
+   },
+   {
+    "kind": "item",
+    "text": "Maasstad Ziekenhuis: Maasstadweg 21, 3079 DZ Róterdam. Teléfono: +31 10 291 19 11"
+   },
+   {
+    "kind": "item",
+    "text": "Erasmus Medical Centre: Dr. Molewaterplein 40, 3015 GD Rotterdam. Teléfono: +31 10 704 0 704"
+   },
+   {
+    "kind": "heading",
+    "text": "Principales hospitales de Eindhoven:"
+   },
+   {
+    "kind": "item",
+    "text": "Catharina Ziekenhuis: Michelangelolaan 2, 5623 EJ Eindhoven. Teléfono: +31 40 - 239 91 11"
+   },
+   {
+    "kind": "item",
+    "text": "Máxima Medical Centre: Ds. Th. Fliednerstraat 1, 5631 BM Eindhoven. Teléfono: +31 40 888 80 00"
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Ninguna"
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas recomendadas"
+   },
+   {
+    "kind": "text",
+    "text": "Para los niños, tétanos, meningitis, polio y hepatitis."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, puede consultarse la siguiente página web del Ministerio de Sanidadde España."
+   }
+  ]
+ }
+}

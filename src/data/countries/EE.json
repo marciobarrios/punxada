@@ -1,0 +1,276 @@
+{
+ "iso": "EE",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "tickEncephalitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda la vacunación de encefalitis por garrapatas en algunas zonas rurales del país, si van a visitar o trabajar en zonas boscosas, campos o pastos, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Estonia",
+  "updated": "2026-05-07",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de cualquier viaje se recomienda registrarse su viaje en el registro de viajeros del MAEUEC."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Los viajeros que por causa de tratamiento médico viajen a Estonia portando estupefacientes y/o sustancias psicotrópicas deberán llevar consigo un certificado que acredite la posesión de estas sustancias para uso médico."
+   },
+   {
+    "kind": "text",
+    "text": "El Departamento de Inspección y Control de Medicamentos de la Agencia Española de Medicamentos y Productos Sanitarios, a través del Área de Estupefacientes y Psicotrópicos, es la administración competente para la expedición de estos certificados. Puede encontrar más información en la página de la Agencia."
+   },
+   {
+    "kind": "text",
+    "text": "En Estonia se puede utilizar la Tarjeta Sanitaria Europea."
+   },
+   {
+    "kind": "text",
+    "text": "Además de dicha tarjeta, es muy recomendable contratar un seguro médico privado de viaje. En Estonia la atención médica de urgencias está garantizada a todo el mundo independientemente de si tienen seguro médico o no. En caso de emergencia, puede acudir directamente a un servicio de Urgencias, o llamar al 112 (gratis desde cualquier teléfono). Atienden en estonio, inglés, ruso y finlandés."
+   },
+   {
+    "kind": "text",
+    "text": "Sin embargo, los gastos de asistencia y reconocimientos médicos que no sean considerados urgencias deben ser asumidos por el paciente, si no tiene seguro, conforme a la lista de precios del centro que presta el servicio médico."
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias del país son en general correctas. No existen riesgos sanitarios de especial gravedad. Para asistencia médica, reconocimientos o consultas, puede dirigirse a los siguientes hospitales:"
+   },
+   {
+    "kind": "heading",
+    "text": "Tallin:"
+   },
+   {
+    "kind": "text",
+    "text": "-East Tallinn Central Hospital (Ida-Tallinna Keskhaigla)"
+   },
+   {
+    "kind": "text",
+    "text": "C/ Ravi tn 18."
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono: (+372) 666 1900"
+   },
+   {
+    "kind": "text",
+    "text": "Web: https://www.itk.ee/en"
+   },
+   {
+    "kind": "text",
+    "text": "-North Estonian Medical Centre (SA Pöhja Eesti Regionaalhaigla)"
+   },
+   {
+    "kind": "text",
+    "text": "C/ Sütiste tee 19."
+   },
+   {
+    "kind": "text",
+    "text": "Teléfonos: (+372) 6171300 y (+372) 617 1049 (de lunes a viernes de 8.00 a 19.00 horas)"
+   },
+   {
+    "kind": "text",
+    "text": "Web: www.regionaalhaigla.ee/en"
+   },
+   {
+    "kind": "text",
+    "text": "-West Tallinn Central Hospital (Lääne Tallinna Keskhaigla)."
+   },
+   {
+    "kind": "text",
+    "text": "C/ Paldiski mnt 68"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfonos: (+372) 626 1314 / (+372) 650 7301"
+   },
+   {
+    "kind": "text",
+    "text": "e-mail: keskhaigla@keskhaigla.ee"
+   },
+   {
+    "kind": "text",
+    "text": "Web: www.keskhaigla.ee/?lang=en"
+   },
+   {
+    "kind": "text",
+    "text": "-Tallinn Children’s Hospital (Tallinna Lasteahaigla) (atención pediátrica 24h)"
+   },
+   {
+    "kind": "text",
+    "text": "Tervise 28 Tallin"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono: (+372) 697 7111"
+   },
+   {
+    "kind": "text",
+    "text": "e-mail: lastehaigla@lastehaigla.ee"
+   },
+   {
+    "kind": "text",
+    "text": "Web: http://www.lastehaigla.ee/en/"
+   },
+   {
+    "kind": "heading",
+    "text": "Tartu:"
+   },
+   {
+    "kind": "text",
+    "text": "-Tartu University Hospital (Tartu Ülikooli Klliinikum)"
+   },
+   {
+    "kind": "text",
+    "text": "C/ L.Puusepa 1ª, Tartu"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono: (+372) 731 8111 (de lunes a viernes de 8h a 19h)"
+   },
+   {
+    "kind": "text",
+    "text": "Web: www.kliinikum.ee/en/"
+   },
+   {
+    "kind": "heading",
+    "text": "Pärnu:"
+   },
+   {
+    "kind": "text",
+    "text": "-Hospital de Pärnu ( Parnu haigla)"
+   },
+   {
+    "kind": "text",
+    "text": "C/ Ristiku 1, Pärnu,"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono: (+372) 447 3301 (lunes a viernes de 8h a 20h, sábados 09 a 14h)"
+   },
+   {
+    "kind": "text",
+    "text": "e-mail: ph@ph.ee"
+   },
+   {
+    "kind": "text",
+    "text": "Web: www.ph.ee/home"
+   },
+   {
+    "kind": "heading",
+    "text": "Ida-Viru:"
+   },
+   {
+    "kind": "text",
+    "text": "-Ida-Viru Central Hospital (Ida-Viru Keskhaigla)"
+   },
+   {
+    "kind": "text",
+    "text": "C/ Ilmajaama 12, 14, Kohtla-Järve"
+   },
+   {
+    "kind": "text",
+    "text": "Web: http://www.ivkh.ee/et/ (en estonio y ruso)"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono atención 24h: (+372) 331 1074"
+   },
+   {
+    "kind": "heading",
+    "text": "Narva:"
+   },
+   {
+    "kind": "text",
+    "text": "-Hospital of Narva, (Narva Haigla SA),"
+   },
+   {
+    "kind": "text",
+    "text": "C/ Haigla 7, Narva"
+   },
+   {
+    "kind": "text",
+    "text": "Telf.: (+372) 3571 835 (de 8h a 18h)"
+   },
+   {
+    "kind": "text",
+    "text": "Web: www.narvahaigla.ee (en estonio y ruso)."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Obligatorias: Ninguna."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: En el caso de fijar su residencia permanente en Estonia, debido a la cantidad de zonas boscosas en el país, se recomienda vacunarse contra la encefalitis transmitida por las garrapatas, o meningoencefalitis de garrapata, especialmente en el caso de niños a partir de un año de edad. Esta vacuna se administra en tres dosis, la primera en abril, la segunda entre uno o dos meses después de la primera, y por último, un año después, la tercera dosis, que prolonga la inmunidad."
+   },
+   {
+    "kind": "text",
+    "text": "Más información sobre vacunas en Estonia en el siguiente enlace."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información sobre vacunas en español, consulte la siguiente página web."
+   }
+  ]
+ }
+}

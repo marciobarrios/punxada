@@ -1,0 +1,170 @@
+{
+ "iso": "TJ",
+ "malaria": {
+  "year": 2017,
+  "before": false,
+  "quote": "No indigenous cases of P. falciparum have been reported since 2009 and none of P. vivax since 2015. Previous risk due predominantly to P. vivax existed (from June through October) particularly in southern areas (Khatlon Region) and in some central (Dushanbe), western (Gorno-Badakhshan Autonomous Region) and northern (Leninabad Region) areas. WHO recommended prevention in risk areas: A",
+  "level": "bites",
+  "types": [
+   "A"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2017,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "certified",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Tayikist%C3%A1n",
+  "updated": "2025-06-06",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda vivamente evitar las zonas fronterizas entre la República de Tayikistán y los países vecinos, especialmente con la República Kirguisa, donde son frecuentes los incidentes entre los respectivos guardias de fronteras. Aunque en marzo de 2025 las autoridades de Tayikistán y Kirguistán llegaron a un acuerdo para la delimitación de las fronteras, subsiste el riesgo de conflicto a lo largo de la frontera entre ambos países. En 2022 los enfrentamientos se convirtieron en un conflicto armado entre las fuerzas armadas tayika y kirguisa, que resultó en más de 100 muertos, incluidos civiles, y numerosos daños materiales. Existe el riesgo de más violencia localizada y cierres de fronteras en cualquier momento por lo que se debe permanecer alerta en las áreas fronterizas y consultar los informes de los medios locales antes de viajar."
+   },
+   {
+    "kind": "text",
+    "text": "Existe un elevado riesgo de atentados y fuerte presencia de grupos terroristas y criminales, especialmente en las regiones fronterizas con Afganistán."
+   },
+   {
+    "kind": "text",
+    "text": "Por su seguridad, asegúrese de que la Embajada de España en Astanáconoce su paradero y pudiera contactarle en caso de que, durante su estancia en este país, surgiera cualquier eventualidad."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda seguir siempre las indicaciones de las autoridades tayikas."
+   },
+   {
+    "kind": "text",
+    "text": "Las autoridades de Tayikistán han introducido un régimen unilateral de exención de visados para que los ciudadanos de 52 países, entre los que se encuentra España, puedan permanecer, entrar y salir de Tayikistán durante treinta días sin necesidad del mismo. Si su estancia excediera el periodo de treinta días, es imprescindible estar en posesión de un visado en vigor (información más detallada en el párrafo específico) para lo que deberá de ponerse en contacto con la Embajada de Tayikistán en Suiza (con sede en Ginebra) acreditada en España, o la más cercana a su lugar de residencia."
+   },
+   {
+    "kind": "text",
+    "text": "Se puede obtener información adicional en inglés sobre las condiciones de entrada, estancia y salida de extranjeros en el país en la Web del Departamento Consular del Ministerio de Asuntos exteriores de Tayikistán."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "No hay ninguna vacuna obligatoria. En todo caso, se recomienda estar vacunado contra las siguientes enfermedades, cuyo riesgo de contagio aumenta en las zonas rurales:"
+   },
+   {
+    "kind": "text",
+    "text": "Enfermedades comunes: gripe, varicela, poliomielitis, sarampión, rubeola, paperas, difteria, tétanos, tosferina y tifus. Hepatitis A, hepatitis B y rabia, especialmente si se va a dedicar gran cantidad de tiempo en entornos naturales. Malaria, pueden producirse brotes de malaria. Es recomendable tomar las medidas profilácticas correspondientes. El riesgo es mayor entre los meses de junio a octubre. Sobre todo, en las regiones de Khatlon, Dushanbé, Gorno-Badakhshan y Leninabad. Tuberculosis, Tayikistán es considerado país con alta incidencia (superior a 300 casos por cada 100.000 habitantes) de Tuberculosis según el CDC estadounidense (Centers for Disease Control and Prevention). Es conveniente tomar las medidas preventivas correspondientes."
+   },
+   {
+    "kind": "text",
+    "text": "Existen ocasionales brotes de fiebre tifoidea. En tiempos recientes se han detectado brotes de poliomielitis en las zonas del sureste, cerca de las fronteras con Afganistán y Uzbekistán, así como en Dushanbé, tifus en el área de Dushanbé y el sur del país; y fiebre hemorrágica al oeste de Dushanbé. Existen riesgos de contraer malaria, cólera y otras enfermedades transmitidas por el agua. En toda Asia Central, están creciendo las tasas de infección de varias formas de hepatitis y tuberculosis (incluida su versión resistente a medicamentos)."
+   },
+   {
+    "kind": "text",
+    "text": "Aquellos visitantes o extranjeros que permanezcan en Tayikistán por un período superior a 90 días deben presentar un certificado médico que demuestre que no son portadores del VIH/SIDA o realizar un test del mismo en Tayikistán."
+   },
+   {
+    "kind": "text",
+    "text": "No debe beberse agua del grifo no filtrada. Consumir preferentemente verduras hervidas o cocidas y la fruta bien lavada y pelada. Evitar comer carne o productos perecederos en mercados o bazares."
+   },
+   {
+    "kind": "text",
+    "text": "Hay riesgo de sufrir mal de altura en la autopista que cruza las montañas Pamir."
+   },
+   {
+    "kind": "text",
+    "text": "La calidad de la infraestructura sanitaria de Tayikistán está notablemente por debajo de los estándares occidentales. Hay escasez de suministros médicos básicos (agujas, anestésicos, antibióticos, etc.) Mucho personal médico abandonó el país durante la guerra civil. Aquellos que sufran alguna afección médica o que se encuentren bajo algún riesgo médico concreto deben tomar las medidas pertinentes."
+   },
+   {
+    "kind": "text",
+    "text": "No existe ningún convenio bilateral con España en materia de Sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "Es muy conveniente tener contratado un seguro de viaje que incluya repatriación en caso de urgente necesidad. Hay hospitales públicos y clínicas privadas que pueden atender bien los casos no graves. Para casos graves, es mejor regresar a España o Europa Occidental. Es conveniente viajar con un botiquín que contenga lo más necesario o las medicinas de uso más frecuente."
+   },
+   {
+    "kind": "text",
+    "text": "Los principales hospitales del país son los siguientes:"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Militar Central del Ministerio de Defensa: Calle 40 let Pobedy, 1. Dushanbé. Teléfono: +992 372 342580"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital del Comité para la protección de Fronteras: Calle Avesto 1, Barrio Kalinin. Dushanbé. Teléfono: +992 378 847239"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital republicano nº3 de A.M: Dyakov, 59, Somoni Street, Dushanbé. Teléfonos: +992 372 361 566, +992 372 361510, +992 372 361877"
+   },
+   {
+    "kind": "item",
+    "text": "Clínica Internacional “Ibn Sino”: 34, Foteh Niazi, Dushanbé. Teléfonos: +992 44 640 01 02, +992 44 640 01 03, +992 44 640 01 04"
+   },
+   {
+    "kind": "item",
+    "text": "Prospekt Medical Clinic: 33, Sanoi Street, Dushanbé. Teléfono: +992 37 224 3092. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Istiqlol: Negmata Karabaeva avenue, 54/1. Teléfonos: +992 234 02 21; 234 10 62. Página web."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "No hay ninguna vacuna obligatoria si se viaja desde España."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda consultar, antes de viajar, la página web del Ministerio de Sanidad, Consumo yBienestar Social y la de la Organización Mundial de la Salud."
+   }
+  ]
+ }
+}

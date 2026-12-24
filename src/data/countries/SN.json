@@ -1,0 +1,187 @@
+{
+ "iso": "SN",
+ "malaria": {
+  "year": 2018,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country. There is less risk from January through June in the central western regions. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": true
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": 0,
+  "advice": "yes",
+  "atRisk": true,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over arriving from countries with risk of yellow fever transmission, and for travellers having transited through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: yes"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "polio",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna a las personas no inmunizadas previamente y en viajes a zonas de prevalecía de esta enfermedad."
+  },
+  {
+   "id": "meningitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta recomendada si va a mantener un contacto estrecho con la población, en lugares masificados donde se producen aglomeraciones, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "schistosomiasis",
+   "quote": "Esquistosomiasis: Se adquiere por contacto con agua dulce que contiene larvas que penetran en la piel. Riesgo para el viajero: al nadar, lavar, vadear en aguas dulces contaminadas. Precauciones: Evitar el contacto directo con agua dulce potencialmente contaminada. En caso de exposición accidental, secar enérgicamente la piel."
+  },
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Senegal",
+  "updated": "2026-12-03",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "DE FORMA GENERAL, SE RECOMIENDA VIAJAR CON PRECAUCION Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS, que se indicarán a continuación. Adicionalmente, se recomienda evitar los viajes nocturnos y abstenerse de realizar desplazamientos individuales."
+   },
+   {
+    "kind": "text",
+    "text": "Senegal es un país relativamente seguro, pero no exento de riesgos: evite el exceso de confianza y tome precauciones. Conviene evitar los lugares de concentración de público y mantener la alerta en zonas y establecimientos habitualmente frecuentados por extranjeros."
+   },
+   {
+    "kind": "text",
+    "text": "Se ha constado un ligero aumento de la delincuencia común: hurtos, tirones, asaltos. Evite desplazarse de noche a pie y aún en período diurno en zonas aisladas, y en desplazamientos en coche asegúrese de cerrar las puertas. Mantenga la alerta ante los denominados “falsos accidentes\", sobre todo de noche. En caso de accidente, no se detenga y diríjase a la gendarmería más próxima para explicar el incidente o llame inmediatamente a las líneas verdes de Gendarmería (medio rural y municipios pequeños) o Policía (núcleos urbanos relevantes)"
+   },
+   {
+    "kind": "item",
+    "text": "Gendarmería: 80 000 20 20"
+   },
+   {
+    "kind": "item",
+    "text": "Policía: 17"
+   },
+   {
+    "kind": "text",
+    "text": "En los últimos años se ha producido un deterioro de la situación de seguridad en Casamance, y muy particularmente en algunas zonas de la región de Ziguinchor, por lo que es necesario incrementar la precaución al máximo en toda la región."
+   },
+   {
+    "kind": "text",
+    "text": "En especial, hay que extremar la atención e informarse de la situación de seguridad antes de emprender los desplazamientos por carretera desde Bignona (N5), en dirección a Gambia; también desde Ziguinchor hacia el sur (N4), en dirección Guinea Bissau. También se han registrado incidentes graves en la ruta Ziguinchor-Oussouye-Cap Skirring (R20). Los desplazamientos han de realizarse siempre de día y, preferiblemente, en un grupo de vehículos."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda llevar en todo momento el pasaporte o copia del mismo, para una correcta identificación ante las autoridades senegalesas que lo pudieran requerir."
+   },
+   {
+    "kind": "text",
+    "text": "La homosexualidad está penada severamente con penas de cárcel y multa sobre la base del artículo 319 del Código Penal senegalés. Consulte al respecto el apartado “Otros\"."
+   },
+   {
+    "kind": "text",
+    "text": "EL consumo de drogas está igualmente fuertemente penado. Consulte el apartado “Otros\"."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "Condiciones sanitarias"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda la contratación de un seguro de atención médica válido lo más amplio posible antes de desplazarse a Senegal, que incluya la evacuación sanitaria en caso de necesidad por enfermedad grave, y la eventual repatriación de restos mortales."
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias del país varían dependiendo del lugar y la estación del año. Aunque en Dakar son aceptables, en el conjunto del país son muy deficientes. En los hospitales públicos se exige pago en metálico suficiente por adelantado para recibir cualquier tratamiento, incluidas las urgencias, por lo que se aconseja tener siempre una cantidad de dinero en metálico para poder hacer frente a contingencias. Igualmente, en hospitales privados es frecuente la exigencia de pago por adelantado o al menos el depósito de una fianza para iniciar cualquier tratamiento."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda evitar el consumo de agua corriente y beber exclusivamente agua embotellada. También es aconsejable evitar el hielo, no ingerir verduras crudas y ensaladas, salvo que exista la certeza de que han sido correctamente lavadas, y consumir preferentemente alimentos cocidos o cocinados."
+   },
+   {
+    "kind": "text",
+    "text": "Es recomendable tomar medidas para evitar las picaduras de mosquitos (repelentes, mosquiteras, ropa larga, colores neutros), ya que el paludismo o malaria es endémico en Senegal, con mayor incidencia durante los meses de lluvias (de julio a octubre) y se registran episodios de dengue y otras enfermedades transmitidas por las picaduras de mosquitos. Se recomienda contactar con el médico de cabecera o un centro sanitario internacional con objeto de conocer la profilaxis más adecuada para cada viajero."
+   },
+   {
+    "kind": "text",
+    "text": "Puede consultar más información general en la página de Sanidad Exterior del Ministerio de Sanidad."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas:"
+   },
+   {
+    "kind": "item",
+    "text": "Obligatorias: La vacuna de la fiebre amarilla es recomendable para quien ingrese en el país y obligatoria para viajeros con edad superior a los 9 años que ingresen en Senegal desde un país en el que exista riesgo de transmisión de la fiebre amarilla, así como viajeros que hayan transitado por el aeropuerto de un país en el que exista riego de contraer la fiebre amarilla."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Fiebre amarilla de conformidad con la Organización Mundial de la Salud. Hepatitis A y B, tétanos y tratamiento contra el paludismo/malaria, que tiene carácter endémico en Senegal"
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, puede consultarse la siguiente página del Ministerio de Sanidad."
+   },
+   {
+    "kind": "heading",
+    "text": "COVID 19"
+   },
+   {
+    "kind": "text",
+    "text": "Con fecha de 10 de noviembre de 2022, Senegal suprimió los controles sanitarios fronterizos existentes en materia de COVID 19."
+   },
+   {
+    "kind": "text",
+    "text": "Estas disposiciones son susceptibles de modificación con escasa antelación en función de la evolución de la situación sanitaria, por lo que se recomienda se verifique, de igual forma, las condiciones de entrada al país con la compañia aérea."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "heading",
+    "text": "Obligatorias:"
+   },
+   {
+    "kind": "text",
+    "text": "La vacuna de la fiebre amarilla es recomendable para quien ingrese en el país y obligatoria para viajeros con edad superior a los 9 años que ingresen en Senegal desde un país en el que exista riesgo de transmisión de la fiebre amarilla, así como viajeros que hayan transitado por el aeropuerto de un país en el que exista riego de contraer la fiebre amarilla."
+   }
+  ]
+ }
+}

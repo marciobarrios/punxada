@@ -1,0 +1,256 @@
+{
+ "iso": "RW",
+ "malaria": {
+  "year": 2018,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": true
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2016,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from countries with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "meningitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta recomendada si va a mantener un contacto estrecho con la población, en lugares masificados donde se producen aglomeraciones, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  },
+  {
+   "id": "cholera",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta indicada en viajeros con alto riesgo, sanitarios y personal de ayuda humanitaria y en estrecho contacto con la población."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "schistosomiasis",
+   "quote": "Esquistosomiasis: Se adquiere por contacto con agua dulce que contiene larvas que penetran en la piel. Riesgo para el viajero: al nadar, lavar, vadear en aguas dulces contaminadas. Precauciones: Evitar el contacto directo con agua dulce potencialmente contaminada. En caso de exposición accidental, secar enérgicamente la piel."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Ruanda",
+  "updated": "2026-05-06",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "SEGURIDAD: Ruanda es en líneas generales un país seguro y con baja criminalidad. No obstante, la situación de seguridad regional es frágil, por lo que SE DESACONSEJA el viaje a la zona fronteriza con la República Democrática del Congo (RDC), en la que encuentra el Parque Nacional de los Volcanes, al no descartarse incursiones armadas y ataques indiscriminados. Asimismo, se recomienda EXTREMAR LA PRECAUCIÓN si se viaja a las zonas fronterizas con Burundi y Uganda. Ver apartado SEGURIDAD."
+   },
+   {
+    "kind": "text",
+    "text": "Documentación y visados: se exige pasaporte con al menos 6 meses de validez desde la entrada en el país y una página en blanco. Los ciudadanos españoles están sometidos a la exigencia de visado para entrar en el país. Ver apartado Documentación y visados."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se recomienda la contratación de un seguro médico y de viaje, cuya cobertura sea lo más amplia posible, incluyendo la repatriación en caso de accidente, enfermedad o deceso."
+   },
+   {
+    "kind": "text",
+    "text": "Los medios de los centros sanitarios en Ruanda son limitados. Las condiciones sanitarias de ciertos centros médicos en Kigali son aceptables, sin embargo, estas son deficientes en el resto del país. No se recomienda tratar en Ruanda los casos clínicos que revistan cierta gravedad."
+   },
+   {
+    "kind": "heading",
+    "text": "Brote de enfermedad por virus de Marburgo"
+   },
+   {
+    "kind": "text",
+    "text": "Ruanda ha confirmado en el pasado varios casos de enfermedad por el virus de Marburgo. El virus puede transmitirse por contacto directo con los fluidos corporales (sangre, saliva, vómitos, excrementos, etc.) de personas infectadas por el virus, o por contacto con superficies u objetos contaminados por estos fluidos corporales. Los síntomas incluyen fiebre alta, dolores de cabeza intensos, vómitos y diarrea. No hay tratamiento específico ni vacuna. La enfermedad no se transmite por vía aérea. Esta fiebre hemorrágica grave puede ser mortal."
+   },
+   {
+    "kind": "text",
+    "text": "En este contexto, es aconsejable seguir las siguientes medidas preventivas:"
+   },
+   {
+    "kind": "text",
+    "text": "- Mantenerse al corriente de la evolución de la epidemia y seguir las instrucciones de las autoridades sanitarias ruandesas;"
+   },
+   {
+    "kind": "text",
+    "text": "- Evitar todo comportamiento de riesgo; limitar los viajes a zonas forestales;"
+   },
+   {
+    "kind": "text",
+    "text": "- seguir sistemáticamente las normas de higiene descritas en el sitio web de la OMS."
+   },
+   {
+    "kind": "text",
+    "text": "Si presenta síntomas que sugieran la presencia de la enfermedad, debe interrumpir todas sus actividades, aislarse y ponerse inmediatamente en contacto con las autoridades sanitarias locales, informándolas de su estancia y actividades en Ruanda."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "A los viajeros procedentes de países con riesgo de transmisión de fiebre amarilla (no es el caso de España) se les exige la presentación de la cartilla de vacunación contra la misma. Consulte la página web de la OMS para ampliar información acerca de la lista de países con riesgo de transmisión y países que exigen la vacunación contra la fiebre amarilla."
+   },
+   {
+    "kind": "text",
+    "text": "No es obligatoria, pero se recomienda, la puesta al día de la vacunación contra la difteria-tétanos-poliomelitis (DTP), tuberculosis y la rabia, así como las vacunas contra la rubeola, paperas y sarampión en el caso de los menores. Se recomienda asimismo la vacunación contra la fiebre tifoidea, hepatitis A y B y meningitis bacteriana A + C + Y + W135."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "heading",
+    "text": "Riesgos sanitarios"
+   },
+   {
+    "kind": "text",
+    "text": "En Ruanda existe riesgo de infección por paludismo (malaria), enfermedad transmitida por la picadura del mosquito del género Anopheles y potencialmente mortal si no es tratada con celeridad. En caso de presentar síntomas (fiebre, cefalea y escalofríos), que suelen aparecer a los 10-15 días de la picadura del mosquito infectante, se recomienda acudir al centro médico más cercano. Se recomienda asimismo consultar con su centro de vacunación internacional para obtener información acerca de las medidas profilácticas a tener en cuenta durante el viaje. En todo caso, se aconseja adoptar medidas preventivas contra las picaduras de mosquitos a través del uso de repelentes, mosquiteras y ropa que cubra las extremidades, especialmente al amanecer y atardecer."
+   },
+   {
+    "kind": "text",
+    "text": "Existe el riesgo de infección de dengue, enfermedad transmitida por la picadura de mosquito. Por lo que deben observarse medidas de prevención tales como el uso de repelentes y mosquiteras, así como visitar el centro médico más cercano en caso de presentar síntomas (enrojecimiento de la piel, dolor de las articulaciones y fiebres altas)."
+   },
+   {
+    "kind": "text",
+    "text": "Existen casos de cólera y difteria en todo el país, especialmente en época de lluvias, por lo que se recomienda extremar las medidas higiénicas, consumir sólo productos cocinados y el uso, sin excepciones, de agua embotellada o previamente hervida y filtrada. También debe evitarse beber leche no pasteurizada y comer carne de vacuno cuando no ofrezca un mínimo de garantías higiénicas."
+   },
+   {
+    "kind": "text",
+    "text": "La tasa de prevalencia del VIH en Ruanda es elevada (alrededor de 3% población adulta)."
+   },
+   {
+    "kind": "heading",
+    "text": "Atención médica en el país:"
+   },
+   {
+    "kind": "text",
+    "text": "Los medios de los centros sanitarios en Ruanda son limitados. No se recomienda tratar en Ruanda los casos clínicos que revistan cierta gravedad. Los principales centros hospitalarios privados en Kigali son:"
+   },
+   {
+    "kind": "heading",
+    "text": "KING FAISAL HOSPITAL"
+   },
+   {
+    "kind": "text",
+    "text": "KG 544 St 10, Kigali, Ruanda"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono: +250 78 830 9003"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono emergencias: +(250) 58 88 88"
+   },
+   {
+    "kind": "text",
+    "text": "info@kfhkigali.com"
+   },
+   {
+    "kind": "heading",
+    "text": "UNIVERSITY CENTRAL HOSPITAL OF KIGALI"
+   },
+   {
+    "kind": "text",
+    "text": "KN 4 Ave, Kigali"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono: +250 252 575 462/ 078830 4005"
+   },
+   {
+    "kind": "heading",
+    "text": "BIO MEDICAL CENTER"
+   },
+   {
+    "kind": "text",
+    "text": "KN 2 Ave"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono: (+250) 252 577492 or (+250) 0785 718 155"
+   },
+   {
+    "kind": "heading",
+    "text": "CLINIQUE LE BON SAMARITAIN"
+   },
+   {
+    "kind": "text",
+    "text": "Rue Cyahafi N0 1"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono: (+250) 252 573552 /(+250) 0788 503 434"
+   },
+   {
+    "kind": "text",
+    "text": "POLYCLINIQUE DU PLATEAU (Abierta 24hrs)."
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono: (+250) 252 578 767 / (+250) 788301 630"
+   },
+   {
+    "kind": "heading",
+    "text": "FRONTIER DIAGNOSTIC CENTER"
+   },
+   {
+    "kind": "text",
+    "text": "Address: KG 560 Street &, KG 13 Ave, Kigali"
+   },
+   {
+    "kind": "text",
+    "text": "Phone: 0737 044 445"
+   }
+  ],
+  "entry": []
+ }
+}

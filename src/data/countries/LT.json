@@ -1,0 +1,197 @@
+{
+ "iso": "LT",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "tickEncephalitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda la vacunación de encefalitis por garrapatas en algunas zonas rurales del país, si van a visitar o trabajar en zonas boscosas, campos o pastos, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Lituania",
+  "updated": "2025-12-15",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "Notas importantes"
+   },
+   {
+    "kind": "text",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Lituania, al igual que España, forma parte del espacio Schengen, por lo que a Lituania se puede viajar con DNI en vigor. No es necesario ni pasaporte ni visado, aunque, en ausencia del DNI, el pasaporte en vigor es también un documento válido de entrada."
+   },
+   {
+    "kind": "text",
+    "text": "La situación actual de seguridad en Lituania es de normalidad, si bien conviene estar atentos a la evolución de la situación de seguridad en la región, especialmente en las zonas de la frontera con Bielorrusia."
+   },
+   {
+    "kind": "text",
+    "text": "El 9 de diciembre de 2025 se declaró la situación de emergencia en Lituania por la entrada continuada de globos meteorológicos de contrabando desde Bielorrusia en el espacio aéreo de Lituania. Se trata de una medida destinada a mejorar la coordinación de las fuerzas y cuerpos de seguridad del Estado y de las autoridades civiles para hacer frente con mayor eficacia a la incursión de globos que está afectando al funcionamiento normal de los aeropuertos lituanos. Ello podría suponer controles adicionales en las zonas fronterizas, especialmente en la frontera bielorrusa."
+   },
+   {
+    "kind": "text",
+    "text": "Lituania hace frontera al suroeste con el enclave ruso de Kaliningrado. Ver a este respecto las Recomendaciones de Viaje para Rusia."
+   },
+   {
+    "kind": "text",
+    "text": "Durante la temporada turística no son infrecuentes pequeños hurtos o robos sin violencia en la capital del país, Vilnius. Aunque la Policía actúa de manera eficiente en dichos casos, es conveniente extremar el cuidado y muy especialmente vigilar los documentos de viaje (DNI y pasaporte)."
+   },
+   {
+    "kind": "text",
+    "text": "Cabe recordar que el Código Penal de Lituania sanciona con pena de prisión la alteración del orden público. Las autoridades lituanas persiguen con rigor las conductas que puedan afectar a símbolos nacionales como la bandera, el himno y monumentos públicos. La exhibición de símbolos de la época comunista o de corte soviético está prohibida bajo pena de multa. Además, el parlamento lituano aprobó en diciembre de 2022 una ley que prohíbe los monumentos, memoriales y cualquier símbolo o cartel que promueva “regímenes e ideologías totalitarias y autoritarias” en lugares públicos. Se recomienda por ello actuar con el mayor respeto."
+   },
+   {
+    "kind": "text",
+    "text": "Finalmente hay que tener en cuenta que la legislación lituana es muy restrictiva con respecto a la tenencia y el consumo de drogas."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se recuerda la conveniencia de contratar un seguro lo más amplio posible, que cubra todas las posibles incidencias, y de llevar siempre consigo la tarjeta sanitaria europea."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda consultar la página web de Sanidad Exterior"
+   },
+   {
+    "kind": "heading",
+    "text": "Riesgos sanitarios"
+   },
+   {
+    "kind": "text",
+    "text": "En Lituania se encuentra una familia de garrapatas conocida como Ixodes Ricinos, que son peligrosas por dos tipos de enfermedades graves que pueden transmitir a los animales y a los seres humanos: la ENCEFALITIS CENTRO-EUROPEA y la ENFERMEDAD DE LYME. La O.M.S. y el Centro Europeo para la Prevención y Control de Enfermedades han identificado Lituania entre los países del Este de Europa con mayor incidencia de la enfermedad de Lyme, transmitida comúnmente entre primavera y otoño. Esta Representación recomienda:"
+   },
+   {
+    "kind": "item",
+    "text": "Informarse sobre las vacunas requeridas antes de visitar Lituania."
+   },
+   {
+    "kind": "item",
+    "text": "Tener especial cuidado durante el verano en excursiones en las zonas de campo, por el bosque o en los alrededores de los lagos."
+   },
+   {
+    "kind": "item",
+    "text": "Usar pantalones largos y prendas de color claro para facilitar la identificación de los insectos."
+   },
+   {
+    "kind": "item",
+    "text": "Usar repelentes para insectos y si las garrapatas se encuentran en la piel extraerlas inmediatamente con una pinza."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda consultar la información permanentemente actualizada sobre el tema a través de los siguientes enlaces:"
+   },
+   {
+    "kind": "item",
+    "text": "Centro Nacional de Salud Pública del Ministerio de Sanidad de Lituania."
+   },
+   {
+    "kind": "item",
+    "text": "Web Korona Stop del Gobierno de Lituania."
+   },
+   {
+    "kind": "item",
+    "text": "Información relevante sobre el COVID-19 del Ministerio de Asuntos Exteriores de Lituania."
+   },
+   {
+    "kind": "heading",
+    "text": "Servicios de atención médica en Lituania"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono de emergencias: 112"
+   },
+   {
+    "kind": "text",
+    "text": "La República de Lituania mantiene un sistema de hospitales públicos de calidad aceptable."
+   },
+   {
+    "kind": "text",
+    "text": "Si viaja provisto de Tarjeta Sanitaria Europea (TSE) le serán prestados los servicios de atención de urgencias, no necesariamente de forma gratuita. Como los sistemas de asistencia sanitaria de cada país son diferentes, los servicios que en su país son gratuitos pueden no serlo en otros."
+   },
+   {
+    "kind": "text",
+    "text": "El titular de la Tarjeta Sanitaria Europea (TSE) puede recibir en Lituania atención médica proporcionada por médicos de familia o especialistas, tratamiento hospitalario y medicamentos subvencionados prescritos para atención ambulatoria."
+   },
+   {
+    "kind": "text",
+    "text": "El titular de la TSE puede solicitar atención médica directamente a una institución de atención médica primaria que tenga un acuerdo con el Fondo Territorial de Seguro de Salud - THIF (Teritorinė ligonių kasa). Tan solo será necesario aportar la TSE y pasaporte/DNI en vigor para ser atendido."
+   },
+   {
+    "kind": "text",
+    "text": "Las direcciones de los THIF e información más detallada pueden encontrarse en inglés en el enlace."
+   },
+   {
+    "kind": "text",
+    "text": "Puede encontrar la lista de los hospitales/ambulatorios en la siguiente página web (en lituano)"
+   },
+   {
+    "kind": "text",
+    "text": "Puede encontrar también información sobre clínicas y hospitales públicos en Vilnius y Kaunas, y farmacias abiertas 24 horas, en el apartado Viajar a Lituania/ Educación y Sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "Si traslada su residencia habitual a otro país, para recibir la asistencia médica en su nuevo país de residencia no le sirve la tarjeta sanitaria europea; debe darse de alta con el formulario S1."
+   }
+  ],
+  "entry": []
+ }
+}

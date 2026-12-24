@@ -1,0 +1,203 @@
+{
+ "iso": "NP",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "Malaria infection is present in the far-western region of the country and inner Terai (plain land) – along the forests, foothills, forest fringes and in upper hilly river valleys. Malaria transmission is mostly seasonal (March–October), with peak months during the rainy season (May–August). The risk is due predominantly to P. vivax. A drastic decrease of malaria cases was observed during the last 3 years and the goal is elimination of malaria by 2025. WHO recommended prevention in risk areas: A",
+  "level": "bites",
+  "types": [
+   "A"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": "Proof of vaccination against poliomyelitis, documented in the International Certificate of Vaccination or Prophylaxis, for all travellers arriving from from the following countries. Countries with risk of Polio transmission: Afghanistan, Benin, Burkina Faso, Cameroon, Central African Republic (CAR), Chad, Republic of Congo, Democratic Republic of Congo, Côte d’Ivoire, Egypt, Ethiopia, Gambia, Guinea, Guinea Bissau, Iran (Islamic Republic of), Kenya, Liberia, Madagascar, Mali, Mauritania, Niger, Nigeria, Pakistan, Senegal, Sierra Leone, Somalia, South Sudan, Sudan, Tajikistan, Uganda, Ukraine, Yemen. All residents and long-term visitors (i.e. > four weeks) of all ages should have received the polio vaccine between four weeks and 12 months prior to travel and those undertaking urgent travel (i.e. within four weeks) should have received a dose of polio vaccine at least by the time of departure.",
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "polio",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna a las personas no inmunizadas previamente y en viajes a zonas de prevalecía de esta enfermedad."
+  },
+  {
+   "id": "japaneseEncephalitis",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda la vacunación de encefalitis japonesa en algunas zonas rurales del país, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Nepal",
+  "updated": "2026-09-07",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS. Como consecuencia de las inundaciones ocurridas en el país se desaconseja viajar a la zona del siniestro (Rasuwa, Gorkha, Nuwakot y Dhading así como zonas situadas a lo largo de los ríos Bhota Koshi y Trishuli). La situación está en constante evolución por lo que recomendamos que tengan extrema precaución y estén atentos a las indicaciones de las autoridades nepalíes (Nepal Tourism Board)."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda encarecidamente a los viajeros que suscriban una póliza médica de amplia cobertura que cubra, además de la repatriación a España en avión medicalizado, el rescate por helicóptero cuando se tenga la intención de realizar actividades de montaña."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda a todos los españoles que se encuentren en el país o vayan a viajar próximamente al país que sigan en todo momento las instrucciones de las autoridades locales y estén atentos a las actualizaciones en el país que la Embajada publica en sus redes sociales (Twitter, Instagram y Facebook)."
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono de emergencia consular: + 91 98101 74160 (limitado exclusivamente a ciudadanos españoles que requieran protección consular inmediata por causa grave, tales como fallecimiento, accidente, detención, robo con violencia, etc.)."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "Condiciones sanitarias"
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias locales son muy deficientes. Por lo general, es necesario pagar inmediatamente y al contado los servicios médicos y frecuentemente es necesario el traslado en helicóptero, cuyo coste es de varios miles de euros. Se recomienda encarecidamente a los viajeros la contratación de una póliza médica de cobertura amplia que incluya, entre otros, la repatriación a España y el rescate con avión o helicóptero, sobre todo si se tiene intención de hacer montañismo o senderismo. Consulte la cobertura del seguro, pues son frecuentes las exclusiones en caso de deportes de aventura."
+   },
+   {
+    "kind": "heading",
+    "text": "Contaminación"
+   },
+   {
+    "kind": "text",
+    "text": "El aire en el valle de Katmandú presenta durante el invierno altos niveles de contaminación. Las personas con enfermedades respiratorias crónicas, como asma y enfermedad pulmonar obstructiva crónica, pueden sufrir complicaciones en Katmandú, en particular después de una infección viral del tracto respiratorio superior. Las infecciones virales de vías respiratorias superiores son muy comunes. Es alto el porcentaje de ellas que conduce, a la sinusitis bacteriana o bronquitis."
+   },
+   {
+    "kind": "heading",
+    "text": "Centros médicos"
+   },
+   {
+    "kind": "text",
+    "text": "En Katmandú,en caso de enfermedad o problemas médicos, se puede acudir, entre otros, a los siguientes hospitales::"
+   },
+   {
+    "kind": "item",
+    "text": "Vayodha Hospital, Balkhu. Teléfonos: +977 1 9801019576. Correo electrónico: info@vayodhahospitals.com."
+   },
+   {
+    "kind": "item",
+    "text": "National Trauma Center, Mahankal. Teléfono: +977 1 5326863. Correo electrónico: nationaltraumacenter@nams.org.np."
+   },
+   {
+    "kind": "item",
+    "text": "National Institute of Neurological and Allied Science, Bansbari. Teléfonos: +977 1 4373850 / 4379010. Correo electrónico: national@neuro.org.np."
+   },
+   {
+    "kind": "item",
+    "text": "CIWEC Hospital, Kapurdhara, Lainchaur. Teléfonos: +977 1 4524111 / 1 4535232 / 1 4535233. Correo electrónico: info@ciwec-clinic.com"
+   },
+   {
+    "kind": "item",
+    "text": "Grande International Hospital, Dhapasi. Teléfonos: +977 9801202557; +977 1 5159267."
+   },
+   {
+    "kind": "item",
+    "text": "Nepal Mediciti Hospital, Nakhu, Bhaisepati, Lalitpur. Teléfonos: +977 9801202557; +977 1 4217766."
+   },
+   {
+    "kind": "item",
+    "text": "Norvic International Hospital, Thapathali. Teléfonos: +977 1 5970492 / 5970032. Correo electrónico: info@norvichospital.com."
+   },
+   {
+    "kind": "item",
+    "text": "HAMS Hospital, Dhumbarahi. Teléfono: +977 1 4377404."
+   },
+   {
+    "kind": "item",
+    "text": "Bir Hospital, National Academy of Medical Sciences. Teléfonos: +977 1 5321119 / 5321988 / 5321800. Correo electrónico: tadmin@nams.org.np."
+   },
+   {
+    "kind": "item",
+    "text": "T.U. Teaching Hospital, Maharajgunj Road. Teléfonos: +977 1 4512808 / 4512707."
+   },
+   {
+    "kind": "text",
+    "text": "En Pokhara, en caso de enfermedad o problemas médicos, se puede acudir a:"
+   },
+   {
+    "kind": "item",
+    "text": "CIWEC Hospital, Mansarovar Path, Lakeside. Teléfonos: +977 61 453082 / 457053. Correo electrónico: pkradministrator@ciwec-clinic.com"
+   },
+   {
+    "kind": "text",
+    "text": "En Lukla (región del Everest), en caso de enfermedad o problemas médicos, se puede acudir a:"
+   },
+   {
+    "kind": "item",
+    "text": "Pasang Lhamu-Nicole Niquille Hospital, Chaurikharka. Teléfonos: +977 38 550119; +977 9801162929."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "•Obligatorias: Fiebre amarilla para viajeros procedentes de áreas infectadas."
+   },
+   {
+    "kind": "text",
+    "text": "•Recomendadas: El riesgo de adquisición de fiebre tifoidea y fiebre paratifoidea entre los viajeros a Nepal se encuentra entre los mayores del mundo y la prevalencia de la resistencia a fluoroquinolonas (antibióticos sintéticos que incluyen principios activos como ciprofloxacino, levofloxacino, moxifloxacino, norfloxacino y ofloxacino) es alta. Por ello, la vacunación previa es fundamental."
+   },
+   {
+    "kind": "text",
+    "text": "Según las épocas, podría ser recomendable vacunación contra la encefalitis japonesa."
+   },
+   {
+    "kind": "text",
+    "text": "Para viajes o estancias de cierta duración, consúltese a las autoridades sanitarias en la siguiente página web del Ministerio de Sanidad."
+   }
+  ]
+ }
+}

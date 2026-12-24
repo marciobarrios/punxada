@@ -1,0 +1,145 @@
+{
+ "iso": "JP",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "japaneseEncephalitis",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda la vacunación de encefalitis japonesa en algunas zonas rurales del país, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  },
+  {
+   "id": "tickEncephalitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda valorar la vacunación de encefalitis por garrapatas alhaberse producido casos esporádicos en algunas zonas rurales del país, si van a visitar o trabajar en zonas boscosas, campos o pastos, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Jap%C3%B3n",
+  "updated": "2026-06-18",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de estas recomendaciones de viaje, en especial lo referido a desastres naturales en el apartado sobre seguridad, así como la información sobre consumo y tenencia de drogas y hurtos en el apartado titulado “Otros”."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Es muy recomendable viajar provisto de un seguro cuya cobertura sea lo más amplia posible ante cualquier incidente (problema de salud, accidente de tráfico, cancelación de viaje…) y sin que el asegurado deba adelantar gastos, ya que hacer frente a los mismos en Japón puede ser extremadamente costoso."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad."
+   },
+   {
+    "kind": "heading",
+    "text": "Sistema sanitario"
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias de Japón son buenas y los médicos y hospitales japoneses cuentan con buena reputación. El principal problema es el del idioma, ya que pocos médicos y enfermeras hablan inglés."
+   },
+   {
+    "kind": "text",
+    "text": "En la siguiente página web (en inglés) se pueden buscar hospitales y clínicas por especialidades, así como por los idiomas en que se puede ser atendido. Para casos que requieran atención psicológica en inglés, la asociación TELL dispone de un chat en su web de 16:00 a 23:00 de lunes a viernes y de 16:00 a 5:30 los sábados y domingos, además de un número de teléfono (03-5774-0992 o 0800-300-8355) todos los días de 9:00 a 23:00 (hasta las 2 de la madrugada las noches del viernes al sábado y horario continuo la noche del sábado al domingo)."
+   },
+   {
+    "kind": "heading",
+    "text": "Tokio"
+   },
+   {
+    "kind": "text",
+    "text": "Existe un teléfono que proporciona en varios idiomas información sobre el sistema sanitario japonés y sobre los centros médicos y hospitalarios en Tokio (Tel.: 03-5285-8181 de 9:00 a 20:00). La Prefectura de Tokio tiene además un buscador de hospitales y farmacias (en japonés con opción de traducir la página al inglés)"
+   },
+   {
+    "kind": "heading",
+    "text": "Osaka"
+   },
+   {
+    "kind": "text",
+    "text": "Está disponible, un buscador de la prefectura de Osaka para hospitales con atención en diversos idiomas."
+   },
+   {
+    "kind": "heading",
+    "text": "Kioto"
+   },
+   {
+    "kind": "text",
+    "text": "La Fundación Internacional de la ciudad de Kioto ofrece una lista de hospitales y clínicas donde es posible la atención en idioma distinto del japonés."
+   },
+   {
+    "kind": "heading",
+    "text": "Nagoya"
+   },
+   {
+    "kind": "text",
+    "text": "El Centro de Atención Médica de Aichi ofrece un servicio de atención telefónica en inglés (050-5810-5884) para facilitar la búsqueda de hospitales. En el siguiente enlace (con traductor automático) encontrará una lista de hospitales de urgencias de la ciudad de Nagoya."
+   },
+   {
+    "kind": "heading",
+    "text": "Fukuoka"
+   },
+   {
+    "kind": "text",
+    "text": "La ciudad de Fukuoka dispone de un servicio de atención telefónica y de traducción vía telefónica 24h en el número 092-286-9595 y tiene un buscador de hospitales en lengua no japonesa."
+   },
+   {
+    "kind": "text",
+    "text": "Algunas de las webs arriba señaladas requieren hacer click en la pestaña “English” para ser traducidas automáticamente a este idioma."
+   },
+   {
+    "kind": "text",
+    "text": "Importación de medicamentos a Japón: póngase en contacto con la Embajada o Consulado de Japón más próximo a su domicilio, consulte la información que ofrece el Ministerio de Sanidad japonés o haga directamente una consulta a dicho Ministerio por correo electrónico (en japonés o inglés) a la dirección yakkan@mhlw.go.jp."
+   }
+  ],
+  "entry": []
+ }
+}

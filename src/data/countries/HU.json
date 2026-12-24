@@ -1,0 +1,185 @@
+{
+ "iso": "HU",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "tickEncephalitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda la vacunación de encefalitis por garrapatas en algunas zonas rurales del país, si van a visitar o trabajar en zonas boscosas, campos o pastos, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Hungr%C3%ADa",
+  "updated": "2026-12-11",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "TRANSPORTE"
+   },
+   {
+    "kind": "text",
+    "text": "Hay que prestar especial atención a la VALIDACIÓN de los billetes de transporte público. Para mayor información, consulte el apartado “OTROS\" en referencia a transporte."
+   },
+   {
+    "kind": "heading",
+    "text": "DROGAS"
+   },
+   {
+    "kind": "text",
+    "text": "Las penas por la posesión y el tráfico de drogas han sido endurecidas desde marzo de 2025 y pueden oscilar entre los 5 años y la cadena perpetua. Para mayor información, consulte el apartado “OTROS”."
+   },
+   {
+    "kind": "heading",
+    "text": "GUERRA EN UCRANIA"
+   },
+   {
+    "kind": "text",
+    "text": "A pesar de ser un país fronterizo con Ucrania, la situación en Hungría es de normalidad, sin ser necesario adoptar precauciones específicas al respecto."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "heading",
+    "text": "Cobertura sanitaria"
+   },
+   {
+    "kind": "text",
+    "text": "Para acceder al sistema público de salud en Hungría, se deberá estar en posesión de la Tarjeta Sanitaria Europea (TSE). Esta puede obtenerse en España en cualquiera de los centros de atención e información de la Seguridad Social y da derecho a su titular a recibir las prestaciones sanitarias urgentes que sean necesarias durante su estancia en Hungría en las mismas condiciones que los húngaros. Si no se dispone de esta tarjeta, se deberá pagar las consultas médicas, medicamentos o gastos hospitalarios de los que se haga uso. Para más información, pinche en elsiguiente enlace."
+   },
+   {
+    "kind": "text",
+    "text": "Es recomendable la contratación de un seguro de viaje para cubrir cualquier eventualidad que pueda surgir durante la estancia en Hungría."
+   },
+   {
+    "kind": "heading",
+    "text": "Riesgos sanitarios"
+   },
+   {
+    "kind": "text",
+    "text": "Hungría no presenta ningún riesgo sanitario particular."
+   },
+   {
+    "kind": "text",
+    "text": "No obstante, la presencia de algunos tipos de garrapatas en zonas boscosas y, en menor medida, en parques y jardines de todo el país, hacen recomendable extremar las precauciones. Algunas de estas garrapatas son portadoras de patógenos que pueden llegar a provocar la enfermedad de Lyme o incluso encefalopatías severas. Por ello, es recomendable el uso de repelentes de insectos, a ser posible específicos contra las garrapatas, cuando se realizan excursiones por zonas con presencia de fauna silvestre. El Instituto Pasteur recomienda la vacunación para personas con un nivel alto de exposición."
+   },
+   {
+    "kind": "heading",
+    "text": "Calidad de la atención médica"
+   },
+   {
+    "kind": "text",
+    "text": "La red de hospitales del país se encuentra en un estado aceptable, aunque se ha deteriorado en los últimos años. La atención y calidad de la infraestructura puede variar notablemente y, por este motivo, es posible encontrarse con algunos hospitales muy anticuados. No obstante, hay centros que disponen de tecnología adecuada y en la gran mayoría de los centros suelen contar con profesionales médicos con una buena formación. Por otra parte, existen varias clínicas privadas con buenos servicios, especialistas e instrumental médico."
+   },
+   {
+    "kind": "text",
+    "text": "La barrera lingüística y el trato del personal sanitario hacen recomendable, especialmente en personas de avanzada edad, la contratación de un seguro médico de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "En casos graves que requieran el traslado en ambulancia, pueden llamar al número de emergencia 112 y el personal médico dirigirá al enfermo al centro médico oportuno. Para casos de menor importancia o consultas, hay ambulatorios que diagnostican la dolencia y, en caso de necesidad, redirigen al paciente al centro hospitalario competente. Los turistas no pueden acudir a médicos de cabecera y sólo dos centros de atención primaria atienden a las personas que se desplazan hasta ellos. En caso de que no ser atendido, siempre se puede llamar al 112 donde se facilitará información acerca del lugar adonde acudir para recibir atención. En los centros que figuran a continuación se puede recibir asistencia para situaciones menos graves, y es previsible que se produzcan largas esperas hasta ser atendidos. Cabe mencionar que en los últimos años los centros de urgencia 24 horas se han ido cerrando paulatinamente."
+   },
+   {
+    "kind": "text",
+    "text": "Ambulatorios de urgencia en los distritos IX y VII (centro) respectivamente:"
+   },
+   {
+    "kind": "heading",
+    "text": "Ambulatorio 1 - Abre de día"
+   },
+   {
+    "kind": "text",
+    "text": "1096 Budapest, Haller utca 29."
+   },
+   {
+    "kind": "text",
+    "text": "Apertura: De 8:00 a 16:00 los días de semana"
+   },
+   {
+    "kind": "text",
+    "text": "Cerrado los fines de semana"
+   },
+   {
+    "kind": "text",
+    "text": "Tel: 1830"
+   },
+   {
+    "kind": "heading",
+    "text": "Ambulatorio 2 - Abre de noche"
+   },
+   {
+    "kind": "text",
+    "text": "1076 Budapest, Alsóerdősor utca 7."
+   },
+   {
+    "kind": "text",
+    "text": "Apertura: de 16:00 a 08:00"
+   },
+   {
+    "kind": "text",
+    "text": "De a 08:00 a 08:00 los fines de semana"
+   },
+   {
+    "kind": "text",
+    "text": "Tel: 1830"
+   },
+   {
+    "kind": "text",
+    "text": "Estos números de teléfono de 4 dígitos son únicamente accesibles realizando la llamada desde un número de teléfono húngaro. Por esta razón, se recomienda llamar directamente al 112 donde le atenderán en distintos idiomas."
+   },
+   {
+    "kind": "text",
+    "text": "Teniendo presente la barrera del idioma antes mencionada, especialmente si no se tiene un nivel mínimo de inglés, es muy recomendable llamar al 112 para casos de urgencia o asistencia médica inmediata, además de viajar con un seguro médico. Éstos suelen incluir la asistencia sanitaria en centros médicos privados que, para casos de menor severidad, son bastante resolutivos y con un trato más cercano al paciente."
+   },
+   {
+    "kind": "text",
+    "text": "Lista completa de Hospitales Públicos y Clínicas privadas de Hungría (pdf)"
+   },
+   {
+    "kind": "text",
+    "text": "Lista de médicos y otros profesionales de la salud (pdf)"
+   }
+  ],
+  "entry": []
+ }
+}

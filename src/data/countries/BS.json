@@ -1,0 +1,168 @@
+{
+ "iso": "BS",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over, arriving from countries at risk for yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of countries at risk for yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Bahamas+",
+  "updated": "2026-10-27",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "La temporada de huracanes 2026 comenzó el pasado 1 de junio y se extenderá previsiblemente hasta el próximo 30 de noviembre. Rogamos permanezcan siempre atentos a los partes meteorológicos y se sigan siempre las recomendaciones de las autoridades locales, en caso de resultar necesario."
+   },
+   {
+    "kind": "heading",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN."
+   },
+   {
+    "kind": "heading",
+    "text": "Seguridad"
+   },
+   {
+    "kind": "text",
+    "text": "Lea con atención el apartado “Seguridad\". Conviene adoptar las habituales precauciones en relación con la ostentación de objetos de valor. Evite caminar solo, especialmente por las noches, en la playa o en lugares aislados y con poca iluminación."
+   },
+   {
+    "kind": "heading",
+    "text": "Visado"
+   },
+   {
+    "kind": "text",
+    "text": "No es necesario visado para estancias turísticas (máximo 90 días). Para mayor información, consulte el apartado “Documentación y visados\"."
+   },
+   {
+    "kind": "heading",
+    "text": "Sanidad"
+   },
+   {
+    "kind": "text",
+    "text": "Condiciones sanitarias y de higiene, en general, aceptables. Importante: protegerse de las picaduras de los mosquitos, transmisores del dengue, zica y chikungunya."
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono de emergencia consular: +876 577 9719. Este teléfono está limitado exclusivamente a ciudadanos españoles en Jamaica, Bahamas, Antigua y Barbuda, Dominica y San Cristóbal y Nieves, en caso de requerir protección inmediata y urgente por causa grave."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se recuerda la necesidad de contratar un seguro de atención médica válido en el país, que cubra todas las posibles incidencias durante su viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias y de higiene son, en general, buenas. Puede consultar la situación sanitaria del país en la siguiente página del Ministerio de Sanidad de España."
+   },
+   {
+    "kind": "text",
+    "text": "Los centros hospitalarios de Nassau son el privado, Doctor's Hospital, y el público, Princess Margaret Hospital."
+   },
+   {
+    "kind": "heading",
+    "text": "Enfermedades tropicales"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda seguir los consejos expuestos a continuación y extremar las precauciones para evitar las picaduras de mosquitos."
+   },
+   {
+    "kind": "text",
+    "text": "Para evitar la picadura del mosquito y las posibles infecciones por dengue, chikungunya o zika, la OMS recomienda, tanto a las personas que habitan en zonas donde hay casos, como a los viajeros y especialmente a embarazadas:"
+   },
+   {
+    "kind": "item",
+    "text": "Cubrir la piel expuesta con camisas de manga larga, pantalones y sombreros."
+   },
+   {
+    "kind": "item",
+    "text": "Usar repelentes recomendados por las autoridades de salud y aplicar como indican las etiquetas."
+   },
+   {
+    "kind": "item",
+    "text": "Dormir en lugares que estén protegidos con mosquiteras."
+   },
+   {
+    "kind": "text",
+    "text": "Algunos de los síntomas más frecuentes del dengue son la fiebre, los dolores de cabeza, de articulaciones y de músculos. Se recomienda el descanso y una adecuada hidratación."
+   },
+   {
+    "kind": "text",
+    "text": "Aquellas personas entre cuyos síntomas se incluyan fiebre aguda, vómitos, fuertes dolores abdominales, hemorragias bajo la piel, debilidad general o desorientación, deben buscar atención médica inmediata."
+   },
+   {
+    "kind": "text",
+    "text": "Si debe tomar alguna medicación por prescripción médica tiene que asegurarse que ésta se admite en Bahamas (consulte la web del Gobierno de Bahamas). Los medicamentos deben ser transportados en su embalaje original, junto a la prescripción de su facultativo."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "Obligatorias: Solamente se exige certificado de vacunación contra la fiebre amarilla a los viajeros mayores de 1 año procedentes de países con riesgo de transmisión de la fiebre amarilla y a aquellos viajeros que hayan realizado tránsito de más de 12 horas en aeropuertos de países con riesgo de transmisión de fiebre amarilla."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: Ninguna. Es conveniente tener actualizado el calendario oficial de vacunaciones y comprobar en un Centro de Vacunación Internacional autorizado si necesita la prescripción de alguna vacuna de forma personalizada."
+   },
+   {
+    "kind": "text",
+    "text": "Recuerde que el hecho de que un país no exija vacunación contra la fiebre amarilla no implica que no exista riesgo de transmisión de la enfermedad."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información sobre vacunas exigidas y recomendadas para viajar al país, puede consultar la página del Ministerio de Sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, recomendamos consultar la web de la Organización Mundial de la Salud (OMS), así como la página de Sanidad Exterior del Ministerio de Sanidad, así como el Ministry of Health and Wellness de Bahamas."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Obligatorias: solamente se exige certificado de vacunación contra la fiebre amarilla a los viajeros mayores de un año procedentes de países con riesgo de transmisión de esta enfermedad y a los viajeros que hayan realizado tránsitos durante más de doce horas por aeropuertos de países con riesgo de transmisión por fiebre amarilla."
+   },
+   {
+    "kind": "text",
+    "text": "España no se considera incluida en la zona de riesgo. Puede comprobar en la siguiente lista cuáles son esos países incluidos."
+   }
+  ]
+ }
+}

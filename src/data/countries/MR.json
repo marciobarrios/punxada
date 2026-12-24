@@ -1,0 +1,267 @@
+{
+ "iso": "MR",
+ "malaria": {
+  "year": 2018,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country except in northern areas (Dakhlet-Nouadhibou and Tiris-Zemour). In Adrar and Inchiri there is malaria risk during the rainy season (from July through October). WHO recommended prevention in risk areas: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": null,
+  "advice": "someAreas",
+  "atRisk": true,
+  "year": 2013,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from countries with risk of yellow fever transmission. WHO vaccination recommendation: yes Recommended for all travellers aged 9 months or over going to areas south of the Sahara Desert. Not recommended for travellers whose itineraries are limited to areas within the Sahara Desert."
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "schistosomiasis",
+   "quote": "Esquistosomiasis: Se adquiere por contacto con agua dulce que contiene larvas que penetran en la piel. Riesgo para el viajero: al nadar, lavar, vadear en aguas dulces contaminadas. Precauciones: Evitar el contacto directo con agua dulce potencialmente contaminada. En caso de exposición accidental, secar enérgicamente la piel."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Mauritania",
+  "updated": "2025-11-19",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "A la hora de entrar en Mauritania se necesita:"
+   },
+   {
+    "kind": "item",
+    "text": "Un visado que se puede conseguir online a través de la página web oficial de la Agencia Nacional del Registro de Poblaciones y Títulos Seguros"
+   },
+   {
+    "kind": "item",
+    "text": "Pasaporte en vigor con una validez superior a seis meses. En caso de que el periodo de validez sea inferior, las autoridades no emitirán el visado, imposibilitando la entrada al país."
+   },
+   {
+    "kind": "text",
+    "text": "Está prohibida la importación y venta de alcohol y de productos derivados del cerdo en el país."
+   },
+   {
+    "kind": "text",
+    "text": "Desde la óptica de seguridad, el país se puede dividir en tres áreas: el litoral eje Nuadibú-Nuakchott-Rosso-(zona de riesgo bajo); entre el litoral y el meridiano 12ºW -línea imaginaria que atravesaría el eje Zuerat-Ouadane-Tidjikja-Kiffa-Kankossa- (zona de riesgo medio); al este del meridiano 12ºW, adonde no se recomienda viajar en ningún caso, y fronteras con el Sáhara Occidental, Argelia y Malí (zona de riesgo alto). Dentro de esta última, concretamente el cuadrilátero comprendido entre Cheggat en el Nordeste, Ain Bentili en el Noroeste, Dhar Tichitt en el Sudoeste y Lemreyye en el Sur, está establecida una “Zona Prohibida\" por el Ministerio de Defensa mauritano desde el 12 de julio de 2017. En dicha zona está absolutamente prohibido circular con el riesgo de ser tratado, en caso contrario, como objetivo militar."
+   },
+   {
+    "kind": "text",
+    "text": "A pesar de que las fronteras terrestres están abiertas en algunos puestos fronterizos es necesaria la autorización expresa e individual de las autoridades mauritanas para el paso transfronterizo. Esto puede llevar en la práctica a permanecer en la frontera sin posibilidad de entrar en Mauritania durante una semana hasta conseguir la autorización. Pasos fronterizos: Guerguerat; PK-75 Argelia (se necesita la mencionada autorización con el consecuente tiempo de espera hasta conseguirla); Diama- Senegal (abierto salvo en periodo de lluvias de julio a octubre. Este paso requiere atravesar el Parque Nacional de Diawling con una pista de tierra en muy malas condiciones y sin señalización); Rosso –Senegal (se atraviesa en barco que cuesta 500MRU por trayecto); Kaedi- Senegal (la falta de trasbordador para cruzar el río Senegal impide en la práctica el cruce fronterizo); Gogui y Fassala- Malí (no se aconseja en ningún caso el tránsito por peligrosidad). Las autoridades malienses suelen rechazar la entrada."
+   },
+   {
+    "kind": "text",
+    "text": "A la hora de viajar por carretera en el interior del país, conviene evitar los desplazamientos innecesarios, en todo caso a lugares aislados. Los viajes por carretera implican un nivel de riesgo importante, por lo que requieren una buena planificación y preparación, así como prudencia y atención constante al volante. Algunas de las causas de accidentes o problemas en este tipo de desplazamiento son: el mal estado de las carreteras o pistas de tierra, la proliferación de animales y personas que atraviesan las vías de comunicación, los fuertes vientos racheados, la falta de señalización adecuada, presencia de arena/dunas en el asfalto, reducido número de gasolineras o puntos de agua fuera de zonas urbanas, conducción temeraria, mal estado de vehículos locales, ausencia de iluminación nocturna y habitual utilización de las luces largas por parte de los conductores locales por la noche. Es muy recomendable utilizar vehículos todoterreno 4x4 en buen estado y, en la medida de lo posible, conductores y/o guías mauritanos experimentados y de confianza. También conviene viajar siempre en caravana (al menos dos coches), no divulgar ampliamente el recorrido ni publicarlo en las redes sociales, llevar teléfono vía satélite, agua abundante y comunicar a un número limitado de personas de confianza la hora de salida y de llegada previstas. Está totalmente desaconsejado viajar de noche. Para los viajes largos, se recomienda preparar varias copias del programa de viaje (\"ordre de mission\") con los datos de los pasaportes de los pasajeros, nacionalidad, datos del vehículo y origen y destino, para entregarlas en los puestos de control que existen a lo largo de las carreteras. En la medida de lo posible, se aconseja evitar la utilización de medios de transporte públicos que son escasos, deficientes y poco fiables. Ver más información en el apartado “Seguridad\"."
+   },
+   {
+    "kind": "heading",
+    "text": "Recomendación General"
+   },
+   {
+    "kind": "text",
+    "text": "Se recuerda la importancia de mantener la prudencia en cualquier viaje al país y se desaconseja intentarlo por carretera, especialmente desde Argelia y Mali."
+   },
+   {
+    "kind": "text",
+    "text": "Se aconseja a todos los españoles que se encuentren actualmente en Mauritania o tengan previsto su viaje a este país, que sigan las comunicaciones de la Embajada a través de sus cuentas en las redes sociales (página web y Twitter). Especial atención debe prestarse a los comunicados de las autoridades mauritanas y seguir sus indicaciones."
+   },
+   {
+    "kind": "text",
+    "text": "Mauritania es una República Islámica y por ello está prohibida la venta e importación de alcohol y de productos derivados del cerdo en el país. Las multas que se imponen por dichos conceptos ascienden normalmente al doble del coste del material decomisado. En algunos casos puede conllevar hasta la retirada del pasaporte además del pago de una multa. Asimismo, la legislación mauritana es particularmente estricta con la posesión, el consumo y el tráfico de drogas y estupefacientes."
+   },
+   {
+    "kind": "text",
+    "text": "En materia de atuendo, es recomendable vestir de manera poco llamativa."
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias del país son muy precarias. En consecuencia, antes de viajar, es indispensable contratar un seguro médico con la mayor cobertura posible y que, en todo caso, incluya la posibilidad de evacuación aérea. En caso de necesidad, dicha evacuación puede realizarse a hospitales de Las Palmas de Gran Canaria, ciudad española más cercana que cuenta con conexiones aéreas prácticamente diarias."
+   },
+   {
+    "kind": "text",
+    "text": "No hay ninguna vacuna obligatoria para los viajeros procedentes de España, pero se recomienda vacunarse contra la fiebre amarilla, hepatitis A y B, fiebre tifoidea, meningitis meningocócica, tétanos y difteria. El sur del país, fronterizo con el río Senegal, es zona endémica de paludismo y dengue."
+   },
+   {
+    "kind": "text",
+    "text": "Las autoridades sanitarias de Mauritania han detectado casos de fiebre del Valle del Rift en varias regiones, incluida Nouakchott. Esta epidemia ya ha provocado varios fallecimientos, principalmente en la región de Saint-Louis, en Senegal."
+   },
+   {
+    "kind": "text",
+    "text": "La enfermedad puede transmitirse a los seres humanos:"
+   },
+   {
+    "kind": "item",
+    "text": "Por contacto directo con la sangre o fluidos corporales de animales infectados."
+   },
+   {
+    "kind": "item",
+    "text": "Indirectamente, a través de picaduras de mosquitos."
+   },
+   {
+    "kind": "text",
+    "text": "En la mayoría de los casos, la infección es asintomática o se presenta de forma leve como un síndrome gripal (fiebre, dolores musculares, dolor de cabeza). Sin embargo, en raras ocasiones pueden aparecer complicaciones graves. Actualmente no existe un tratamiento específico."
+   },
+   {
+    "kind": "text",
+    "text": "Medidas de prevención recomendadas:"
+   },
+   {
+    "kind": "item",
+    "text": "Informarse periódicamente sobre la evolución del brote y seguir las indicaciones oficiales."
+   },
+   {
+    "kind": "item",
+    "text": "Evitar el contacto con animales enfermos o sospechosos de estar infectados."
+   },
+   {
+    "kind": "item",
+    "text": "Consumir únicamente leche pasteurizada y carne bien cocida."
+   },
+   {
+    "kind": "item",
+    "text": "Usar medidas de protección contra las picaduras de mosquitos (repelentes, mosquiteros)."
+   },
+   {
+    "kind": "item",
+    "text": "Ante la aparición de fiebre, acudir de inmediato a un centro médico."
+   },
+   {
+    "kind": "text",
+    "text": "Más información en este enlace."
+   },
+   {
+    "kind": "text",
+    "text": "En periodo de lluvias (julio a octubre aproximadamente) son frecuentes las inundaciones en determinadas regiones mauritanas, en particular las del sur. A la hora de planificar una estancia en Mauritania en esta época, se aconseja informarse sobre este particular antes de emprender el viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Se recuerda a los viajeros que puede resultar conveniente mantener contacto periódico con la Embajada de España en Nuakchot, con el Consulado de España en Nuadibú o con el Consulado Honorario en Rosso a través de los siguientes números de teléfono:"
+   },
+   {
+    "kind": "item",
+    "text": "Centralita de la Embajada: 00 222 4525 2080/4525 2579/4529 8650 y emb.nouakchott@maec.es"
+   },
+   {
+    "kind": "item",
+    "text": "Teléfono de Emergencia Consular de la Embajada: 00 222 4683 3662"
+   },
+   {
+    "kind": "item",
+    "text": "Consulado en Nuadibú: 00 222 4574 5371 y con.nouadhibou@maec.es"
+   },
+   {
+    "kind": "item",
+    "text": "Teléfono de Emergencia Consular del Consulado en Nuadibú: 00 222 46 70 75 02"
+   },
+   {
+    "kind": "item",
+    "text": "Consulado Honorario en Rosso: 00 222 46901067"
+   },
+   {
+    "kind": "text",
+    "text": "Por último, se reitera a los españoles en Mauritania (residentes y no residentes) que aún no hubieran comunicado sus direcciones y números de contacto a la Embajada, la conveniencia de hacerlo lo antes posible. Igualmente, es conveniente comunicar cualquier cambio de los mismos."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "El sector sanitario mauritano es muy deficiente y cualquier tipo de tratamiento médico o complicación médica requeriría probablemente una evacuación en avión medicalizado al extranjero, con los riesgos y costes que ello implica."
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias del país son muy precarias. Hay hospitales públicos en Nuakchot, Nuadibú, Kaedi, Nema y en el Aioun-el-Atrouss. Nuakchot y Nuadibú cuentan también con algunas clínicas privadas de cierto nivel. En la capital destacan Medipol, Kissi, Chiva e Ibn Sina. En Nuadibú se pueden citar el Centro Hospitalario Regional (también conocido como “Hospital Español\") así como el Centro de Especialidades Médicas. En Chinguetti se encuentra el conocido como Hospital Español (“Hospital de la Fraterinidad\"), de un nivel superior a la mayoría de centros sanitarios locales. En las demás capitales provinciales hay tan solo modestos centros de salud y en el resto del país algunos dispensarios. Todos ellos carecen de medios materiales y personales, de modo que la atención que pueden prestar es muy insuficiente. Por ello, antes de viajar a Mauritania, es indispensable contratar un seguro médico cuya cobertura sea lo más amplia posible. Es fundamental que este seguro incluya la posibilidad de evacuación aérea. En caso de necesidad, la evacuación puede realizarse a hospitales de Las Palmas de Gran Canaria, ciudad española más cercana que cuenta con conexiones aéreas prácticamente diarias."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas recomendadas"
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Fiebre amarilla (especialmente para viajes de larga duración y desplazamientos fuera de los núcleos urbanos, sobre todo a la zona limítrofe con el Río Senegal), hepatitis A y B, fiebre tifoidea, meningitis meningocócica, tétanos, difteria y rabia, si se fuera a estar en contacto directo con animales."
+   },
+   {
+    "kind": "text",
+    "text": "El calendario de vacunación debe estar actualizado, especialmente en lo referente a la vacuna antitetánica. De no ser así, es necesario vacunarse con la suficiente antelación."
+   },
+   {
+    "kind": "text",
+    "text": "El sur del país, fronterizo con el río Senegal, es una zona endémica de paludismo. El riesgo es mayor durante los meses de mayor humedad (de mayo a octubre). Por ello, antes de emprender el viaje es necesario recabar consejo médico acerca de la conveniencia o no de utilizar la profilaxis contra esta enfermedad. Una vez en el terreno, es de gran utilidad el uso de repelentes contra mosquitos, mosquiteras y prendas de manga larga."
+   },
+   {
+    "kind": "text",
+    "text": "También se producen ocasionalmente brotes de dengue a lo largo del país, especialmente en la época de lluvias (mayo-octubre). En este caso, los mosquitos transmisores actúan fundamentalmente en horario diurno, por lo que hay que seguir durante el día las mismas pautas que para el paludismo."
+   },
+   {
+    "kind": "text",
+    "text": "Recientemente, las autoridades sanitarias de Mauritania han detectado casos de fiebre del Valle del Rift en varias regiones, incluida Nouakchott. Esta epidemia ya ha provocado varios fallecimientos, principalmente en la región de Saint-Louis, en Senegal. Esta enfermedad afecta fundamentalmente a animales, pero también puede transmitirse a personas, pudiendo llegar a producir la muerte. El contagio puede producirse por la picadura de mosquitos, por contacto con animales enfermos o ingestión de carne o leche de dichos animales. Para prevenir este tipo de enfermedad se recomienda cocinar bien la carne local y consumir solamente leche pasteurizada."
+   },
+   {
+    "kind": "text",
+    "text": "Ya en menor medida, se han producido también brotes ocasionales de cólera y fiebre hemorrágica de Crimea-Congo. Asimismo, se han dado casos esporádicos de rabia, por lo que es aconsejable extremar el cuidado y evitar el contacto con los numerosos animales, especialmente perros, que hay sueltos por las calles de las ciudades. En el caso de los niños, es muy conveniente prever este tipo de vacunación."
+   },
+   {
+    "kind": "text",
+    "text": "Para evitar otros riesgos para la salud, es siempre recomendable beber agua embotellada o filtrada, no consumir alimentos/verduras frescas en sitios desconocidos, no bañarse en el río y evitar las picaduras de mosquitos."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "heading",
+    "text": "Obligatorias"
+   },
+   {
+    "kind": "text",
+    "text": "Ninguna para los viajeros procedentes de España. Se exige la vacuna contra la fiebre amarilla a todos los viajeros mayores de un año procedentes de zonas infectadas. Es conveniente, sin embargo, llevar el carné de vacunación internacional en regla, ya que puede ser exigido por las autoridades."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Ver apartado “Sanidad” a efectos de las vacunas recomendadas."
+   }
+  ]
+ }
+}

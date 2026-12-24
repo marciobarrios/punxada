@@ -1,0 +1,117 @@
+{
+ "iso": "BH",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "polio",
+   "required": true,
+   "longTripsOnly": false,
+   "quote": "Otros requisitos: debe estar en posesión de una prueba de vacunación contra la poliomielitis para los viajeros procedentes de países donde la poliomielitis es endémica."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Bahr%C3%A9in",
+  "updated": "2026-12-04",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "Se aconseja aplazar su viaje hasta nuevo aviso."
+   },
+   {
+    "kind": "text",
+    "text": "El espacio aéreo de Bahréin se encuentra abierto y el aeropuerto está retomando su actividad."
+   },
+   {
+    "kind": "text",
+    "text": "Las fronteras terrestres permanecen abiertas con Arabia Saudí. Sin embargo, extreme precauciones y compruebe frecuentemente el estado de sus vuelos, dado que se producen a diario disrupciones en los vuelos, como resultado de ataques en el territorio saudí."
+   },
+   {
+    "kind": "text",
+    "text": "Se ruega inscribirse en el Registro consular de la Embajada de España en Kuwait como transeúnte, en el caso de ciudadanos no residentes."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda leer con atención el resto de estas recomendaciones de viaje y consultar las actualizaciones de la cuenta de la Embajada de España en Kuwait en la red X (@EmbajadaEspKUW)."
+   },
+   {
+    "kind": "text",
+    "text": "Ante la situación actual de tensión regional, se recomiendan las siguientes consignas de seguridad a los ciudadanos/as españoles que se encuentren en Bahréin:"
+   },
+   {
+    "kind": "item",
+    "text": "Mantenerse informado acerca de la evolución de la situación."
+   },
+   {
+    "kind": "item",
+    "text": "Evitar los lugares donde se puedan producir aglomeraciones, manifestaciones y protestas."
+   },
+   {
+    "kind": "item",
+    "text": "Hallarse en todo momento debidamente documentado e informado."
+   },
+   {
+    "kind": "item",
+    "text": "Si sigue un tratamiento médico, proveerse de medicinas suficientes."
+   },
+   {
+    "kind": "item",
+    "text": "Llevar, si es posible, un teléfono móvil para realizar llamadas a familiares, la agencia de viajes contratada y a la Embajada de España en Kuwait."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias y alimentarias son buenas, por lo general. No obstante, no se debe beber agua del grifo. Se recomienda el consumo de agua mineral."
+   },
+   {
+    "kind": "text",
+    "text": "La sanidad en Bahréin es gratuita para los nacionales y residentes en los hospitales y centros de salud públicos."
+   },
+   {
+    "kind": "text",
+    "text": "Para los visitantes, una visita médica resulta asequible, pero el coste podría aumentar considerablemente según el tratamiento a seguir o las posibles complicaciones, con lo que se recomienda viajar siempre con un seguro médico y/o asistencia en viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la siguiente página web."
+   }
+  ],
+  "entry": []
+ }
+}

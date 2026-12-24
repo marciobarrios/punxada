@@ -1,0 +1,213 @@
+{
+ "iso": "GW",
+ "malaria": {
+  "year": 2019,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": true
+ },
+ "yellowFever": {
+  "entry": "all",
+  "ageMonths": 12,
+  "transitHours": null,
+  "advice": "yes",
+  "atRisk": true,
+  "year": 2019,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for all travellers aged 1 year or over. WHO vaccination recommendation: yes"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "polio",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna a las personas no inmunizadas previamente y en viajes a zonas de prevalecía de esta enfermedad."
+  },
+  {
+   "id": "cholera",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta indicada en viajeros con alto riesgo, sanitarios y personal de ayuda humanitaria y en estrecho contacto con la población."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "schistosomiasis",
+   "quote": "Esquistosomiasis: Se adquiere por contacto con agua dulce que contiene larvas que penetran en la piel. Riesgo para el viajero: al nadar, lavar, vadear en aguas dulces contaminadas. Precauciones: Evitar el contacto directo con agua dulce potencialmente contaminada. En caso de exposición accidental, secar enérgicamente la piel."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Guinea-Bissau",
+  "updated": "2026-03-19",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Tras el golpe de Estado perpetrado por un grupo de militares el 26 de noviembre de 2025, en Guinea-Bissau se ha abierto una nueva etapa de inestabilidad institucional y política, a pesar del nombramiento de un Gobierno de transición."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda mantenerse informado de la situación por los medios de comunicación, así como a través de la Embajada, en su página web y redes sociales (X y Facebook)."
+   },
+   {
+    "kind": "heading",
+    "text": "Otra información de interés"
+   },
+   {
+    "kind": "text",
+    "text": "Guinea Bissau es un país con lugares de interés turístico y cultural. Sin embargo, las malas condiciones económicas del país y el deficiente estado de las infraestructuras (carreteras, transporte servicios médicos) se hace aconsejable tomar especiales precauciones para prever algunos problemas y dificultades."
+   },
+   {
+    "kind": "text",
+    "text": "Conviene evitar las manifestaciones públicas de carácter político y tener especial cuidado en caso de asistir a eventos que congreguen a un gran número de personas (conciertos, acontecimientos deportivos)."
+   },
+   {
+    "kind": "text",
+    "text": "También, y en caso de padecer enfermedades crónicas, se ha de tener muy en cuenta que los medios hospitalarios para atender patologías graves son limitados."
+   },
+   {
+    "kind": "text",
+    "text": "Conviene viajar con agencias establecidas y fiables y, en su caso, ponerse en contacto previamente con esta Embajada."
+   },
+   {
+    "kind": "text",
+    "text": "Se aconseja contratar un seguro médico con amplia cobertura, que siempre debe incluir una posible evacuación por motivos médicos ante la mencionada insuficiencia de los servicios médicos locales. Es imprescindible la vacuna contra la fiebre amarilla y recomendables las de la hepatitis A y B, meningitis, tétanos, tratamiento contra las fiebres tifoideas y profilaxis de la malaria."
+   },
+   {
+    "kind": "text",
+    "text": "Los españoles necesitan visado para entrar en el país. Se aconseja tramitar el visado en la Embajada de Guinea Bissau en España (Avenida de América 16, 1ª planta, 28028 Madrid)."
+   },
+   {
+    "kind": "text",
+    "text": "Se desaconseja caminar solo por la noche, prefiriéndose el transporte en vehículo privado al caer el sol."
+   },
+   {
+    "kind": "text",
+    "text": "Se recuerda que el teléfono de emergencia consular es el (+245) 96 600 10 10, disponible las 24 horas del día."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda a los viajeros que informen a la Embajada de España en Bissau de sus planes de viaje y datos de contacto, inscribiéndose en el Registro de Matrícula Consular una vez en el país, a fin de que puedan ser localizados por la Sección Consular en caso de necesidad. Se recomienda, asimismo, viajar por el país con productos de primera necesidad (agua potable, alimentos, medicinas básicas, repelente de mosquitos y linterna)."
+   },
+   {
+    "kind": "text",
+    "text": "Cualquier consulta o solicitud de información relacionada con un desplazamiento al país será atendida en los teléfonos de la Embajada de España en Bissau (+245 96 672 22 46) en horario de oficina, así como a través del correo electrónico de la Embajada (). Para las emergencias consulares existe un teléfono operativo las 24 horas del día (+245 96 600 10 10)."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Es imprescindible contratar un seguro médico con amplia cobertura que incluya una posible evacuación por motivos médico-sanitarios. Las condiciones y las instalaciones médico-sanitarias son deficientes en todo el país. En caso de emergencia se recomienda la evacuación a Dakar (Senegal) y, si la situación revistiera especial gravedad, a Portugal o España. Los principales hospitales son los siguientes: Hospital Nacional Simão Mendes, Hospital de Cumura, Hospital Militar Principal (Bissau), Clínica de Bôr, Clínica Artemísia. Los servicios médicos locales son de prepago."
+   },
+   {
+    "kind": "text",
+    "text": "Si se encuentra bajo medicación, es imprescindible viajar con los medicamentos necesarios en la maleta. Si fuera preciso adquirir medicamentos en el país, debe tenerse en cuenta la habitual falta de abastecimiento, especialmente fuera de la capital, y la existencia de medicamentos fraudulentos o mal conservados. Por ello, se recomienda acudir a farmacias que ofrezcan garantías como, en la capital, las farmacias Moçambique, Moderna o el Salvador."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "Obligatorias: Fiebre amarilla."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: Hepatitis A y B, meningitis, tétanos, tratamiento contra las fiebres tifoideas y anti-palúdico, así como la rabia si se visitan zonas del interior o parques naturales."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Se informa de los posibles tipos de enfermedades que pueden contagiarse en el país:"
+   },
+   {
+    "kind": "item",
+    "text": "Enfermedades de transmisión hídrica: cólera, fiebres tifoideas y diarreas."
+   },
+   {
+    "kind": "item",
+    "text": "Enfermedades de transmisión vectorial: malaria o dengue."
+   },
+   {
+    "kind": "item",
+    "text": "Enfermedades de transmisión sexual: VIH, sífilis o gonorrea, entre otras."
+   },
+   {
+    "kind": "item",
+    "text": "Enfermedades parasitarias: esquistosomiasis, por lo que se recomienda evitar los baños en aguas dulces sin corrientes y estancadas; filiaría; larva Migrans y mosca de Guinea (se recomienda un buen planchado de la ropa y no secar al aire libre durante la noche)."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda reaccionar rápidamente ante cualquier mordedura de serpiente o de cualquier otro animal salvaje, ante posible caso de rabia."
+   },
+   {
+    "kind": "text",
+    "text": "Debe evitarse la ingestión de bebidas que no estén embotelladas o sin el debido precinto. Asimismo, se recomienda extremar las precauciones con el hielo que se consume, la comida en establecimientos en la calle y los alimentos crudos o con poca cocción."
+   },
+   {
+    "kind": "text",
+    "text": "Dado el elevado calor y humedad, se aconseja una hidratación permanente, así como evitar largas exposiciones al sol."
+   },
+   {
+    "kind": "text",
+    "text": "Finalmente, se recomienda dormir con las ventanas cerradas, con mosquiteras y preferiblemente con algún sistema de climatización para evitar picaduras de mosquitos y otros insectos (pulgas, hormigas, moscas)."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "En cuanto a las vacunas, es obligatoria la de la fiebre amarilla y recomendables las de hepatitis A y B, meningitis, tétanos, tratamiento contra las fiebres tifoideas y anti-palúdico, así como la rabia si se visitan zonas del interior o parques naturales."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ]
+ }
+}

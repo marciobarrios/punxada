@@ -1,0 +1,251 @@
+{
+ "iso": "SG",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over, arriving from countries at risk for yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of countries at risk for yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "japaneseEncephalitis",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda la vacunación de encefalitis japonesa en algunas zonas rurales del país, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Singapur",
+  "updated": "2026-11-25",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Singapur es un país generalmente seguro, bien conectado y con buenas infraestructuras, si bien este nivel de desarrollo no debe hacer olvidar a todo viajero español que existen importantes diferencias culturales y, sobre todo, regulatorias, que debe tener en cuenta."
+   },
+   {
+    "kind": "text",
+    "text": "Se recuerda particularmente revisar el apartado “Documentación y visados\" para cumplir con los requisitos documentales. Antes de entrar en Singapur, todos los viajeros deberán cumplimentar el formulario de llegada (SG Arrival Card)"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda encarecidamente respetar la normativa del país. Los sistemas de vigilancia y seguridad son muy avanzados, y pequeños incumplimientos pueden dar lugar a una rápida reacción de estas autoridades de seguridad. El inicio de una investigación policial suele suponer la retención del pasaporte al menos hasta su conclusión. Por ello, se recomienda especialmente tener en cuenta lo siguiente:"
+   },
+   {
+    "kind": "text",
+    "text": "El tráfico y la posesión de drogas se castigan severamente con penas que pueden conllevar la deportación del país, multas, castigos físicos, penas de prisión e incluso la pena de muerte. El consumo también está penado."
+   },
+   {
+    "kind": "text",
+    "text": "Debe tenerse en cuenta, además, que cualquier producto que utilice derivados del cannabis, entre ellos los CBD y derivados “hemp\"-hachís, cáñamo-, incluso los productos de cuidado personal y aseo que contengan este tipo de derivados, están prohibidos. Si viaja con estos productos, y siempre que no sea con una cantidad que suponga una sanción mayor, le podrá ser denegada la entrada en el país, y deberá sufragar los gastos que ocasione el billete de regreso al país de origen. Para más detalles, consulte el siguiente enlace."
+   },
+   {
+    "kind": "text",
+    "text": "Está prohibida la posesión, venta y uso de vaporizadores/cigarrillos electrónicos. Su contravención es delito y las autoridades de Singapur están intensificando la lucha contra estos dispositivos, especialmente los que contienen etomidato. Viajar con vapeadores, siempre que por cantidad no conlleve una sanción mayor, puede llevar aparejada la prohibición de entrada al país y la deportación."
+   },
+   {
+    "kind": "text",
+    "text": "Los delitos contra la propiedad son castigados severamente. Incluso la apropiación indebida accidental podría iniciar una investigación policial. Los establecimientos comerciales están muy bien vigilados. Incluso en tránsito en el aeropuerto, un pequeño hurto puede resultar en retención por esta policía durante semanas."
+   },
+   {
+    "kind": "text",
+    "text": "Delito de atentado contra la decencia (outrage of modesty): permite la denuncia rápida de la víctima al presunto agresor. El sistema singapurense ampara a la mujer y un ligero tocamiento podría iniciar una investigación policial que puede durar meses."
+   },
+   {
+    "kind": "text",
+    "text": "Está prohibida la importación de chicles (excepto aquellos que son de tipo medicinal o dental) y también la venta, pero no el consumo por motivos médicos."
+   },
+   {
+    "kind": "text",
+    "text": "Las manifestaciones y exhibiciones públicas están estrictamente prohibidas sin autorización previa del Gobierno. Incluso actos individuales de protesta podrían dar lugar a la incoación de una investigación policial. El Ministerio del Interior de Singapur explica en su página web los requisitos y restricciones, regulados a través de la legislación de orden público (Public Order Act), para organizar y formar parte de manifestaciones."
+   },
+   {
+    "kind": "text",
+    "text": "Los desórdenes públicos están particularmente sancionados, por lo que se recomienda a los viajeros evitar todo tipo de altercado, aun menor, especialmente en locales de ocio nocturno."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de que las autoridades de Singapur tengan indicios de la autoría de cualquier acto sancionable como los anteriores, podrán arrestar o retirar los pasaportes de los viajeros sospechosos e iniciar una investigación policial no sujeta a plazos. Con independencia del resultado de la investigación, hasta que no concluya el proceso y, en su caso, no se cumpla con la sanción que corresponda, las autoridades podrán retener los pasaportes de manera que los viajeros no puedan salir del país, debiendo permanecer en él a su costa."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda leer el apartado “otros\" para más información."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "Comentarios generales"
+   },
+   {
+    "kind": "text",
+    "text": "Singapur reúne condiciones óptimas desde el punto de vista sanitario, tanto a nivel de atenciones médicas como de facilidades hospitalarias. Sin embargo, no se pueden adquirir medicamentos sin receta médica por lo que si necesita medicación habitual es conveniente llevarla consigo en sus cajas originales acompañada de la receta y el informe médico correspondientes."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda además que el seguro médico tenga las mejores coberturas y cubra cualquier eventualidad médica o de accidente en viaje, incluido deportes de riesgo."
+   },
+   {
+    "kind": "text",
+    "text": "Se recuerda que la atención sanitaria en este país tiene un coste muy elevado y, en todo caso, muy superior al de España."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas obligatorias"
+   },
+   {
+    "kind": "text",
+    "text": "Lea el apartado anterior relativo a vacunas (Fiebre Amarilla si ha visitado un país clasificado por la OMS con riesgo de transmisión de fiebre amarilla en los seis días anteriores al viaje)."
+   },
+   {
+    "kind": "text",
+    "text": "Vacunas recomendadas: Hepatitis B."
+   },
+   {
+    "kind": "text",
+    "text": "Asimismo, algunas agencias recomiendas para Singapur la vacuna de la hepatitis A a viajeros no vacunados de un año o más, además de la de la hepatitis B (https://wwwnc.cdc.gov/travel/destinations/clinician/chronic/singapore)."
+   },
+   {
+    "kind": "text",
+    "text": "Además, si Singapur es tránsito hacia otros países de la zona, se suele recomendar también la vacuna de Fiebres tifoideas."
+   },
+   {
+    "kind": "text",
+    "text": "Singapur admite como válidas todas las vacunas homologadas por la OMS."
+   },
+   {
+    "kind": "text",
+    "text": "El uso de mascarillas se sigue exigiendo en los entornos sanitarios de mayor riesgo, como las plantas de hospitalización, los servicios de urgencias y las residencias. Se recomienda extremar la prudencia y se aconseja su uso cuando se encuentre en zonas con elevada concentración de personas y/o si está en contacto con personas vulnerables."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "heading",
+    "text": "Dengue"
+   },
+   {
+    "kind": "text",
+    "text": "En Singapur, así como en otros países vecinos de la zona, el dengue es una enfermedad endémica, por lo que se recomienda visitar un médico si sufre cualquiera de los siguientes síntomas: fiebre alta, dolor intenso muscular, de articulaciones, cabeza o vómitos. Las autoridades singapurenses informan de las últimas novedades sobre los brotes de dengue, zonas afectadas y emiten las correspondientes recomendaciones a través de la siguiente página web. Al no haber tratamiento médico específico contra el dengue, se recomienda tomar medidas de precaución como usar mangas largas y repelentes de mosquitos."
+   },
+   {
+    "kind": "heading",
+    "text": "Hospitales"
+   },
+   {
+    "kind": "text",
+    "text": "En Singapur hay numerosos hospitales tanto públicos como privados. Los extranjeros pueden acudir a los hospitales públicos, abonando el coste del tratamiento, así como a los hospitales privados, que suelen tener precios más elevados que los públicos."
+   },
+   {
+    "kind": "text",
+    "text": "En esta página web se encuentra un directorio actualizado de centros de salud y hospitales."
+   },
+   {
+    "kind": "text",
+    "text": "A continuación, se especifica un listado de los más conocidos:"
+   },
+   {
+    "kind": "item",
+    "text": "Changi General Hospital - +65 6788-8833"
+   },
+   {
+    "kind": "item",
+    "text": "Gleneagles Hospital - +65 6473-7222 (general); +65 6470 5688 (línea de ayuda del centro de atención de urgencias las 24h)"
+   },
+   {
+    "kind": "item",
+    "text": "Mount Elizabeth Hospital (Novena) - 6933 0100, 6933 0000 (general)"
+   },
+   {
+    "kind": "item",
+    "text": "Mount Elizabeth Hospital (Orchard) - +65 6731-2218 / 6731-2219, 6737 2666 (general); +65 6731 2218 (línea de ayuda del centro de atención de urgencias las 24h)"
+   },
+   {
+    "kind": "item",
+    "text": "National University Hospital - +65 6908 2222 (general); +65 6779-5555, 6772-5000 (emergencias)"
+   },
+   {
+    "kind": "item",
+    "text": "Raffles Hospital - +65 6311-1111 (línea general del hospital las 24h), +65 6311-1555 (accidentes y emergencias)"
+   },
+   {
+    "kind": "item",
+    "text": "Singapore General Hospital - +65 6321-4311 (emergencias), +65 6222 3322 (general)"
+   },
+   {
+    "kind": "item",
+    "text": "Tan Tock Seng Hospital - +65 6256-6011 (línea general del hospital), +65 6357-8754 (departamento de emergencias las 24h)"
+   },
+   {
+    "kind": "item",
+    "text": "Thomson Medical Centre - +65 6350-8812"
+   },
+   {
+    "kind": "item",
+    "text": "KK Women´s and Children´s hospital: pediatría y paritorios (general y emergencias) - +65 6225-5554 (línea general del hospital las 24h)"
+   },
+   {
+    "kind": "heading",
+    "text": "Control de enfermedades infecciosas"
+   },
+   {
+    "kind": "text",
+    "text": "Las autoridades sanitarias hacen un seguimiento muy detallado de enfermedades que puedan llegar a afectar a Singapur (gripe aviar, gripe H1N1, virus Ébola, etc.) incluso aunque no se hayan dado casos o contagios en su territorio. Puede haber controles de temperatura con infrarrojos a la salida de los aviones. Se suelen emitir comunicados con regularidad donde se detallan las medidas de prevención adoptadas y las recomendaciones para evitar contagios. Estos comunicados se publican, además de en los principales medios de comunicación, en la página web del Ministerio de Sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "Si proviene de alguna zona donde exista una especial incidencia de alguna enfermedad infecciosa, es posible que estas autoridades realicen un control sanitario antes de su entrada en Singapur."
+   },
+   {
+    "kind": "heading",
+    "text": "Entrada de medicinas para uso personal en Singapur"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda comprobar en el siguiente link de la HSA (Health Science Authority) si el/los principio/s activo/s de los medicamentos requieren aprobación por parte de las autoridades singapurenses o si por el contrario están exentos: HSA | Bringing personal medications into Singapore."
+   }
+  ],
+  "entry": []
+ }
+}

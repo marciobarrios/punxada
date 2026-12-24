@@ -1,0 +1,244 @@
+{
+ "iso": "UG",
+ "malaria": {
+  "year": 2018,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": true
+ },
+ "yellowFever": {
+  "entry": "all",
+  "ageMonths": 12,
+  "transitHours": null,
+  "advice": "yes",
+  "atRisk": true,
+  "year": 2018,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for all travellers aged 1 year or over. WHO vaccination recommendation: yes"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "polio",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna a las personas no inmunizadas previamente y en viajes a zonas de prevalecía de esta enfermedad."
+  },
+  {
+   "id": "cholera",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta indicada en viajeros con alto riesgo, sanitarios y personal de ayuda humanitaria y en estrecho contacto con la población."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "schistosomiasis",
+   "quote": "Esquistosomiasis: Se adquiere por contacto con agua dulce que contiene larvas que penetran en la piel. Riesgo para el viajero: al nadar, lavar, vadear en aguas dulces contaminadas. Precauciones: Evitar el contacto directo con agua dulce potencialmente contaminada. En caso de exposición accidental, secar enérgicamente la piel."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Uganda",
+  "updated": "2026-09-01",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON EXTREMA PRECAUCIÓN Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "heading",
+    "text": "BROTE DE ÉBOLA EN UGANDA"
+   },
+   {
+    "kind": "text",
+    "text": "En mayo de 2026, la Organización Mundial de la Salud declaró una Emergencia de Salud Pública de Importancia Internacional, de riesgo muy alto, en relación con el brote de ébola (cepa Bundibugyo) que se inició en las provincias de Ituri y Kivu Norte, en la República Democrática del Congo, y que afectó también, de forma limitada, a Uganda. En relación con estos hechos, el 26 de agosto de 2026, el gobierno ugandés, conjuntamente con la Organización Mundial de la Salud, han declarado Uganda como un país libre de ébola, pudiendo, por tanto, ser considerado de nuevo un país seguro a este respecto. No obstante, la situación en la fronteriza República Democrática del Congo continúa siendo crítica. Por ello, durante la preparación de un viaje a Uganda, se recomienda consultar siempre información actualizada sobre la situación de salud pública en cada momento a través de medios oficiales."
+   },
+   {
+    "kind": "heading",
+    "text": "SANIDAD"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda contratar un seguro médico internacional de viaje con la mayor cobertura posible y que cubra el traslado por avión-ambulancia desde cualquier punto de Uganda hasta Kampala, pues en caso de ser necesario tal traslado puede resultar enormemente difícil y caro. También se recomienda que incluya el servicio de repatriación en aviones medicalizados, para casos de emergencias."
+   },
+   {
+    "kind": "heading",
+    "text": "TERRORISMO"
+   },
+   {
+    "kind": "text",
+    "text": "El riesgo de atentados terroristas indiscriminados es muy elevado, por lo que se recomienda extremar la precaución (y, en determinadas zonas, abstenerse de viajar, como se señala más adelante), en especial en los principales enclaves turísticos (incluyendo los parques nacionales), en los hoteles, los restaurantes, en el transporte público y, en general, en todos los lugares donde se produzcan concentraciones de personas. Se recomienda igualmente evitar y extremar la precaución en eventos a gran escala y con asistencia masiva, incluyendo servicios religiosos y festivales musicales y culturales. Se recomienda permanecer atento a las indicaciones y alertas que emita la Policía de Uganda, así como a las comunicaciones de la Embajada, incluyendo sus redes sociales, y seguir las indicaciones de las autoridades locales."
+   },
+   {
+    "kind": "text",
+    "text": "Asimismo, se considera zona de alto riesgo que debe ser evitada las zonas cercanas a la frontera con RDC. Actos terroristas atribuidos al grupo Fuerzas Democráticas Aliadas (ADF) incluyen el ataque del 16 de octubre de 2023, en el Parque Nacional Queen Elizabeth, contra un coche todoterreno en el que fallecieron tres personas, dos de ellas turistas; y el ataque del 17 de junio de 2023 a una escuela en Mpondwe, (distrito de Kasese, en el oeste del país, cerca de la frontera con RDC), con un resultado de 42 muertos, de los cuales 37 estudiantes. También se atribuyen a este grupo los atentados de octubre y noviembre de 2021 en Kampala y en diciembre de 2022 en Ntoroko."
+   },
+   {
+    "kind": "heading",
+    "text": "LEY CONTRA LA HOMOSEXUALIDAD"
+   },
+   {
+    "kind": "text",
+    "text": "El 30 de mayo 2023 se promulgó una Ley contra la homosexualidad que incluye la cadena perpetua para actos sexuales entre personas del mismo sexo y en algunos casos la pena de muerte. La ley también contempla penas de prisión por promover la homosexualidad así como por apoyar o promover los derechos LGTBIQ+."
+   },
+   {
+    "kind": "text",
+    "text": "Ante emergencias, contacte con el teléfono de Emergencia Consular de la Embajada de España en Nairobi (Kenia): +254 733631144 (si llama desde fuera de Kenia) / 0733631144 desde Kenia."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "•Obligatorias. No hay vacunas obligatorias para los viajeros procedentes de España. Se exige certificado de vacunación contra la Fiebre Amarilla a los viajeros, mayores de un año de edad, procedentes de países o en los que se haya hecho escala con riesgo de transmisión de la fiebre amarilla (países africanos o de América Latina)."
+   },
+   {
+    "kind": "text",
+    "text": "•Recomendadas. Fiebre amarilla, fiebre tifoidea, hepatitis A y B, tétanos-difteria, polio y cólera. También se recomienda tomar medidas profilácticas contra la malaria."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, puede consultarse la siguiente página web."
+   },
+   {
+    "kind": "heading",
+    "text": "Riesgos sanitarios"
+   },
+   {
+    "kind": "text",
+    "text": "De forma recurrente, Uganda padece epidemias de varios tipos de enfermedades graves (fiebres hemorrágicas, ébola, Marburg, cólera, meningitis, viruela del mono y hepatitis E) por lo que se recomienda informarse previamente de la situación sanitaria del país."
+   },
+   {
+    "kind": "text",
+    "text": "En mayo de 2026, la Organización Mundial de la Salud declaró una Emergencia de Salud Pública de Importancia Internacional, de riesgo muy alto, en relación con el brote de ébola (cepa Bundibugyo) que se inició en las provincias de Ituri y Kivu Norte, en la República Democrática del Congo, y que afectó también, de forma limitada, a Uganda. En relación con estos hechos, el 26 de agosto de 2026, el gobierno ugandés, conjuntamente con la Organización Mundial de la Salud, han declarado Uganda como un país libre de ébola, pudiendo, por tanto, ser considerado de nuevo un país seguro a este respecto. No obstante, la situación en la fronteriza República Democrática del Congo continúa siendo crítica. Por ello, durante la preparación de un viaje a Uganda, se recomienda consultar siempre información actualizada sobre la situación de salud pública en cada momento a través de medios oficiales."
+   },
+   {
+    "kind": "text",
+    "text": "La malaria está muy extendida en Uganda y, en menor medida, el dengue. Se recomienda tomar todas las precauciones necesarias para evitar la picadura de los mosquitos (dormir con mosquitera, usar repelente). En lo que respecta al tratamiento farmacológico, es recomendable contactar con un médico u hospital especializado en medicina de viaje antes de la salida."
+   },
+   {
+    "kind": "text",
+    "text": "Existe riesgo de contaminación por bilharziasis al bañarse en lagos y ríos. La bilharzia es un gusano que provoca una grave enfermedad parasitaria."
+   },
+   {
+    "kind": "text",
+    "text": "Gripe aviar. El Gobierno aconseja a los ciudadanos a mantener una actitud vigilante y no tocar aves vivas o muertas."
+   },
+   {
+    "kind": "text",
+    "text": "Tome las precauciones normales para evitar la exposición al VIH-SIDA."
+   },
+   {
+    "kind": "heading",
+    "text": "Medidas de precaución e higiene"
+   },
+   {
+    "kind": "item",
+    "text": "Tomar agua mineral o hervida y refrescos embotellados. Consumir únicamente leche pasteurizada o hervida."
+   },
+   {
+    "kind": "item",
+    "text": "Evitar tomar hielo y helados si se desconoce su procedencia."
+   },
+   {
+    "kind": "item",
+    "text": "Evitar las verduras crudas y las frutas si pelar, así como en general los alimentos crudos o poco cocinados ( pescado, carne, aves, leche)."
+   },
+   {
+    "kind": "item",
+    "text": "Evitar el contacto con personas enfermas."
+   },
+   {
+    "kind": "text",
+    "text": "Evite acudir a centros médicos en los lugares en los que se hayan registrado casos o brotes de enfermedades contagiosas, salvo en caso de urgencia médica que le afecte personalmente."
+   },
+   {
+    "kind": "text",
+    "text": "Evite acudir a entierros o funerales de personas cuya causa de muerte sea contagiosa o desconocida."
+   },
+   {
+    "kind": "item",
+    "text": "Evitar nadar en agua estancada (riesgo de infección parasitaria)"
+   },
+   {
+    "kind": "item",
+    "text": "Evitar caminar descalzo sobre arena y suelo mojado"
+   },
+   {
+    "kind": "item",
+    "text": "Manténgase alejado de animales muertos, animales y sus excrementos"
+   },
+   {
+    "kind": "item",
+    "text": "No acercarse a animales y perros callejeros (riesgo de mordeduras y rabia); no acaricie a los animales encontrados"
+   },
+   {
+    "kind": "item",
+    "text": "Agite la ropa, las sábanas y la bolsa de dormir para evitar las picaduras de escorpiones o serpientes"
+   },
+   {
+    "kind": "item",
+    "text": "No consuma medicinas compradas en la calle."
+   },
+   {
+    "kind": "heading",
+    "text": "Servicios médicos"
+   },
+   {
+    "kind": "text",
+    "text": "Kampala cuenta con hospitales y médicos de relativa calidad. Los dos hospitales más importantes de la capital son el International Medical Center de Kampala y el Rubaga Hospital. En el resto de ciudades las condiciones son mediocres mientras que en las zonas rurales sólo hay dispensarios. Si necesita asistencia sanitaria urgente durante su viaje puede llamar al 999 para pedir una ambulancia."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda contratar un seguro médico internacional de viaje con la mayor cobertura posible y que cubra el traslado por avión-ambulancia desde cualquier punto de Uganda hasta Kampala, pues en caso de ser necesario tal traslado puede resultar enormemente difícil y caro. También se recomienda que incluya el servicio de repatriación en aviones medicalizados, para casos de emergencias."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web, así como en la web de la Organización Mundial de la Salud (OMS)."
+   }
+  ],
+  "entry": []
+ }
+}

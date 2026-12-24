@@ -1,0 +1,237 @@
+{
+ "iso": "SL",
+ "malaria": {
+  "year": 2018,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": true
+ },
+ "yellowFever": {
+  "entry": "all",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "yes",
+  "atRisk": true,
+  "year": 2013,
+  "before": true,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for all travellers. WHO vaccination recommendation: yes"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "polio",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna a las personas no inmunizadas previamente y en viajes a zonas de prevalecía de esta enfermedad."
+  },
+  {
+   "id": "meningitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta recomendada si va a mantener un contacto estrecho con la población, en lugares masificados donde se producen aglomeraciones, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  },
+  {
+   "id": "cholera",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta indicada en viajeros con alto riesgo, sanitarios y personal de ayuda humanitaria y en estrecho contacto con la población."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Sierra+Leona",
+  "updated": "2026-11-25",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON EXTREMA PRECAUCIÓN Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "La polarización política del país puede provocar la posibilidad de manifestaciones y de actos de protesta violenta en determinados períodos de tiempo. No puede descartarse que, en circunstancias puntuales, se establezcan controles, restricciones de movimiento o limitaciones en los accesos a la capital y a los puestos fronterizos. Se recomienda seguir las indicaciones de las autoridades, evitar los desplazamientos nocturnos y mantenerse en contacto con la Embajada de España en Guinea, cuya demarcación consular incluye Sierra Leona, y con el Consulado Honorario de España en Freetown."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda verificar, con carácter previo al viaje, la disponibilidad de los vuelos y si las fronteras terrestres son franqueables por los puestos fronterizos que se prevea cruzar."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda evitar las aglomeraciones o los actos y manifestaciones políticos o de otro tipo, así como cumplir con las restricciones de movimiento que pudieran establecerse y consultar con atención la actualidad a través de los medios de comunicación antes de viajar al país."
+   },
+   {
+    "kind": "text",
+    "text": "Existe una amenaza terrorista en la región tras los ataques que se han producido en los últimos años en países como Malí, Burkina Faso y Costa de Marfil. Se recomienda permanecer vigilante, especialmente en lugares frecuentados por extranjeros."
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias son muy deficientes. Es imprescindible contratar un seguro médico de viaje que cubra los posibles gastos y eventualidades, como la repatriación de emergencia."
+   },
+   {
+    "kind": "text",
+    "text": "Las autoridades sanitarias de Sierra Leona emitieron en mayo de 2026 varios avisos de salud pública relativos a la vigilancia epidemiológica en el país. Aunque Sierra Leona se mantiene libre de ébola y las autoridades consideran bajo el riesgo actual de hantavirus, se han reforzado las medidas de preparación y vigilancia, intensificadas en octubre de 2026. Se recomienda seguir las indicaciones de las autoridades sanitarias locales, extremar las medidas de higiene y consultar el apartado de Sanidad de estas recomendaciones."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "Ébola"
+   },
+   {
+    "kind": "text",
+    "text": "Sierra Leona se mantiene libre de ébola, sin casos confirmados, sospechosos o probables en el país. No obstante, las autoridades sanitarias han reforzado la vigilancia y la preparación ante el brote activo de enfermedad por virus del Ébola declarado en octubre de 2026, en la República Democrática del Congo, así como tras la confirmación por Kenia de varios casos. Aunque el riesgo actual para Sierra Leona se considera bajo, se recomienda extremar la precaución en caso de viaje reciente a zonas afectadas."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de fiebre repentina, dolor de cabeza intenso, vómitos, diarrea, erupciones cutáneas o sangrados inexplicables después de haber viajado a zonas afectadas, se recomienda acudir inmediatamente a un centro sanitario o llamar al número 117. Debe evitarse todo contacto con sangre o fluidos corporales de personas con síntomas compatibles y seguir únicamente la información difundida por canales oficiales."
+   },
+   {
+    "kind": "text",
+    "text": "De acuerdo con la clasificación de países afectados por el virus zika elaborada por la Organización Mundial de la Salud, en colaboración con el Centro Europeo de Control y Prevención de Enfermedades y con el Centro para el Control y la Prevención de Enfermedades de los Estados Unidos, Sierra Leona aparece en la categoría 4: zona en la que el vector competente está establecido, pero sin constancia de transmisión pasada o activa."
+   },
+   {
+    "kind": "heading",
+    "text": "Sarampión"
+   },
+   {
+    "kind": "text",
+    "text": "Las autoridades sanitarias de Sierra Leona declararon en mayo de 2026 un brote de sarampión. Entre enero y abril de 2026 se han registrado casos confirmados en varios distritos del país, con especial incidencia en Western Area Urban, que incluye Freetown. El sarampión es una enfermedad vírica altamente contagiosa, transmitida por vía aérea, que puede provocar complicaciones graves, especialmente en menores, mujeres embarazadas y personas inmunodeprimidas."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda comprobar antes del viaje que se cuenta con la vacunación adecuada frente al sarampión, especialmente en el caso de menores. En caso de fiebre alta, ojos rojos o llorosos, secreción nasal, tos o erupción cutánea, se recomienda acudir a un centro sanitario o llamar al número 117, evitar el contacto con otras personas y no automedicarse."
+   },
+   {
+    "kind": "heading",
+    "text": "Mpox"
+   },
+   {
+    "kind": "text",
+    "text": "Tras la declaración de la mpox por parte de la Organización Mundial de la Salud como emergencia de salud pública de importancia internacional el 14 de agosto de 2024, la Agencia Nacional de Salud Pública y el Ministerio de Sanidad de Sierra Leona han tomado medidas proactivas focalizadas en la vigilancia, en la participación comunitaria, en la preparación médica y en la coordinación regional para prevenir la propagación de la enfermedad."
+   },
+   {
+    "kind": "text",
+    "text": "El 13 de enero de 2025, Sierra Leona declaró la emergencia sanitaria nacional debido a la enfermedad y en mayo de dicho año reforzó sus medidas debido al aumento de los contagios. Finalmente, en diciembre de 2025 se declaró el fin del brote de la enfermedad en el país. No obstante, se recomienda mantener la precaución, evitar el contacto directo con personas que presenten sintomatología (i. e. erupciones cutáneas, fiebre, tos o cefalea), higienizar las manos con regularidad y aumentar las medidas preventivas y barrera. Asimismo, en caso de que se sospeche haber contraído la enfermedad, se recomienda a la ciudadanía consultar las estructuras y los procedimientos sanitarios y/o llamar al número 117 para obtener ayuda y asesoramiento."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda consultar la información disponible sobre el asunto en el sitio web del Ministerio de Sanidad."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "item",
+    "text": "Obligatorias: Fiebre amarilla. El certificado internacional de vacunación contra la fiebre amarilla es obligatorio y exigido a la llegada."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Hepatitis A y B, meningitis, difteria, tétanos, tosferina, poliomelitis y fiebre tifoidea."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "heading",
+    "text": "Condiciones generales"
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias del país son muy deficientes y no cumple con los estándares europeos mínimos. Para más información, puede consultarse el sitio web de la Organización Mundial de la Salud."
+   },
+   {
+    "kind": "heading",
+    "text": "Organización Mundial de la Salud"
+   },
+   {
+    "kind": "text",
+    "text": "Es muy recomendable llevar un pequeño botiquín con medicamentos básicos o los necesarios para el tratamiento de una dolencia crónica que se padezca. En el caso de tener que adquirir medicamentos en el país, debe comprobarse el estado y la fecha de caducidad y en ningún caso conviene adquirirlos en la calle."
+   },
+   {
+    "kind": "text",
+    "text": "Las autoridades de Sierra Leona pueden exigir la prueba de contar con seguro médico para entrar en el país. Se recomienda que el seguro médico contratado cubra no solo los posibles gastos y otras eventualidades de tipo médico, sino también la repatriación médica."
+   },
+   {
+    "kind": "text",
+    "text": "La malaria es endémica en Sierra Leona, por lo que se aconseja comenzar un tratamiento profiláctico antipalúdico antes de viajar y mantenerlo hasta el regreso, siguiendo las especificaciones del medicamento y las recomendaciones del personal sanitario. Es conveniente además utilizar repelente de mosquitos y venir provisto de telas mosquiteras de viaje. Ante la menor evidencia de síntomas, se recomienda encarecidamente acudir a un centro médico para realizar la prueba de paludismo."
+   },
+   {
+    "kind": "text",
+    "text": "Las autoridades sanitarias han informado asimismo de medidas de vigilancia frente al hantavirus, sin que existan casos confirmados en Sierra Leona y considerando bajo el riesgo para el país. Como medida general de prevención, se recomienda mantener limpios los espacios de alojamiento, evitar el contacto con roedores y sus excrementos, almacenar los alimentos de forma segura y acudir a un centro sanitario si aparecen síntomas compatibles tras exposición a roedores o tras un viaje reciente."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la siguiente página web de los Ministerios de Sanidad de España y de Sierra Leona."
+   },
+   {
+    "kind": "text",
+    "text": "Los únicos establecimientos que pueden atender urgencias en Freetown son:"
+   },
+   {
+    "kind": "item",
+    "text": "Connaught Hospital: 1 Percival Street, Freetown, SierraLeone; +232 76 716 182"
+   },
+   {
+    "kind": "item",
+    "text": "Choitram Memorial Hospital: Hill Station, Freetown, Sierra Leone. +232 76 980 000."
+   },
+   {
+    "kind": "item",
+    "text": "Aspen Medical Center: Bass Street, Freetown, Sierra Leone. +232 99 500 800"
+   },
+   {
+    "kind": "heading",
+    "text": "Otros"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda extremar las precauciones en relación con las enfermedades de transmisión sexual."
+   },
+   {
+    "kind": "text",
+    "text": "Es necesario respetar sistemáticamente las reglas de higiene, abstenerse de tocar o consumir carne de caza y evitar todo tipo de contacto con personas que estén o pudiesen haber coincidido con personas infectadas. En caso de duda se recomienda entrar en contacto con la Embajada de España en Guinea."
+   }
+  ],
+  "entry": []
+ }
+}

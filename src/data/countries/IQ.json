@@ -1,0 +1,163 @@
+{
+ "iso": "IQ",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "No indigenous cases have been reported since 2009, and only imported cases have been registered since then. WHO recommended prevention in risk areas: none",
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "zero",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "cholera",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta indicada en viajeros con alto riesgo, sanitarios y personal de ayuda humanitaria y en estrecho contacto con la población."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Irak",
+  "updated": "2026-12-10",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "LA REGIÓN DE ORIENTE PRÓXIMO SE ENCUENTRA AFECTADA POR UN CONFLICTO DE ALCANCE REGIONAL. SE DESACONSEJA COMPLETAMENTE VIAJAR A IRAK."
+   },
+   {
+    "kind": "heading",
+    "text": "ESPACIO AÉREO SE ENCUENTRA ABIERTO."
+   },
+   {
+    "kind": "text",
+    "text": "En el contexto de la inestabilidad por el conflicto regional, los vuelos están sujetos a modificaciones sin previo aviso. Para los ciudadanos españoles que se encuentren en Iraq que deseen salir del país, existen opciones de vuelos comerciales activos."
+   },
+   {
+    "kind": "text",
+    "text": "Se ruega inscribirse en el Registro consular de la Embajada de España en Irak como transeúnte en el caso de ciudadanos no residentes."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda leer con atención el resto de estas recomendaciones de viaje y consultar para actualización la cuenta de la Embajada de España en Irak en la red X (@EmbajadaEspIraq)."
+   },
+   {
+    "kind": "text",
+    "text": "Ante la situación actual de tensión regional, se recomiendan las siguientes consignas de seguridad a los ciudadanos/as españoles que se encuentren en Irak:"
+   },
+   {
+    "kind": "text",
+    "text": "• Mantenerse informado acerca de la evolución de la situación."
+   },
+   {
+    "kind": "text",
+    "text": "• Evitar los lugares donde se puedan producir aglomeraciones, manifestaciones y protestas."
+   },
+   {
+    "kind": "text",
+    "text": "• Hallarse en todo momento debidamente documentado e informado."
+   },
+   {
+    "kind": "text",
+    "text": "• Si sigue un tratamiento médico, proveerse de medicinas suficientes."
+   },
+   {
+    "kind": "text",
+    "text": "• Llevar, si es posible, un teléfono móvil para realizar llamadas a familiares, la agencia de viajes contratada y a la Embajada de España en Irak."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "No existe convenio de prestación recíproca de servicios sanitarios para españoles."
+   },
+   {
+    "kind": "text",
+    "text": "Es indispensable viajar al país provisto de un seguro médico con la mayor cobertura posible que pudiera hacer frente a los gastos de una eventual repatriación, incluido el traslado a un hospital en un país próximo a Iraq, ingreso hospitalario en centro privado e incluso intervención de urgencia, caso de ser requerida. El seguro médico debe cubrir el periodo de estancia, incluyendo lesión o enfermedad repentina en el extranjero, emergencia y asistencia, repatriación del cadáver en caso de fallecimiento, responsabilidad civil, etc."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de enfermedad grave o accidente, dada las deficiencias de los servicios médicos locales, la evacuación del país puede resultar necesaria, tal vez por ambulancia aérea, de elevado coste. Es recomendable abandonar el país, ante la menor duda, aunque existen buenos profesionales en Iraq, el equipamiento médico es bastante deficiente; una infección leve puede acarrear consecuencias."
+   },
+   {
+    "kind": "text",
+    "text": "Ocasionalmente se producen episodios epidémicos de cierta relevancia, por ejemplo, brotes de cólera y disentería. En la región autónoma del Kurdistán se puede encontrar atención hospitalaria satisfactoria, de carácter privado."
+   },
+   {
+    "kind": "text",
+    "text": "No se debe beber agua corriente (es fácil encontrarla embotellada)."
+   },
+   {
+    "kind": "text",
+    "text": "Precaución a la hora de comer, ensaladas y verduras crudas, frutas que no han sido peladas por uno mismo, huevos y salsas. Precaución tanto con las aguas estancadas como con las de los ríos."
+   },
+   {
+    "kind": "text",
+    "text": "Principales hospitales recomendables en Bagdad:"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital de San Rafael, en el barrio de Karrada, distrito 901, calle 14 edificio 23, donde cualquier prestación médica ha de abonarse por adelantado. Teléfono 71960814."
+   },
+   {
+    "kind": "item",
+    "text": "Hopital Ibn Sina (Karkh 228, Bagdad), cerca de la Embajada de Australia (Tel 07702614211)"
+   },
+   {
+    "kind": "text",
+    "text": "Para informaciones más detalladas se ruega consultar con Sanidad Exterior y la Organización Mundial de la Salud."
+   }
+  ],
+  "entry": []
+ }
+}

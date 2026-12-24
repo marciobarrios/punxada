@@ -1,0 +1,162 @@
+{
+ "iso": "DJ",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": true
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": "Proof of vaccination against meningococcal meningitis and yellow fever for departing travellers in the context of Hajj. Administration of vaccines(s) against meningococcal meningitis, poliomielytis, and yellow fever, and related proof of vaccination issued depending on requirements of countries of destination.",
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/djibouti",
+  "areas": [
+   "All"
+  ],
+  "prophylaxis": [
+   "Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "meningitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta recomendada si va a mantener un contacto estrecho con la población, en lugares masificados donde se producen aglomeraciones, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  },
+  {
+   "id": "cholera",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta indicada en viajeros con alto riesgo, sanitarios y personal de ayuda humanitaria y en estrecho contacto con la población."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "schistosomiasis",
+   "quote": "Esquistosomiasis: Se adquiere por contacto con agua dulce que contiene larvas que penetran en la piel. Riesgo para el viajero: al nadar, lavar, vadear en aguas dulces contaminadas. Precauciones: Evitar el contacto directo con agua dulce potencialmente contaminada. En caso de exposición accidental, secar enérgicamente la piel."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Yibuti",
+  "updated": "2026-05-06",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS."
+   },
+   {
+    "kind": "heading",
+    "text": "Situación política y de seguridad:"
+   },
+   {
+    "kind": "text",
+    "text": "Como el resto de países del este de África, Yibuti permanece bajo amenaza terrorista. El riesgo de sufrir atentados o secuestros se mantiene en un nivel moderadamente alto. Las Fuerzas Armadas de Yibuti están desplegadas en el centro de Somalia desde el año 2012, en el marco de la misión de la Unión Africana en Somalia (AMISOM), lo que ha motivado que Yibuti se encuentre en el punto de mira del grupo terrorista somalí Al Shabaab."
+   },
+   {
+    "kind": "text",
+    "text": "Aunque no se haya producido ningún ataque terrorista desde el atentado suicida en el restaurante 'La Chaumière', en la capital, en mayo de 2014, se recomienda a los ciudadanos españoles que extremen las medidas de precaución y estén atentos, sobre todo en lugares públicos frecuentados por extranjeros occidentales (hoteles, restaurantes, centros comerciales, locales de diversión, etc.), prestando especial atención a la situación de seguridad durante las jornadas previas y posteriores a la finalización del periodo del Ramadán (Consulte la sección de Seguridad)."
+   },
+   {
+    "kind": "text",
+    "text": "Por todo ello, se recomienda extremar la precaución durante el viaje y abstenerse de hacerlo por determinadas zonas, en particular las zonas fronterizas con Eritrea y Somalia (consulte el apartado de “Seguridad\" a continuación)."
+   },
+   {
+    "kind": "text",
+    "text": "La Embajada de España en Etiopía está acreditada ante la República de Yibuti, aunque existe un Viceconsulado Honorario en la capital de Yibuti. Si requiere asistencia consular, consulte los números de contacto en la sección “Dirección y teléfonos de interés\" de esta página. Debe tener en cuenta que la posibilidad de asistencia en Yibuti por parte de la Embajada de España en Etiopía es limitada."
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono de emergencia consular: +251 911 219 403 (línea de emergencia disponible las 24 horas del día exclusivamente para aquellos ciudadanos españoles bajo situaciones graves y urgentes)."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "Vacunas:"
+   },
+   {
+    "kind": "item",
+    "text": "Obligatorias: se exige certificado de vacunación contra la fiebre amarilla a los viajeros mayores de un año de edad procedentes de países con riesgo de transmisión de la fiebre amarilla."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: hepatitis A y B, fiebres tifoideas y meningitis. Asimismo, se recomienda adoptar medidas profilácticas contra la malaria, chikungunya y el dengue. Los viajeros que experimenten síntomas similares a la gripe hasta después de un año de haber viajado a la zona, deberán consultar a un médico."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda consultar la sección sobre vacunaciones internacionales del Ministerio de Sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "Servicios médicos y hospitalarios: los servicios médicos y hospitalarios son muy deficientes y se encuentran centralizados principalmente en la capital del país. Esto entraña un notable riesgo especialmente en el caso de sufrir un accidente de tráfico u otra emergencia médica grave, ya que es difícil que el accidentado en estado grave pueda acceder a la atención médica requerida en el tiempo necesario."
+   },
+   {
+    "kind": "text",
+    "text": "Seguro médico con repatriación aérea medicalizada: es necesario viajar con un seguro de viaje que cubra todos los gastos médicos durante la estancia en el país y que, en todo caso, incluya la repatriación aérea medicalizada a España o a un tercer país."
+   },
+   {
+    "kind": "text",
+    "text": "Precauciones alimentarias: se recomienda tomar precauciones a la hora de ingerir alimentos crudos para evitar infecciones estomacales, siendo aconsejable beber agua embotellada y consumir fruta y verdura lavada con agua potable."
+   },
+   {
+    "kind": "text",
+    "text": "Cólera: En Yibuti se registran periódicamente casos de cólera, principalmente en los ejes Yoboki-Yibuti, así como en Yibuti-Tadjourah-Obock."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": []
+ }
+}

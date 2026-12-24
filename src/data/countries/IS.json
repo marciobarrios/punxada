@@ -1,0 +1,176 @@
+{
+ "iso": "IS",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Islandia",
+  "updated": "2026-07-10",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS. Se sugiere leer con atención el resto de estas recomendaciones de viaje"
+   },
+   {
+    "kind": "heading",
+    "text": "SE RECOMIENDA ABSTENERSE DE DIRIGIRSE A ZONAS DE RECIENTE ACTIVIDAD VOLCÁNICA."
+   },
+   {
+    "kind": "text",
+    "text": "Como consecuencia de la peculiaridad geológica del país, la existencia de numerosos terremotos de baja intensidad, apenas percibidos en la superficie, es común en Islandia, así como posibles erupciones volcánicas, sobre todo en regiones activas como la península de Reykjanes. Se informa de que no está permitido viajar a las cuevas de hielo de los glaciares en verano."
+   },
+   {
+    "kind": "text",
+    "text": "Se ruega siga en todo momento las indicaciones de las autoridades locales."
+   },
+   {
+    "kind": "text",
+    "text": "Puede encontrar la información de las autoridades locales actualizada en inglés en:"
+   },
+   {
+    "kind": "text",
+    "text": "www.safetravel.is"
+   },
+   {
+    "kind": "text",
+    "text": "www.en.vedur.is"
+   },
+   {
+    "kind": "text",
+    "text": "https://www.government.is/topics/public-safety-and-security/seismic-activity-in-reykjanes"
+   },
+   {
+    "kind": "text",
+    "text": "Asimismo, debido a la naturaleza salvaje de Islandia, pueden producirse accidentes durante la visita a los enclaves turísticos. Por ejemplo, en la playa de arena negra de Reinisfjara donde, a pesar de su belleza, su oleaje y corrientes son peligrosas y se han producido recientes ahogamientos de turistas al intentar tomarse fotos."
+   },
+   {
+    "kind": "text",
+    "text": "Por ello, NO acceda a lugares de difícil acceso ni se bañe donde no haya indicaciones sobre la seguridad."
+   },
+   {
+    "kind": "text",
+    "text": "Debido a la naturaleza salvaje de Islandia, pueden ocurrir accidentes imprevistos durante el viaje en un país con un elevado coste de vida y escasa oferta, por lo que se recomienda viajar a Islandia con un seguro de viaje para cubrir costes de posibles eventualidades, así como costes de atención sanitaria no cubiertos por la Tarjeta Sanitaria Europa (TSE) (ver apartado Sanidad). Se recomienda viajar en todo momento con la Tarjeta Sanitaria Europea en vigor."
+   },
+   {
+    "kind": "text",
+    "text": "Se comparten enlances con información de contacto para diferentes emergencias en Islandia:"
+   },
+   {
+    "kind": "text",
+    "text": "https://island.is/en/accidents-and-emergencies"
+   },
+   {
+    "kind": "text",
+    "text": "https://icelandunlimited.is/in-case-of-emergency/"
+   },
+   {
+    "kind": "text",
+    "text": "https://island.is/en/life-events/getting-sick#emergencies"
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias son buenas. A los turistas se les recomienda obtener la Tarjeta Sanitaria Europea (TSE) en la Seguridad Social española para recibir asistencia sanitaria de urgencia en las mismas condiciones que los residentes en Islandia. Cualquier otra atención sanitaria no está cubierta por la TSE."
+   },
+   {
+    "kind": "text",
+    "text": "Si se va a viajar por el país, realizar actividades al aire libre o cualquier tipo de deporte de aventura, se recomienda viajar a Islandia con un seguro privado específico contratado que cubra los costes de atención sanitaria y de repatriación en caso de accidente no cubiertos por la TSE, así como otro tipo de eventualidades que puedan surgir durante su estancia en el país."
+   },
+   {
+    "kind": "text",
+    "text": "En los siguientes links encontrará información sobre asistencia sanitaria en Islandia:"
+   },
+   {
+    "kind": "text",
+    "text": "https://island.is/en/accidents-and-emergencies"
+   },
+   {
+    "kind": "text",
+    "text": "https://icelandunlimited.is/in-case-of-emergency/"
+   },
+   {
+    "kind": "text",
+    "text": "https://island.is/en/life-events/getting-sick#emergencies"
+   },
+   {
+    "kind": "text",
+    "text": "https://island.is/en/o/hsn/cliniclocation"
+   },
+   {
+    "kind": "text",
+    "text": "https://island.is/en/o/hsu/clinic-location-hsu"
+   },
+   {
+    "kind": "text",
+    "text": "El 25 de febrero de 2022, Islandia eliminó todas las restricciones de entrada basadas en la COVID 19. No es preciso cumplimentar ningún registro de entrada ni presentar ningún certificado a la llegada o antes de embarcar."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de viajar a Islandia se recomienda este enlace. que contiene toda la información actualizada sobre los requisitos para la entrada en el país. Dicha página web dispone de un chat para plantear posibles dudas."
+   },
+   {
+    "kind": "text",
+    "text": "Adicionalmente, se recomienda consultar posibles novedades en la o también en este enlace."
+   },
+   {
+    "kind": "text",
+    "text": "La Embajada de España en Islandia publica información general sobre COVID19. Para cualquier otra información específica sobre su viaje particular y estancia en Islandia, rogamos acuda al turoperador o compañía aérea con quien ha contratado su viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Síganos en Facebook, Twitter e Instagram"
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Ninguna"
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Ninguna"
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ]
+ }
+}

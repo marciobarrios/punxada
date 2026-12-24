@@ -1,0 +1,195 @@
+{
+ "iso": "SA",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "The country is in the pre-elimination phase of malaria. Local transmission is reported only in villages on the border with Yemen (except in the high-altitude areas of Asir Province) due predominantly to P. falciparum and mainly from September through January. The infection rate is reduced to less than 0.3 cases per 100 000 inhabitants. No risk exists in the cities of Mecca and Medina. WHO recommended prevention in risk areas: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": "Requirements for Travellers to Saudi Arabia for Hajj and Umrah • Proof of vaccination against meningococcal meningitis - All travellers, domestic or international, adults and children aged over 1 year arriving for Umrah, Hajj or for seasonal work in Hajj zones, are required to submit a valid vaccination certificate with a quadrivalent (ACYW) meningococcal vaccine received at least 10 days prior to the planned arrival to Hajj and Umrah areas. - Vaccination with ONE of the following vaccines is acceptable: - Quadrivalent (ACYW) polysaccharide vaccine within the last 3 years. - Quadrivalent (ACYW) conjugate vaccine within the last 5 years. - Current scientific evidence suggests that conjugate vaccines are safe and effective for those above 55 years of age. - Health authorities at the pilgrims' country of origin should ensure their vaccination within the required validity period and make sure that the type of vaccine is clearly shown in the vaccination certificate. If the vaccine type is not indicated on the certificate, it will be considered valid for 3 years only. • Proof of vaccination against poliomyelitis - Travellers from states reporting cases of WPV1 or cVDPV1 (Appendix 1-Table 1) are required to submit a valid polio vaccination certificate with at least one dose of bivalent oral polio vaccine (bOPV) or inactivated polio vaccine (IPV) within the previous 12 months and administered not less than 4 weeks prior to arrival. - Travellers from states reporting cases of cVDPV2 (Appendix 1-Table 2) are required to submit a valid polio vaccination certificate with at least one dose of IPV within the previous 12 months and administered at least 4 weeks prior to arrival.",
+ "who": {
+  "status": "zero",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "polio",
+   "required": true,
+   "longTripsOnly": false,
+   "quote": "para los peregrinos al Umrah y Hajj (2015): Polio en los peregrinos al Umrah y Hajj. De acuerdo a la edad y al estatus vacunal, se requiere una prueba de vacunación frente a la Polio con vacuna antipoliomielítica oral (OPV) o vacuna inactivada de poliovirus, entre las 4 semanas y los 12 meses previos a la salida para aquellos viajeros provenientes de países endémicos de Poliomielitis, para la concesión de visado."
+  },
+  {
+   "id": "meningitis",
+   "required": true,
+   "longTripsOnly": false,
+   "quote": "Otras Recomendaciones para los peregrinos al Umrah y Hajj (2015): Meningitis Meningocócica tetravalente (A, C, Y, W),"
+  },
+  {
+   "id": "flu",
+   "required": true,
+   "longTripsOnly": false,
+   "quote": "para los peregrinos al Umrah y Hajj (2015): vacuna frente a la Gripe en los peregrinos al Umrah y Hajj."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Arabia+Saud%C3%AD",
+  "updated": "2026-12-04",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "LA REGIÓN DE ORIENTE PRÓXIMO SE ENCUENTRA AFECTADA POR UN CONFLICTO DE ALCANCE REGIONAL. SE ACONSEJA APLAZAR SU VIAJE A ARABIA SAUDÍ, SALVO QUE SEA NECESARIO."
+   },
+   {
+    "kind": "text",
+    "text": "El espacio aéreo de Arabia Saudí se encuentra abierto, si bien la mayoría de aeropuertos del país presentan numerosos retrasos y cancelaciones. El aeropuerto de Riad mantiene una actividad muy limitada debido a los frecuentes ataques que lo convierten en objetivo militar."
+   },
+   {
+    "kind": "text",
+    "text": "Para los ciudadanos españoles que se encuentren en Arabia Saudí que deseen abandonar el país, existen opciones de vuelos comerciales activos, principalmente desde el aeropuerto de Jeddah. Habida cuenta de la inestabilidad por el conflicto regional, los vuelos están sujetos a modificaciones sin previo aviso. Las fronteras terrestres del país permanecen abiertas."
+   },
+   {
+    "kind": "text",
+    "text": "Se ruega inscribirse en el Registro consular de la Embajada de España en Arabia Saudí como transeúnte en el caso de ciudadanos no residentes."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda leer con atención el resto de estas recomendaciones de viaje y consultar para actualización la cuenta de la Embajada de España en Arabia Saudí en la red X (@KSAembassyES)."
+   },
+   {
+    "kind": "text",
+    "text": "Ante la situación actual de tensión regional, se recomiendan las siguientes consignas de seguridad a los ciudadanos/as españoles que se encuentren en Arabia Saudí:"
+   },
+   {
+    "kind": "item",
+    "text": "Mantenerse informado acerca de la evolución de la situación."
+   },
+   {
+    "kind": "item",
+    "text": "Evitar los lugares donde se puedan producir aglomeraciones, manifestaciones y protestas."
+   },
+   {
+    "kind": "item",
+    "text": "Hallarse en todo momento debidamente documentado e informado."
+   },
+   {
+    "kind": "item",
+    "text": "Si sigue un tratamiento médico, proveerse de medicinas suficientes."
+   },
+   {
+    "kind": "item",
+    "text": "Llevar, si es posible, un teléfono móvil para realizar llamadas a familiares, la agencia de viajes contratada y a la Embajada de España en Arabia Saudí."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "COVID 19"
+   },
+   {
+    "kind": "text",
+    "text": "Las restricciones de COVID-19 en el Reino se relajaron en marzo de 2022 cuando se eliminaron los mandatos de mascarilla al aire libre."
+   },
+   {
+    "kind": "text",
+    "text": "Ya no se exige el uso de la mascarilla en lugares cerrados, con excepción de la Gran Mezquita, la Mezquita del Profeta, y los lugares para los cuales se emiten protocolos específicos por parte de la Autoridad de Salud Pública (Weqaya), o para eventos, actividades o en medios de transporte en los que se imponga la obligatoriedad de llevar la mascarilla."
+   },
+   {
+    "kind": "text",
+    "text": "Ya no se requiere mostrar el estado de inmunización y verificación de salud en la aplicación informática en móviles (Tawakkalna) para ingresar a establecimientos, actividades y eventos, abordar aviones y transporte público, excepto en aquellos casos en que, por su naturaleza, sí se obligue mostrar la inmunización, o continuar verificando el estado de salud."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas obligatorias"
+   },
+   {
+    "kind": "text",
+    "text": "1. Certificado de vacunación contra la fiebre amarilla: se exige a los viajeros mayores de 1 año procedentes de países con riesgo de transmisión de la fiebre amarilla y a todos aquellos viajeros que hayan realizado tránsitos de más de 12 horas en aeropuertos de estos países. El certificado de vacunación de fiebre amarillo es válido para toda la vida."
+   },
+   {
+    "kind": "text",
+    "text": "2. Certificado de vacuna de la polio: se exige a todos los viajeros procedentes o que hayan transitado por países en los que la polio está presente y extendida."
+   },
+   {
+    "kind": "text",
+    "text": "Existen VACUNAS OBLIGATORIAS, requisitos sanitarios y recomendaciones médicas específicas para las personas que se desplazan a Arabia Saudí con el objetivo de realizar los rituales del Hajj para la temporada 2025. See ruega leer con atención el apartado “OTROS. VI. INDICACIONES PARA LOS PEREGRINOS\" y visitar el enlace oficial de las autoridades saudís."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas recomendadas"
+   },
+   {
+    "kind": "text",
+    "text": "Aparte de las vacunas contra el COVID-19 y de la documentación médica obligatoria, se recomienda inmunizarse contra las siguientes enfermedades:"
+   },
+   {
+    "kind": "item",
+    "text": "Meningitis: se recomienda la vacuna ACWY meningococal cuadrivalente."
+   },
+   {
+    "kind": "item",
+    "text": "Hepatitis: se recomiendan las vacunas para la hepatitis A y B."
+   },
+   {
+    "kind": "item",
+    "text": "Tuberculosis: aunque la mayoría de los visitantes no corre riesgo de contraer la enfermedad, se recomienda la vacuna para trabajadores sanitarios, menores de 16 años y para aquéllos que prevean permanecer en el país durante un largo período de tiempo."
+   },
+   {
+    "kind": "text",
+    "text": "Además, es conveniente tener actualizado el calendario oficial de vacunación."
+   },
+   {
+    "kind": "text",
+    "text": "También pueden ser recomendables otras vacunas, cuya prescripción deberá realizarse de forma personalizada en cualquiera de los Centros de Vacunación Internacional autorizados."
+   },
+   {
+    "kind": "text",
+    "text": "Finalmente, para obtener permisos de residencia y trabajo, Arabia Saudí exige presentar certificado médico acreditativo de no ser portador del VIH/SIDA y de no padecer otras enfermedades infecto-contagiosas."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, puede consultar el siguiente enlace."
+   }
+  ],
+  "entry": []
+ }
+}

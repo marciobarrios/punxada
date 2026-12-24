@@ -1,0 +1,161 @@
+{
+ "iso": "ER",
+ "malaria": {
+  "year": 2020,
+  "before": false,
+  "quote": "Malaria risk due to P. falciparum (65%) and P. vivax (35%) exists throughout the year in the entire country below 2200 m. There is no risk in Asmara. WHO recommended prevention in risk areas: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": null,
+  "advice": "rarely",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over arriving from countries with risk of yellow fever transmission. WHO vaccination recommendation: in general, no Generally not recommended for travellers going to the following states: Anseba, Debub, Gash Barka, Mae Kel and Semenawi Keih Bahri. Not recommended for all other areas not listed above, including the islands of the Dahlak Archipelago."
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/eritrea",
+  "areas": [
+   "All areas <2,200 m (<7,200 ft) elevation",
+   "No malaria transmission in Asmara (the capital)"
+  ],
+  "prophylaxis": [
+   "Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "polio",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna a las personas no inmunizadas previamente y en viajes a zonas de prevalecía de esta enfermedad."
+  },
+  {
+   "id": "meningitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta recomendada si va a mantener un contacto estrecho con la población, en lugares masificados donde se producen aglomeraciones, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Eritrea",
+  "updated": "2025-02-28",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE DESACONSEJA EL VIAJE. En todo caso, si se decide viajar a Eritrea, deben evitarse especialmente las zonas fronterizas con Sudán, Etiopía y Yibuti."
+   },
+   {
+    "kind": "text",
+    "text": "Se ruega seguir atentamente las recomendaciones sanitarias establecidas por las autoridades sanitarias locales."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda permanecer en contacto con la Embajada de España en Jartum, con residencia temporal en El Cairo, así como inscribirse en el Registro de Viajeros. Se ruega seguir con atención las publicaciones en redes sociales, y por otros medios, que desde esta Embajada se emiten puntualmente sobre la evolución de la situación."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda informar a la Embajada de España en Jartum de cualquier viaje y mantenerse en contacto con ella durante la duración del mismo, así como inscribirse en el Registro de Viajeros."
+   },
+   {
+    "kind": "text",
+    "text": "Las muy tensas relaciones de Eritrea con Etiopía suponen un riesgo potencial. En los últimos años, se han producido episodios de violencia militar en territorio eritreo de origen no aclarado y la frontera común permanece cerrada. El conflicto armado en la vecina región de Tigray entre 2020 y 2022 exacerbó la tensión en ambos lados de la frontera."
+   },
+   {
+    "kind": "text",
+    "text": "Además del correspondiente visado, se exigen permisos específicos para desplazamientos en el interior del país. Esta restricción incluye a las personas que residen y trabajan en Eritrea. Cualquier salida de la capital, Asmara, ha de ser debidamente autorizada por las autoridades locales."
+   },
+   {
+    "kind": "text",
+    "text": "No se admite el uso de tarjetas de crédito extranjeras en ningún establecimiento o cajero de Eritrea y resulta muy complicado hacer transferencias desde el extranjero a cuentas eritreas."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se recomienda realizar las consultas médicas oportunas antes de viajar y contratar un seguro médico en origen con cobertura internacional que incluya gastos de asistencia sanitaria y evacuación y/o repatriación."
+   },
+   {
+    "kind": "text",
+    "text": "El país sufre constantes crisis de escasez alimentaria."
+   },
+   {
+    "kind": "text",
+    "text": "No es aconsejable beber agua sin filtrar, ni tomar alimentos crudos. Conviene evitar las zonas de malaria durante la época seca, a menos que se adopten las medidas adecuadas. Existen también episodios de dengue y de disentería aguda."
+   },
+   {
+    "kind": "text",
+    "text": "Dada la ausencia de farmacias, es necesario llevar consigo botiquín de primeros auxilios. Los únicos hospitales públicos mínimamente equipados se encuentran en Asmara."
+   },
+   {
+    "kind": "heading",
+    "text": "VACUNAS"
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: Tétanos, Meningitis, Hepatitis y Cólera."
+   },
+   {
+    "kind": "text",
+    "text": "Otras medicaciones: contra la malaria en el caso en que se viaje a zonas de baja altitud. No necesaria en Asmara pero sí en Massawa o en Assab."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "No hay vacunas obligatorias para viajar a Eritrea."
+   },
+   {
+    "kind": "text",
+    "text": "Consúltense, asimismo, las indicaciones de la Organización Mundial de la Salud y la sección de “Sanidad” de estas recomendaciones de viaje."
+   }
+  ]
+ }
+}

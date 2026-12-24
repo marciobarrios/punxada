@@ -1,0 +1,175 @@
+{
+ "iso": "AR",
+ "malaria": {
+  "year": 2021,
+  "before": false,
+  "quote": "Country certified malaria-free by WHO in 2019.26",
+  "level": "free",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "someAreas",
+  "atRisk": true,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: yes Recommended for all travellers aged 9 months or over going to Corrientes and Misiones provinces. Generally not recommended for travellers going to Formosa Province and designated areas of Chaco, Jujuy and Salta provinces. Not recommended for travellers whose itineraries are limited to areas and provinces not listed above."
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "certified",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  },
+  {
+   "id": "chagas",
+   "quote": "Enfermedad de Chagas: Se transmite por insectos triatomineos hematófagos. Principalmente en áreas rurales donde vive en las paredes de viviendas de adobe. Riesgo para el viajero: Están expuestos cuando practican trekking, camping o utilizan viviendas de baja calidad. Precauciones: Usar mosquiteras sobres las camas de viviendas rurales y campamentos, así como el uso de insecticidas residuales en las viviendas."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Argentina",
+  "updated": "2026-05-12",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "A la hora de realizar su viaje en Argentina, se recomienda contratar un seguro con la mayor cobertura posible durante toda su estancia en el país, incluyendo traslados en aviones medicalizados. Es recomendable contar con un seguro de viaje con repatriación no solo médica, sino también de cadáver."
+   },
+   {
+    "kind": "heading",
+    "text": "Riesgos sanitarios y vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "El riesgo de paludismo es muy bajo y se encuentra confinado a zonas rurales a lo largo de la frontera con Bolivia y Paraguay."
+   },
+   {
+    "kind": "text",
+    "text": "En algunas regiones del interior, especialmente en las provincias del Noreste argentino (Chaco, Corrientes, Formosa y Misiones), existe riesgo de chikungunya en los meses de verano."
+   },
+   {
+    "kind": "text",
+    "text": "En los últimos tiempos se ha constatado un importante aumento de los casos de dengue en todas las zonas del país, incluida la capital, a resultas de las fuertes lluvias y templadas temperaturas que facilitan la expansión del mosquito que lo transmite y en el contexto de un escenario de brote epidémico de carácter regional. Los períodos de incidencia se han alargado por el aumento de las temperaturas y la pervivencia del factor de transmisión, el mosquito aedes Aegypti. Se recomienda viajar con repelente ante la posibilidad de escasez, sobre todo para los viajes en la mitad norte del país, incluida Buenos Aires (tanto la ciudad como la provincia). En las provincias patagónicas la incidencia es mucho menor."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información sobre el dengue se recomienda consultar:"
+   },
+   {
+    "kind": "item",
+    "text": "Las medidas de prevención del Ministerio de Sanidad argentino."
+   },
+   {
+    "kind": "item",
+    "text": "Los Boletines Epidemiológicos Nacionales argentinos."
+   },
+   {
+    "kind": "item",
+    "text": "La información de la Organización Panamericana de la Salud sobre el dengue."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "item",
+    "text": "Obligatorias: ninguna."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: pueden consultar las vacunas recomendadas por la Agencia Española de Vacunación, la Organización Mundial de la Salud y el Instituto Superior de Tecnología Médica en la página web de"
+   },
+   {
+    "kind": "text",
+    "text": "Sanidad Exterior del Ministerio de Sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "Calidad de la atención médica"
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias del país son desiguales, buenas en los grandes núcleos urbanos y en algunas regiones del país, pero muy degradadas en otras, sobre todo del interior. En determinadas zonas del Sur no existe una atención hospitalaria con tecnología avanzada."
+   },
+   {
+    "kind": "heading",
+    "text": "Principales hospitales"
+   },
+   {
+    "kind": "text",
+    "text": "Los principales hospitales de Bahía Blanca son Hospitales públicos: Hospital Provincial Dr. José Penna, que atiende a la población de una amplia zona de influencia del sur del país, y Hospital Municipal de Bahía Blanca. Existen sanatorios privados entre los que se destaca el Hospital Regional Español, el Hospital Italiano y el Hospital Privado del Sur. Existen servicios privados de ambulancias para casos de urgencia, con buena atención."
+   },
+   {
+    "kind": "text",
+    "text": "En Buenos Aires existen buenos servicios hospitalarios privados, entre ellos: Hospital \"Mater Dei\" (San Martín de Tours 2952), \"Hospital Alemán\" (Pueyrredón 1640), Sanatorio Otamendi (Azcuénaga 870), TCba Centro de Diagnóstico (Salguero 554), Fundación Favaloro, IADT Instituto Argentino de Diagnóstico y Tratamiento (Marcelo T. de Alvear 2400), \"Clínica del Sol\" (Coronel Díaz 2211), Hospital “Los Arcos\", Clínica “Trinidad\", Hospital Austral. Para enfermedades infantiles de carácter especializado, Fundación Garraham (Pichincha 1890)."
+   },
+   {
+    "kind": "text",
+    "text": "En Córdoba destacan el Sanatorio Allende, el Hospital Italiano y el Hospital Privado. Algunos de estos centros, como el Instituto del Quemado, son estatales y prestan sus servicios a varias provincias."
+   },
+   {
+    "kind": "text",
+    "text": "En Mendoza existe un Hospital Español, dotado de buenos profesionales e instalaciones y equipos suficientes. Existen clínicas particulares de buen nivel, como la Clínica de Cuyo."
+   },
+   {
+    "kind": "text",
+    "text": "Existe un Hospital Español en Rosario. Existen otros importantes hospitales en dicha ciudad como el Hospital de Niños \"Víctor J. Vilela\" o el Hospital de Emergencias \"Dr. Clemente Álvarez\"."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en la web de Sanidad Exterior (ver más arriba)."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Obligatorias: ninguna."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: se recomienda la vacuna contra la fiebre amarilla cuando se viaja a regiones del norte del país o a las cataratas del Iguazú."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la web del Ministerio de Sanidad."
+   }
+  ]
+ }
+}

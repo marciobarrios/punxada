@@ -1,0 +1,138 @@
+{
+ "iso": "AF",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "Malaria risk due to P. falciparum and P. vivax exists from May through November below 2000 m. WHO recommended prevention in risk areas: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": "Proof of polio, Haemophilus influenzae and Meningococcal meningitis vaccination is required for travellers going to Hajj. For residents or travellers who stay in Afghanistan for more than 4 weeks, a proof of polio vaccination may be required when departing from Afghanistan. This vaccination should be received between 4 weeks and 12 months before the date of departure.",
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/afghanistan",
+  "areas": [
+   "All areas <2,500 m (<8,200 ft) elevation (April–December)"
+  ],
+  "prophylaxis": [
+   "Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "polio",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Para los viajeros con riesgo de infección."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Afganist%C3%A1n",
+  "updated": "2026-04-24",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "SE RECOMIENDA NO VIAJAR BAJO NINGUNA CIRCUNSTANCIA A AFGANISTÁN."
+   },
+   {
+    "kind": "heading",
+    "text": "SE RECUERDA QUE EXISTE ELEVADO RIESGO DE SECUESTRO O ATENTADO EN TODO EL PAÍS."
+   },
+   {
+    "kind": "text",
+    "text": "La situación de seguridad en Afganistán sigue siendo extremadamente peligrosa. Pese a que el aumento de ofertas de viajes organizados por agencias especializadas pudiera indicar lo contrario, el riesgo de secuestro o atentado en todo el país es elevado."
+   },
+   {
+    "kind": "text",
+    "text": "Los turistas occidentales son objetivo de grupos terroristas como el Estado Islámico y otros grupos extremistas violentos y son particularmente vulnerables. La escasez de alojamientos hace muy fácil su seguimiento, tanto en la capital como en otros destinos turísticos en el país, elevando el riesgo de atentado, secuestro o detención. El 17 de mayo de 2024 tres españoles resultaron muertos en un atentado terrorista contra turistas en la ciudad de Bamiyán.\""
+   },
+   {
+    "kind": "text",
+    "text": "España no cuenta con embajada en Afganistán por lo que no se pueden ofrecer protección y asistencia consular sobre el terreno a los españoles que se encuentren en Afganistán. Para situaciones de emergencia pueden contactar con la División de Emergencia Consular del Ministerio de Asuntos Exteriores, Unión Europea y Cooperación (unidaddecrisis@maec.es / +34 910001249)."
+   },
+   {
+    "kind": "text",
+    "text": "Tras la toma del poder en Afganistán por el movimiento talibán en 2021 la situación de seguridad sigue siendo preocupante. Son frecuentes los atentados terroristas en todo el territorio, se producen enfrentamientos armados con la oposición en el Norte y Noreste y las tensiones regionales producen enfrentamientos en las zonas fronterizas particularmente con Pakistán."
+   },
+   {
+    "kind": "text",
+    "text": "Teniendo en cuenta la situación actual, se pueden producir manifestaciones o alteraciones del orden público en cualquier momento, así como ataques con bomba y ataques suicidas, especialmente en lugares públicos, edificios gubernamentales, sedes de organizaciones internacionales y de ONGs y hoteles."
+   },
+   {
+    "kind": "text",
+    "text": "Las carreteras e infraestructuras están muy deterioradas, por lo que son frecuentes los accidentes de tráfico y cualquier asistencia médica de emergencia puede tardar en llegar. Los servicios de emergencia y el sistema público de salud son muy deficientes.. Las catástrofes naturales que puedan ocasionar terremotos, avalanchas, inundaciones son relativamente frecuentes y pueden dejar partes del territorio aisladas. El país enfrenta una situación humanitaria grave."
+   },
+   {
+    "kind": "text",
+    "text": "Los aeropuertos internacionales no cumplen los estándares internacionales de seguridad y las líneas aéreas afganas se encuentran en la lista de Seguridad Aérea de la Unión Europea."
+   },
+   {
+    "kind": "text",
+    "text": "Dada la crítica situación, en el caso de viajar a Afganistán – a pesar de que se insta encarecidamente a no hacerlo – se recomienda contactar con la Unidad de Crisis del Ministerio de Asuntos Exteriores, Unión Europea y Cooperación (unidaddecrisis@maec.es)"
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "La infraestructura sanitaria del país es muy precaria. Existen algunas clínicas que ofrecen algunos servicios sanitarios moderadamente aceptables, aunque para recibir tratamiento en situaciones de cierta gravedad los pacientes tanto extranjeros como afganos deben de trasladarse al extranjero. Los precios por consulta en las citadas clínicas son elevados."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Puede exigirse a los viajeros que permanezcan en Afganistán más de 4 semanas una prueba de vacunación antipoliomielítica a su salida de Afganistán. Esta vacuna debe haberse recibido entre las 4 semanas y los 12 meses anteriores a la salida. Puede exigirse certificado de vacunación contra la fiebre amarilla si se viaja de un país endémico."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Es conveniente tener actualizado el calendario oficial de vacunaciones. Pueden ser recomendables otras vacunas, cuya prescripción deberá realizarse de forma personalizada en cualquiera de los Centros de Vacunación Internacional autorizado."
+   }
+  ]
+ }
+}

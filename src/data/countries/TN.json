@@ -1,0 +1,120 @@
+{
+ "iso": "TN",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=T%C3%BAnez",
+  "updated": "2026-04-22",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "El turismo funciona con normalidad y la situación general en zonas turísticas es de seguridad. No obstante, debe tenerse en cuenta que, con el objetivo de reforzar la protección contra el terrorismo, Túnez se encuentra en situación de estado de emergencia desde 2015."
+   },
+   {
+    "kind": "text",
+    "text": "Por este motivo, es muy importante seguir en todo momento las indicaciones de las autoridades locales y observar medidas básicas de autoprotección, evitando situaciones de riesgo potencial. En general, se desaconseja viajar por las zonas fronterizas del país. Más información en el apartado SEGURIDAD."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se aconseja comprobación antes de realizar cualquier viaje a Túnez de las informaciones oficiales de las Autoridades sanitarias tunecinas:"
+   },
+   {
+    "kind": "text",
+    "text": "Portal del Ministerio de Sanidad tunecino"
+   },
+   {
+    "kind": "text",
+    "text": "Observatorio Nacional de Enfermedades Nuevas y Emergentes"
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "heading",
+    "text": "Sistema sanitario"
+   },
+   {
+    "kind": "text",
+    "text": "Si necesita acudir a un hospital, en Túnez existen tanto centros públicos como privados. Tenga en cuenta que las infraestructuras y medios en los hospitales públicos pueden ser deficitarios. Por lo tanto, es altamente recomendable disponer de un seguro médico y de viaje completo para cubrir el coste de los hospitales privados."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de necesidad, póngase en contacto con su empresa aseguradora para que le indiquen a qué establecimiento hospitalario acudir."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información sobre hospitales puede consultarse el apartado dedicado a sanidad de la página web de la Embajada de España en Túnez, así como el portal del Ministerio Sanidad tunecino."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Obligatorias: Ninguna."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, puede consultarse la siguiente página web."
+   },
+   {
+    "kind": "text",
+    "text": "Ministerio de Sanidad - Áreas - Consejos Sanitarios Viajero Internacional."
+   }
+  ]
+ }
+}

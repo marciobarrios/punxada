@@ -1,0 +1,264 @@
+{
+ "iso": "TT",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "someAreas",
+  "atRisk": true,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: yes Recommended for all travellers aged 9 months or over going to densely-forested areas on the island of Trinidad. Not recommended for cruise ship passengers and aircraft passengers in transit or travellers whose itineraries are limited to the island of Tobago."
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Trinidad+y+Tobago",
+  "updated": "2026-10-01",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "SE RECOMIENDA EXTREMAR LA PRECAUCIÓN DURANTE EL VIAJE Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Seguridad: Debido al alto número de homicidios y asesinatos en los últimos años en todo el país, se recomienda a los ciudadanos españoles que se encuentren en el país procurar no salir de noche por zonas poco transitadas. Durante el día, la situación es más tranquila, pero no por ello exenta de riesgos reales, especialmente en las zonas de riesgo que más abajo se detallan."
+   },
+   {
+    "kind": "text",
+    "text": "Formularios de entrada al país: Desde el 17 de marzo, los viajeros que se dirijan a Trinidad y Tobago o salgan del país han de completar en línea el formulario de Tarjeta Digital de Llegada en el siguiente link. Los viajeros tendrán acceso al portal 72 horas antes de la llegada o salida y deben guardar los recibos de llegada y salida que contienen el código QR para presentarlos ante las autoridades en los puntos de entrada al país."
+   },
+   {
+    "kind": "text",
+    "text": "Visados de turismo: Los nacionales de Estados miembros de la Unión Europea no requieren visado para estancias como turistas inferiores a tres meses."
+   },
+   {
+    "kind": "text",
+    "text": "Dengue: Se advierte del progresivo incremento de casos de dengue en Trinidad y Tobago. Se recomienda a los residentes seguir las indicaciones de las autoridades locales y vacunarse siguiendo las indicaciones de la OMS, autoridades sanitarias locales y españolas. Se aconseja a los turistas que consulten a los centros de vacunación internacional con antelación suficiente a su viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Fiebre amarilla: Se requiere prueba de vacunación contra la fiebre amarilla (certificado internacional de vacunación o profilaxis) a los viajeros que lleguen a Trinidad y Tobago provenientes de países donde la enfermedad sea endémica."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de emergencia médica o circunstancia excepcional, se ruega que se pongan en contacto con la Embajada en los siguientes teléfonos:"
+   },
+   {
+    "kind": "item",
+    "text": "Centralita: (+1 868) 625 79 38/ 622 11 51/ 628 25 60"
+   },
+   {
+    "kind": "item",
+    "text": "Teléfono móvil de emergencia consular 24 horas: (+1 868) 780 26 79 - (sólo en situaciones de emergencia consular)."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se advierte sobre la necesidad de viajar provisto de un seguro de atención médica válido con la cobertura más amplia posible, que cubra todas las incidencias posibles, muy particularmente una eventual repatriación médica y la repatriación del cuerpo."
+   },
+   {
+    "kind": "text",
+    "text": "Fiebre amarilla: Tenga en cuenta que las autoridades de Trinidad y Tobago podrían exigirle el certificado de vacunación para entrar en el país si Ud. ha estado en un país con riesgo de transmisión de fiebre amarilla. Además, si tiene pensado viajar desde Trinidad y Tobago a Panamá, o a Jamaica, o algún otro país de la región, tenga en cuenta que la línea aérea puede exigirle el certificado de vacunación de fiebre amarilla para poder embarcar, ya que Trinidad y Tobago es considerado como país de riesgo de transmisión de esta enfermedad."
+   },
+   {
+    "kind": "text",
+    "text": "En general, las condiciones de higiene pública son medio-bajas. El nivel de higiene y limpieza en las poblaciones es correcto en los barrios más acomodados, pero no así en el resto del país."
+   },
+   {
+    "kind": "text",
+    "text": "La atención médica es de una calidad aceptable, con deficiencias en equipos, infraestructura y esterilización. Para el tratamiento de enfermedades graves o no comunes se recomienda la evacuación a otro país"
+   },
+   {
+    "kind": "heading",
+    "text": "Centros médicos y hospitalarios en Trinidad"
+   },
+   {
+    "kind": "text",
+    "text": "Lista no exhaustiva. La Embajada no se hace responsable de la atención médica recibida."
+   },
+   {
+    "kind": "item",
+    "text": "Hospital general de Puerto España: Upper Charlotte Street, Port of Spain, Trinidad y Tobago. Teléfono: +1 868-623-2951. Horario: Abierto 24 horas. Eric Williams Medical Sciences Complex. Trinidad y Tobago. Teléfono: +1 868-645-4673. Horario: Abierto 24 horas"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital general de Puerto España: Upper Charlotte Street, Port of Spain, Trinidad y Tobago. Teléfono: +1 868-623-2951. Horario: Abierto 24 horas."
+   },
+   {
+    "kind": "item",
+    "text": "Eric Williams Medical Sciences Complex. Trinidad y Tobago. Teléfono: +1 868-645-4673. Horario: Abierto 24 horas"
+   },
+   {
+    "kind": "item",
+    "text": "Caura Hospital: Trinidad y Tobago. Teléfono: +1 868-662-2211. Horario: Abierto 24 horas"
+   },
+   {
+    "kind": "item",
+    "text": "La Horquetta Health Centre. Trinidad y Tobago. Teléfono: +1 868-643-0911"
+   },
+   {
+    "kind": "item",
+    "text": "San Fernando Teaching Hospital: Independence Ave, San Fernando, Trinidad y Tobago. Teléfono: +1 868-225-4325. Horario: Abierto 24 horas"
+   },
+   {
+    "kind": "item",
+    "text": "Trinidad And Tobago Clinic Of Hijamatology. Dirección: #8 corner of 2nd street and Sixth Ave, Barataria, Trinidad and, Tobago, Trinidad y Tobago. Teléfono:+1 868-489-4351"
+   },
+   {
+    "kind": "item",
+    "text": "Mount Hope Women's Hospital: 101 Eastern Main Road, San Juan, Trinidad y Tobago. Teléfono: +1 868-662-8452. Abierto 24 horas"
+   },
+   {
+    "kind": "item",
+    "text": "Couva Childrens Hospital Trinidad y Tobago. Horario: Abierto 24 horas"
+   },
+   {
+    "kind": "item",
+    "text": "Tabaquite Health Centre: Trinidad y Tobago. Teléfono: +1 868-636-2989"
+   },
+   {
+    "kind": "item",
+    "text": "Couva District Hospital. Couva Main Road, Couva, Trinidad y Tobago. Teléfono: +1 868-636-4024. Horario: Abierto 24 horas"
+   },
+   {
+    "kind": "item",
+    "text": "The National Oncology Centre: Trinidad y Tobago St. Ann's Hospital - Hospital psiquiátrico. St Ann's Rd, Port of Spain, Trinidad y Tobago. Teléfono. +1 868-624-1152. Horario: Abierto 24 horas"
+   },
+   {
+    "kind": "item",
+    "text": "Cumana Health Centre: Trinidad y Tobago. West Shore Medical Private Hospital. 239 Western Main Rd, Port of Spain, Trinidad y Tobago. Teléfono: +1 868-285-5019. Horario: Abierto 24 horas"
+   },
+   {
+    "kind": "item",
+    "text": "Medical Associates - Hospital privado: Southern Main Rd, Montrose, Trinidad y Tobago. Teléfono: +1 868-223-6898. Horario: Abierto 24 horas."
+   },
+   {
+    "kind": "item",
+    "text": "St. Augustine Private Hospital. Eastern Main Road, Trinidad y Tobago. Teléfono:+1 868-663-7274. Horario: Abierto 24 horas"
+   },
+   {
+    "kind": "item",
+    "text": "La Romain Health Centre Hospital: Trinidad y Tobago. Teléfono: +1 868-226-5471 Trinidad and Tobago Red Cross Society. 2 Ruth Ave, San Fernando, Trinidad y Tobago San Fernando, Trinidad y Tobago"
+   },
+   {
+    "kind": "item",
+    "text": "Sangre Grande Hospital: Ojoe Road, Sangre Grande, Trinidad y Tobago. Teléfono:+1 868-668-2221. Hoario: Abierto 24 horas"
+   },
+   {
+    "kind": "item",
+    "text": "Arima District Health Facility: Eastern Main Road, Arima, Trinidad y Tobago. Teléfono: +1 868-667-4714. Abierto 24 horas"
+   },
+   {
+    "kind": "heading",
+    "text": "Centros médicos y hospitalarios en Tobago"
+   },
+   {
+    "kind": "item",
+    "text": "Scarborough General Hospital. Connector Road, Signal Hill, Tobago, Trinidad and Tobago. Teléfono: +1 868-660-4744. Hoario: Abierto 24 horas Tobago Medical Lab. Main St, Scarborough, Trinidad y Tobago"
+   },
+   {
+    "kind": "item",
+    "text": "Excellent Vision: Dirección: Milford Rd, Scarborough, Trinidad y Tobago. Teléfono: +1 868-639-3030 Ultimate Ultrasound. Milford Rd, Scarborough, Trinidad y Tobago. Teléfono: +1 868-639-4792"
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "El agua es potable, aunque muy tratada y con mucha cal y cloro según los barrios, y en otros casos puede presentar un color ligeramente marrón en ocasiones, por lo que es recomendable la utilización de agua mineral embotellada para beber y cocinar."
+   },
+   {
+    "kind": "text",
+    "text": "Como es tradicional en la temporada de lluvias, se suele registrar un aumento de casos de dengue en Trinidad y Tobago durante los meses de verano."
+   },
+   {
+    "kind": "text",
+    "text": "La abundancia de mosquitos dado el clima tropical aconseja el uso diario de repelentes, especialmente al atardecer, y fumigar las viviendas periódicamente."
+   },
+   {
+    "kind": "text",
+    "text": "Igualmente, por picadura de mosquito se transmite el virus del chikungunya, por lo que se aconseja extremar las precauciones."
+   },
+   {
+    "kind": "text",
+    "text": "Todo el Caribe está potencialmente expuesto a la infección por virus del zika, que es transmitido por el mismo tipo de mosquito, habiéndose detectado casos de infección por zika en Trinidad y Tobago."
+   },
+   {
+    "kind": "text",
+    "text": "Como medidas preventivas, se recomienda:"
+   },
+   {
+    "kind": "item",
+    "text": "Cubrir la piel expuesta con camisas de manga larga, pantalones y sombreros"
+   },
+   {
+    "kind": "item",
+    "text": "Usar repelentes recomendados por las autoridades de salud y aplicarlos como indican las etiquetas"
+   },
+   {
+    "kind": "item",
+    "text": "Dormir en lugares que estén protegidos con mosquiteros."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: No hay vacunas obligatorias. Aunque no hay malaria endémica en el país, esporádicamente, y en particular durante la estación de lluvias, se dan casos aislados de dengue. También se dan casos de chikungunya (virus también transmitido por la picadura de mosquitos) por lo que se aconseja extremar las precauciones para evitar su picadura. Se requiere, no obstante, prueba de vacunación contra la fiebre amarilla (certificado internacional de vacunación o profilaxis) a los viajeros que lleguen a Trinidad y Tobago provenientes de países donde la enfermedad es endémica. En cualquier caso, se recomienda la vacunación contra la fiebre amarilla a quien se proponga viajar a Trinidad y Tobago."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Fiebre amarilla."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información sobre vacunas, consulte la página web de Sanidad Exterior."
+   }
+  ]
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "iso": "MY",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "Malaria risk exists only in limited foci in the deep hinterland of the states of Sabah and Sarawak and the central areas of Peninsular Malaysia. In 2021, no indigenous P. falciparum cases were reported and 23 imported P. falciparum cases were registered. Human P. knowlesi infection has been reported. Urban, suburban and coastal areas are free from malaria. WHO recommended prevention in risk areas: B",
+  "level": "medication",
+  "types": [
+   "B"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "zero",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "japaneseEncephalitis",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda la vacunación de encefalitis japonesa en algunas zonas rurales del país, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "chikungunya",
+   "quote": "Fiebre de Chikungunya: Transmisión: Por picadura de los mosquitos durante las horas diurnas. Profilaxis: Ninguna. Precauciones: Los viajeros deben adoptar medidas para evitar las picaduras de mosquitos tanto durante el día como durante la noche."
+  },
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Malasia",
+  "updated": "2026-04-21",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Desde el 1 de abril de 2022 se permite la entrada a todo viajero procedente de España con pasaporte con validez de más de seis meses."
+   },
+   {
+    "kind": "text",
+    "text": "Se ruega especial atención a las recomendaciones sanitarias."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Malasia no plantea riesgos sanitarios de importancia para turistas o residentes extranjeros. Los servicios médicos y hospitalarios del país son, en general, adecuados o buenos. Sólo en situaciones de emergencia real y evidente es posible la admisión en los servicios de urgencia de hospitales públicos en zonas donde no haya sanidad privada. Los hospitales que reúnen las mejores condiciones son privados, con cierta tendencia al sobretesteo. Los servicios prestados son de alta calidad pero onerosos y sólo se prestan si el paciente acredita cuenta con una garantía previa de pago. Por ello, se recomienda que toda persona que viaje a Malasia lo haga contando con un seguro médico de viaje lo más completo posible que incluya, en su caso, la opción de repatriación médica a España. Los medicamentos con receta pueden ser adquiridos en las farmacias de los hospitales privados y en establecimientos de farmacia/parafarmacia (se señala que en Malasia las farmacias no están publicitadas con distintivos evidentes luminosos como en España)."
+   },
+   {
+    "kind": "text",
+    "text": "Dengue: Malasia experimenta brotes periódicos de dengue. No hay tratamiento preventivo para el dengue, por lo tanto, el único medio para no contraerlo es evitar las picaduras del mosquito que lo transmite (aedes aegypti) que suele ser más activo durante el amanecer y el atardecer. Para ello, es recomendable utilizar repelente, especialmente si se sale al exterior, vestir con camisas de manga larga y pantalón largo, mantener cerradas las puertas y las ventanas el máximo tiempo posible, utilizar el aire acondicionado y evitar la reproducción del mosquito en el hogar. Este mosquito suele reproducirse en agua estancada y limpia por lo que se recomienda cambiar al menos una vez a la semana el agua de los floreros y de los bebederos de agua de las mascotas y cubrir todos los recipientes que contengan agua. Los síntomas más comunes del dengue son: fiebre alta, dolor intenso de cabeza, cansancio y dolores musculares y en las articulaciones. Estos efectos suelen durar de siete a diez días. Se recomienda acudir inmediatamente al médico en caso de experimentar cualquiera de los síntomas descritos para poder determinar si se trata de dengue o no mediante la práctica de las pruebas médicas correspondientes."
+   },
+   {
+    "kind": "text",
+    "text": "Malaria: En determinadas zonas de Malasia también hay malaria por lo que se aconseja precaución y la adecuada profilaxis si se visitan zonas remotas del interior tanto de Malasia peninsular como insular (Sabah y Sarawak)."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda tener precaución con los alimentos y el agua, principal vía de transmisión de enfermedades como las fiebres tifoideas, especialmente al consumir alimentos procedentes de puestos en la calle."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Se exige certificado de vacunación contra la Fiebre Amarilla (2017) a los viajeros mayores de un año procedentes de países con riesgo de transmisión de la fiebre amarilla y a aquellos viajeros que hayan realizado tránsitos de más de 12 horas en aeropuertos de países con riesgo de transmisión de fiebre amarilla."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendaciones de vacunación contra la fiebre amarilla: No. El certificado de vacunación frente a la fiebre amarilla es válido de por vida."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Es conveniente tener actualizado el calendario oficial de vacunaciones. Pueden ser recomendables otras vacunas, cuya prescripción deberá realizarse de forma personalizada en cualquiera de los Centros de Vacunación Internacional autorizados."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la web del Ministerio de Sanidad de España"
+   }
+  ]
+ }
+}

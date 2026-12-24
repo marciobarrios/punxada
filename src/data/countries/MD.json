@@ -1,0 +1,132 @@
+{
+ "iso": "MD",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Moldavia",
+  "updated": "2025-06-24",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "RECOMENDACIÓN GENERAL: SE RECOMIENDA VIAJAR CON PRECAUCIÓN Y ABSTENERSE DE HACERLO POR EL TERRITORIO DE TRANSNISTRIA."
+   },
+   {
+    "kind": "text",
+    "text": "El espacio aéreo se encuentra abierto. Actualmente, el transporte de pasajeros por vía aérea en Moldavia está restablecido, si bien sólo operan aquellos vuelos en dirección al oeste de Moldavia (pasando por Rumanía), ya que no operan vuelos en dirección este, norte o sur del país."
+   },
+   {
+    "kind": "text",
+    "text": "Está suspendida la ruta de ferrocarriles Odessa – Chisinau."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda informarse de la situación actual de seguridad en la República de Moldavia antes de emprender el viaje y seguir atentamente los avisos de las autoridades moldavas durante la estancia en el país."
+   },
+   {
+    "kind": "text",
+    "text": "Ante el aumento de tensiones en la región y la adopción de restricciones extraordinarias, se recomienda igualmente evitar las reuniones públicas y manifestaciones de cualquier tipo."
+   },
+   {
+    "kind": "heading",
+    "text": "Entrada en la República de Moldavia"
+   },
+   {
+    "kind": "text",
+    "text": "Se permite la entrada en la República de Moldavia de los ciudadanos extranjeros y apátridas."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "No deje de consultar las actualizaciones de las recomendaciones de viaje a la República de Moldavia publicadas en la página web oficial de la Embajada de España en Bucarest, así como sus perfiles en Facebook y en X."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "Sistema Sanitario"
+   },
+   {
+    "kind": "text",
+    "text": "El sistema sanitario moldavo ha sufrido un enorme deterioro en los últimos años debido a la ausencia de inversiones. Es necesario disponer de un seguro médico que cubra todos los gastos médicos y una eventual repatriación."
+   },
+   {
+    "kind": "text",
+    "text": "La tarjeta sanitaria europea no es válida en Moldavia: Asimismo, la provisión de medicamentos es limitada. Se recomienda a aquellas personas que tienen prescritos medicamentos el llevar consigo una cantidad suficiente para la duración total de su estancia en la República de Moldavia, así como la prescripción médica para los mismos."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda beber agua embotellada."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: No existen."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Debe consultarse con un médico sobre las posibles vacunas a administrar antes de viajar a la República de Moldavia. A salvo de lo que determine el médico, como medida preventiva se recomiendan las vacunas contra el tétanos, la hepatitis y el tifus. En el caso de ser mordido por un perro es necesario vacunarse inmediatamente contra la rabia. En función de la duración del viaje y la zona de destino, puede ser igualmente aconsejable vacunarse con la fiebre tifoidea y contra la encefalitis por garrapatas"
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la página web del Ministerio de Sanidad y de la Organización Mundial de la Salud."
+   }
+  ]
+ }
+}

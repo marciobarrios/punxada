@@ -1,0 +1,138 @@
+{
+ "iso": "BZ",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. vivax exists in some areas of Stan Creek and is negligible elsewhere. WHO recommended prevention in risk areas: A",
+  "level": "bites",
+  "types": [
+   "A"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "certified",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Belice",
+  "updated": "2026-05-19",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "SE RECOMIENDA VIAJAR CON EXTREMA PRECAUCIÓN Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de estas Recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "El incremento de la actividad criminal llevó al Gobierno de Belice a declarar el pasado 8 de mayo el estado de emergencia para la Ciudad de Belice y partes del distrito de Belice, concretamente: Ladyville Village, Burrell Boom Village, Fresh Pound Community, Buttercup Estates, Bermudian Landing Village, Lemonal Village, Isabella Bank, Rancho Dolores Village, y Double Head Cabbage Village. Se recomienda extremar la precaución y seguir las indicaciones de las autoridades."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda viajar provisto de un seguro médico y de viaje, que incluya gastos de hospitalización y repatriación médica. La atención sanitaria en Belice es deficiente."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "Situación general"
+   },
+   {
+    "kind": "text",
+    "text": "La atención médica privada es aceptable en las ciudades y en alguna de las zonas turísticas. En el interior y zonas rurales los servicios médicos son precarios. En casos de gravedad es probable que se requiera traslado médico a otro país (por lo general a EEUU). Por todo ello, se hace muy necesaria la contratación de un seguro de viaje que contemple atención médica y eventual repatriación. Se recomienda a los viajeros que verifiquen con su agencia de viajes el tipo de seguro médico de cobertura internacional que haya contratado para cubrir posibles gastos sanitarios."
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones higiénico-sanitarias son buenas tanto en la capital como en las zonas eminentemente turísticas. En el resto del país son más precarias, existiendo el riesgo de contraer infecciones, especialmente del aparato digestivo. En este sentido, se recomienda vivamente no beber agua directamente de la red, y tomar precauciones con las verduras y frutas frescas, así como con cubitos de hielo, helados y otros productos frescos, salvo que estos productos sean adquiridos en establecimientos que ofrezcan garantías. Se desaconseja muy especialmente consumir alimentos o bebidas en puestos callejeros. Los riesgos de padecer enfermedades gastrointestinales severas son altos. Se desaconseja asimismo el consumo de frutas y verduras crudas por ese mismo riesgo. También deben tomarse precauciones relacionadas con la exposición prolongada al sol y la humedad, particularmente en niños y personas mayores."
+   },
+   {
+    "kind": "heading",
+    "text": "Medicamentos"
+   },
+   {
+    "kind": "text",
+    "text": "En el caso de que sea preciso viajar con medicamentos desde España, los turistas podrán llevar consigo un tratamiento completo del medicamento prescrito en equipaje de mano siempre que sea para uso personal o de la persona que viaje bajo su cuidado. Las medicinas prescritas deben encontrarse dentro de su envase original con las etiquetas visibles en las que se indique el producto y su contenido, junto con una prescripción/informe del médico que justifique el tratamiento."
+   },
+   {
+    "kind": "text",
+    "text": "Debe tenerse en cuenta que la legislación española no permite enviar medicamentos por correo. De acuerdo con el artículo 73 de la Ley 29/2006, de 26 de julio, de garantías y uso racional de los medicamentos y productos sanitarios, sólo podrán exportar medicamentos los laboratorios y las entidades de distribución que cumplan los requisitos legalmente establecidos."
+   },
+   {
+    "kind": "text",
+    "text": "No están por tanto permitidos los envíos de paquetes postales por parte de particulares y otras empresas distintas a las anteriores, ya que no están incluidos en la normativa al no ser posible garantizar la calidad y seguridad de los mismos. Debe tenerse igualmente en cuenta que la Embajada tampoco puede facilitar el envío de medicamentos desde España."
+   },
+   {
+    "kind": "text",
+    "text": "IMPORTANTE: En el caso de medicamentos estupefacientes o psicótropos, los pacientes deberán solicitar a la Agencia Española de Medicamentos y Productos Sanitarios, un permiso para poder viajar con su medicación. Los interesados pueden dirigirse a la siguiente dirección de correo electrónico: estupefacientes@aemps.es"
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "Obligatorias: Ninguna."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: Consulte con su médico. Con carácter general se recomienda, sobre todo a las personas que van a desplazarse a lugares recónditos, vacunarse contra la Hepatitis A y B, Tétanos y Fiebre Amarilla. Para más informaciones pueden consultar la web del Ministerio de Sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "Como en el resto de países de la zona, en Belice existe riesgo de contraer dengue (particularmente en época de lluvias) así como otras enfermedades transmitidas por picadura de mosquito como zika o chikungunya, por lo que se recomienda tomar medidas profilácticas y no descuidar el uso de repelentes."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, se recomienda consultar la web de la OMS y la página de Sanidad Exterior del Ministerio de Sanidad."
+   }
+  ],
+  "entry": []
+ }
+}

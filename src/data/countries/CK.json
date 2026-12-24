@@ -1,0 +1,115 @@
+{
+ "iso": "CK",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2020,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Islas+Cook",
+  "updated": "2026-06-03",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda también consultar a la Embajada a través del correo electrónico (emb.wellington.sc@maec.es) o el teléfono de emergencia (+6421836725) en caso de necesitar respuesta urgente."
+   },
+   {
+    "kind": "text",
+    "text": "Al igual que en otros muchos países de la zona, está prohibido el ingreso de frutas, verduras, vegetales y comida fresca, aunque en este caso se permite el ingreso de carne producida en Nueva Zelanda siempre que esté envasada al vacío. Se recomienda prestar especial atención a las instrucciones al respecto, que se pueden consultar aquí, y seguir las indicaciones de los servicios de aduanas para evitar inconvenientes dado que esas autoridades dan gran importancia a la protección de la biodiversidad y la bioseguridad."
+   },
+   {
+    "kind": "text",
+    "text": "Es conveniente contratar un seguro médico, cuya cobertura sea lo más amplia posible e incluya la repatriación en caso de accidente, enfermedad o deceso, dado que la distancia con España hace que el tipo y número de emergencias sea potencialmente mayor y más grave. Las condiciones sanitarias no son equiparables a las españolas por lo que en casos de gravedad es necesario el traslado a otros países como Australia o Nueva Zelanda, para recibir tratamiento."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Riesgos sanitarios: Aunque no hay ninguna vacuna obligatoria, se recomienda la de la Hepatitis A y Tifus para prevenir contraerlas en caso de ingesta de comida o bebidas intoxicadas y la de la Hepatitis B. Solamente es obligatoria la vacuna contra la fiebre amarilla y cólera para viajeros procedentes de países donde existen esas enfermedades."
+   },
+   {
+    "kind": "text",
+    "text": "No existen cámaras de descompresión para problemas derivados de la práctica del submarinismo. En casos graves, debe procederse a la evacuación a Nueva Zelanda."
+   },
+   {
+    "kind": "text",
+    "text": "Existe riesgo de contraer la fiebre del dengue, y recientemente se ha alertado sobre casos confirmados de chikungunya y zika por lo que conviene adoptar precauciones contra las picaduras de mosquito."
+   },
+   {
+    "kind": "text",
+    "text": "Se ha comprobado que el virus de zika acarrea malformaciones cerebrales en los fetos durante el período de gestación, por lo que se recomienda a mujeres embarazadas consultar con su médico antes de decidir si visitar el país."
+   },
+   {
+    "kind": "text",
+    "text": "Seguro de viaje: se recomienda un seguro médico de amplia cobertura que incluya el traslado en avión sanitario. Son frecuentes los accidentes en motocicletas que no están cubiertos por la mayoría de los seguros."
+   },
+   {
+    "kind": "text",
+    "text": "Calidad de la atención médica: Las condiciones sanitarias no son comparables a las españolas por lo que en algunos casos de gravedad es necesario el traslado a otros países como Australia o Nueva Zelanda, para recibir tratamiento."
+   },
+   {
+    "kind": "text",
+    "text": "Principales hospitales: el principal hospital se encuentra en Rarotonga con 70 camas para internación. Ofrece servicios de cirugía, pediatría, oftalmología, obstetricia y ginecología, unidad de cuidados intensivos, servicios de laboratorio y radiología. Está bien equipado para un hospital de su tamaño en el Pacífico. Hay otros centros médicos en Pukapuka y Aitutaki pero tienen servicios limitados."
+   },
+   {
+    "kind": "text",
+    "text": "Sanidad exterior de España: Se sugiere prestar especial atención a las recomendaciones de Sanidad Exterior."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": []
+ }
+}

@@ -1,0 +1,216 @@
+{
+ "iso": "PA",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. vivax (97%) exists throughout the year in the following provinces and comarcas along the Atlantic coast and the borders with Costa Rica and Colombia: Bocas del Toro, Chiriquí, Colón, Darién, Kuna Yala, Ngäbe Buglé, Panama, and Veraguas. In Panama City, the Canal Zone, and other provinces, the risk of malaria transmission is negligible or non-existent. WHO recommended prevention in risk areas: B; in eastern endemic areas bordering Colombia: C",
+  "level": "medication",
+  "types": [
+   "B",
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": null,
+  "advice": "someAreas",
+  "atRisk": true,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from countries with risk of yellow fever transmission. WHO vaccination recommendation: yes Recommended for all travellers aged 9 months or over going to mainland areas east of the area surrounding the Canal (the entire comarcas of Emberá and Kuna Yala, the province of Darién, and areas of the provinces of Colón and Panama that are east of the Canal). Not recommended for travellers whose itineraries are limited to areas west of the Canal, the city of Panama, the Canal area itself, Balboa Islands (Pearl Islands) and San Blas Islands."
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Panam%C3%A1",
+  "updated": "2026-08-19",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "heading",
+    "text": "Alerta sanitaria por dengue"
+   },
+   {
+    "kind": "text",
+    "text": "El Ministerio de Salud de Panamá (MINSA) ha declarado alerta sanitaria por dengue en varias regiones del país (Panamá, Panamá Oeste y Colón) debido al aumento del número de casos de la enfermedad. Se recomienda extremar las precauciones para evitar picaduras de mosquito. Ver apartado Sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "Requisitos generales de ingreso: Aunque los ciudadanos españoles no requieren visado, las autoridades panameñas son estrictas en el cumplimiento de los requisitos migratorios, tanto para ingresos aéreos como terrestres desde Costa Rica. Antes de planificar un viaje, asegúrese de que cuenta con billete de salida y solvencia económica. Ver apartado Documentación y visados."
+   },
+   {
+    "kind": "text",
+    "text": "Datos de contacto de las aerolíneas españolas que operan con España:"
+   },
+   {
+    "kind": "item",
+    "text": "Iberia: + 507 308 42 60"
+   },
+   {
+    "kind": "item",
+    "text": "Air Europa: + 507 382-3291"
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Son relativamente frecuentes los casos de dengue, especialmente en época de lluvias. Con menor frecuencia, existen brotes de chikunguya y zika. La malaria es poco frecuente, pero se han detectado casos en los últimos meses, principalmente en Guna Yala y Darién. Se recomienda precaución para evitar picaduras de mosquito en zonas tropicales. En particular, se aconseja dormir con las ventanas cerradas, con mosquiteras y, preferiblemente, con algún sistema de climatización, así como utilizar repelente cuando se circule al aire libre."
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias son satisfactorias en la ciudad de Panamá y centros turísticos. El agua es potable en la ciudad de Panamá y en todas las capitales de provincia. Según la página del gobierno panameño, las condiciones de agua potable son reducidas en las comarcas de Embera y Ngobe Bugle. Las condiciones mejoran en Bocas del Toro, Colón y Chiriquí. En zonas alejadas de las capitales, se recomienda el consumo de agua embotellada para evitar enfermedades de transmisión hídrica (cólera, fiebres tifoideas y diarreas) o bebidas debidamente precintadas. Además, se recomienda evitar en lo posible la comida en puestos de la calle, especialmente los alimentos crudos o con poca cocción, así como los jugos de frutas en establecimientos sin las debidas garantías sanitarias."
+   },
+   {
+    "kind": "text",
+    "text": "No se recomienda el baño en el área urbana de la Ciudad de Panamá, debido a la contaminación del agua de la bahía."
+   },
+   {
+    "kind": "text",
+    "text": "Dado el elevado calor y humedad, se aconseja la permanente hidratación, así como evitar la exposición al sol y el ejercicio en las horas centrales del día."
+   },
+   {
+    "kind": "text",
+    "text": "Pueden recomendarse los siguientes hospitales privados en Ciudad de Panamá:"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Paitilla: Avenida Balboa y calle 53 (abierto 24 horas) Tel.: +507 265.88.00 ó 265.88.88."
+   },
+   {
+    "kind": "item",
+    "text": "Pacífica Salud: San Francisco Panamá (abierto 24 horas): Tel.: +507 204.80.00."
+   },
+   {
+    "kind": "item",
+    "text": "The Panama Clinic: Calle Ramón H Jurado, Centro Pacific Center Torre B +507 310-1111"
+   },
+   {
+    "kind": "item",
+    "text": "Centro Médico Mae Lewis (David, Chiriquí). (+507) 7754616. WhatsApp: 6550-3420"
+   },
+   {
+    "kind": "text",
+    "text": "Otros establecimientos de carácter públicos son los siguientes:"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Nacional: está ubicado en Avenida Cuba y calle 38 en Bella Vista (abierto 24 horas). Tel.: +507 207.81.10."
+   },
+   {
+    "kind": "item",
+    "text": "Clínica Hospital San Fernando: Vía España Tel.: +507 305.63.00."
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Seguro Social. Tel.: 5036000- Urgencias 5036001"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Santo Tomás. Tel.: 5075600"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital del Niño. Tel.: 5129808 Urgencias: 5129823"
+   },
+   {
+    "kind": "item",
+    "text": "Instituto Nacional Salud Mental (INSAM): 523-6813/523-6846"
+   },
+   {
+    "kind": "item",
+    "text": "Cruz Blanca (drogas). Tel.: 2273002 ó 277.3004- Línea de auxilio: 8002211"
+   },
+   {
+    "kind": "item",
+    "text": "Urgencias médicas. Tel.: 229.1133, 227.3237 ó 227.3233"
+   },
+   {
+    "kind": "item",
+    "text": "Ambulancias. Tel.: 5032532- Urgencias 5036001 (Seguro Social), SEMM 3660122, Más Vida 2261222"
+   },
+   {
+    "kind": "item",
+    "text": "Existen farmacias 24 horas en hospitales y dentro de los propios supermercados. Aunque existe una amplia oferta de medicamentos, los precios son en general más elevados que en España, por lo que, en caso de que requiera una medicación habitual o recurrente durante su viaje, se sugiere que la adquiera antes de desplazarse."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda viajar provisto de seguro médico, ya que no siempre es posible recibir atención en los hospitales públicos, precarios para los estándares europeos y muy frecuentemente escasos de material médico. Los hospitales privados, de buena calidad, son muchos más costosos que en España, de ahí que se recomiende viajar con la oportuna cobertura sanitaria privada, incluyendo avión medicalizado que garantice el traslado a España en caso de accidente/enfermedad grave. En caso de emergencia, consulte con su seguro médico para conocer la asignación del hospital que le dé cobertura."
+   },
+   {
+    "kind": "text",
+    "text": "Situación de emergencias- Teléfono 911."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Fiebre amarilla para aquellos extranjeros procedentes de África y determinados países de América Central y del Sur. Asimismo, es necesario que cuando el viajero se desplace desde Panamá a otros destinos de Latinoamérica se asegure de que éstos no exigen la vacuna de la fiebre amarilla. En caso contrario, las autoridades aduaneras impedirán su salida."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Hepatitis A y B, meningitis, tétanos, tratamiento contra las fiebres tifoideas y anti-palúdico; rabia (en algunas zonas del país)."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de tener previsto visitar zonas selváticas, se recomienda vacunarse de fiebre amarilla."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda el uso de repelente de mosquitos, especialmente durante los meses de más calor, lluvias y humedad (abril - noviembre), cuando aumenta la incidencia de las infecciones por los virus del dengue, el chikunguña y el zika. Si bien, normalmente, no son enfermedades mortales, conllevan riesgos diversos, en especial para personas cuyo sistema inmunológico es más débil, como puede ser el caso de mujeres embarazadas, niños o ancianos, así como personas mayores."
+   },
+   {
+    "kind": "text",
+    "text": "Las zonas que se pueden ver más afectadas en Panamá son las regiones de Panamá Oeste, Guna Yala, Chitré, Colón y los corregimientos de San Miguelito, Betania y San Francisco."
+   },
+   {
+    "kind": "text",
+    "text": "La OMS ha alertado sobre riesgos en la salud del feto en caso de que embarazadas contraigan el zika. Para más información, se recomienda consultar la web de la OMS y la página de Sanidad Exterior del Ministerio de Sanidad, Servicios Sociales e Igualdad."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la página web del Ministerio de Sanidad."
+   }
+  ]
+ }
+}

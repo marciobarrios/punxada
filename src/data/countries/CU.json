@@ -1,0 +1,148 @@
+{
+ "iso": "CU",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over, arriving from countries at risk for yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of countriesat risk for yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Cuba",
+  "updated": "2026-10-16",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "En estos momentos Cuba padece una grave crisis energética que provoca recurrentemente y por todo el país prolongados cortes de luz y de agua, en ocasiones de más de 24 horas, así como una casi total carencia de diésel y gasolina. Por esta causa hay serios problemas en el transporte interprovincial y urbano, en el acceso a servicios médicos, en la distribución de alimentos y en otros muchos aspectos de la vida cotidiana. La mayoría de los hoteles, en especial fuera de La Habana, han sido temporalmente cerrados"
+   },
+   {
+    "kind": "text",
+    "text": "Antes de viajar fuera de la Habana, se recomienda asegurarse del transporte o el combustible para el regreso."
+   },
+   {
+    "kind": "text",
+    "text": "Ante la actual escasez de keroseno, los aviones de las aerolíneas españolas que operan rutas con Cuba han de repostar a su vuelta en terceros países, lo que aumenta la duración del viaje. Algunas aerolíneas europeas están cerrando sus vuelos y otras han reducido sus frecuencias."
+   },
+   {
+    "kind": "text",
+    "text": "En algunos barrios de La Habana y varias localidades del país se están registrando diariamente protestas ciudadanas por la situación."
+   },
+   {
+    "kind": "text",
+    "text": "Cuba exige visado a los nacionales españoles."
+   },
+   {
+    "kind": "text",
+    "text": "A su llegada a Cuba, el viajero debe presentar un código QR. Ese código se obtiene tras completar en línea un formulario electrónico."
+   },
+   {
+    "kind": "text",
+    "text": "Los españoles que hayan viajado a Cuba después del 12 de enero de 2021 pierden el derecho a viajar a EEUU provistos tan solo de la autorización obtenida mediante el Sistema Electrónico para la Autorización de Viajes (o ESTA, por sus siglas en inglés). Si luego se propone viajar a EEUU, el nacional español que haya estado en Cuba deberá haber obtenido antes un visado."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda adoptar precauciones, en particular en zonas turísticas, para evitar el robo de objetos personales."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Debido a factores estacionales y climatológicos y a la grave crisis que afecta el país, Cuba padece brotes simultáneos de diversas enfermedades víricas transmitidas por mosquitos, entre ellos, el dengue, el oropuche, el zika y chikunguña."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda abstenerse de viajar a Cuba si no se está vacunado contra el chikunguña (VIMKUNYA, desarrollada por Bavarian Nordic, es la única vacuna contra esa enfermedad que se distribuye en España), dengue y hepatitis A."
+   },
+   {
+    "kind": "text",
+    "text": "Se aconseja que el seguro médico con el que se viaje a Cuba cubra todas las incidencias posibles durante la estancia, incluida la evacuación sanitaria."
+   },
+   {
+    "kind": "text",
+    "text": "En la actualidad también se registran en Cuba brotes de hepatitis A."
+   },
+   {
+    "kind": "text",
+    "text": "Comoquiera que una de las vías más frecuentes de contagio de la hepatitis A es el agua contaminada, se recomienda el uso de agua embotellada. Con todo, la vacunación es la manera más eficaz de prevenir la infección."
+   },
+   {
+    "kind": "text",
+    "text": "Igualmente, circulan en la actualidad por Cuba varios virus respiratorios (influenza, covid-19 y sincitial) e infecciones gastrointestinales de origen vírico y bacteriano, con un alto riesgo de deshidratación."
+   },
+   {
+    "kind": "text",
+    "text": "Ninguna vacuna es obligatoria para entrar a Cuba, pero resulta conveniente vacunarse contra la hepatitis A, tifus, tétanos y dengue. Se recomienda consultar con un centro de vacunación internacional antes de iniciar el viaje, así como leer las recomendaciones del Ministerio de Sanidad sobre sanidad exterior."
+   },
+   {
+    "kind": "text",
+    "text": "La crítica escasez de medicamentos en Cuba hace aconsejable viajar provisto de un pequeño botiquín con los medicamentos que uno necesite habitualmente, además de sales de rehidratación oral, analgésicos, antibióticos genéricos, antidiarreicos, antihistamínicos, desinfectante, apósitos…"
+   },
+   {
+    "kind": "text",
+    "text": "Ante la presencia de síntomas de enfermedad, se recomienda acudir de inmediato a un centro médico, en particular si uno padece alguna enfermedad crónica como diabetes, hipertensión o asma."
+   },
+   {
+    "kind": "text",
+    "text": "Aunque los profesionales de la salud son por regla general competentes, las instalaciones sanitarias padecen carencias de suministros médicos y están lejos de los estándares de España."
+   },
+   {
+    "kind": "text",
+    "text": "En La Habana los viajeros españoles que necesitan atención médica son por regla general enviados a la Clínica Central Cira García y, a veces, al Centro de Investigaciones Médicas Quirúrgicas (CIMEQ). Los extranjeros en Cuba deben pagar las consultas y tratamientos médicos de modo inmediato y mediante tarjeta de crédito en divisa. Las autoridades cubanas prohíben a los extranjeros abandonar el país mientras tengan pendiente un pago en concepto de asistencia sanitaria."
+   },
+   {
+    "kind": "text",
+    "text": "La escasez de preservativos en Cuba ha provocado un repunte de las enfermedades de transmisión sexual."
+   }
+  ],
+  "entry": []
+ }
+}

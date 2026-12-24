@@ -1,0 +1,84 @@
+{
+ "iso": "BE",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=B%C3%A9lgica",
+  "updated": "2026-12-23",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A BÉLGICA."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de las recomendaciones de viaje."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se recomienda obtener la tarjeta sanitaria europea o contar con un seguro médico privado."
+   },
+   {
+    "kind": "text",
+    "text": "Por lo que se refiere a la calidad de la atención médica, Bélgica cuenta con una extensa infraestructura hospitalaria y servicios médicos ambulatorios de calidad. Listado de hospitales en Bélgica."
+   },
+   {
+    "kind": "text",
+    "text": "Es preciso tener en cuenta que la sanidad no es totalmente gratuita, siendo por cuenta del paciente un porcentaje del coste. Por lo general, el paciente debe abonar los servicios médicos y medicinas prescritas y, posteriormente, solicitar el reembolso correspondiente a la Seguridad Social o a su seguro privado, previa presentación de las facturas abonadas."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: ninguna"
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: ninguna"
+   }
+  ]
+ }
+}

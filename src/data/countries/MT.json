@@ -1,0 +1,137 @@
+{
+ "iso": "MT",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over, arriving from countries at risk for yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of countries at risk for yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Malta",
+  "updated": "2026-11-25",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS. Se recomienda leer con atención el resto de estas Recomendaciones de Viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de viajar:"
+   },
+   {
+    "kind": "item",
+    "text": "Compruebe que sus documentos de viaje (pasaporte o DNI) están en vigor."
+   },
+   {
+    "kind": "item",
+    "text": "Inscríbase en el registro de viajeros; puede obtener más información en el siguiente enlace."
+   },
+   {
+    "kind": "item",
+    "text": "Viaje siempre con su Tarjeta Sanitaria Europea, seguro médico y de viaje."
+   },
+   {
+    "kind": "item",
+    "text": "Compruebe el estado de sus vuelos."
+   },
+   {
+    "kind": "item",
+    "text": "Si está sometido a medicación específica, procure disponer de reservas suficientes para su estancia."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias de Malta son análogas a las del resto de la Unión Europea, si bien algunas intervenciones quirúrgicas o tratamientos requieren traslado médico a otro país."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda que los turistas españoles viajen provistos de la Tarjeta Sanitaria Europea (TSE). Para obtener dicha tarjeta deberá solicitarla a Seguridad Social a través del siguiente enlace."
+   },
+   {
+    "kind": "text",
+    "text": "Si no se dispone de Tarjeta Sanitaria Europea, es recomendable viajar con un seguro de asistencia en viaje que cubra situaciones de enfermedad o accidente."
+   },
+   {
+    "kind": "text",
+    "text": "El principal hospital público en Malta es el Mater Dei Hospital, ubicado en Msida. El principal hospital Privado es el Saint James Hospital, ubicado en la zona de Sliema. En Gozo se encuentra el Hospital Público Victoria."
+   },
+   {
+    "kind": "text",
+    "text": "Malta cuenta además con 10 centros de atención primaria. En el siguiente enlace puede acceder a su localización y datos de contacto."
+   },
+   {
+    "kind": "text",
+    "text": "No existen servicios farmacéuticos las 24 horas salvo para casos de emergencia. La mayoría de las farmacias disponen de un General Practitioner (médico generalista) que pasa consulta a determinadas horas del día. El precio de la consulta suele oscilar entre los 20 y los 25 euros. En ocasiones, algunas cuentan con médicos especialistas que pasan consulta un día a la semana."
+   },
+   {
+    "kind": "text",
+    "text": "Los horarios habituales de las farmacias en Malta son los siguientes:"
+   },
+   {
+    "kind": "item",
+    "text": "Domingos y festivos: Cerradas salvo excepciones.Ver farmacias de guardia en este enlace."
+   },
+   {
+    "kind": "item",
+    "text": "Días laborables: 8:30–13:00 y 16:00–20:00 (algunas farmacias no cierran al mediodía)."
+   },
+   {
+    "kind": "item",
+    "text": "Sábados: 8:30 a 13:00 (algunas farmacias también abren en horario de tarde)."
+   },
+   {
+    "kind": "text",
+    "text": "No hay ninguna vacuna obligatoria ni recomendada, salvo en el caso de aquellos viajeros procedentes de zonas donde existen enfermedades endémicas (fiebre amarilla, etc.)."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "SE RECUERDA que en Malta el aborto está penado excepto en caso de peligro para la vida de la madre."
+   }
+  ],
+  "entry": []
+ }
+}

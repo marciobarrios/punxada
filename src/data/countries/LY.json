@@ -1,0 +1,242 @@
+{
+ "iso": "LY",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": "Proof of vaccination against meningococcal meningitis and seasonal influenza required for departing travellers in the context of Hajj.",
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Libia",
+  "updated": "2026-11-16",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "A LA VISTA DE LOS PROBLEMAS DE SEGURIDAD QUE SE REGISTRAN EN ESTOS MOMENTOS EN LIBIA, SE DESACONSEJA VIAJAR AL PAÍS SALVO CASO DE NECESIDAD Y, ASIMISMO, SE RECOMIENDA A TODOS LOS ESPAÑOLES QUE ALLÍ SE ENCUENTREN QUE EXTREMEN LAS PRECAUCIONES."
+   },
+   {
+    "kind": "text",
+    "text": "A pesar de mantenerse el alto el fuego y la progresiva estabilización del país, la situación de seguridad sigue estando clasificada como de “riesgo extremo” por todos los indicadores nacionales a internacionales sin excepción."
+   },
+   {
+    "kind": "text",
+    "text": "Los problemas de seguridad, en términos generales, pueden afectar a todo tipo de desplazamientos. Por ello, antes de iniciar el viaje, es recomendable estudiar las opciones disponibles. Desde el único aeropuerto de uso civil operativo en la capital – el antiguo aeropuerto militar de Mitiga – operan vuelos comerciales regulares hacia España, Francia, Alemania, Malta, Jordania, Turquía, Egipto, Níger, Emiratos Árabes Unidos, Italia y Túnez. De similar manera el Aeropuerto de Benina (Bengasi) cuenta con algunas conexiones aéreas internacionales. Los puestos fronterizos terrestres de Ras-al-Jadir y Dheiba entre Libia y Túnez y al Sallum con Egipto pueden verse limitados periódicamente y la espera para realizar los trámites de inmigración y aduaneros puede alargarse durante horas."
+   },
+   {
+    "kind": "text",
+    "text": "La embajada de España en Libia mantiene suspendidas temporalmente algunas de sus actividades y la asistencia consular es limitada, pese a que ha incrementado progresivamente su presencia y servicios en Trípoli desde 2021."
+   },
+   {
+    "kind": "text",
+    "text": "Fuera del horario de atención al público, la Embajada dispone de un teléfono móvil de emergencia consular operativo las 24 horas del día para atender exclusivamente asuntos urgentes y de gravedad."
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono móvil: EN CASO DE EMERGENCIA, SE DEBE CONTACTAR CON EL TELÉFONO 091 320 39 04 (EN CASO DE LLAMAR DESDE ESPAÑA, HAY QUE MARCAR +218 91 320 39 04) o CON EL +216 29174445. Para el resto de consultas, consulte el apartado \"Dirección y teléfonos de interés\"."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de estas recomendaciones de viaje:"
+   },
+   {
+    "kind": "text",
+    "text": "Libia se ha visto gravemente afectada por oleadas de violencia armada, el terrorismo y el deterioro general la seguridad en el país desde 2011."
+   },
+   {
+    "kind": "text",
+    "text": "Aunque el país ha vivido una progresiva estabilización desde el alto el fuego de 2020, en gran parte del territorio libio todavía se producen con relativa frecuencia enfrentamientos entre las numerosas milicias y grupos extremistas que operan en el país. Este clima de violencia afecta tanto a los ciudadanos libios como a los extranjeros y no se prevé que cese en un futuro inmediato, por lo que se desaconseja viajar a este país. De forma recurrente se producen enfrentamientos armados entre milicias en la capital de Trípoli, en los barrios periféricos (como Janzour) y también en las ciudades y poblaciones vecinas como Zawiya y Tajurah, causando en algunas ocasiones víctimas mortales."
+   },
+   {
+    "kind": "text",
+    "text": "La amenaza terrorista sigue siendo muy elevada. La ciudad de Bengasi y Trípoli han sido objetivo de atentados en el pasado que han afectado a miembros de las fuerzas de seguridad, así como al personal de la Misión de las Naciones Unidas de Apoyo a Libia. A estos atentados se añaden diversos ataques registrados en poblaciones situadas en el centro y sur del país y que han tenido como objetivos esenciales edificios públicos, instalaciones policiales y acuartelamientos militares."
+   },
+   {
+    "kind": "text",
+    "text": "Los secuestros, atracos a mano armada y, en alguna ocasión, asesinatos de ciudadanos libios y extranjeros, así como ataques contra objetivos de la comunidad internacional se pueden producir en cualquier lugar del país. Pueden producirse en ocasiones falsos “checkpoints”, que detienen el tráfico con la intención de robar vehículos o enseres, así como los controles irregulares de los grupos armados y milicias."
+   },
+   {
+    "kind": "text",
+    "text": "Asimismo, hay que tener en cuenta que se han producido en diversos momentos detenciones específicas en varias zonas del país contra personal de empresas privadas de seguridad, periodistas y ONGs. En caso de detención, la salud y bienestar de los detenidos puede verse seriamente en riesgo, especialmente si el detenido padece algún tipo de condición médica grave. La capacidad de prestar asistencia consular en estas situaciones por parte de las Embajadas acreditadas en Libia en dichos casos se ha demostrado como muy limitada."
+   },
+   {
+    "kind": "text",
+    "text": "Los ciudadanos españoles que, a pesar de esta recomendación de viaje, se desplacen y/o permanezcan en Libia deben tomar, como mínimo, las siguientes precauciones:"
+   },
+   {
+    "kind": "text",
+    "text": "- Comunicar al correo electrónico de la Embajada de España en Trípoli tripoli-em@maec.es / emb.tripoli.vis@maec.es ) su intención de viajar al país, así como su itinerario y los datos de contacto."
+   },
+   {
+    "kind": "text",
+    "text": "- Inscribirse en el Registro de Viajeros del Ministerio de Asuntos Exteriores, Unión Europea y Cooperación."
+   },
+   {
+    "kind": "text",
+    "text": "- Anotar el teléfono de emergencia consular para contactar con la Embajada ante una situación de peligro: 091 320 39 04 (en caso de llamar desde España, hay que marcar +218 91 320 39 04) o con el +216 29174445."
+   },
+   {
+    "kind": "text",
+    "text": "- Seguro de viaje que incluya cobertura específicamente para posibles riesgos en Libia."
+   },
+   {
+    "kind": "text",
+    "text": "- Manténgase informado sobre la evolución de la situación en el país y de manera específica en las zonas que visite."
+   },
+   {
+    "kind": "text",
+    "text": "- Extremar la prudencia y adoptar medidas de autoprotección en todos los ámbitos (desplazamientos, evitar rutinas…)"
+   },
+   {
+    "kind": "text",
+    "text": "- Evitar las manifestaciones y las aglomeraciones."
+   },
+   {
+    "kind": "text",
+    "text": "- Evitar los desplazamientos y salidas nocturnas.- Limitar al máximo sus desplazamientos y mantenerse informados en todo momento de los últimos acontecimientos."
+   },
+   {
+    "kind": "text",
+    "text": "- En el caso de empresas, contar con un protocolo de actuación de seguridad que incluya planes de contingencia para situaciones de emergencia."
+   },
+   {
+    "kind": "text",
+    "text": "- Mantenerse en todo momento debidamente documentados, con visado y permiso de salida en vigor."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Debe tenerse en cuenta que la infraestructura sanitaria libia, tanto en la capital como en el resto del país, se ha visto degradada por los enfrentamientos armados que se producen en el país y hoy en día resulta extremadamente deficiente."
+   },
+   {
+    "kind": "text",
+    "text": "Se produce desabastecimiento de medicamentos con relativa frecuencia, la dotación y atención de los médicos y enfermeras resulta hoy insuficiente, los equipos médicos en el mejor de los casos son obsoletos y hay cortes frecuentes de agua corriente en los hospitales y clínicas."
+   },
+   {
+    "kind": "text",
+    "text": "La evacuación a Europa es la práctica habitual en caso de accidente o enfermedad grave. Teniendo en cuenta lo anterior, se recomienda encarecidamente viajar provisto de un seguro médico que incluya la cobertura más amplia posible y que, en cualquier caso, cubra una eventual evacuación en avión medicalizado. No obstante, dado que la mayoría de los aeropuertos han sufrido daños o son objetivo de los enfrentamientos, no está garantizada la evacuación aérea, ni siquiera desde las principales ciudades del país."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda proveerse de medicamentos en caso de tener que realizar un viaje a Libia ya que pueden darse periodos de desabastecimiento. Asimismo, en el caso de necesitar medicamentos especializados, de dolencias graves y/o tratamientos continuados, es especialmente importante seguir esta recomendación de viaje, pues ni siquiera en la capital están garantizadas plenamente, ni la existencia de los mismos, ni la regularidad del suministro."
+   },
+   {
+    "kind": "text",
+    "text": "Se producen cortes de abastecimiento de agua y electricidad de forma frecuente. El agua corriente en ocasiones no es potable, siendo a veces salobre, por lo que resulta aconsejable beber agua embotellada."
+   },
+   {
+    "kind": "text",
+    "text": "Para obtener más información sobre condiciones sanitarias en Libia, puede dirigirse a la página web del Ministerio de Sanidad, Consumo y Bienestar Social."
+   },
+   {
+    "kind": "text",
+    "text": "También puede obtener información detallada sobre las condiciones de salubridad de Libia, puede consultar la página web de la Organización Mundial de la Salud."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de requerir atención sanitaria urgente, puede dirigirse a los siguientes hospitales:"
+   },
+   {
+    "kind": "text",
+    "text": "En Trípoli:"
+   },
+   {
+    "kind": "text",
+    "text": "• International Center for Advanced Surgeries (gestionado por profesionales médicos españoles) – El Grarat, Souk Jomaa. Trípoli. Email: hellp@icas.ly. Página web: https://icas.ly/"
+   },
+   {
+    "kind": "item",
+    "text": "International Center for Advanced Surgeries (gestionado por profesionales médicos españoles) – El Grarat, Souk Jomaa. Trípoli. Email: hellp@icas.ly. Página web: https://icas.ly/"
+   },
+   {
+    "kind": "item",
+    "text": "Tripoli Central Hospital - Az Zawiyah St. - Trípoli. Teléfono: +218 21-3605001. Abierto 24 horas."
+   },
+   {
+    "kind": "item",
+    "text": "Clínica Mokhtar - Al Moedat St. –Ben Ashour- Trípoli. Teléfono: +218 21-3601244. Página web. Abierta de lunes a sábado de 8h a 21h"
+   },
+   {
+    "kind": "item",
+    "text": "Clínica Al Masarrah - Dhul Street – Ben Ashour- Trípoli. Teléfono: +218 (21) 360-1206/09. Página web"
+   },
+   {
+    "kind": "text",
+    "text": "En Benghazi:"
+   },
+   {
+    "kind": "item",
+    "text": "Libyan German Hospital - Naba’a Al Asal Street · Al Hadaik Benghazi Teléfono: +218 61-4742444. Página web. Abierto 24 horas."
+   },
+   {
+    "kind": "item",
+    "text": "Benghazi Medical Center - Jamal Abdun Nasir St. esquina con Second Ring Rd.. Teléfono: +218 92-2646720. Abierto 24 horas."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Ninguna, salvo la exigencia del certificado de vacunación contra la fiebre amarilla para los viajeros procedentes de países con riesgo de su transmisión."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Tétanos. En caso de viajes al desierto o desplazamientos a zonas fronterizas (Níger, Chad y Sudán), resulta conveniente contactar antes de la salida de España con los centros de vacunación internacional del Ministerio de Asuntos Exteriores y de Cooperación y del Ministerio de Sanidad o Departamento de Sanidad de la respectiva Comunidad Autónoma."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Para obtener información específica y actualizada sobre las necesidades de vacunación para viajar a Libia, consulte la página web del Ministerio de Sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "Para obtener información actualizada sobre posibles brotes de enfermedades contagiosas en el extranjero, y para obtener información detallada sobre las condiciones de salubridad del país, puede consultar la página web de la Organización Mundial de la Salud"
+   }
+  ]
+ }
+}

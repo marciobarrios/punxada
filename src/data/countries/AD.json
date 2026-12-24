@@ -1,0 +1,112 @@
+{
+ "iso": "AD",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Andorra",
+  "updated": "2026-12-04",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Existe un Convenio de Seguridad Social entre el Reino de España y el Principado de Andorra, que permite la asistencia recíproca en determinados casos. Para más información, consulte la siguiente página web."
+   },
+   {
+    "kind": "text",
+    "text": "Los españoles que se desplacen a Andorra por turismo o estancias cortas deberán solicitar en el INSS de la provincia correspondiente el volante de desplazamiento para Andorra."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de asistencia sanitaria de inmediata necesidad (una urgencia), le serán aplicadas las mismas condiciones que a los afiliados a la Caixa Andorrana de Seguritat Social (CASS). El sistema de seguridad social de Andorra establece que el beneficiario (en su caso el desplazado) asuma una parte de la factura, que acostumbra a ser de entre un 10 y un 25% del coste de la asistencia médica urgente."
+   },
+   {
+    "kind": "text",
+    "text": "Para casos que no se consideren de urgencia se deberá pagar el importe total, que no será reintegrado."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de disponer de otro tipo de seguro (vehículo, multiriesgo del hogar, seguro de vida…) es aconsejable consultar si cubre la asistencia sanitaria en Andorra y/o un posible traslado médico."
+   },
+   {
+    "kind": "text",
+    "text": "Hospital Nuestra Sra. De Meritxel"
+   },
+   {
+    "kind": "text",
+    "text": "Avda. Fiter i Rossell, 1 – 13"
+   },
+   {
+    "kind": "text",
+    "text": "AD 700 Escaldes Engordany"
+   },
+   {
+    "kind": "text",
+    "text": "Tfno: 00 376 871006"
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Ninguna como turista."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Ninguna."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la siguiente página web."
+   }
+  ]
+ }
+}

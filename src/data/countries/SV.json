@@ -1,0 +1,343 @@
+{
+ "iso": "SV",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "Very limited malaria risk due almost exclusively to P. vivax exists in rural areas prone to migration from Central American countries. Sporadic P. vivax malaria cases are reported from specific parts of the country. WHO recommended prevention in risk areas: A",
+  "level": "bites",
+  "types": [
+   "A"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "certified",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "chagas",
+   "quote": "Enfermedad de Chagas: Se transmite por insectos triatomineos hematófagos. Principalmente en áreas rurales donde vive en las paredes de viviendas de adobe. Riesgo para el viajero: Están expuestos cuando practican trekking, camping o utilizan viviendas de baja calidad. Precauciones: Usar mosquiteras sobres las camas de viviendas rurales y campamentos, así como el uso de insecticidas residuales en las viviendas."
+  },
+  {
+   "id": "leishmaniasis",
+   "quote": "Leishmaniasis. Transmisión: La infección se transmite por la picadura de flebotomos hembras o moscas de la arena. También es posible la transmisión de persona a persona por sangre inyectada o jeringas y agujas contaminadas. Precauciones: Evitar las picaduras de flebotomos o moscas de la arena especialmente después de anochecer, usando repelentes y mosquiteras impregnadas de insecticidas. La picadura deja una papula roja sin inflamación."
+  },
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=El+Salvador",
+  "updated": "2026-06-02",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Se sugiere leer con atención el resto de estas recomendaciones de viaje, especialmente el apartado relativo a condiciones de seguridad."
+   },
+   {
+    "kind": "text",
+    "text": "En la actualidad, sigue vigente el Régimen de Excepción en el conjunto del territorio salvadoreño, por lo que se recomienda estar atento a las recomendaciones de las autoridades locales y contactar con la Embajada en caso de emergencia."
+   },
+   {
+    "kind": "text",
+    "text": "El teléfono de emergencia consular de la Embajada, atendido 24/7, es el (+503) 7719 7311."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda estar atentos a las actualizaciones de estas Recomendaciones de Viaje, así como página web (epígrafe “La embajada informa”) y redes sociales de la Embajada (Facebook: @EmbEspSv y X: @EmbEsElSalvador)"
+   },
+   {
+    "kind": "heading",
+    "text": "SEGURIDAD"
+   },
+   {
+    "kind": "text",
+    "text": "Desde la aprobación del Régimen de Excepción, en marzo de 2022, se ha reducido significativamente la criminalidad en el país, sobre todo la de grupos criminales denominados “maras” que operaban en todo el territorio e hicieron que el país tuviera uno de los índices de homicidios más altos del mundo. No obstante, y aunque los turistas no han sido objetivo directo de estos grupos se recomienda viajar con precaución y seguir las recomendaciones de seguridad. Asimismo, se recuerda que mientras siga vigente el régimen de excepción algunos derechos y libertades públicas pueden verse limitados, incluidas algunas garantías procesales en caso de detención. Para más información consulte el apartado “Seguridad”."
+   },
+   {
+    "kind": "heading",
+    "text": "SANIDAD"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda viajar provisto de un seguro médico y de viaje, que incluya gastos de hospitalización y repatriación médica. La atención sanitaria pública en El Salvador es deficiente y las clínicas privadas de la capital, con un nivel de asistencia cercano a las españolas, son muy costosas."
+   },
+   {
+    "kind": "text",
+    "text": "Cada año se detectan casos de Dengue, Chikungunya y Zika, así como fiebres tifoideas, sobre todo durante los meses de más calor (de enero a abril) y la temporada de lluvias (de mayo a noviembre). Aunque normalmente no son mortales, sí implican riesgos, en especial para personas con su sistema inmunológico debilitado, embarazadas, ancianos o niños. De hecho, en julio de 2024 se decretó la alerta sanitaria en todo el país tras producirse la tercera muerte infantil por Dengue."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda usar repelente, mosquiteras y ropa que cubra la piel. En caso de registrar síntomas, las autoridades recomiendan llamar al 132 o acudir al centro de salud más cercano."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información sobre medidas sanitarias consulte el apartado “Sanidad\"."
+   },
+   {
+    "kind": "heading",
+    "text": "FENÓMENOS NATURALES"
+   },
+   {
+    "kind": "text",
+    "text": "El Salvador se encuentra en una zona de gran actividad sísmica con terremotos frecuentes y de intensidad variable. También se ve afectado por huracanes y tormentas tropicales, que provocan abundantes precipitaciones y pueden causar graves inundaciones y deslizamientos de tierra. Para más información consulte el apartado “Seguridad”, epígrafe “Desastres naturales”."
+   },
+   {
+    "kind": "heading",
+    "text": "DOCUMENTACIÓN PARA INGRESAR AL PAÍS"
+   },
+   {
+    "kind": "text",
+    "text": "Para ingresar en El Salvador resulta requisito indispensable estar en posesión de un pasaporte al que le queden al menos seis meses de validez. Para más información, consulte el apartado “Documentación y Visados”."
+   },
+   {
+    "kind": "heading",
+    "text": "SALIDA DE MENORES DE EL SALVADOR"
+   },
+   {
+    "kind": "text",
+    "text": "La legislación salvadoreña exige que todos los menores residentes en El Salvador, incluidos los extranjeros, presenten un permiso de salida al salir del país si viajan sin uno o ninguno de sus progenitores. Para más información, consulte el apartado “Documentación y Visados”, epígrafe “Viajes de menores”."
+   },
+   {
+    "kind": "heading",
+    "text": "SEGURIDAD VIAL"
+   },
+   {
+    "kind": "text",
+    "text": "Aunque algunas carreteras principales del país presentan un estado relativamente bueno, al menos en comparación con otros países de la región, la conducción es muy a menudo errática y los accidentes con víctimas mortales son muy frecuentes. Se recomienda extremar la precaución en todos los desplazamientos en vehículo."
+   },
+   {
+    "kind": "text",
+    "text": "En ese sentido, se ha aprobado recientemente una reforma que afecta al Código Penal de El Salvador y a la normativa de Seguridad Vial por la que se endurecen significativamente las penas impuestas por conducción temeraria, así como la cuantía de las multas por infracciones viales. Asimismo, se prohíbe conducir bajo los efectos del alcohol, independientemente del nivel de alcohol en sangre"
+   },
+   {
+    "kind": "text",
+    "text": "Para más información consulte el apartado “Otras Recomendaciones”, epígrafe “Seguridad Vial”."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "En El Salvador son relativamente frecuentes, además del dengue, los casos de dengue zika, y el chikungunya. Estas tres enfermedades se transmiten por picaduras de mosquito."
+   },
+   {
+    "kind": "text",
+    "text": "Aunque presentes todo el año, el mayor número de casos suele producirse durante la época de lluvias (mayo a octubre) y en los meses de más calor (de enero a abril). De hecho, el Ministerio de Salud (Minsal) decretó en el mes de julio de 2024, la alerta epidemiológica en todo el país por dengue, tras la confirmación de la tercera muerte infantil por dengue, y con el objetivo de afrontar la emergencia sanitaria, atender a la población afectada y prevenir la propagación del mosquito transmisor de la enfermedad."
+   },
+   {
+    "kind": "text",
+    "text": "En el caso del zika, se recomienda a las mujeres embarazadas o que estén planificando su embarazo que informen de su viaje y consulten con su médico antes de desplazarse a El Salvador."
+   },
+   {
+    "kind": "text",
+    "text": "La protección más eficaz para las enfermedades transmitidas por mosquitos se basa en la profilaxis y en evitar en lo posible la picadura del mosquito portador. Se recomienda evitar zonas pantanosas y humedales, vestir tanto de día como de noche con prendas que cubran las extremidades y hacer uso de mosquiteras, y repelentes potentes de insectos, disponibles en la mayoría de las farmacias y supermercados salvadoreños. Asimismo, si se registran síntomas de estas enfermedades, el Ministerio de Salud recomienda llamar al 132 o acudir al centro de salud más cercano."
+   },
+   {
+    "kind": "text",
+    "text": "Son también frecuentes las fiebres tifoideas y las enfermedades digestivas o causadas por consumo de alimentos en mal estado. No se recomienda comprar comida de puestos callejeros, debido a las deficientes condiciones de manipulación. Igualmente se aconseja beber siempre agua y bebidas embotelladas, y desinfectar la fruta y la verdura antes de su consumo."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información sobre cuestiones sanitarias, puede consultar la web del Ministerio de Salud de El Salvador (MINSAL), la del Ministerio de Sanidad y la ficha-país de El Salvador de la web de la Organización Mundial de la Salud."
+   },
+   {
+    "kind": "heading",
+    "text": "Seguro Médico"
+   },
+   {
+    "kind": "text",
+    "text": "No existe convenio con la Seguridad Social española, por lo que es extremadamente aconsejable contratar un seguro médico que cubra eventuales gastos de atención médica, hospitalización y repatriación médica. Debido al deficiente estado de los hospitales públicos y al elevado coste de las estancias hospitalarias y de los tratamientos médicos en los hospitales y centros privados, se recomienda especial atención a las cláusulas contractuales del seguro que cubren los aspectos anteriormente citados así como el supuesto de repatriación aérea a España en caso de enfermedad grave."
+   },
+   {
+    "kind": "heading",
+    "text": "Principales Hospitales y centros médicos:"
+   },
+   {
+    "kind": "text",
+    "text": "San Salvador:"
+   },
+   {
+    "kind": "text",
+    "text": "Hospital de Diagnóstico (privado):"
+   },
+   {
+    "kind": "text",
+    "text": "-Sede Escalón: Villavicencio Plaza, Paseo General Escalón y 99 Avenida Norte, San Salvador, El Salvador."
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono: (+503) 2506 2121"
+   },
+   {
+    "kind": "text",
+    "text": "-Sede Colonia Médica: Diagonal Dr. Luis E. Vásquez No. 429"
+   },
+   {
+    "kind": "text",
+    "text": "Colonia Médica"
+   },
+   {
+    "kind": "text",
+    "text": "San Salvador, El Salvador."
+   },
+   {
+    "kind": "text",
+    "text": "Tel.: (503) 2505-5888"
+   },
+   {
+    "kind": "text",
+    "text": "Centro Médico Escalón (Antiguo Hospital de la Mujer) (privado):"
+   },
+   {
+    "kind": "text",
+    "text": "Dirección: 81 Avenida Sur y Calle Juan José Cañas, Colonia Escalón, San Salvador, El Salvador"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono: (+503) 2555 – 1201, emergencias (+503) 2555 1215"
+   },
+   {
+    "kind": "text",
+    "text": "Hospital Nacional Especializado Rosales (público):"
+   },
+   {
+    "kind": "text",
+    "text": "Dirección: 25a Avenida Norte, San Salvador, El Salvador."
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono: (+503) 2531 9200"
+   },
+   {
+    "kind": "text",
+    "text": "Hospital Nacional de Niños “Benjamín Bloom” (público):"
+   },
+   {
+    "kind": "text",
+    "text": "Dirección: Final 25 Avenida Norte y 27 Calle Poniente San Salvador, El Salvador"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono: (+503) 2225 4114"
+   },
+   {
+    "kind": "text",
+    "text": "Hospital Centro Pediátrico (privado):"
+   },
+   {
+    "kind": "text",
+    "text": "Dirección: Final Diagonal Dr. Luis Edmundo Vásquez, número 222, Colonia Médica, San Salvador, El salvador."
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono: (+503) 2530 2011, emergencias (+503) 2530 2010"
+   },
+   {
+    "kind": "text",
+    "text": "San Miguel:"
+   },
+   {
+    "kind": "text",
+    "text": "Hospital Nacional Regional San Juan de Dios (público):"
+   },
+   {
+    "kind": "text",
+    "text": "Dirección: Final 11a calle Poniente y 23 Av. Sur, Colonia Ciudad Jardín, San Miguel, El Salvador"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono: (+503) 2665-6100, (+503) 2661-1424"
+   },
+   {
+    "kind": "text",
+    "text": "Hospital de Especialidades Nuestra Señora de La Paz (privado):"
+   },
+   {
+    "kind": "text",
+    "text": "Dirección: Final 9ª Avenida Sur y Calle La Paz, costado oriente del Hotel Trópico Inn, San Miguel, El Salvador."
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono: (+503) 2661 0001, emergencias (+503) 2661 6666"
+   },
+   {
+    "kind": "text",
+    "text": "Santa Ana:"
+   },
+   {
+    "kind": "text",
+    "text": "Hospital Regional San Juan de Dios (público):"
+   },
+   {
+    "kind": "text",
+    "text": "Dirección: Final 13 avenida sur, No. 1, Santa Ana, El Salvador"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono: (+503) 2435-9500"
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Fiebre amarilla: Todas las personas mayores de un año y menores de sesenta que viajen hacia El Salvador procedentes de países en riesgo de transmisión deben vacunarse contra la fiebre amarilla y presentar el “Certificado Internacional de Vacunación contra la Fiebre Amarilla, CIV\", en formato original, válido y que deberá estar vigente. Tenga en cuenta que dicho certificado comienza su validez a los diez días a contar desde la administración de la vacuna y su validez es de por vida. Esta exigencia no se aplica a personas que, habiendo estado en países de riesgo, antes de ingresar a El Salvador hayan permanecido por lo menos seis días en un país que no es de riesgo y no hayan desarrollado fiebre en dicho período."
+   },
+   {
+    "kind": "text",
+    "text": "En todo caso, todo viajero que no presente la documentación requerida podrá ingresar en el país previa evaluación clínica por personal de salud destacado en los puntos de entrada, aunque deberá cumplir con las medidas epidemiológicas que se dispongan."
+   },
+   {
+    "kind": "text",
+    "text": "Además de la vacuna contra la fiebre amarillan en los casos anteriormente mencionados, antes de desplazarse a El Salvador, es conveniente tener actualizado el calendario oficial de vacunaciones. Pueden ser recomendables otras vacunas, cuya prescripción deberá realizarse de forma personalizada en cualquiera de los Centros de Vacunación Internacional autorizados de España."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la página web del Ministerio de Salud de El Salvador, el Portal de Transparencia del Gobierno salvadoreño"
+   },
+   {
+    "kind": "text",
+    "text": "y la página web del Ministerio de Sanidad."
+   }
+  ]
+ }
+}

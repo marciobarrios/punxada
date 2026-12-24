@@ -1,0 +1,178 @@
+{
+ "iso": "ZW",
+ "malaria": {
+  "year": 2019,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists from November through June in areas below 1200 m and throughout the year in the Zambezi valley. In Bulawayo and Harare, risk is negligible. WHO recommended prevention in risk areas: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2019,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "cholera",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta indicada en viajeros con alto riesgo, sanitarios y personal de ayuda humanitaria y en estrecho contacto con la población."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Zimbabue",
+  "updated": "2026-06-09",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES EN ESTE PAÍS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "heading",
+    "text": "Entrada a Zimbabue"
+   },
+   {
+    "kind": "item",
+    "text": "Visados: para entrar en Zimbabue se necesita visado, que se puede obtener tanto en frontera terrestre como aeroportuaria. También se puede solicitar online con antelación a través del siguiente link. La estancia máxima permitida es de 30 días, por lo que si se requiere una extensión deberá solicitarla en la Oficina de Inmigración de las principales ciudades."
+   },
+   {
+    "kind": "item",
+    "text": "Certificado de vacunación: No se exige, si bien es recomendable vacunarse contra algunas enfermedades (Ver apartado “Vacunas”)."
+   },
+   {
+    "kind": "heading",
+    "text": "Sanidad"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda consultar la evolución de la situación epidemiológica regional, especialmente en relación con brotes de enfermedades hemorrágicas víricas en países vecinos."
+   },
+   {
+    "kind": "text",
+    "text": "Aunque la sanidad privada no es mala, la infraestructura hospitalaria pública de Zimbabue adolece de falta de recursos humanos y financieros, por lo que se recomienda la contratación de seguro médico antes de viajar."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de traer medicamentos para uso personal, se recomienda traer la prescripción médica, convenientemente traducida, para evitar sorpresas en el aeropuerto."
+   },
+   {
+    "kind": "text",
+    "text": "En época de lluvias (de noviembre a abril), puede haber malaria en el valle del Zambeze, Victoria Falls, Kariba, Hwange y otras zonas de baja altitud. Por ello, se recomienda consultar antes del viaje la página web del Ministerio de Sanidad."
+   },
+   {
+    "kind": "heading",
+    "text": "Seguridad"
+   },
+   {
+    "kind": "text",
+    "text": "Debido al deterioro de las carreteras y a las malas prácticas de circulación, se recomienda extremar las precauciones. Por este motivo y debido a la falta de alumbrado público, se recomienda no viajar por la noche."
+   },
+   {
+    "kind": "text",
+    "text": "Todos los hoteles y restaurantes aceptan dólares americanos a la hora de realizar pagos. Aunque en la capital se puede retirar dinero en el cajero, no hay muchos que expidan dólares y no todos aceptan tarjetas extranjeras. Por tanto, se recomienda viajar con el dinero en efectivo suficiente para cubrir toda la estancia. Por otro lado, aunque el pago con tarjeta (incluidas las tarjetas internacionales) se ha ido extendiendo y es posible, con carácter general, en los principales hoteles y alojamientos turísticos, en algunos comercios no es aceptado mientras que, en otros, el cambio es susceptible de manipulación engañosa."
+   },
+   {
+    "kind": "text",
+    "text": "Para evitar contratiempos, antes de viajar a Zimbabue se recomienda comprobar con el tour operador, la agencia de viajes o el hotel de alojamiento qué método de pago es el que se acepta."
+   },
+   {
+    "kind": "text",
+    "text": "Asimismo, se recomienda evitar manifestaciones, actos o concentraciones políticas, así como fotografiar a las fuerzas de policía o de seguridad. También está expresamente prohibido tomar fotografías de los edificios que albergan instituciones o autoridades públicas –como la Casa del Jefe del Estado o los ministerios. Ante la duda de si se trata o no de un edificio oficial, es mejor abstenerse de hacer la fotografía."
+   },
+   {
+    "kind": "text",
+    "text": "Podrá encontrar información actualizada en la página web de la Embajada, así como en las cuentas de Twitter (@EmbEspZimbabwe) y Facebook (@Embajada de España en Zimbabue). En caso de emergencia consular, el teléfono de la Embajada está disponible las 24 horas del día y es (+263) 772 436 620."
+   },
+   {
+    "kind": "text",
+    "text": "Igualmente, antes de viajar a Zimbabue se recomienda registrarse en el “Registro de Viajeros” de la página web del Ministerio de Asuntos Exteriores, Unión Europea y Cooperación. También es recomendable ponerse en contacto con la Embajada de España en Harare (emb. harare@maec.es), con objeto de informar sobre las fechas e itinerario previsto, y facilitar un teléfono de contacto."
+   },
+   {
+    "kind": "text",
+    "text": "\"Franja de Kaprivi\": Se advierte a los viajeros que decidan cruzar por esta zona fronteriza entre Zimbabue, Zambia, Botsuana y Namibia que se informen previamente de los requisitos requeridos para evitar problemas de acceso."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Las condiciones del sistema público de salud están muy deterioradas tanto por la carencia de medios como de personal cualificado. La atención médica y hospitalaria sólo es recomendable para dolencias menores; para el resto de los casos es preferible acudir a una clínica privada (como Trauma Center de Harare)."
+   },
+   {
+    "kind": "text",
+    "text": "La atención médica privada se paga por adelantado. Por eso, se recomienda llevar dinero en efectivo (dólares americanos) en previsión de que no acepten tarjetas internacionales de crédito/débito. Para evitar sorpresas, se recomienda viajar con un seguro médico de amplia cobertura que incluya traslado de emergencia a otro país (Sudáfrica, en principio)."
+   },
+   {
+    "kind": "text",
+    "text": "Aunque el agua oficialmente es potable, se recomienda beber agua embotellada y evitar el agua del grifo."
+   },
+   {
+    "kind": "text",
+    "text": "Como señalado más arriba, en época de lluvias (de noviembre a abril), puede haber malaria en zonas de baja altitud (por debajo de los 1.200 mts.) como Bulawayo, Victoria Falls, Kariba o Hwange. Durante todo el año existe riesgo en el valle del río Zambeze."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, se recomienda consultar los servicios de Sanidad Exterior de la respectiva Comunidad Autónoma, así como la página web del Ministerio de Sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "También puede visitarse la correspondiente página web sobre Zimbabue de la Organización Internacional de la Salud."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Ninguna. Sin embargo, todas las personas que viajen desde alguno de los países con riesgo de transmisión de la fiebre amarilla –excepto si se trata de bebés de menos de un año--, deberán presentar el certificado de vacunación correspondiente."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Cólera (vacuna oral), tifus, tétanos-difteria y hepatitis A. La prescripción de estas vacunas deberá realizarse de forma personalizada en cualquiera de los Centros de Vacunación Internacional autorizados en España. Se recomienda consultar los servicios de Sanidad Exterior de la respectiva Comunidad Autónoma, así como la página web del Ministerio de Sanidad."
+   }
+  ]
+ }
+}

@@ -1,0 +1,294 @@
+{
+ "iso": "LC",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over arriving from countries with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Santa+Luc%C3%ADa",
+  "updated": "2026-12-14",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Seguridad: La cuestión de la seguridad en Santa Lucía ha llegado a ser un problema en los últimos años."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda adoptar medidas de precaución, dado el incremento de los pequeños hurtos en zonas turísticas, así como de las agresiones sexuales y atracos en zonas de poco tránsito."
+   },
+   {
+    "kind": "text",
+    "text": "Visados de turismo: Los nacionales de Estados miembros de la Unión Europea no requieren visado para estancias como turistas inferiores a tres meses."
+   },
+   {
+    "kind": "text",
+    "text": "Fiebre amarilla: Tenga en cuenta que las autoridades de Santa Lucía podrían exigirle el certificado de vacunación para entrar en el país si Ud. ha estado en un país con riesgo de transmisión de fiebre amarilla."
+   },
+   {
+    "kind": "text",
+    "text": "Dengue, chikungunya y zika: Ha aumentado la incidencia de las infecciones por los virus del dengue, el chikungunya y el zika, sobre todo durante los meses de más calor y lluvias, en gran parte de los países americanos. Normalmente, no son enfermedades mortales, aunque implican riesgos diversos, en especial para personas con su sistema inmunológico debilitado, embarazadas, niños o ancianos."
+   },
+   {
+    "kind": "text",
+    "text": "En este país incide especialmente en época de lluvias (junio a diciembre)."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, recomendamos consultar la web de la OMS y la página de Sanidad Exterior del Ministerio de Sanidad, Servicios Sociales e Igualdad y que se tengan en cuenta medidas de prevención y autoprotección, tales como:"
+   },
+   {
+    "kind": "item",
+    "text": "Utilizar camisas de manga larga y pantalones largos."
+   },
+   {
+    "kind": "item",
+    "text": "Utilizar repelentes de insectos"
+   },
+   {
+    "kind": "item",
+    "text": "Evitar lugares y horarios propensos a la proliferación de mosquitos en la medida de lo posible"
+   },
+   {
+    "kind": "item",
+    "text": "Tapar todo recipiente en el que se almacene agua y botellas de refrescos"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda a todos los españoles que sigan cumpliendo las ordenanzas y recomendaciones difundidas por el Gobierno de Santa Lucía."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de emergencia médica o circunstancia excepcional, se ruega que se pongan en contacto con la Embajada en Puerto España en los siguientes teléfonos:"
+   },
+   {
+    "kind": "text",
+    "text": "Centralita: (+1 868) 625 79 38/ 622 11 51/ 628 25 60"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono móvil de emergencia consular 24 horas: (+1 868) 780 26 79"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda leer atentamente el apartado \"Seguridad\"."
+   },
+   {
+    "kind": "text",
+    "text": "Según la normativa de Santa Lucía, así como de otros Estados caribeños, está totalmente prohibida la importación o el uso de ropa de camuflaje ya sea de naturaleza militar o simplemente ropa de uso informal. La no observación de esta norma lleva aparejada considerables multas así como la confiscación de las prendas."
+   },
+   {
+    "kind": "text",
+    "text": "Se informa que todos los navegantes deberán de reportarse ante el Controller del puerto de arribada el mismo día de la llegada. El incumplimiento de esta norma lleva aparejada una multa."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se advierte sobre la necesidad de viajar provisto de un seguro de atención médica válido con la cobertura más amplia posible, que cubra todas las incidencias posibles, muy particularmente una eventual repatriación médica y la repatriación del cuerpo en caso de fallecimiento."
+   },
+   {
+    "kind": "text",
+    "text": "Fiebre amarilla: Tenga en cuenta que las autoridades de Santa Lucía podrían exigirle el certificado de vacunación para entrar en el país si Ud. ha estado en un país con riesgo de transmisión de fiebre amarilla."
+   },
+   {
+    "kind": "text",
+    "text": "Los centros hospitalarios de la isla ofrecen atenciones sanitarias básicas. En caso de enfermedades o accidentes graves será necesario ser evacuado a países con mejor dotación de servicios sanitarios (Martinica, territorio dependiente de Francia, es el lugar más cercano)."
+   },
+   {
+    "kind": "text",
+    "text": "En general, las condiciones sanitarias públicas son normales tendiendo a bajas. El nivel de higiene y limpieza en las poblaciones es correcto en los barrios más acomodados pero en el resto, el clima y los malos hábitos de arrojar basuras, unidos a la falta de reciclaje de residuos, plantean peor panorama."
+   },
+   {
+    "kind": "text",
+    "text": "El agua es potable, aunque muy tratada y con mucha cal y cloro según los barrios, por lo que es recomendable la utilización de agua mineral embotellada para mayor tranquilidad."
+   },
+   {
+    "kind": "heading",
+    "text": "Centros médicos y hospitalarios de Santa Lucía"
+   },
+   {
+    "kind": "item",
+    "text": "Tapion Hospital: Dirección: Tapion Rd, Santa Lucía. Abierto 24 horas. Teléfono: +1 758-459-2000"
+   },
+   {
+    "kind": "item",
+    "text": "St. Judes Hospital: Dirección: Micoud Hwy, Banse, Santa Lucía. Abierto 24 horas"
+   },
+   {
+    "kind": "item",
+    "text": "Teléfono: +1 758-459-6700."
+   },
+   {
+    "kind": "item",
+    "text": "Dennery Hospital: Dirección: Santa Lucía. Teléfono: +1 758-453-3310"
+   },
+   {
+    "kind": "item",
+    "text": "Ti Rocher Health Centre: Dirección: Santa Lucía. Teléfono: +1 758-452-3529"
+   },
+   {
+    "kind": "item",
+    "text": "Soufrière Hospital: Dirección: W Quinlan St, Santa Lucía. Teléfono: +1 758-459-5130"
+   },
+   {
+    "kind": "item",
+    "text": "OKEU Hospital: Dirección: Castries, Santa Lucía. Teléfono: +1758- 727-4068"
+   },
+   {
+    "kind": "item",
+    "text": "Gros Islet Polyclinic: Dirección: Gros Islet, Santa Lucía. Horario: Cierra a las 0:00. Teléfono: +1 758-450-9661"
+   },
+   {
+    "kind": "item",
+    "text": "National Mental Wellness Centre: Dirección: Millenium Hwy, Castries, Santa Lucía. Teléfono: +1 758-452-7393"
+   },
+   {
+    "kind": "item",
+    "text": "Medical Center: Dirección: tapion, Santa Lucía. Horario: Cierra a las 16:00"
+   },
+   {
+    "kind": "item",
+    "text": "Teléfono: +1 758-459-2640"
+   },
+   {
+    "kind": "item",
+    "text": "Get Well Medical Centre: Dirección: Vieux Fort/Laborie Hwy, Vieux Fort, Saint Lucia"
+   },
+   {
+    "kind": "item",
+    "text": "Grande Riviere Health Centre: Dirección: Grand Riviere, Gros Islet, Santa Lucía. Horario: Cierra a las 16:00. Teléfono: +1 758-450-1651"
+   },
+   {
+    "kind": "item",
+    "text": "Castries Health Center: Dirección: Castries, Santa Lucía"
+   },
+   {
+    "kind": "item",
+    "text": "Etangs Health Center: Dirección: Saint, Fond Doux, Santa Lucía"
+   },
+   {
+    "kind": "item",
+    "text": "St Jude Hospital: Ubicado en: George Odlum National Stadium"
+   },
+   {
+    "kind": "item",
+    "text": "St. Anthony Medical Center: Dirección: Clarke Lane Clarke St, Vieux Fort, Santa Lucía. Horario: Cierra a las 17:30. Teléfono: +1 758-454-404"
+   },
+   {
+    "kind": "item",
+    "text": "Babonneau Health Centre: Dirección: Babonneau, Santa Lucía. Teléfono: +1 758-450-5858"
+   },
+   {
+    "kind": "item",
+    "text": "Laborie Wellness Centre: Dirección: La Croix Rd, Laborie, Santa Lucía"
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte esta página del Ministerio de Sanidad, sobre sanidad en el exterior."
+   },
+   {
+    "kind": "text",
+    "text": "Como es tradicional en la temporada de lluvias, se suele registrar un aumento de casos de dengue en Santa Lucía durante los meses de verano. Los síntomas de la enfermedad son: vómitos, cansancio, hemorragias, dolores de cabeza, resfriado común, gastroenteritis, dolores de espalda, fiebre alta y dolor de ojos."
+   },
+   {
+    "kind": "text",
+    "text": "La abundancia de mosquitos dado el clima tropical aconseja el uso diario de repelentes (en el mercado local se puede adquirir Odomos en crema o en spray), especialmente al atardecer, y fumigar las viviendas periódicamente. A partir de junio aumentan los casos de dengue en el país con la ayuda de las condiciones meteorológicas de la temporada de lluvias entre junio y diciembre."
+   },
+   {
+    "kind": "text",
+    "text": "Igualmente, por picadura de mosquito se transmite el virus del chikungunya, por lo que se aconseja extremar las precauciones. La mayoría de las personas a quienes ha picado el mosquito infectado con el chikungunya (CHIKV) suelen desarrollar los síntomas tras un periodo de 3 a 7 días de incubación. Tales síntomas pueden incluir cansancio, fiebres altas (39º), fuerte dolor de las articulaciones y de los músculos, dolor de cabeza, sarpullidos en las extremidades, náuseas."
+   },
+   {
+    "kind": "text",
+    "text": "Todo el Caribe está potencialmente expuesto a la infección por virus del Zika, que es transmitido por el mismo tipo de mosquito, habiéndose detectado casos de infección por Zika en Trinidad y Tobago. Los síntomas más comunes del zika son similares a los del dengue o chikungunya, e incluyen fiebre leve y exantema (erupción en la piel o sarpullido). Suele acompañarse de conjuntivitis, dolor muscular o en las articulaciones, con un malestar general que comienza entre 2 y 7 días después de la picadura de un mosquito infectado. Una de cada cuatro personas infectadas desarrolla los síntomas de la enfermedad y en quienes los desarrollan, la enfermedad es usualmente leve y puede durar de entre 2 y 7 días."
+   },
+   {
+    "kind": "text",
+    "text": "Puede encontrar más información en el siguiente enlace."
+   },
+   {
+    "kind": "text",
+    "text": "Como medidas preventivas, se recomienda:"
+   },
+   {
+    "kind": "item",
+    "text": "Cubrir la piel expuesta con camisas de manga larga, pantalones y sombreros"
+   },
+   {
+    "kind": "item",
+    "text": "Usar repelentes recomendados por las autoridades de salud y aplicar como indica las etiquetas"
+   },
+   {
+    "kind": "item",
+    "text": "Dormir en lugares que estén protegidos con mosquiteros."
+   },
+   {
+    "kind": "text",
+    "text": "Vacunas: No se exige ninguna obligatoriamente aunque se recomienda contar con la vacuna contra la fiebre amarilla y la oportuna cartilla que así lo demuestre."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Se tomarán precauciones especiales con los viajeros procedentes de países en donde hayan aparecido brotes epidémicos."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Contar con la vacuna contra la fiebre amarilla facilita los viajes por esta parte del Caribe Oriental."
+   },
+   {
+    "kind": "text",
+    "text": "La red hospitalaria en Santa Lucía es realmente deficiente y ante cualquier cuestión grave, se hace necesaria la evacuación médica, siendo el sitio más cercano Martinica."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la siguiente página web del Ministerio de Sanidad."
+   }
+  ]
+ }
+}

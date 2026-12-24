@@ -1,0 +1,251 @@
+{
+ "iso": "GY",
+ "malaria": {
+  "year": 2020,
+  "before": false,
+  "quote": "Malaria risk due to P. vivax (32%), P. falciparum (34%) and mixed infections (9%) is high throughout the year in all parts of the interior. Risk is highest in regions 1, 7, 8 and parts of 9, and very low in regions 2, 3, 10 and parts of 6 with no risk in regions 4 and 5. WHO recommended prevention in risk areas: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": 4,
+  "advice": "yes",
+  "atRisk": true,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year and over arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 4 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: yes"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Guyana",
+  "updated": "2026-12-14",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Seguridad: se recomienda a los ciudadanos españoles que se encuentren en el país procurar no salir de noche a las zonas consideradas \"de riesgo\" y \"de riesgo medio\" y mantenerse en contacto con la Embajada. Durante el día, la situación es más tranquila, pero no por ello exenta de riesgos reales, especialmente en las zonas de riesgo que más abajo se detallan."
+   },
+   {
+    "kind": "text",
+    "text": "Visados de turismo: Los nacionales de Estados miembros de la Unión Europea no requieren visado para estancias como turistas inferiores a un mes (30 días)."
+   },
+   {
+    "kind": "text",
+    "text": "Fiebre amarilla: Tenga en cuenta que las autoridades de Guyana podrían exigirle el certificado de vacunación para entrar en el país si usted ha estado en un país con riesgo de transmisión de fiebre amarilla."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de emergencia médica o circunstancia excepcional, se ruega que se pongan en contacto con la Embajada en los siguientes teléfonos:"
+   },
+   {
+    "kind": "text",
+    "text": "Centralita: (+1 868) 625 79 38/ 622 11 51/ 628 25 60"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono móvil de emergencia consular 24 horas: (+1 868) 780 26 79"
+   },
+   {
+    "kind": "text",
+    "text": "Según la normativa de Guyana, así como de otros Estados caribeños, está totalmente prohibida la importación o el uso de ropa de camuflaje ya sea de naturaleza militar o simplemente ropa de uso informal. La no observación de esta norma lleva aparejada considerables multas así como la confiscación de las prendas."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Tenga en cuenta que las autoridades de Guyana podrían exigirle el certificado de vacunación para entrar en el país si ha estado en un país con riesgo de transmisión de fiebre amarilla."
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias en Guyana son deficientes en general, especialmente en las poblaciones pequeñas donde el agua no es potable. Se recomienda la utilización de agua mineral embotellada y evitar comprar alimentos en las calles. El agua mineral se puede adquirir en la mayoría de los establecimientos turísticos. Como medida de precaución fundamental hay que utilizar los servicios de los mejores hoteles y Restaurantes. El interior del país es selva virgen y se presta al ecoturismo, pero los servicios están muy poco desarrollados."
+   },
+   {
+    "kind": "text",
+    "text": "Como es tradicional en la temporada de lluvias, se suele registrar un aumento de casos de dengue en Guyana durante los meses de verano."
+   },
+   {
+    "kind": "text",
+    "text": "Los síntomas de la enfermedad son: vómitos, cansancio, hemorragias, dolores de cabeza, resfriado común, gastroenteritis, dolores de espalda, fiebre alta y dolor de ojos."
+   },
+   {
+    "kind": "text",
+    "text": "La abundancia de mosquitos dado el clima tropical aconseja el uso diario de repelentes (en el mercado local se puede adquirir Odomos en crema o en spray), especialmente al atardecer, y fumigar las viviendas periódicamente. A partir de junio aumentan los casos de dengue en el país con la ayuda de las condiciones meteorológicas de la temporada de lluvias entre junio y enero."
+   },
+   {
+    "kind": "text",
+    "text": "Igualmente, por picadura de mosquito se transmite el virus del chikungunya, por lo que se aconseja extremar las precauciones. La mayoría de las personas a quienes ha picado el mosquito infectado con el chikungunya suelen desarrollar los síntomas tras un periodo de 3 a 7 días de incubación. Tales síntomas pueden incluir cansancio, fiebres altas (39º), fuerte dolor de las articulaciones y de los músculos, dolor de cabeza, sarpullidos en las extremidades, náuseas... En algunos casos más extremos, dichos dolores de articulaciones pueden transformarse en crónicos, y requieren hasta un año de terapia antiinflamatoria."
+   },
+   {
+    "kind": "text",
+    "text": "Todo el Caribe está potencialmente expuesto a la infección por virus del zika, que es transmitido por el mismo tipo de mosquito. Los síntomas más comunes del zika son similares a los del dengue o chikungunya, e incluyen fiebre leve y exantema (erupción en la piel o sarpullido). Suele acompañarse de conjuntivitis, dolor muscular o en las articulaciones, con un malestar general que comienza entre 2 y 7 días después de la picadura de un mosquito infectado."
+   },
+   {
+    "kind": "text",
+    "text": "Como medidas preventivas, se recomienda:"
+   },
+   {
+    "kind": "item",
+    "text": "Cubrir la piel expuesta con camisas de manga larga, pantalones y sombreros"
+   },
+   {
+    "kind": "item",
+    "text": "Usar repelentes recomendados por las autoridades de salud y aplicar como indica las etiquetas"
+   },
+   {
+    "kind": "item",
+    "text": "Dormir en lugares que estén protegidos con mosquiteros."
+   },
+   {
+    "kind": "heading",
+    "text": "Centros médicos y hospitalarios de Guyana"
+   },
+   {
+    "kind": "item",
+    "text": "Public Hospital Suddie: Dirección: Guyana. Horario: Abierto 24 horas. Teléfono: +592 774 4227"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital público de Georgetown: Dirección: New Market St, Georgetown, Guyana. Horario: Abierto 24 horas. Teléfono: +592 227 8241"
+   },
+   {
+    "kind": "item",
+    "text": "Woodlands Hospital: Dirección: 110 Carmichael Street Carmichael St, Georgetown, Guyana. Horario: Abierto 24 horas. Teléfono: +592 227 0355."
+   },
+   {
+    "kind": "item",
+    "text": "St. Joseph Mercy Hospital: Dirección: Georgetown, Guyana. Teléfono: +592 227 2072"
+   },
+   {
+    "kind": "item",
+    "text": "Dr.Balwant Singh's Hospital: Dirección: 314 East St, Georgetown, Guyana. Horario: Abierto 24 horas. Teléfono: +592 226 4279"
+   },
+   {
+    "kind": "item",
+    "text": "New Amsterdam Hospital: Dirección: Nueva Ámsterdam, Guyana. Teléfono: +592 333 2381."
+   },
+   {
+    "kind": "item",
+    "text": "Davis Memorial Hospital: Dirección: 121 Durban St, Georgetown, Guyana. Horario: Abierto 24 horas. Teléfono: +592 225 9327"
+   },
+   {
+    "kind": "item",
+    "text": "Linden Hospital Complex: Dirección: Guyana. Horario: Abierto 24 horas. Teléfono: +592 444 6692"
+   },
+   {
+    "kind": "item",
+    "text": "UG Medical Center: Dirección: Guyana. Teléfono: +592 222 6006 ext. 2209"
+   },
+   {
+    "kind": "item",
+    "text": "Diamond Hospital: Dirección: Guyana. Teléfono: +592 265 4681."
+   },
+   {
+    "kind": "item",
+    "text": "East Bank Demerara Regional Hospital. Dirección: Guyana. Horario: Abierto 24 horas. Teléfono: +592 265 4681"
+   },
+   {
+    "kind": "item",
+    "text": "Kumaka District Hospital: Dirección: Guyana"
+   },
+   {
+    "kind": "item",
+    "text": "Allied Health Medical Lab And Clinic: Dirección: Lusignan, Guyana. Teléfono: +592 220 5888"
+   },
+   {
+    "kind": "item",
+    "text": "Greenwich Health Post: Hospital en Guyana. Dirección: Guyana."
+   },
+   {
+    "kind": "item",
+    "text": "West Demerara Regional Hospital: Dirección: Vreed en Hoop, Guyana. Teléfono: +592 254 8181"
+   },
+   {
+    "kind": "item",
+    "text": "Mibikuri Hospital: Dirección: Guyana. Horario: Cierra a las 18:00"
+   },
+   {
+    "kind": "item",
+    "text": "Georgetown Public Hospital Corporation: Dirección: New Market St, Georgetown, Guyana. Horario: Abierto 24 horas. Teléfono: +592 226 2110"
+   },
+   {
+    "kind": "item",
+    "text": "Kato Cottage Hospital: Hospital en Guyana. Dirección: Guyana"
+   },
+   {
+    "kind": "item",
+    "text": "Medical Arts Center: Dirección: Thomas St, Georgetown, Guyana. Horario: Abierto 24 horas. Teléfono: +592 225 7402"
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Fiebre amarilla."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: la OMS recomienda vacunarse contra la hepatitis A, la hepatitis B, la fiebre tifoidea, la antirrábica, la meningitis, la polio, el sarampión, las paperas y la rubeola, tétanos, difteria y tos ferina, rubeola, herpes Zóster, neumonía y la gripe."
+   },
+   {
+    "kind": "text",
+    "text": "Vacunas de viaje y consejos para Guyana."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la página web del Ministerio de Sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ]
+ }
+}

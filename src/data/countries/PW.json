@@ -1,0 +1,174 @@
+{
+ "iso": "PW",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2013,
+  "before": true,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Palaos",
+  "updated": "2024-07-04",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. LEA CON DETENIMIENTO ESTAS RECOMENDACIONES DE VIAJE"
+   },
+   {
+    "kind": "heading",
+    "text": "AUNQUE PALAOS SUFRE TIFONES CON POCA FRECUENCIA, SE RECOMIENDA ESTAR ATENTO A LAS CONDICIONES CLIMATOLÓGICAS."
+   },
+   {
+    "kind": "heading",
+    "text": "SE ACONSEJA INFORMARSE DEL TIEMPO EN PALAOS A TRAVÉS DEL US NAVY JOINT TYPHOON WARNING CENTER."
+   },
+   {
+    "kind": "text",
+    "text": "El mejor período para visitar a Palaos es de noviembre a abril. Son los mejores meses para el buceo, y también la temporada de mantarrayas. Desde que comenzó el fenómeno de El Niño en la década de 1990, Palaos ya no tiene una temporada de lluvias. Llueve cada pocos días durante todo el año durante un breve periodo y vuelve a despejarse a menos que haya una tormenta en la zona."
+   },
+   {
+    "kind": "text",
+    "text": "No se requiere visado para estancias de hasta 90 días."
+   },
+   {
+    "kind": "text",
+    "text": "Es obligatorio registrarse en un plazo de 72 horas o menos antes de la llegada. Una vez cumplimentado el formulario, recibirá un código QR en su correo electrónico. Se deberá presentar una copia impresa del formulario cumplimentado o del código QR único. Se requiere un formulario por familia o por viajero individual"
+   },
+   {
+    "kind": "text",
+    "text": "Se aconseja encarecidamente la contratación de un seguro médico de viaje lo más amplio posible, que incluya la repatriación médica."
+   },
+   {
+    "kind": "text",
+    "text": "Es necesario estar vacunado del cólera y fiebre amarilla para visitantes que procedan de países afectados."
+   },
+   {
+    "kind": "text",
+    "text": "Deben ser declaradas las cantidades de dinero mayores o iguales a 10.000 dólares estadounidenses al entrar y al salir del país."
+   },
+   {
+    "kind": "text",
+    "text": "Los cocodrilos de agua salada están presentes en ciertas zonas de palaos, por ello se aconseja informarse ante las autoridades locales antes de realizar cualquier actividad submarina en áreas de manglares."
+   },
+   {
+    "kind": "text",
+    "text": "No hay restricciones para el consumo de alcohol en lugares públicos, todos los restaurantes y hoteles sirven alcohol."
+   },
+   {
+    "kind": "text",
+    "text": "Nunca ha habido casos de Zika en Palau y no hay riesgo. Se han producido brotes de dengue cada pocos años."
+   },
+   {
+    "kind": "text",
+    "text": "Todos los viajeros internacionales que viajen a la República de Palaos están sujetos a los requisitos de entrada en vigor, de conformidad a con la política de entrada de pasajeros comerciales a palaos. Pra información completa consulte el enlace."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se aconseja encarecidamente la contratación de un seguro médico de viaje lo más amplio posible, que incluya la repatriación médica, dadas las dificultades que pueden surgir en caso de problemas serios de salud en lugares sin infraestructura sanitaria o necesidad de traslado urgente fuera del país."
+   },
+   {
+    "kind": "text",
+    "text": "El régimen de atención sanitaria de la Seguridad Social española no es aplicable en Palaos."
+   },
+   {
+    "kind": "text",
+    "text": "En principio, los establecimientos sanitarios en Palaos son adecuados para procedimientos rutinarios, pero adolecen de ciertas limitaciones que, en casos graves, pueden hacer necesaria una evacuación a Guam o Manila. Tanto los hospitales como los médicos requieren un pago inmediato de sus servicios."
+   },
+   {
+    "kind": "text",
+    "text": "El Hospital Nacional de Belau acepta pagos en efectivo y también tarjetas de crédito o débito. Sin embargo, las clínicas privadas solo aceptan pagos en efectivo."
+   },
+   {
+    "kind": "text",
+    "text": "Hay un hospital aceptable en Koror, que dispone de una cámara de descomprensión para submarinistas."
+   },
+   {
+    "kind": "text",
+    "text": "Hay farmacias con medicamentos de EE.UU."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de viajar con medicamentos, es necesario comprobar en la web del Ministerio de Salud de la República de Palaos que la medicación es legal y si existe alguna restricción en cuanto a la cantidad. Llevar consigo siempre el envase original de la medicación junto con la receta médica."
+   },
+   {
+    "kind": "text",
+    "text": "Se han detectado casos de dengue en Palaos."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la siguiente página web."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda leer las recomendaciones sanitarias del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Teléfono: +680 488 4224"
+   },
+   {
+    "kind": "item",
+    "text": "Correo electrónico: dot@palaunet.com"
+   },
+   {
+    "kind": "item",
+    "text": "Canal VHF: 16"
+   },
+   {
+    "kind": "item",
+    "text": "Horario: de lunes a viernes de 7:30 a 16:30"
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: Los viajeros que provengan de zonas infectadas por cólera y fiebre amarilla, deberán presentar un certificado internacional de vacunación."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ]
+ }
+}

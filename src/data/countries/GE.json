@@ -1,0 +1,161 @@
+{
+ "iso": "GE",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "Limited malaria risk due exclusively to P. vivax may exist locally from June through October in the eastern part of the country bordering Azerbaijan. No locally-acquired cases have been reported since 2010. WHO recommended prevention in risk areas: A",
+  "level": "bites",
+  "types": [
+   "A"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": "Proof of vaccination against poliomielytis required for travellers arriving from countries and territories with risk of poliovirus transmission. Travellers who are not vaccinated or are unable to present the vaccination certificate are offered oral polio vaccine at the border.",
+ "who": {
+  "status": "certified",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Georgia",
+  "updated": "2026-11-23",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "Antes de viajar a Georgia, se recomienda consultar las condiciones de entrada y estancia en el apartado correspondiente."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda viajar con precaución y abstenerse de hacerlo por determinadas zonas. Se desaconseja desplazarse a las regiones de Abjasia y Osetia del Sur, por motivos de seguridad. Es importante informarse previamente sobre los requisitos de cruce de fronteras."
+   },
+   {
+    "kind": "text",
+    "text": "Desde el 1 de enero de 2026, es obligatorio contratar un seguro de viaje que cubra gastos médicos y accidentes durante la estancia en Georgia, con una cobertura mínima de 30.000 GEL."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, ver: https://matsne.gov.ge/ka/document/view/6728816"
+   },
+   {
+    "kind": "text",
+    "text": "Asimismo, se recuerda que la gestación subrogada no está permitida ni amparada por la ley española y que utilizar otros países para evadir el cumplimiento de la ley española y el orden público español, no es legal. Por todo ello, la Embajada desaconseja firmemente contratar servicios de gestación subrogada en Georgia. Para más detalles, consulte el apartado “Otros”."
+   },
+   {
+    "kind": "heading",
+    "text": "Cruce de fronteras terrestres:"
+   },
+   {
+    "kind": "text",
+    "text": "Georgia limita con Armenia, Turquía, Rusia y Azerbaiyán. Cada frontera presenta características específicas:"
+   },
+   {
+    "kind": "text",
+    "text": "•Armenia (Sadakhlo-Bagratashen): Se permite cruzar en vehículo propio si el conductor es el titular; en caso contrario, se requiere una autorización notarial (“Power of Attorney”)."
+   },
+   {
+    "kind": "text",
+    "text": "•Turquía (Sarpi): Paso activo, pero con requisitos estrictos: solo pueden cruzar en vehículo quienes sean residentes legales en Georgia y propietarios del mismo. No se acepta autorización para conducir vehículos ajenos. Posibles incidencias si el pasaporte tiene sellos de entrada en Armenia."
+   },
+   {
+    "kind": "text",
+    "text": "•Azerbaiyán (Red Bridge): Las fronteras terrestres permanecen cerradas al turismo desde 2020. Solo se permite la entrada por vía aérea. El acceso está restringido a nacionales, residentes o personas con autorización expresa. Está prohibido entrar en Azerbaiyán si se ha visitado la región del Karabaj sin su consentimiento."
+   },
+   {
+    "kind": "text",
+    "text": "•Rusia (Verkhni Lars): Se desaconseja el cruce por motivos políticos, meteorológicos y de seguridad. Son frecuentes los deslizamientos de tierra y cierres prolongados por mal tiempo."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda consultar la normativa de entrada y llevar toda la documentación necesaria si se viaja en vehículo. Más información oficial sobre condiciones de entrada del Ministerio de Asuntos Exteriores georgiano en https://www.geoconsul.gov.ge/en."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Desde el 1 de enero de 2026, es obligatorio contratar un seguro de viaje que incluya cobertura para gastos médicos (con una cobertura mínima de 30.000 GEL)."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, ver https://matsne.gov.ge/ka/document/view/6728816"
+   },
+   {
+    "kind": "text",
+    "text": "La legislación georgiana establece controles estrictos sobre determinados medicamentos que contengan sustancias narcóticas o psicotrópicas. Su entrada en Georgia para uso personal está sujeta a requisitos específicos y puede requerir documentación médica y aduanera. El incumplimiento de estos requisitos puede dar lugar a sanciones, incluidas consecuencias penales."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de viajar, se recomienda comprobar si el medicamento está sujeto a restricciones y, en caso de duda, consultar con el Departamento de Aduanas (Customs Department) del Revenue Service de Georgia, indicando el nombre comercial, principio activo y dosis del medicamento. Consultas: info@rs.ge; tel. +995 32 2 299 299."
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias son limitadas fuera de Tbilisi, y los tratamientos médicos son de pago. Es imprescindible contratar un seguro médico internacional que cubra hospitalización, evacuación y repatriación, verificando que incluye a Georgia y actividades de riesgo (deportes de aventura, montaña, etc.)."
+   },
+   {
+    "kind": "text",
+    "text": "Entre los riesgos sanitarios destacan:"
+   },
+   {
+    "kind": "text",
+    "text": "•Rabia: presencia de perros callejeros, algunos infectados. Para estancias largas o en zonas rurales, se recomienda la vacunación preventiva."
+   },
+   {
+    "kind": "text",
+    "text": "•Tuberculosis: aún presente en algunas regiones, especialmente en colectivos vulnerables."
+   },
+   {
+    "kind": "text",
+    "text": "•Enfermedades transmitidas por alimentos y agua (hepatitis, fiebres tifoideas, infecciones gastrointestinales), se recomienda extremar la higiene de alimentos, especialmente en zonas rurales."
+   },
+   {
+    "kind": "text",
+    "text": "•Hepatitis C, VIH/SIDA y gripe aviar: aconsejable prudencia en tatuajes, piercings o prácticas médicas, y evitar mercados o granjas de aves."
+   },
+   {
+    "kind": "text",
+    "text": "•Serpientes venenosas: activas de primavera a otoño en áreas rurales y montañosas."
+   },
+   {
+    "kind": "text",
+    "text": "No se exige ninguna vacuna obligatoria para entrar en Georgia, pero se recomiendan las de tétanos, difteria, polio, hepatitis A y B, y en estancias prolongadas o contacto con animales, la rabia."
+   }
+  ],
+  "entry": []
+ }
+}

@@ -1,0 +1,188 @@
+{
+ "iso": "PT",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Portugal",
+  "updated": "2026-11-26",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A PORTUGAL. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "En relación con la atención en hospitales públicos, los ciudadanos españoles deberán viajar con la tarjeta sanitaria europea. La asistencia es gratuita mediante la presentación de la citada tarjeta en los hospitales del sistema público, el SNS."
+   },
+   {
+    "kind": "text",
+    "text": "Las Autoridades sanitarias de Madeira han informado de la existencia de casos de dengue en las islas. Si se viaja a Madeira, tome precauciones para evitar las picaduras de mosquito. Consulte con su médico en caso de tener alguno de los síntomas (fiebre alta, dolores musculares, dolores fuertes de cabeza, dolores en articulaciones) después de la estancia."
+   },
+   {
+    "kind": "heading",
+    "text": "Relación de Hospitales públicos y privados"
+   },
+   {
+    "kind": "heading",
+    "text": "Lisboa"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Santa Maria"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital São José"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Cruz Vermelha"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Cuf Descobertas"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Cuf Tejo"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Dos Lusiadas"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Da Luz"
+   },
+   {
+    "kind": "heading",
+    "text": "Oporto"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Da Prelada"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital de Santo António"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital de São João"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Privado da Boavista"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Pedro Hispano"
+   },
+   {
+    "kind": "heading",
+    "text": "Algarve"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Distrital De Faro"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Particular Do Algarve Alvor"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Privado Santa Maria De Faro"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital De São Camilo Em Portimão"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Particular Do Algarve Faro"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Particular De Loulé"
+   },
+   {
+    "kind": "heading",
+    "text": "Centro"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Da Universidade De Coimbra"
+   },
+   {
+    "kind": "heading",
+    "text": "Norte"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Da Señora Da Oliveira"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital De Santa Luzía De Viana Do Castelo"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Do Conde De Bertiandos"
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Ninguna"
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Ninguna"
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, puede consultar las recomendaciones del Ministerio de Sanidad en su página web."
+   }
+  ]
+ }
+}

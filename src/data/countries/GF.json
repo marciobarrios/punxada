@@ -1,0 +1,63 @@
+{
+ "iso": "GF",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "Malaria risk due to P. falciparum (~15%) and P. vivax (~85%) is high throughout the year in 9 municipalities of the territory bordering Brazil (Oiapoque river valley) and Suriname (Maroni river valley). In the other 13 municipalities, transmission risk is low or negligible. Multidrug-resistant P. falciparum has been reported in areas influenced by Brazilian migration. WHO recommended prevention in risk areas: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "all",
+  "ageMonths": 12,
+  "transitHours": null,
+  "advice": "yes",
+  "atRisk": true,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for all travellers aged 1 year or over. WHO vaccination recommendation: yes"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/french-guiana",
+  "areas": [
+   "Areas associated with gold mining, primarily the communes near the border with Brazil and Suriname, especially Régina and Saint-Georges-de-l’Oyapock; also, the communes of Kourou, Matoury, and Saint-Élie",
+   "No malaria transmission in coastal areas west of Kourou",
+   "No malaria transmission in Cayenne City (the capital)"
+  ],
+  "prophylaxis": [
+   "Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": null
+}

@@ -1,0 +1,309 @@
+{
+ "iso": "SI",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "tickEncephalitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda la vacunación de encefalitis por garrapatas en algunas zonas rurales del país, si van a visitar o trabajar en zonas boscosas, campos o pastos, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Eslovenia",
+  "updated": "2026-11-30",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Todo viajero debe estar en posesión de un documento de identidad vigente (DNI o pasaporte) durante toda la duración del viaje y, en el caso de los ciudadanos de países terceros residentes en España, deberán disponer también del permiso de residencia vigente."
+   },
+   {
+    "kind": "text",
+    "text": "Recuerde que, si ha denunciado su DNI o pasaporte por robo o pérdida, dicho documento quedará invalidado, por lo que no podrá viajar con él, aunque lo recupere con posterioridad a la denuncia."
+   },
+   {
+    "kind": "heading",
+    "text": "EN ESLOVENIA ES OBLIGATORIA LA ADQUISICIÓN DE VIÑETA PARA LA CIRCULACIÓN POR LAS AUTOPISTAS."
+   },
+   {
+    "kind": "text",
+    "text": "Ver información detallada en el apartado OTROS de las Recomendaciones de Viaje."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA contratar un seguro complementario lo más amplio posible ya que la Seguridad Social eslovena no cubre el 100% de los gastos médicos."
+   },
+   {
+    "kind": "text",
+    "text": "Es conveniente viajar provisto de la Tarjeta Sanitaria Europea para garantizar la asistencia sanitaria de urgencia en Eslovenia, país miembro de la Unión Europea. Para más información puede consultar el siguiente enlace."
+   },
+   {
+    "kind": "text",
+    "text": "La calidad de las prestaciones hospitalarias es buena."
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones higiénicas (agua, productos envasados, establecimientos de hostelería, medios de transporte, etc.) son buenas y equiparables a las de España."
+   },
+   {
+    "kind": "text",
+    "text": "Se aconseja tener cuidado en los bosques, si la permanencia en ellos es prolongada, debido a las enfermedades que puede trasmitir el parásito \"Ixodoidea\" (garrapata), el cual está extendido por toda Eslovenia, especialmente en el norte y nordeste del país. Existen repelentes especiales para la piel y la ropa así como la vacuna y el antídoto en caso de picaduras."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información sobre cuestiones sanitarias del país, visite las siguientes páginas Web:"
+   },
+   {
+    "kind": "text",
+    "text": "- Ministerio de Sanidad"
+   },
+   {
+    "kind": "text",
+    "text": "- Información sobre salud para turistas del Instituto de Salud Pública de Liubliana."
+   },
+   {
+    "kind": "text",
+    "text": "Los principales hospitales del país son los siguientes:"
+   },
+   {
+    "kind": "text",
+    "text": "- Centro Clínico Universitario Liubliana (Universitetni Klinicni Center Liubliana)"
+   },
+   {
+    "kind": "text",
+    "text": "Zaloška cesta 2, 1000 Liubliana"
+   },
+   {
+    "kind": "text",
+    "text": "Tel: (01) 522 50 50 (centralita)"
+   },
+   {
+    "kind": "text",
+    "text": "CUB (Centro de atención de emergencias) (01) 522 84 08/9"
+   },
+   {
+    "kind": "text",
+    "text": "Fax: (01) 522 24 82"
+   },
+   {
+    "kind": "text",
+    "text": "Página web"
+   },
+   {
+    "kind": "text",
+    "text": "- Centro Clínico Universitario Maribor (Univerzitetni klinični center Maribor)"
+   },
+   {
+    "kind": "text",
+    "text": "Ljubljanska ulica 5, 2000 Maribor"
+   },
+   {
+    "kind": "text",
+    "text": "Tel: (02) 32 11 000 (centralita)"
+   },
+   {
+    "kind": "text",
+    "text": "Fax: (05) 33 12 393"
+   },
+   {
+    "kind": "text",
+    "text": "Página web"
+   },
+   {
+    "kind": "text",
+    "text": "- Hospital General de Celje (Splosna Bolnisnica Celje)"
+   },
+   {
+    "kind": "text",
+    "text": "Oblakova ulica 5 3000 Celje"
+   },
+   {
+    "kind": "text",
+    "text": "Tel: (03) 423 30 00 (centralita)"
+   },
+   {
+    "kind": "text",
+    "text": "Fax: (03) 423 36 66"
+   },
+   {
+    "kind": "text",
+    "text": "Página web"
+   },
+   {
+    "kind": "text",
+    "text": "- Hospital General de Ptuj Dr. Jože Potrč (Splosna Bolnisnica Ptuj Jožeta Potrča )"
+   },
+   {
+    "kind": "text",
+    "text": "Potrceva cesta 23, 2250 Ptuj"
+   },
+   {
+    "kind": "text",
+    "text": "Tel: (02) 749 14 00 (centralita)"
+   },
+   {
+    "kind": "text",
+    "text": "Fax: (02) 749 16 30"
+   },
+   {
+    "kind": "text",
+    "text": "Página web"
+   },
+   {
+    "kind": "text",
+    "text": "- Hospital General de Murska Sobota (Splosna Bolnisnica Murska Sobota)"
+   },
+   {
+    "kind": "text",
+    "text": "Ulica dr. Vrbnjaka 6, 9000 Murska Sobota"
+   },
+   {
+    "kind": "text",
+    "text": "Tel: (02) 51 23 100 (centralita)"
+   },
+   {
+    "kind": "text",
+    "text": "Fax: (02) 52 11 007"
+   },
+   {
+    "kind": "text",
+    "text": "Página web"
+   },
+   {
+    "kind": "text",
+    "text": "- Hospital General de Izola (Splosna Bolnisnica Izola)"
+   },
+   {
+    "kind": "text",
+    "text": "Polje 40, 6310 Izola"
+   },
+   {
+    "kind": "text",
+    "text": "Tel: (05) 660 60 00 (centralita)"
+   },
+   {
+    "kind": "text",
+    "text": "Fax: (05) 660 63 05"
+   },
+   {
+    "kind": "text",
+    "text": "Página web"
+   },
+   {
+    "kind": "text",
+    "text": "- Centro Médico Barsos (Barsos-Mc, Zdravstvene Storitve d.o.o.)"
+   },
+   {
+    "kind": "text",
+    "text": "Gregorčičeva ulica 11, 1000 Liubliana"
+   },
+   {
+    "kind": "text",
+    "text": "Tel: (01) 242 07 00"
+   },
+   {
+    "kind": "text",
+    "text": "Fax: (01) 242 07 44"
+   },
+   {
+    "kind": "text",
+    "text": "Página Web"
+   },
+   {
+    "kind": "text",
+    "text": "- Medicinski center Liubliana, MCL (Zdravstveni zavod ZDRAVJE)"
+   },
+   {
+    "kind": "text",
+    "text": "Vilharjev podhod 1, 1000, Liubliana"
+   },
+   {
+    "kind": "text",
+    "text": "Tel: (01) 436 82 17"
+   },
+   {
+    "kind": "text",
+    "text": "Página web"
+   },
+   {
+    "kind": "text",
+    "text": "- Centro médico Medicina (MD Medicina Sanatorij Liubliana)"
+   },
+   {
+    "kind": "text",
+    "text": "Bohoričeva 5, 1000, Liubliana"
+   },
+   {
+    "kind": "text",
+    "text": "Tel: (01) 430 90 10"
+   },
+   {
+    "kind": "text",
+    "text": "Fax: (01) 430 90 12"
+   },
+   {
+    "kind": "text",
+    "text": "Página web"
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web"
+   }
+  ],
+  "entry": []
+ }
+}

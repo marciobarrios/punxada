@@ -1,0 +1,235 @@
+{
+ "iso": "BD",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "Malaria risk exists throughout the year with a peak during monsoon (May–October); transmission occurs only in 13 of 64 districts (both in rural and urban areas). The risk is high in Chittagong Hill Tracts (Bandarban, Rangamati, and Khagrachari), Chittogram, and Cox's Bazar districts. Low risk exists in the districts of Hobigonj, Kurigram, Moulvibazar, Mymensingh, Netrakona, Sherpur, Sunamgonj, and Sylhet. Most parts of the country, including Dhaka City, have no risk of malaria. WHO recommended prevention in risk areas: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": 0,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from countries with risk of yellow fever transmission, and for travellers having transited through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": "Proof of vaccination against poliomielytis requiered for arriving travellers under 5 years of age. Proof of vaccination against meningococcal meningitis and seasonal influenza required for departing travellers in the context of Hajj.",
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/bangladesh",
+  "areas": [
+   "Districts of Chittagong Hill Tract (Bandarban, Khagrachari, and Rangamati); and the following districts: Chattogram (Chittagong) and Cox’s Bazar (in Chattogram [Chittagong] Division); Mymensingh, Netrakona, and Sherpur (in Mymensingh Division); Kurigram (in Rangpur Division); Habiganj, Moulvibazar, Sunamganj, and Sylhet (in Sylhet Division)",
+   "No malaria transmission in Dhaka (the capital)"
+  ],
+  "prophylaxis": [
+   "Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "polio",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna a las personas no inmunizadas previamente y en viajes a zonas de prevalecía de esta enfermedad."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  },
+  {
+   "id": "japaneseEncephalitis",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda la vacunación de encefalitis japonesa en algunas zonas rurales del país, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  },
+  {
+   "id": "leishmaniasis",
+   "quote": "Leishmaniasis. Transmisión: La infección se transmite por la picadura de flebotomos hembras o moscas de la arena. También es posible la transmisión de persona a persona por sangre inyectada o jeringas y agujas contaminadas. Precauciones: Evitar las picaduras de flebotomos o moscas de la arena especialmente después de anochecer, usando repelentes y mosquiteras impregnadas de insecticidas. La picadura deja una papula roja sin inflamación."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Bangladesh",
+  "updated": "2025-06-27",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN Y ABSTENERSE DE"
+   },
+   {
+    "kind": "text",
+    "text": "HACERLO POR DETERMINADAS ZONAS (ver apartado zonas de riesgo). Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "heading",
+    "text": "Amenaza terrorista"
+   },
+   {
+    "kind": "text",
+    "text": "La amenaza terrorista contra intereses y ciudadanos extranjeros occidentales en Bangladés por parte de grupos fundamentalistas islámicos sigue presente en el país. Todos los ciudadanos, y aún más los viajeros extranjeros, deben reforzar sus medidas de seguridad, precaución y cautela, más aún en países como Bangladés, que ya ha sufrido la violencia terrorista contra ciudadanos extranjeros, que por sus características físicas resultan bien visibles en vías y lugares públicos."
+   },
+   {
+    "kind": "text",
+    "text": "Por ende, SE RECOMIENDA EXTREMAR LA PRECAUCIÓN DURANTE EL VIAJE, EN ESPECIAL FUERA DE LAS PRINCIPALES CIUDADES DEL PAÍS, EVITAR GRANDES AGLOMERACIONES Y NO TRASLADARSE A LAS ZONAS DE RIESGO (descritas en el apartado zonas de riesgo)."
+   },
+   {
+    "kind": "text",
+    "text": "Las fronteras terrestres con India se encuentran abiertas, pero las de Myanmar permanecen cerradas desde el 13 de marzo de 2022."
+   },
+   {
+    "kind": "heading",
+    "text": "Violencia política"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda evitar las manifestaciones o grandes aglomeraciones de personas."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda encarecidamente consultar el apartado “SEGURIDAD\" de estas recomendaciones de viaje y mantenerse informado en todo momento."
+   },
+   {
+    "kind": "heading",
+    "text": "TELÉFONO PARA EXTRANJEROS EN SITUACIÓN DE PELIGRO DE LA POLICÍA DE BANGLADÉS: +88 01700700700."
+   },
+   {
+    "kind": "heading",
+    "text": "Epidemia de Dengue en Bangladés"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda no bajar la guardia y extremar las medidas de protección y precaución para evitar el contagio de esta enfermedad, puesto que se ha experimentado un gran incremento en el número de casos en 2023 con 1.705 fallecidos,año con mayor mortandad desde que comenzaron a recopilarse datos en este país. En 2024 la cifra de fallecidos por dengue fue de 575 personas. Por ello, se puede afirmar que el riesgo de contraer enfermedades como el dengue o la chikungunya es siempre MUY elevado en Bangladés."
+   },
+   {
+    "kind": "heading",
+    "text": "Atención médica"
+   },
+   {
+    "kind": "text",
+    "text": "Algunos de los hospitales a los que puede dirigirse, son:"
+   },
+   {
+    "kind": "item",
+    "text": "Square Hospital (privado) en Dhaka (09610010616)"
+   },
+   {
+    "kind": "item",
+    "text": "Evercare Hospital (privado) en Bashundara, Dhaka (09666710678)"
+   },
+   {
+    "kind": "item",
+    "text": "United Hospital (público) 01914001234 en Dhaka"
+   },
+   {
+    "kind": "text",
+    "text": "Para más información relativa a la situación sanitaria en Bangladés, puede consultar la página web de la Organización Mundial de la Salud en Bangladesh."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "Epidemia de Dengue en Bangladés"
+   },
+   {
+    "kind": "text",
+    "text": "En 2023 se registró el peor brote de dengue de la serie histórica con más de 320.000 hospitalizaciones y 1.705 fallecidos. Aunque en años 2024 no se han repetido tales cifras, (En 2024 la cifra de fallecidos por dengue fue de 575 personas ) se recomienda extremar las medidas de protección y precaución para evitar el contagio: uso de repelentes, mosquiteras en las viviendas y hoteles y, preferiblemente, vestir ropa amplia y de colores claros. Se ruega extremar las medidas de protección y precaución."
+   },
+   {
+    "kind": "text",
+    "text": "Información adicional en la página web de la OMS."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "Fiebre amarilla obligatoria si viaja desde un país/región donde se hayan registrado casos de la enfermedad."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendables: fiebre tifoidea, hepatitis, antirrábica…"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda encarecidamente contratar antes del viaje un SEGURO DE ASISTENCIA MÉDICA LO MÁS AMPLIO POSIBLE, incluso con póliza de traslado a un centro médico en el extranjero por avión medicalizado en casos especialmente graves."
+   },
+   {
+    "kind": "text",
+    "text": "Efectivamente, para accidentes o enfermedades serias se recomienda salir del país y su tratamiento en centros médicos extranjeros. Los más próximos con hospitales de máximo nivel y con vuelos directos desde Dhaka son Bangkok, Kuala Lumpur o Singapur."
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones de los centros sanitarios públicos y privados en la capital son aceptables, aunque mejorables, siendo más precaria la red hospitalaria fuera de Dhaka. de Bangladés):"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital EVERCARE, en Dhaka: tel. 01714090000"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital UNITED, en Dhaka: tel. 01914001234"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital UNITED, en Chittagong (sólo para consultas externas): tel. 01914001210"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital SQUARE, en Dhaka tel. +09610010616"
+   },
+   {
+    "kind": "text",
+    "text": "Finalmente, y dada la incidencia de las picaduras de mosquitos, en caso de detectarse una fiebre elevada y continuada, se recomienda acudir a un centro médico lo antes posible para la realización de las pruebas de DENGUE, CHIKUNGUNYA, MALARIA/PALUDISMO o ZIKA, enfermedades que afectan tanto en las ciudades como en las zonas rurales."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web"
+   }
+  ],
+  "entry": []
+ }
+}

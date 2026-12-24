@@ -1,0 +1,191 @@
+{
+ "iso": "SY",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "Very limited malaria risk due exclusively to P. vivax may exist from May through October in foci along the northern border, especially in rural areas of El Hasaka Governorate. No indigenous cases have been reported since 2005, but the reporting system has been disrupted since 2010. WHO recommended prevention: none",
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": "meningococcal meningitis required for departing travellers [not specified whether this requirement applies in the context of Hajj].",
+ "who": {
+  "status": "zero",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Siria",
+  "updated": "2026-12-14",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "LA REGIÓN DE ORIENTE PRÓXIMO SE ENCUENTRA AFECTADA POR UN CONFLICTO DE ALCANCE REGIONAL."
+   },
+   {
+    "kind": "heading",
+    "text": "SE DESACONSEJA VIAJAR A SIRIA HASTA NUEVO AVISO."
+   },
+   {
+    "kind": "heading",
+    "text": "EL ESPACIO AÉREO SE ENCUENTRA ABIERTO."
+   },
+   {
+    "kind": "text",
+    "text": "En el contexto de la inestabilidad por el conflicto regional, los vuelos están sujetos a modificaciones sin previo aviso. Las fronteras terrestres se encuentran abiertas. Para los ciudadanos españoles que se encuentren en Siria que deseen salir del país, existen opciones de vuelos comerciales activos."
+   },
+   {
+    "kind": "text",
+    "text": "SE RUEGA ENCARECIDAMENTE SE MANTENGA UN ESTADO DE ALERTA PERMANENTE, SE SIGAN LAS RECOMENDACIONES E INSTRUCCIONES QUE PUEDAN CURSAR LAS AUTORIDADES LOCALES Y LA EMBAJADA, SE LIMITEN MOVIMIENTOS A LOS NECESARIOS, Y SE ESTE ATENTO A LAS COMUNICACIONES VIA X O BLUESKY. SE DESACONSEJA TOTALMENTE CUALQUIER DESPLAZAMIENTO AL SUR DEL PAIS Y A LAS ZONAS FRONTERIZAS."
+   },
+   {
+    "kind": "text",
+    "text": "La Embajada de España en Damasco reitera su recomendación a todos los españoles en Siria que mantengan un elevado nivel de alerta y prudencia."
+   },
+   {
+    "kind": "text",
+    "text": "El paso de Masnaa entre Siria y Líbano está abierto, aunque puede experimentar cierres temporales en función de las circunstancias."
+   },
+   {
+    "kind": "text",
+    "text": "Se ruega inscribirse en el Registro consular de la Embajada de España en Siria como transeúnte en el caso de ciudadanos no residentes."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda leer con atención el resto de estas recomendaciones de viaje y consultar para actualización la cuenta de la Embajada de España en Siria en la red X (@EmbEspSiria )."
+   },
+   {
+    "kind": "text",
+    "text": "Ante la situación actual de tensión regional, se recomiendan las siguientes consignas de seguridad a los ciudadanos/as españoles que se encuentren en Siria:"
+   },
+   {
+    "kind": "item",
+    "text": "Mantenerse informado acerca de la evolución de la situación."
+   },
+   {
+    "kind": "item",
+    "text": "Evitar los lugares donde se puedan producir aglomeraciones, manifestaciones y protestas."
+   },
+   {
+    "kind": "item",
+    "text": "Hallarse en todo momento debidamente documentado e informado."
+   },
+   {
+    "kind": "item",
+    "text": "Si sigue un tratamiento médico, proveerse de medicinas suficientes."
+   },
+   {
+    "kind": "item",
+    "text": "Llevar, si es posible, un teléfono móvil para realizar llamadas a familiares, la agencia de viajes contratada y a la Embajada de España en Siria."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "La red de hospitales sirios se ha visto seriamente afectada por el conflicto armado y el deterioro de la situación económica que atraviesa el país, no pudiéndose asegurar una atención médica adecuada."
+   },
+   {
+    "kind": "text",
+    "text": "Algunas enfermedades como la polio y el cólera han hecho de nuevo aparición en el país, de acuerdo a los informes de la OMS."
+   },
+   {
+    "kind": "text",
+    "text": "Para informaciones más detalladas se ruega consultar la información de la Organización Mundial de la Salud sobre Siria."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "Obligatorias: ninguna, salvo que se provenga de un país con epidemia oficialmente declarada."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Es absolutamente recomendable contratar un seguro médico internacional, y que cubra casos de emergencia. En caso de enfermedad grave o accidente, dada la precariedad de los servicios médicos locales, la evacuación del país puede resultar necesaria. El seguro médico debe cubrir durante el periodo de estancia, lesión o enfermedad repentina en el extranjero, emergencia y asistencia, repatriación del cadáver en caso de fallecimiento, responsabilidad civil, etc."
+   },
+   {
+    "kind": "text",
+    "text": "No existe convenio de prestación recíproca de servicios sanitarios para españoles. No se debe beber agua corriente (es fácil encontrarla embotellada)."
+   },
+   {
+    "kind": "text",
+    "text": "Principales hospitales:"
+   },
+   {
+    "kind": "text",
+    "text": "En Damasco"
+   },
+   {
+    "kind": "text",
+    "text": "•Hospital Al Shami - Muhajirin-Malki. Tlf: 00 963 11 373 49 60 Tlf: 00 963 11 373 50 90. Correo electrónico: rlogan@shamihospital.com"
+   },
+   {
+    "kind": "text",
+    "text": "•Hospital Dar Alshifaa - Adawi, calle Khalil Zerkli Tlf: 00 963 11 44 65 340"
+   },
+   {
+    "kind": "text",
+    "text": "•Hospital Alrazi - Autovía Mezzeh-Edificio 8. Tlf: 00 963 11 611 8445 info@alrazihospital."
+   },
+   {
+    "kind": "text",
+    "text": "En Alepo:"
+   },
+   {
+    "kind": "text",
+    "text": "•Hospital Al Martini - Frente al departamento de Inmigración y Pasaportes. Tlf: 00 963 21 22 63 456. info@hospital-martini.net"
+   },
+   {
+    "kind": "text",
+    "text": "•Hospital Alkhas - Furkan- calle AlNil. Tlf: 00 963 21 268 28 03"
+   },
+   {
+    "kind": "text",
+    "text": "•Hospital Altub Alarabi Aljirahi - Calle AlNil –dawar Almustashfa. Tlf: 00 963 21 32 00 268. Arabic.hospital@outlook.com"
+   }
+  ],
+  "entry": []
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "iso": "MA",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": "Proof of vaccination against poliomyelitis, documented in the International Certificate of Vaccination or Prophylaxis and certifying the administration of one dose of vaccine within the previous 12 months and at least 4 weeks prior to departure, for all travellers arriving from poliomyelitis-affected countries.",
+ "who": {
+  "status": "certified",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Marruecos",
+  "updated": "2026-12-03",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Lea con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "España dispone de Consulados Generales en Casablanca, Agadir, Nador, Larache, Rabat (que incluye Fez y Meknés), Tánger y Tetuán, además de Consulados Honorarios en Marrakech, Fez y Essaouira. Puede obtener más información a este respecto en este enlace"
+   },
+   {
+    "kind": "text",
+    "text": "En casos de emergencia grave fuera del horario de oficina, puede llamar al teléfono de emergencia del Consulado en cuya circunscripción se encuentre. Este teléfono es de uso exclusivo para ciudadanos españoles y está reservado para atender asuntos de especial gravedad (accidentes, desapariciones, peligro de muerte, etc.). Puede obtener los datos de contacto de cada Consulado en este enlace."
+   },
+   {
+    "kind": "text",
+    "text": "El acceso a las provincias afectadas por el seísmo de septiembre de 2023 (Al Houz y Taroudant) sigue siendo difícil y las condiciones de habitabilidad y servicios en estas zonas montañosas sufren todavía las consecuencias del terremoto, por lo que se desaconseja a los viajeros españoles que se desplacen a las mismas, incluso si el objetivo es proporcionar algún tipo de ayuda humanitaria. En caso de prever un viaje a las regiones próximas a las provincias citadas, se recomienda a los viajeros que se mantengan informados sobre la situación en el lugar de destino."
+   },
+   {
+    "kind": "text",
+    "text": "Se recuerda a las personas y entidades que, principalmente por motivos de ayuda al desarrollo, deseen atravesar el territorio marroquí con destino a un tercer país/es, que es conveniente que consulten las recomendaciones de viaje del país/es al que se dirijan. No se recomienda el tránsito por vía terrestre a Mauritania desde Marruecos."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda el escrupuloso cumplimiento de la normativa marroquí. Asimismo, en el caso de las caravanas humanitarias, se recomienda consultar las recomendaciones recogidas a ese respecto en la página web de la AECID en Marruecos."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias en Marruecos son, en general, aceptables. En las principales ciudades se puede recurrir, en caso de necesidad, a clínicas privadas donde hay buenos profesionales formados con frecuencia en España o Francia. Sin embargo, en ciudades de menor población y, en general, en el medio rural, las instalaciones sanitarias son de un nivel muy inferior, poco dotadas y con personal auxiliar poco cualificado. Sólo se recurrirá a la hospitalización en caso de extrema urgencia, siendo preferible, tras el consejo facultativo oportuno, el regreso al lugar de origen."
+   },
+   {
+    "kind": "text",
+    "text": "Conviene extremar las medidas de higiene, prestando atención a la comida (lavando bien las frutas por ejemplo), bebida (agua embotellada fuera de las grandes ciudades) y alojamiento; los puestos ambulantes donde se sirven comidas y aquellos situados al borde de las carreteras no son recomendables. En verano es preferible evitar el consumo de ensaladas y, en prevención de desarreglos intestinales, viajar provisto de pastillas antidiarreicas."
+   },
+   {
+    "kind": "text",
+    "text": "Para mayor información sobre cuestiones sanitarias, puede consultar la web del Ministerio de Sanidad y la protección social marroquí, así como la de la Organización Mundial de la salud."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Ninguna."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ]
+ }
+}

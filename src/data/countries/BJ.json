@@ -1,0 +1,191 @@
+{
+ "iso": "BJ",
+ "malaria": {
+  "year": 2020,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": true
+ },
+ "yellowFever": {
+  "entry": "all",
+  "ageMonths": 9,
+  "transitHours": null,
+  "advice": "yes",
+  "atRisk": true,
+  "year": 2020,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for all travellers aged 9 months or over. WHO vaccination recommendation: yes"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/benin",
+  "areas": [
+   "All"
+  ],
+  "prophylaxis": [
+   "Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "polio",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna a las personas no inmunizadas previamente y en viajes a zonas de prevalecía de esta enfermedad."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "schistosomiasis",
+   "quote": "Esquistosomiasis: Se adquiere por contacto con agua dulce que contiene larvas que penetran en la piel. Riesgo para el viajero: al nadar, lavar, vadear en aguas dulces contaminadas. Precauciones: Evitar el contacto directo con agua dulce potencialmente contaminada. En caso de exposición accidental, secar enérgicamente la piel."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Ben%C3%ADn",
+  "updated": "2026-05-12",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "EN ESTOS MOMENTOS, HAY ALGUNAS ZONAS DE BENÍN, EN CONCRETO LA MITAD NORTE DEL PAÍS, A LAS QUE SE RECOMIENDA NO VIAJAR."
+   },
+   {
+    "kind": "text",
+    "text": "En el norte del país, particularmente en las zonas fronterizas con Burkina Faso y Níger, se vienen produciendo atentados terroristas con relativa frecuencia en los últimos años."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de que viaje a Benín, se recomienda que se inscriba en el Registro de Viajeros del Ministerio de Asuntos Exteriores, Unión Europea y Cooperación, observar estas Recomendaciones de Viaje y mantenerse en contacto con el Consulado General de España en Lagos (Nigeria), competente para Benín en el plano consular."
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono de emergencia del Consulado General de España en Lagos: +234 (0) 80 33 60 16 58."
+   },
+   {
+    "kind": "text",
+    "text": "Rogamos tengan en cuenta que se trata de un teléfono de emergencia, operativo las 24 horas del día, pero exclusivamente para atender asuntos urgentes y de gravedad que afecten a personas de nacionalidad española."
+   },
+   {
+    "kind": "text",
+    "text": "En Cotonou existe un Consulado Honorario de España. Los teléfonos son: 21 339 219, 21 339 220 y 21 337 726."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias en Benín no son equiparables a las de los países europeos, por lo que se recomienda viajar a Benín con un seguro médico en vigor lo más amplio posible, que cubra posibles problemas de salud y necesidades de repatriación médica."
+   },
+   {
+    "kind": "text",
+    "text": "Además de la vacuna obligatoria contra la fiebre amarilla (se requiere presentar cartilla de vacunación internacional a la entrada del país a todos los viajeros mayores de 1 año de edad y a los que hayan transitado por un aeropuerto de un país con riesgo de transmisión de la fiebre amarilla), se recomienda viajar vacunado de hepatitis A y B, tétanos, fiebre tifoidea y meningitis."
+   },
+   {
+    "kind": "text",
+    "text": "El riesgo de contraer paludismo (malaria) es alto, por lo que se recomienda comenzar el tratamiento antipalúdico (profilaxis) antes del viaje, así como llevar siempre repelente de insectos."
+   },
+   {
+    "kind": "text",
+    "text": "El agua de los grifos no es potable. Se recomienda tomar agua embotellada, aunque los casos de adulteración son frecuentes, así como evitar hielo en las bebidas."
+   },
+   {
+    "kind": "text",
+    "text": "El número de enfermedades transmitidas por el agua es elevado, por lo que no es recomendable bañarse en lagunas o ríos o caminar descalzo por el agua."
+   },
+   {
+    "kind": "text",
+    "text": "No es aconsejable comer en puestos callejeros."
+   },
+   {
+    "kind": "text",
+    "text": "El alto número de casos de personas infectadas por el VIH/SIDA (en Benín la mayor parte de los enfermos lo han contraído mediante relaciones sexuales y transfusiones de sangre) y el de Hepatitis B hace recomendable tomar las medidas de precaución oportunas y únicamente optar por una transfusión en casos de extrema necesidad."
+   },
+   {
+    "kind": "text",
+    "text": "Se han registrado casos de fiebre lassa en Benín, transmitida por ratas. Como medidas de prevención se recomienda extremar las medidas de higiene, incrementar las precauciones en el manejo de alimentos, y evitar el contacto con otros enfermos."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de enfermedad grave, se recomienda la hospitalización fuera del país (Europa), dadas las precarias condiciones sanitarias de Benín."
+   },
+   {
+    "kind": "text",
+    "text": "Principales hospitales en Cotonú:"
+   },
+   {
+    "kind": "item",
+    "text": "Clinique Atinkanmey: Missebo 24h/24: 0121312276 / 0121312283. Urgence Cardiaque, 0165035941 / 0163100181"
+   },
+   {
+    "kind": "item",
+    "text": "Clinique Pediatrique Akpakpa: Akpakpa, 0121335084"
+   },
+   {
+    "kind": "item",
+    "text": "Cinique Internationale de Cotonou Aupiais (CICA): Cadjehoun en Facede de L´entree Cote Gbegamey du College Père Aupiais. 0121307886 / 0160732424"
+   },
+   {
+    "kind": "item",
+    "text": "Clinique Mahouna en Patte d'Oie, Tel. 0121301435 / 0195425450"
+   },
+   {
+    "kind": "item",
+    "text": "Clinique Louis Pasteur: Porto-Novo, 0120212222"
+   },
+   {
+    "kind": "text",
+    "text": "La Embajada de España en Nigeria, acreditada en Benín, no asume, en ningún caso, ninguna responsabilidad en relación a los servicios prestados en los hospitales y centros referenciados."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, puede consultar las siguientes páginas web:"
+   },
+   {
+    "kind": "item",
+    "text": "Ministerio de Sanidad - Situación sanitaria por países"
+   },
+   {
+    "kind": "item",
+    "text": "WHO - Benín"
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Se requiere presentar cartilla de vacunación internacional a la entrada del país a todos los viajeros mayores de 1 año de edad y a los que hayan transitado por un aeropuerto de un país con riesgo de transmisión de la fiebre amarilla. Para más información, consulte el apartado “Sanidad\" de estas recomendaciones de viaje."
+   }
+  ]
+ }
+}

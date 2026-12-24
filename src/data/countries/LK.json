@@ -1,0 +1,145 @@
+{
+ "iso": "LK",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "certified",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "polio",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna a las personas no inmunizadas previamente y en viajes a zonas de prevalecía de esta enfermedad."
+  },
+  {
+   "id": "japaneseEncephalitis",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda la vacunación de encefalitis japonesa en algunas zonas rurales del país, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Sri+Lanka",
+  "updated": "2026-06-18",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Desde el 25 de mayo de 2026, los viajeros españoles pueden obtener un visado gratuito de turista (Electronic Travel Authorization-ETA) a través de la siguiente página web. Dicho visado de doble entrada permite una estancia total máxima de 30 días de duración."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda a todos los españoles que se encuentren en el país o vayan a viajar próximamente al país que sigan en todo momento las instrucciones de las autoridades locales y estén atentos a las actualizaciones en el país que la Embajada publica en sus redes sociales (Twitter, Instagram y Facebook)."
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono de emergencia consular: + 91 98101 74160 (limitado exclusivamente a ciudadanos españoles que requieran protección consular inmediata por causa grave, tales como fallecimiento, accidente, detención, robo con violencia, etc.)."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Aunque se ha experimentado un aumento en la higiene y el acceso a centros sanitarios en los centros turísticos, las condiciones sanitarias por lo general siguen siendo deficientes en el país. Se recomienda no consumir bebidas o alimentos no envasados fuera de los hoteles turísticos. Se recomienda encarecidmente contar con un seguro médico de cobertura internacional, que incluya repatriación e incluso el traslado a España del cadáver, en caso de fallecimiento, así como el traslado en avión medicalizado en caso de accidentes graves. Hay que tener en cuenta que estas situaciones en ausencia de seguro pueden requerir un gran desembolso del ciudadano, y que el Estado no se hace responsable de la falta de seguro."
+   },
+   {
+    "kind": "text",
+    "text": "Son comunes los casos de dengue. Evite la exposición a mosquitos. Las autoridades esrilanquesas han alertado de un aumento significativo de los casos de dengue debido a las condiciones meteorológicas de las últimas semanas, especialmente en el distrito de Colombo. Se recomienda a los españoles que se encuentren en las zonas afectadas que estén atentos a las informaciones e indicaciones de las autoridades locales."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de enfermedad o problemas médicos se puede acudir al siguiente hospital:"
+   },
+   {
+    "kind": "item",
+    "text": "National Hospital Colombo: Regent Street, Colombo 01000. Teléfono: (+94) 112 69 11 11."
+   },
+   {
+    "kind": "item",
+    "text": "Nawaloka Hospital: 23, Sri Sugathodaya Mawatha, Colombo 2. Teléfono: (+94) 112 32 50 20."
+   },
+   {
+    "kind": "item",
+    "text": "Asiri Central Hospital: 114, Norris Canal Rd, Colombo 10. Teléfonos: +94-11-4665500; +94-11-4524400."
+   },
+   {
+    "kind": "item",
+    "text": "Durdans Hospital: 3 Alfred Pl, Colombo 03. Teléfono:: +94-11-2140000."
+   },
+   {
+    "kind": "item",
+    "text": "Lanka Hospitals: 578, Elvitigala Mawatha, Narahenpita, Colombo 05. Teléfonos: +94-11-5530000; +94-11-5430000; +94-11-5431088; +94-72-7111088."
+   },
+   {
+    "kind": "item",
+    "text": "General Hospital (National Hospital). Teléfonos: +94-11-2691111; +94-11-2693510."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Obligatorias: Se exige vacuna contra la fiebre amarilla a los viajeros procedentes de áreas afectadas."
+   },
+   {
+    "kind": "text",
+    "text": "Para vacunas recomendadas, consulte la siguiente página web del Ministerio de Sanidad."
+   }
+  ]
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "iso": "GH",
+ "malaria": {
+  "year": 2019,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": true
+ },
+ "yellowFever": {
+  "entry": "all",
+  "ageMonths": 9,
+  "transitHours": null,
+  "advice": "yes",
+  "atRisk": true,
+  "year": 2019,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for all travellers aged 9 months or over. WHO vaccination recommendation: yes"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "polio",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna a las personas no inmunizadas previamente y en viajes a zonas de prevalecía de esta enfermedad."
+  },
+  {
+   "id": "meningitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta recomendada si va a mantener un contacto estrecho con la población, en lugares masificados donde se producen aglomeraciones, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "schistosomiasis",
+   "quote": "Esquistosomiasis: Se adquiere por contacto con agua dulce que contiene larvas que penetran en la piel. Riesgo para el viajero: al nadar, lavar, vadear en aguas dulces contaminadas. Precauciones: Evitar el contacto directo con agua dulce potencialmente contaminada. En caso de exposición accidental, secar enérgicamente la piel."
+  },
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Ghana",
+  "updated": "2026-12-11",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "Aunque Ghana es un país relativamente seguro, se recomienda VIAJAR CON PRECAUCIÓN Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS DEL NORTE DEL PAÍS. Se sugiere estar atentos a las informaciones y leer todas las recomendaciones de viaje."
+   },
+   {
+    "kind": "heading",
+    "text": "Documentación y visados"
+   },
+   {
+    "kind": "text",
+    "text": "Para entrar en Ghana se exige pasaporte con una vigencia mínima de 6 meses para toda la duración del viaje y contar con un visado válido y en vigor, independientemente del tipo de pasaporte. Se recomienda contar con un seguro de viaje. (Ver apartado DOCUMENTACIÓN Y VISADOS)."
+   },
+   {
+    "kind": "text",
+    "text": "Se exige también presentar el certificado de vacunación contra la fiebre amarilla, emitido al menos 10 días antes del viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Desde noviembre de 2026, se exige a todos los pasajeros que entren en Ghana rellenar una declaración de estado de salud, cumplimentada en línea un máximo de 48h antes del viaje a través del siguiente enlace: Ghana Health Declaration."
+   },
+   {
+    "kind": "heading",
+    "text": "Seguridad y criminalidad"
+   },
+   {
+    "kind": "text",
+    "text": "Dada la amenaza terrorista en la zona fronteriza con Burkina Faso y el norte de Togo, así como los ocasionales enfrentamientos inter-tribales, se desaconsejan los desplazamientos al municipio de Bawku y al norte de la región Upper East Region."
+   },
+   {
+    "kind": "text",
+    "text": "En general, no son infrecuentes los robos y atracos, incluso a mano armada, especialmente en las zonas más frecuentadas por los turistas. También es habitual el bloqueo de carreteras secundarias, por lo que se desaconseja su utilización. Además, SE DESACONSEJA TOTALMENTE VIAJAR DE NOCHE, dado el mal estado de carreteras y vehículos en general, así como la falta de iluminación. Son frecuentes los accidentes de tráfico con resultado de muerte. (Ver apartado SEGURIDAD)."
+   },
+   {
+    "kind": "heading",
+    "text": "Sanidad"
+   },
+   {
+    "kind": "text",
+    "text": "Para entrar en Ghana es obligatoria la vacuna contra la fiebre amarilla emitido un mínimo de 10 días antes de la entrada en el país. Se aconseja asimismo la vacuna contra fiebre tifoidea, tétanos, difteria, Hepatitis A y B, meningitis, cólera y COVID-19."
+   },
+   {
+    "kind": "text",
+    "text": "Desde noviembre de 2026, se exige también cumplimentar una declaración de salud un máximo de 48h antes de la entrada en Ghana, usando el siguiente enlace: Ghana Health Declaration."
+   },
+   {
+    "kind": "text",
+    "text": "Además de algún brote de dengue puntual, sigue activo el brote de cólera que se declaró agosto de 2024. Ante esta situación, se recomienda consumir exclusivamente agua embotellada y evitar tanto el agua del grifo como la vendida en bolsas de plástico. Es fundamental proteger los alimentos de las moscas, lavar cuidadosamente frutas y verduras, y asegurarse de que los alimentos estén bien cocinados."
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias del país son generalmente deficientes y existen varias enfermedades endémicas y de fácil transmisión (malaria, esquistosomiasis, cólera…). Se recomienda extremar la precaución y adoptar medidas de higiene, lavarse frecuentemente las manos y vigilar el consumo de alimentos frescos y seguir en todo momento las indicaciones de las autoridades locales y acudir a un centro médico en caso de presentar síntomas. (Ver apartado SANIDAD)."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se subraya la conveniencia de contratar un seguro médico, cuya cobertura sea lo más amplia posible e incluya la repatriación en caso de accidente, enfermedad o deceso."
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias son generalmente deficientes y alejadas de los estándares europeos. Deben tenerse en cuenta los riesgos de todo tipo, como infecciones en establecimientos sanitarios rurales y de pequeñas localidades."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "Los viajeros de más de 9 meses de edad deben estar vacunados contra la fiebre amarilla al menos 10 días antes de la entrada en Ghana y no más de 10 años antes. Asimismo, se recomiendan las vacunas de fiebre tifoidea, tétanos, difteria, Hepatitis A y B, meningitis, cólera y COVID-19. En caso de no poder ser vacunado por razones de salud, se deberá mostrar un certificado de exención elaborado por un médico. Pida cita al centro de vacunación internacional más cercano de su domicilio con suficiente antelación (Ministerio de Sanidad - Áreas - Sanidad Exterior - Centros de Vacunación Internacional)."
+   },
+   {
+    "kind": "heading",
+    "text": "Enfermedades"
+   },
+   {
+    "kind": "text",
+    "text": "Ghana es zona endémica de malaria, incluido el tipo de malaria resistente (plasmodium falciparum). Se recomienda consultar con su centro de vacunación internacional para obtener información acerca de las medidas profilácticas a tener en cuenta durante el viaje. En todo caso, se aconseja adoptar medidas preventivas contra las picaduras de mosquitos a través del uso de repelentes, mosquiteras y ropa que cubra las extremidades, especialmente al amanecer y atardecer."
+   },
+   {
+    "kind": "text",
+    "text": "También es endémica la esquistosomiasis, transmitida por unos gusanos parásitos presentes en el agua dulce. Se recomienda, por tanto, evitar el baño y cualquier otra actividad doméstica o lúdica en lagos y ríos."
+   },
+   {
+    "kind": "text",
+    "text": "Desde agosto de 2024, Ghana tiene un brote activo de cólera en gran parte del país (Greater Accra, Central, Western, Eastern, Ashanti). Ante esta situación, se recomienda extremar las medidas de higiene, consumir exclusivamente agua embotellada y evitar tanto el agua del grifo como la vendida en bolsas de plástico. Es fundamental proteger los alimentos de las moscas, lavar cuidadosamente frutas y verduras antes de su consumo, y asegurarse de que los alimentos estén bien cocinados."
+   },
+   {
+    "kind": "text",
+    "text": "Existe el riesgo de infección de dengue, enfermedad transmitida por la picadura de mosquito infectado, y de algunos brotes puntuales."
+   },
+   {
+    "kind": "heading",
+    "text": "Red sanitaria"
+   },
+   {
+    "kind": "text",
+    "text": "Es recomendable contar con un botiquín básico, pues si bien existe suministro abundante de fármacos, éste no es regular. En Accra no hay problema para encontrar los medicamentos más comunes, aunque es posible que su origen no sea europeo. Fuera de la capital, el suministro puede ser más problemático."
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias son generalmente deficientes y alejadas de los estándares europeos, especialmente en las zonas rurales. Así, se recomienda mantener una higiene adecuada, lavarse frecuentemente las manos, beber sólo agua embotellada y evitar verduras y frutas si no se han lavado previamente con producto desinfectante."
+   },
+   {
+    "kind": "text",
+    "text": "En general, la calidad de la red sanitaria presenta grandes deficiencias en cuanto a medios y personal sanitario. Es particularmente grave la falta de ambulancias para atender a emergencias. Es por ello que se recomienda encarecidamente que las personas que sufran alguna enfermedad conozcan de antemano a dónde acudir en caso de emergencia."
+   },
+   {
+    "kind": "text",
+    "text": "En la capital, Accra, existen diversos hospitales y clínicas. Los hospitales estatales de Korle Bu y 37 Military Hospital cuentan con servicios de urgencias, pero las condiciones distan mucho de ser equiparables al sistema sanitario español. Únicamente atienden bajo pago adelantado de los tratamientos requeridos. Los centros privados de referencia, como el Nyaho Medical Centre, el Bank Hospital, el University of Ghana Medical Centre o el Lister Hospital, cuentan con mejores medios, pero en ningún caso comparables a los españoles. En el resto del país, la infraestructura sanitaria es precaria."
+   },
+   {
+    "kind": "text",
+    "text": "Para los casos graves, la mejor decisión sigue siendo la repatriación inmediata. A todos los viajeros a Ghana se recomienda encarecidamente viajar con un seguro médico que cubra una inmediata evacuación en caso de emergencia."
+   },
+   {
+    "kind": "text",
+    "text": "Cabe mencionar los servicios prestados por la compañía alemana West African Rescue, que cuenta con sus propias ambulancias, se encarga de concertar citas con especialistas de confianza y, llegado el caso, de organizar una evacuación a Europa desde cualquier punto del país con el envío de ambulancias. Para acceder a estos servicios se exige la inscripción como miembro y el correspondiente abono de la cuota de socio."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Los viajeros de más de 9 meses de edad deben estar vacunados contra la fiebre amarilla al menos 10 días antes de la entrada en Ghana y no más de 10 años antes. Asimismo, se recomiendan las vacunas de fiebre tifoidea, tétanos, difteria, Hepatitis A y B, meningitis, cólera y COVID-19. Se recomienda hacer la profilaxis contra la malaria."
+   },
+   {
+    "kind": "text",
+    "text": "Desde noviembre de 2026, se exige también cumplimentar una declaración de salud un máximo de 48h antes de la entrada en Ghana, usando el siguiente enlace: Ghana Health Declaration."
+   }
+  ]
+ }
+}

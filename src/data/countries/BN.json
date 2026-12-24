@@ -1,0 +1,129 @@
+{
+ "iso": "BN",
+ "malaria": {
+  "year": 2019,
+  "before": false,
+  "quote": "Human P. knowlesi infection has been reported. WHO recommended prevention: B",
+  "level": "medication",
+  "types": [
+   "B"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2019,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": "Polio vaccination is required for travellers arriving from polio-affected countries (polio-exporting countries).",
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Brun%C3%A9i",
+  "updated": "2026-04-21",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Se sugiere leer con atención el resto de las recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Brunei Darussalam es un país musulmán de perfil social conservador. Tras la entrada en vigor el día 3 de abril de 2019 del nuevo Código Penal de Brunei, se han endurecido notablemente las penas por delitos que en España no tienen esa consideración. Antes de viajar a Brunei se recomienda de manera especial familiarizarse con las leyes y las costumbres locales para evitar eventuales circunstancias problemáticas."
+   },
+   {
+    "kind": "text",
+    "text": "El Código Penal inspirado en la Sharia se aplica en general tanto a musulmanes como a no musulmanes, con independencia de su nacionalidad. Aunque algunas secciones de dicho Código son de aplicación exclusiva a musulmanes."
+   },
+   {
+    "kind": "text",
+    "text": "Es útil recordar que en Brunei no están permitidas ofensas escritas en redes sociales o proferidas verbalmente contra el Jefe del Estado, miembros de la Familia Real, la Sharia o el Islam lo que conlleva responsabilidad penal."
+   },
+   {
+    "kind": "text",
+    "text": "El consumo público o la venta de comida, bebida o tabaco durante las horas de ayuno en el mes de Ramadán conlleva responsabilidad penal."
+   },
+   {
+    "kind": "text",
+    "text": "La homosexualidad está prohibida y duramente penada en Brunei. Se recomienda reserva en cuanto a expresiones de sentimientos en público ya sean homo o heterosexuales. La prostitución y la pornografía están castigadas con penas de cárcel así como las relaciones extramatrimoniales."
+   },
+   {
+    "kind": "text",
+    "text": "Brunei, al igual que otros países de la zona, tiene establecida la pena de muerte por tráfico de drogas. En cuanto a la posesión y consumo de drogas, el nuevo Código Penal contempla diversas posibilidades de penas todas ellas severas pecuniarias, físicas, prisión y, dependiendo de la cantidad de droga incautada, incluso pena de muerte."
+   },
+   {
+    "kind": "text",
+    "text": "El juego es ilegal en Brunei por lo que su vulneración implica responsabilidad penal."
+   },
+   {
+    "kind": "text",
+    "text": "La venta legal de alcohol está prohibida en el Sultanato. A los visitantes no musulmanes mayores de 17 años se les permite acceder al país con 12 latas de cerveza y dos botellas de alcohol equivalentes a dos litros para consumo personal (Web Aeropuerto de Brunei, sección aduanas). Cualquier otro intento de adquirir alcohol en el país podría ser considerado un delito."
+   },
+   {
+    "kind": "text",
+    "text": "La importación de armas de fuego y munición está prohibida. La posesión ilegal de armas de fuego y explosivos lleva aparejado duras penas de cárcel, incluida la pena capital."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Brunei es un país que no plantea riesgos sanitarios de importancia para turistas o residentes extranjeros."
+   },
+   {
+    "kind": "text",
+    "text": "Se subraya la conveniencia de contratar un seguro de viaje lo más amplio posible. Antes de viajar se recomienda consultar las páginas web del Ministerio de Sanidad y Política Social y de la Organización Mundial de la Salud (OMS)."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda especial precaución con los alimentos frescos y el agua, principal vía de transmisión de enfermedades en climas tropicales. Los servicios médicos y hospitalarios del país son, en general, adecuados o buenos."
+   },
+   {
+    "kind": "text",
+    "text": "No está permitida la entrada a Brunei de personas portadoras del VIH/SIDA afectadas por restricciones como las que estas autoridades imponen a los viajeros con enfermedades infecciosas. El Ministerio de Sanidad de Brunei requiere a todos los viajeros que entran en el país a rellenar una Tarjeta de Declaración Sanitaria que se entrega en el punto de entrada. Los viajeros pueden ser sujetos a pruebas médicas e incluso ser sometidos a cuarentena en caso de que estén infectados o se sospeche que lo puedan estar de algunas de las enfermedades infecciosas o si han estado recientemente en contacto con alguna persona infectada."
+   },
+   {
+    "kind": "text",
+    "text": "La red sanitaria tanto pública como privada es amplia y de calidad. El centro médico de referencia es el “Raja Isteri Pengiran Anak Saleha Hospital\" (RIPAS Hospital), así como el hospital de Tutong ubicado en dicho distrito y el Jerudong Park Medical Center, este último a unos 20 minutos de la capital. Vid teléfonos al final de esta nota."
+   },
+   {
+    "kind": "text",
+    "text": "Las enfermedades infecciosas prevalentes en Brunei son, en este orden: la varicela, la gastroenteritis, algunas enfermedades de transmisión sexual (gonorrea y clamidia) y tuberculosis. También hay que tener en cuenta el dengue, la fiebre tifoidea y la malaria. Organización Mundial de la Salud (OMS)."
+   }
+  ],
+  "entry": []
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "iso": "BA",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Bosnia+y+Herzegovina",
+  "updated": "2026-12-23",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "Se recomienda precaución ante los hurtos en las zonas más turísticas del país. En general, la situación de seguridad en Bosnia y Herzegovina es buena, no obstante, SE RECOMIENDA tener precaución en las zonas turísticas principalmente de Sarajevo y Mostar ante el riesgo de hurtos, incluyendo Medjugorje (localidad cercana a Mostar) por ser lugar de grandes aglomeraciones. En todo caso se sugiere no caminar por sitios apartados o poco transitados."
+   },
+   {
+    "kind": "text",
+    "text": "Se desaconseja abandonar los caminos principales en el campo a causa de la posible presencia de minas. En determinadas partes del país siguen existiendo zonas sin desminar por lo que SE DESACONSEJA abandonar las vías principales. Algunas de las poblaciones en las que todavía existen un número considerable de minas son Doboj, Teslić, Maglaj, Usora, Zavidovići, Gornji Vakuf, Sanski Most, Velika Kladuša, Travnik e Ilijaš"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda llevar en todo momento consigo el número de teléfono de emergencia consular de la Embajada de España +387 62 505 182; desde un teléfono en Bosnia y Herzegovina: 062 505 182. El teléfono de la policía es el 122; el de ambulancias es el 124 y el de bomberos es el 123."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda contratar un seguro médico que cubra los gastos de hospitalización por accidente o enfermedad repentina, así como la repatriación en avión medicalizado."
+   },
+   {
+    "kind": "text",
+    "text": "Las instalaciones médicas fuera de Sarajevo suelen ser deficientes. Se aconseja traer consigo las medicinas que el viajero necesite en España. Si se trata de medicamentos que exigen receta médica, se recomienda traer también la receta médica correspondiente. Los principales centros sanitarios de Bosnia y Herzegovina son los siguientes:"
+   },
+   {
+    "kind": "heading",
+    "text": "Sarajevo"
+   },
+   {
+    "kind": "text",
+    "text": "Urgencias Sarajevo"
+   },
+   {
+    "kind": "text",
+    "text": "Hospital General “Prim. Dr. Abdulah Nakas\""
+   },
+   {
+    "kind": "text",
+    "text": "Hospital Kosevo (Centro Clínico Universitario de Sarajevo)"
+   },
+   {
+    "kind": "text",
+    "text": "Departamento VIP: +387 (0) 33 298342 (de lunes a viernes de 8 a 15 h)"
+   },
+   {
+    "kind": "text",
+    "text": "Policlínica Dr. Al Tawil"
+   },
+   {
+    "kind": "heading",
+    "text": "Banja Luka"
+   },
+   {
+    "kind": "text",
+    "text": "Centro Clínico Universitario de la República Srpska (UKC RS)"
+   },
+   {
+    "kind": "heading",
+    "text": "Mostar"
+   },
+   {
+    "kind": "text",
+    "text": "Hospital Clinico Universario de Mostar (SKB Mostar)"
+   },
+   {
+    "kind": "text",
+    "text": "Hospital Cantonal «Dr. Safet Mujić»"
+   },
+   {
+    "kind": "heading",
+    "text": "Tuzla"
+   },
+   {
+    "kind": "text",
+    "text": "Centro Clínico Universitario de Tuzla"
+   },
+   {
+    "kind": "heading",
+    "text": "Zenica"
+   },
+   {
+    "kind": "text",
+    "text": "Hospital Cantonal de Zenica"
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web"
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Obligatorias: Ninguna."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: Hepatitis A y B; Tifoideas."
+   }
+  ]
+ }
+}

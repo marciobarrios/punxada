@@ -1,0 +1,119 @@
+{
+ "iso": "LV",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "tickEncephalitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda la vacunación de encefalitis por garrapatas en algunas zonas rurales del país, si van a visitar o trabajar en zonas boscosas, campos o pastos, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Letonia",
+  "updated": "2026-12-23",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "Atención sanitaria"
+   },
+   {
+    "kind": "text",
+    "text": "La atención médica y hospitalaria pública es de nivel medio, aunque la falta de recursos hace que su nivel de calidad y prestaciones no sean del mismo nivel que en España. La prestación de servicios sanitarios no es gratuita, aunque se cuente con la Tarjeta Sanitaria Europea. En caso de emergencia puede llamar al 112."
+   },
+   {
+    "kind": "heading",
+    "text": "Los principales hospitales públicos son:"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Clínico Universitario Paula Stradina: Pilsonu iela 13, Riga, +371 67069280. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Clínico Austrumu: Hipokrata iela 2, Riga, tel. +371 67000610, urgencias 24h +371 67041000, 67041001. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Clínico Universitario Infantil: Vienibas gatve 45, Riga, tel. +371 80708866. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Instituto Estomatológico Stradins: Dzirciema iela, Riga, +371 67455586. Página web"
+   },
+   {
+    "kind": "heading",
+    "text": "Otras vacunas"
+   },
+   {
+    "kind": "item",
+    "text": "Obligatorias: ninguna."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Hepatitis A y B, para estancias superiores a 24 horas. Difteria, tuberculosis, especialmente para niños, y también para adultos en casos de estancia superiores a 3 meses."
+   },
+   {
+    "kind": "item",
+    "text": "Específicas: Al ser un país con una considerable superficie forestal, las infecciones transmitidas por vectores tales como las garrapatas son comunes. La encefalitis causada por garrapatas es especialmente agresiva en Letonia, por lo que es recomendable vacunarse contra esta enfermedad, sobre todo aquellos que se propongan practicar senderismo o cualquier otra actividad de contacto con la naturaleza."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, puede consultar el apartado correspondiente a Letonia en la página web de Sanidad Exterior, así como la página web de la Organización Mundial de la Salud."
+   }
+  ],
+  "entry": []
+ }
+}

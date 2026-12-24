@@ -1,0 +1,254 @@
+{
+ "iso": "NZ",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Nueva+Zelanda",
+  "updated": "2026-03-17",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "Interrupciones de las conexiones aéreas debido a la situación en Oriente Medio"
+   },
+   {
+    "kind": "text",
+    "text": "Debido a la situación de seguridad y el cierre del espacio aéreo en oriente Medio se recomienda:"
+   },
+   {
+    "kind": "text",
+    "text": "1.- Ponerse en contacto directo con su compañía aérea para seguir sus consejos y prever un eventual cambio de vuelo:"
+   },
+   {
+    "kind": "text",
+    "text": "Emirates Airways"
+   },
+   {
+    "kind": "text",
+    "text": "Qatar Airways"
+   },
+   {
+    "kind": "text",
+    "text": "Air New Zealand"
+   },
+   {
+    "kind": "text",
+    "text": "Qantas"
+   },
+   {
+    "kind": "text",
+    "text": "2.- En caso de haber comprado el pasaje a una agencia de turismo o disponer de un seguro de vuelo, contactar con la agencia de turismo o compañía aseguradora"
+   },
+   {
+    "kind": "text",
+    "text": "3.- Inscribirse en el registro de viajeros del Ministerio de Asuntos Exteriores, Unión Europea y Cooperación: Acceda al Registro de viajeros"
+   },
+   {
+    "kind": "text",
+    "text": "En el supuesto de que el visado neozelandés o el NZeTA (New Zealand electronic Travel Authority) vaya a vencer:"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda notificar al Departamento de Inmigración de Nueva Zelanda la situación en la que se encuentra cuando su visado se encuentre próximo a vencer."
+   },
+   {
+    "kind": "text",
+    "text": "Oriente Medio: Consejos para los titulares de visado por tiempo limitado neozelandés afectados por las interrupciones de vuelos: Inmigración Nueva Zelanda."
+   },
+   {
+    "kind": "text",
+    "text": "Contacto telefónico con los servicios de inmigración neozelandeses: Contacto."
+   },
+   {
+    "kind": "heading",
+    "text": "Excursiones por la montaña y trekking de alta montaña:"
+   },
+   {
+    "kind": "text",
+    "text": "Debido a los accidentes de montaña registrados en Nueva Zelanda, muchos de ellos causados por cambios climatológicos imprevistos, falta de señal en los teléfonos móviles o desorientación, se recomienda encarecidamente llevar un sistema de baliza que permita enviar una señal de socorro a los servicios de emergencia de Nueva Zelanda en caso de accidente o desubicación. Estas balizas se adquieren en tiendas de montañismo en todo el país."
+   },
+   {
+    "kind": "text",
+    "text": "También se recomienda llevar ropa de montañismo dotada de reflectores tipo RECCO para ser localizados por los servicios de emergencia de Nueva Zelanda en el supuesto de no poder pulsar el botón de emergencia de la baliza de posicionamiento."
+   },
+   {
+    "kind": "text",
+    "text": "Notificar a familiares o amigos el plan de excursión dando detalles sobre la hora prevista de salida y llegada y la ruta a seguir."
+   },
+   {
+    "kind": "heading",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Nueva Zelanda tiene sus fronteras abiertas a los visitantes españoles para estancias de menos de 90 días. No se requiere prueba de vacunación para entrar en el país. Deben cumplirse los requisitos migratorios que se pueden consultar en la sección “documentación y visados\". Los titulares de visados pueden tener algún requisito especial, que conviene consulten en la web indicada. Se recomienda la lectura de los detalles concretos en la siguiente página web."
+   },
+   {
+    "kind": "text",
+    "text": "El atentado terrorista en Christchurch del 15 de marzo de 2019 fue un episodio aislado, habiendo descendido las autoridades locales el nivel de alerta de \"medio\" a “bajo\" siendo no obstante éste un nivel donde un ataque terrorista es “una posibilidad realista\" según las citadas fuentes. Las autoridades competentes mantienen mayor presencia policial en las calles y, en ocasiones, hay controles adicionales de seguridad en los aeropuertos. Se recomienda atender en todo momento las indicaciones de las autoridades y se insiste en la importancia de inscribirse en el Registro de viajeros y seguir las indicaciones que la Embajada pueda enviar en caso de emergencia a través, prioritariamente, de las cuentas en Instagram @embespwellington y X @EmbajadaEspNZ de esta Embajada."
+   },
+   {
+    "kind": "text",
+    "text": "El estado de la red viaria y su señalización, la conducción por la izquierda y las frecuentes alertas meteorológicas desaconsejan los viajes en coche para aquellas personas que no estén familiarizadas con el país, sus carreteras y la forma de conducir. Son frecuentes las inundaciones, los desprendimientos, los cortes y las obras y los accidentes, en ocasiones fatales. Especialmente en la Isla Sur, pero también en la Norte, hay que extremar las precauciones en los desplazamientos por carretera en situaciones de mal tiempo. Si a pesar de todo el viajero tiene la intención de conducir en el país, se aconseja que tramite en España un permiso de conducir internacional. También hay constancia de algunos robos de coches alquilados por turistas y de sus pertenencias, incluida la documentación. En el caso de alquilar un vehículo, no es aconsejable dejar nunca la documentación ni ninguna pertenencia en su interior."
+   },
+   {
+    "kind": "text",
+    "text": "La delincuencia, como en toda gran ciudad existe, aunque no sea un gran problema, especialmente en ciudades como Auckland, Christchurch o Wellington. Se aconseja precaución especialmente en las zonas de ambiente nocturno."
+   },
+   {
+    "kind": "text",
+    "text": "En gran parte de Nueva Zelanda el riesgo de terremotos, temporales y lluvias torrenciales, erupciones volcánicas y tsunamis es constante y al tratarse de una eventualidad especialmente imprevisible, se recomienda tomar precauciones al respecto (ver apartado titulado “Desastres naturales\")."
+   },
+   {
+    "kind": "text",
+    "text": "Nueva Zelanda mantiene una política de control aduanero sumamente estricta bajo el argumento de proteger su ecosistema.. En consecuencia, está absolutamente prohibido el ingreso de frutas, verduras y alimentos frescos, miel, embutidos y productos animales en general. Los medicamentos también están restringidos. El material deportivo, calzado y cualquier objeto que pudiera haber estado en contacto con vegetación o con un ecosistema extraño y que no esté limpio y sin resto alguno de barro o tierra puede ser decomisado y destruido en frontera a costa del turista. El incumplimiento de las normas aduaneras es sancionado con dureza. Se recomienda leer con atención las normas al respecto y se insta a seguirlas escrupulosamente en todo momento, especialmente en la llegada al país, en el siguiente enlace."
+   },
+   {
+    "kind": "text",
+    "text": "De viajar con medicamentos en el equipaje o cualquier sustancia que pueda ser considerada un estupefaciente, se aconseja declararlo en aduana y justificar la necesidad de su consumo con un certificado médico. Todo el equipaje se escanea al entrar al país y lo mismo ocurre con la paquetería que se envía por correo o mensajería. Los medicamentos enviados por estos últimos procedimientos son aprehendidos y el destinatario sancionado."
+   },
+   {
+    "kind": "text",
+    "text": "Consulte el apartado “restricciones aduaneras\" para información sobre limitación importaciones a tabaco y alcohol."
+   },
+   {
+    "kind": "text",
+    "text": "La ley de Aduanas (Customs and Excise Act 2018) incluye además la posibilidad de que los servicios de aduana puedan exigir a los viajeros que faciliten las contraseñas de sus ordenadores personales y otros equipos electrónicos, en el caso de que sea necesario para la prevención o persecución de un delito. El negarse a facilitar dicha información puede suponer la imposición de multas de hasta 5.000 dólares neozelandeses. La ley puede consultarse en el siguiente link."
+   },
+   {
+    "kind": "text",
+    "text": "La declaración de viaje previa que todo viajero debe realizar antes de iniciar viaje a Nueva Zelanda sustituye actualmente al formulario impreso que los viajeros tenían que presentar a su llegada al país. Se recomienda leer con atención las preguntas y responderlas con precisión."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "Seguro de viaje"
+   },
+   {
+    "kind": "text",
+    "text": "La asistencia médica para extranjeros no es gratuita. En caso de emergencias e intervenciones costosas, se suele pedir al paciente el depósito o pago de una cantidad previamente. Según el tipo de atención que se requiera, podría ser necesaria la evacuación a Australia."
+   },
+   {
+    "kind": "text",
+    "text": "Por ello, y también por la distancia con España, que hace que el tipo y número de emergencias sea potencialmente mayor y más grave, se recomienda siempre contratar un seguro de viaje con la cobertura lo más amplia posible, que incluya tanto la atención médica como los gastos de repatriación y otras incidencias que puedan suceder."
+   },
+   {
+    "kind": "text",
+    "text": "Teniendo en cuenta que muchos seguros cubren solo una parte reducida de los daños y riesgos y dada la proliferación de deportes de riesgo y aventura en Nueva Zelanda (bungee jumping, rafting, deportes de montaña...) es muy recomendable contratar seguros que cubran eventuales accidentes que puedan producirse por su práctica."
+   },
+   {
+    "kind": "text",
+    "text": "La respuesta a la pandemia en el país está gestionada por el Ministerio de Salud y la información actualizada puede encontrarse en las webs:"
+   },
+   {
+    "kind": "item",
+    "text": "Ministerio de Sanidad de Nueva Zelanda"
+   },
+   {
+    "kind": "item",
+    "text": "Información y servicios sanitarios"
+   },
+   {
+    "kind": "heading",
+    "text": "Riesgos sanitarios"
+   },
+   {
+    "kind": "text",
+    "text": "Debido a la delgadez de la capa de ozono, existe un grave riesgo de quemaduras y de cáncer de piel por exposiciones al sol. Se recomienda el uso de buenas cremas protectores, sombreros y gafas de sol."
+   },
+   {
+    "kind": "text",
+    "text": "El agua del grifo no es potable en todo el país. Sí lo es, como norma general, en todas las áreas urbanas aunque el agua tiene diferentes niveles de calidad. En zonas apartadas y aisladas, es necesario consultar localmente. No beber en ningún caso directamente agua de los ríos ni de los lagos. En Nueva Zelanda hay más 23 millones de ovejas y más de 5 millones de vacas que contaminan los recursos hídricos. Tomar precauciones con el baño tras las lluvias torrenciales, tanto en ríos y lagos como en las zonas marítimas cercanas a la desembocadura de ríos."
+   },
+   {
+    "kind": "text",
+    "text": "En las zonas cercanas a las emanaciones de aguas termales no sumergir la cabeza al bañarse por riesgo de contraer amebas."
+   },
+   {
+    "kind": "heading",
+    "text": "Calidad de la atención médica"
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias en el país no son equiparables a las españolas. Los hospitales, servicios de urgencia y atención primaria son menos accesibles, hay una gran escasez de profesionales, tanto médicos como de enfermería y, tras el impacto de la pandemia de COVID-19, la situación ha empeorado sustancialmente."
+   },
+   {
+    "kind": "text",
+    "text": "Los servicios sanitarios tienen una manera de funcionar muy distinta a la española. Es habitual que se reclame el pago de todos los servicios, aunque se tenga seguro."
+   },
+   {
+    "kind": "heading",
+    "text": "Principales hospitales"
+   },
+   {
+    "kind": "text",
+    "text": "Se puede encontrar los contactos de los hospitales públicos en las diferentes ciudades de Nueva Zelanda en el siguiente enlace."
+   },
+   {
+    "kind": "heading",
+    "text": "Sanidad exterior de España"
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere prestar especial atención a las recomendaciones de Sanidad Exterior"
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "No se requieren."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web Sanidad Exterior."
+   }
+  ]
+ }
+}

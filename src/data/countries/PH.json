@@ -1,0 +1,250 @@
+{
+ "iso": "PH",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "The risk of malaria transmission is very limited. Malaria risk exists throughout the year in 9 remaining endemic provinces (Palawan, Sultan Kudarat, Mindoro occidental), WHO recommended prevention in risk areas: A",
+  "level": "bites",
+  "types": [
+   "A"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": "International certificate of polio vaccination is required for travellers arriving from or going to high-risk countries. Meningococcal vaccine is required for Hajj pilgrims.",
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "japaneseEncephalitis",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda la vacunación de encefalitis japonesa en algunas zonas rurales del país, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  },
+  {
+   "id": "chikungunya",
+   "quote": "Fiebre de Chikungunya: Transmisión: Por picadura de los mosquitos durante las horas diurnas. Profilaxis: Ninguna. Precauciones: Los viajeros deben adoptar medidas para evitar las picaduras de mosquitos tanto durante el día como durante la noche."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Filipinas",
+  "updated": "2025-09-24",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "Se recomienda viajar con precaución y abstenerse de hacerlo por determinadas zonas. Lea con detenimiento estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Cualquier parte del país puede ser objeto de un atentado terrorista. Se recomienda encarecidamente a los españoles evitar las aglomeraciones y manifestaciones, especialmente las de carácter político y de protesta."
+   },
+   {
+    "kind": "text",
+    "text": "Son frecuentes los terremotos y las erupciones volcánicas, así como los tifones y las tormentas tropicales durante la estación de lluvias. Permanezca atento a las alertas e indicaciones de las autoridades locales a este respecto. Durante la temporada de tifones (julio a noviembre) esté muy atento a los partes meteorológicos, antes de iniciar cualquier desplazamiento dentro del país consulte las emergencias, evite los desplazamientos en zonas afectadas por fuertes tormentas tropicales."
+   },
+   {
+    "kind": "text",
+    "text": "Se desaconsejan los desplazamientos en motocicletas."
+   },
+   {
+    "kind": "text",
+    "text": "La posesión y el tráfico de drogas llevan aparejadas altas penas de cárcel. Para más detalles, lea abajo el apartado «Otros»."
+   },
+   {
+    "kind": "text",
+    "text": "No se requiere visado para entrar en Filipinas si la estancia en el país no es superior a un mes, pero sí se requiere pasaporte español con una validez mínima de 6 meses y un billete de salida de Filipinas dentro del mes de estancia permitido. Es obligatorio tener la tarjeta de llegada electrónica (eArrival Card). Su obtención requiere registrarse previamente en esta página web (se recomienda hacerlo en las 72 horas anteriores a la salida desde el punto de origen y llevar impresa la eArrival Card)."
+   },
+   {
+    "kind": "text",
+    "text": "Si bien no es obligatorio para entrar en el país, se recomienda encarecidamente contratar un seguro de viaje con una amplia cobertura, que incluya en especial la repatriación a España en caso de necesidad o urgencia médica. El Consulado no se hará cargo de los gastos médicos o de transporte en que pueda incurrir en caso de emergencia."
+   },
+   {
+    "kind": "text",
+    "text": "Son recomendables las vacunas contra la hepatitis A y B, el tétanos, la fiebre tifoidea y, en algunos casos, la encefalitis japonesa. Consulte su caso con un centro de vacunación internacional en España."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda el uso de repelentes contra picaduras de mosquito para no contraer dengue ni paludismo, especialmente en Palawan y Mindanao."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "El uso de mascarilla es voluntario. Aun así, se aconseja a las personas de riesgo que sigan usando la mascarilla. Para más información, consulte este enlace del Ministerio de Sanidad y la Organización Mundial de la Salud."
+   },
+   {
+    "kind": "text",
+    "text": "Aunque no es necesaria ninguna vacuna para entrar en Filipinas, sí son recomendables la vacuna contra la hepatitis A y B, tétanos, fiebre tifoidea y, en algunos casos, la encefalitis japonesa. Se recomienda consulte su caso con un centro de vacunación internacional. Se recomienda el uso de repelentes contra picaduras de mosquito para evitar dengue y paludismo, especialmente en Palawan y la región de Mindanao. Existe en España vacuna contra el dengue. Consulte a médico especialista en medicina tropical y vacunas antes de viajar a Filipinas."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda el uso de repelentes contra picaduras de mosquito para evitar dengue y paludismo, especialmente en Palawan y la región de Mindanao.Se dan casos de sarampión"
+   },
+   {
+    "kind": "text",
+    "text": "Se han detectado casos de zika, chikungunya, dengue, paludismo, tuberculosis y enfermedades diarreicas. En menor medida se registran también casos de leptospirosis y leshmaniasis.. Aunque estas enfermedades tiene prevalencia todo el año, la mayor incidencia se registra en los meses de junio a diciembre (época de lluvias)."
+   },
+   {
+    "kind": "text",
+    "text": "La incidencia del virus VIH se ha disparado en los últimos años. También han aumentado otras enfermedades de transmisión sexual. Se aconseja extremar la precaución."
+   },
+   {
+    "kind": "text",
+    "text": "Se desaconseja beber agua del grifo, por riesgo de contracción de enfermedades tifoideas y cólera. Otras enfermedades transmitidas por parásitos e infecciosas son también prevalentes (tuberculosis, meningitis y hepatitis)."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, se recomienda consultar la Web de la Organización Mundial de la Salud y la página del Ministerio de Sanidad, sobre las características de estas infecciones y que se tengan en cuenta medidas de prevención y autoprotección en zonas de riesgo, tales como:"
+   },
+   {
+    "kind": "item",
+    "text": "Utilizar camisas de manga larga y pantalones largos."
+   },
+   {
+    "kind": "item",
+    "text": "Utilizar repelentes de insectos."
+   },
+   {
+    "kind": "item",
+    "text": "Evitar lugares y horarios propensos a la proliferación de mosquitos en la medida de lo posible."
+   },
+   {
+    "kind": "item",
+    "text": "Tapar todo recipiente en el que se almacene agua y botellas de refrescos"
+   },
+   {
+    "kind": "text",
+    "text": "Asimismo, es conveniente tener en cuenta que todo el archipiélago está afectado por la rabia. Conviene evitar los contactos con animales abandonados, así como extremar las precauciones con los domésticos, que no suelen estar vacunados. Acuda al médico inmediatamente en caso de mordedura o a centros de tratamiento específicos (Animal bite treatment clinic)."
+   },
+   {
+    "kind": "text",
+    "text": "Para entrar en Filipinas con medicamentos deberá aportar la receta médica donde se detalle la posología. Sólo podrá portarse la cantidad necesaria para el tiempo de su visita a Filipinas. En caso de seguir viaje a un tercer país con este tipo de medicamentos, se deberá declarar en aduana para ser sellado y declarados nuevamente al salir de Filipinas."
+   },
+   {
+    "kind": "text",
+    "text": "Se aconseja encarecidamente la contratación de un seguro médico de viaje lo más amplio posible, que incluya la repatriación médica, dadas las dificultades que pueden surgir en caso de problemas serios de salud en lugares sin infraestructura sanitaria. Aunque el seguro médico contratado ofrezca cobertura en Filipinas, se recomienda corroborar que la aseguradora opera directamente en Filipinas y no desde terceros países del entorno, con el fin de evitar demoras y otros problemas en caso de precisar asistencia médica."
+   },
+   {
+    "kind": "text",
+    "text": "La hospitalización o la evacuación médica a España pueden costar decenas de miles de euros. La mayoría de los hospitales solicita un pago en efectivo al ingresar equivalente a la estimación de gastos en los que se puede incurrir. En algunos casos, tanto hospitales públicos como privados, no han suministrado tratamientos o medicamentos, incluso en casos de gravedad, por falta de pago. Los hospitales también suelen denegar el alta a pacientes y retener sus documentos médicos hasta que éstos no hayan pagado las facturas. Además, los recursos de los hospitales son muy limitados en la mayoría de islas y muchas veces se precisa el traslado a un hospital de Manila en ambulancia aérea, cuyo elevado coste también debe ser asumido por el paciente."
+   },
+   {
+    "kind": "text",
+    "text": "El Consulado General de España en Manila no se hace cargo del pago de facturas médicas. El régimen de atención sanitaria de la Seguridad Social española no es aplicable en Filipinas."
+   },
+   {
+    "kind": "text",
+    "text": "En Filipinas, la atención sanitaria es adecuada en las grandes ciudades. Sin embargo, en provincias y en zonas periféricas, la atención es muy limitada. Por ello, en caso de necesidad de tratamiento debe acudirse a los hospitales de las grandes ciudades, acreditados internacionalmente."
+   },
+   {
+    "kind": "text",
+    "text": "A continuación se detallan los centros médicos de referencia en función de su localización en Filipinas."
+   },
+   {
+    "kind": "heading",
+    "text": "Metro Manila:"
+   },
+   {
+    "kind": "item",
+    "text": "Makati Medical Center: 2 Amorsolo Street, Legaspi Village, 1229 Makati City"
+   },
+   {
+    "kind": "item",
+    "text": "Teléfono: (+632) 8888 8999, (+632) 8888 8910 (unidad de emergencia) Página web"
+   },
+   {
+    "kind": "item",
+    "text": "St. Luke´s Medical Center: Rizal Drive corner 32nd Street and 5th Avenue, Bonifacio Global City, 1634 Taguig City. Teléfono: (+632) 8789 7700. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "St. Luke´s Medical Center: 279 E. Rodríguez Street, 1112 Quezon City. Teléfono: (+632) 8723 0101, (+632) 723 0301. Página web"
+   },
+   {
+    "kind": "heading",
+    "text": "Cebu:"
+   },
+   {
+    "kind": "item",
+    "text": "Perpetual Succour Hospital: Gorordo Avenue, Lahug, 6000 Cebu City. Teléfono: (+6332) 233 8620 al 39. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Cebu Doctors University Hospital: Osmeña Boulevard, 6000 Cebu City. Teléfono: (+6332) 255 5555. Página web"
+   },
+   {
+    "kind": "heading",
+    "text": "Davao:"
+   },
+   {
+    "kind": "item",
+    "text": "Southern Philippines Medical Center: J.P Laurel Street, Buhangin, 8000 Davao City, Davao del Sur. Teléfono: (+6382) 227 2731. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "San Pedro Hospital of Davao City: C. Guzman Street, Poblacion District, 8000 Davao City, Davao del Sur. Teléfono: (+6382) 222 6100 al 106. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Davao Doctors Hospital: 118 E. Quirino Avenue, Población District, 8000 Davao City, Davao del Sur. Telefono: (+6382) 222 8000. Página web"
+   },
+   {
+    "kind": "text",
+    "text": "La consulta puede costar entre 500 y 1.500 pesos. Sin embargo, el precio de hospitalización puede llegar a ser muy elevado."
+   },
+   {
+    "kind": "text",
+    "text": "Enlaces de interés:"
+   },
+   {
+    "kind": "text",
+    "text": "https://www.who.int/es"
+   },
+   {
+    "kind": "text",
+    "text": "https://www.sanidad.gob.es/"
+   },
+   {
+    "kind": "text",
+    "text": "https://www.doh.gov.ph/health-programs"
+   }
+  ],
+  "entry": []
+ }
+}

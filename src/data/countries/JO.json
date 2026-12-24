@@ -1,0 +1,289 @@
+{
+ "iso": "JO",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": "Proof of vaccination against meningococcal meningitis and seasonal influenza required for departing travellers in the context of Hajj.",
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Jordania",
+  "updated": "2026-12-11",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "LA REGIÓN DE ORIENTE PRÓXIMO SE ENCUENTRA AFECTADA POR UN CONFLICTO DE ALCANCE REGIONAL. SE ACONSEJA APLAZAR SU VIAJE A JORDANIA SALVO QUE SEA NECESARIO."
+   },
+   {
+    "kind": "heading",
+    "text": "EL ESPACIO AÉREO SE ENCUENTRA ABIERTO."
+   },
+   {
+    "kind": "text",
+    "text": "En el contexto de la inestabilidad por el conflicto regional, los vuelos están sujetos a modificaciones sin previo aviso. Las fronteras terrestres permanecen abiertas. Para los ciudadanos españoles que se encuentren en Jordania que deseen salir del país, existen opciones de vuelos comerciales activos."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de encontrarse ya en el país, se recomienda que los desplazamientos internos se realicen con precaución y abstenerse de hacerlo por determinadas zonas, en concreto las zonas fronterizas con Siria e Irak y zonas cercanas a bases militares. De manera general, y en relación con la inestabilidad de la situación actual que afecta a países vecinos en Oriente Medio se recomienda mantenerse informado y seguir en todo momento las instrucciones de las autoridades locales."
+   },
+   {
+    "kind": "text",
+    "text": "Se ruega inscribirse en el Registro consular de la Embajada de España en Jordania como transeúnte en el caso de ciudadanos no residentes."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de estas recomendaciones de viaje y consultar las cuentas de la Embajada de España en Jordania X (antes Twitter) y Facebook regularmente."
+   },
+   {
+    "kind": "text",
+    "text": "Desde el 7 de octubre de 2023, los pasos fronterizos terrestres con Cisjordania y con Israel sufren modificaciones en sus horarios de apertura y cierre. Puede consultar el enlace sobre pasos fronterizos: Horarios e información sobre pasos fronterizos."
+   },
+   {
+    "kind": "text",
+    "text": "Ante la situación actual de tensión regional, se recomiendan las siguientes consignas de seguridad a los ciudadanos/as españoles que se encuentren en Jordania:"
+   },
+   {
+    "kind": "item",
+    "text": "Mantenerse informado acerca de la evolución de la situación."
+   },
+   {
+    "kind": "item",
+    "text": "Evitar los lugares donde se puedan producir aglomeraciones, manifestaciones y protestas."
+   },
+   {
+    "kind": "item",
+    "text": "Hallarse en todo momento debidamente documentado e informado."
+   },
+   {
+    "kind": "item",
+    "text": "Si sigue un tratamiento médico, proveerse de medicinas suficientes."
+   },
+   {
+    "kind": "item",
+    "text": "Llevar, si es posible, un teléfono móvil para realizar llamadas a familiares, la agencia de viajes contratada y a la Embajada de España en Jordania. En Jordania no es posible realizar ni recibir llamadas por Whatsapp."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte las recomendaciones de viaje del Consulado General de España en Jerusalén o la Embajada de España en Israel."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "Cuestiones generales"
+   },
+   {
+    "kind": "text",
+    "text": "En Jordania la calidad de bebidas y comidas es aceptable, si bien se recomienda beber agua embotellada y tener cuidado con la ingesta de determinados alimentos crudos y elaborados. Como norma general, se recomienda lavar las frutas y verduras antes de ingerirlas y también se aconseja pelar dichos alimentos antes de comerlos. Se desaconseja ingerir bebidas cuyo contenido haya estado en contacto con bloques de hielo (no aplica a helados)."
+   },
+   {
+    "kind": "text",
+    "text": "Los medicamentos, salvo casos excepcionales, son fácilmente accesibles y las farmacias suelen estar dotadas de suficiente variedad de productos. En caso de que se esté siguiendo una medicación concreta o con fármacos especializados, se recomienda viajar con provisiones de los mismos."
+   },
+   {
+    "kind": "text",
+    "text": "Debe señalarse que, en ocasiones, pueden requisarse medicamentos en el aeropuerto por autoridades de frontera si éstas consideran que los mismos son demasiados para la duración de la estancia en el país."
+   },
+   {
+    "kind": "text",
+    "text": "Está prohibida la entrada al país de los siguientes medicamentos:"
+   },
+   {
+    "kind": "text",
+    "text": "- ALPranax - Alprazolam"
+   },
+   {
+    "kind": "text",
+    "text": "- Xanax - Alprazolam"
+   },
+   {
+    "kind": "text",
+    "text": "- Zolam - Alprazolam"
+   },
+   {
+    "kind": "text",
+    "text": "- Zolaram - Alprazolam"
+   },
+   {
+    "kind": "text",
+    "text": "- Akisol - Trihexyphenidyl"
+   },
+   {
+    "kind": "text",
+    "text": "- Parkizol - Trihexyphenidyl"
+   },
+   {
+    "kind": "text",
+    "text": "- Revacod - Codeine phosphate"
+   },
+   {
+    "kind": "text",
+    "text": "- Tussifin - Codeine phosphate"
+   },
+   {
+    "kind": "text",
+    "text": "- Kemadrin - Procyclidine"
+   },
+   {
+    "kind": "text",
+    "text": "- Analadol - Tramadol"
+   },
+   {
+    "kind": "text",
+    "text": "- Mabron - Tramadol"
+   },
+   {
+    "kind": "text",
+    "text": "- Nomai - Tramadol"
+   },
+   {
+    "kind": "text",
+    "text": "- Painol - Tramadol"
+   },
+   {
+    "kind": "text",
+    "text": "- Skudexa - Tramadol"
+   },
+   {
+    "kind": "text",
+    "text": "- Tarol - Tramadol"
+   },
+   {
+    "kind": "text",
+    "text": "- Tradox - Tramadol"
+   },
+   {
+    "kind": "text",
+    "text": "- Tramal - Tramadol"
+   },
+   {
+    "kind": "text",
+    "text": "- Eplgab - Pregabaline"
+   },
+   {
+    "kind": "text",
+    "text": "- Galica - Pregabaline"
+   },
+   {
+    "kind": "text",
+    "text": "- Hayat Pregabaline - Pregabaline"
+   },
+   {
+    "kind": "text",
+    "text": "- Lyrica - Pregabaline"
+   },
+   {
+    "kind": "text",
+    "text": "- Neo Gaba - Pregabaline"
+   },
+   {
+    "kind": "text",
+    "text": "- Nervax - Pregabaline"
+   },
+   {
+    "kind": "text",
+    "text": "- Nervica - Pregabaline"
+   },
+   {
+    "kind": "text",
+    "text": "- Neurica - Pregabaline"
+   },
+   {
+    "kind": "text",
+    "text": "- Neuromax - Pregabaline"
+   },
+   {
+    "kind": "text",
+    "text": "- Pregadex - Pregabaline"
+   },
+   {
+    "kind": "text",
+    "text": "- Pregastar - Pregabaline"
+   },
+   {
+    "kind": "text",
+    "text": "- Regab - Pregabaline"
+   },
+   {
+    "kind": "text",
+    "text": "- Zega – Pregabaline"
+   },
+   {
+    "kind": "text",
+    "text": "En caso de que se deba viajar con alguno de estos medicamentos, se recomienda, siempre, hacerlo junto con la prescripción médica, y mostrarla a las autoridades de frontera o policiales en caso de que lo requieran."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de no portar la señalada prescripción, el medicamento podrá ser retirado e incluso podría enfrentarse el ciudadano a un proceso judicial."
+   },
+   {
+    "kind": "text",
+    "text": "Existen hospitales y clínicas privadas de buena calidad en la capital, Amán, y en algunos centros urbanos. Es habitual que el paciente tenga que abonar en el acto cualquier tratamiento."
+   },
+   {
+    "kind": "text",
+    "text": "Se subraya la importancia de viajar a Jordania con un seguro médico de amplia cobertura sanitaria, que incluya eventualmente la repatriación, pues los costes de hospitalización y tratamiento suelen ser extremadamente elevados, pudiendo superar los 5.000 euros al día en los casos de internamiento en la UVI o tratamientos quirúrgicos."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "item",
+    "text": "Obligatorias: Ninguna."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Polio."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, puede consultarse la siguiente página web del Ministerio de Sanidad."
+   }
+  ],
+  "entry": []
+ }
+}

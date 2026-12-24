@@ -1,0 +1,161 @@
+{
+ "iso": "DZ",
+ "malaria": {
+  "year": 2020,
+  "before": false,
+  "quote": "Country certified malaria-free by WHO in 2019.25",
+  "level": "free",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over arriving from countries with risk of yellow fever transmission and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "certified",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Argelia",
+  "updated": "2026-12-02",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Ante la situación de inseguridad, se recomienda evitar cualquier desplazamiento fuera de los centros urbanos en las zonas fronterizas con Mali, Libia, Túnez y Níger."
+   },
+   {
+    "kind": "text",
+    "text": "Amenaza terrorista contra ciudadanos españoles en la zona de los campamentos saharauis: Ante la posibilidad de secuestros y atentados contra españoles en los campamentos saharauis de Tinduf, se recomienda NO viajar a la zona y que todos los viajeros españoles cuya presencia no sea imprescindible la abandonen en cuanto sea posible. (Ver apartado \"Seguridad\")"
+   },
+   {
+    "kind": "text",
+    "text": "Para entrar en Argelia o realizar tránsito aeroportuario se exige pasaporte con una vigencia mínima de 6 meses y visado en vigor, que debe tramitarse al menos cuatro semanas antes del viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de viajar a Argelia, compruebe las fechas de validez impresas sobre la etiqueta de su visado argelino, ya que no es posible la expedición de un visado en frontera. Si la fecha de su viaje no está cubierta por el visado, no podrá entrar en el país y será repatriado en el siguiente vuelo disponible. Para mayor información, se recomienda la lectura del apartado “Documentación y Visados\" de esta misma Recomendación de Viaje."
+   },
+   {
+    "kind": "text",
+    "text": "El ordenamiento jurídico argelino dispone que ningún menor argelino puede abandonar el territorio del país sin la autorización de su progenitor, aunque sea doble nacional, y siempre debe hacerlo con su pasaporte argelino, nunca con un segundo pasaporte de nacionalidad extranjera. A ese respecto, se recomienda la lectura del apartado “Documentación y Visados” de esta misma Recomendación de Viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Las autoridades argelinas exigen tener conocimiento sobre los desplazamientos de los no nacionales fuera de su wilaya de estancia o residencia. Si se trata de un ciudadano en viaje privado es necesario comunicar el desplazamiento fuera de la wilaya a la Brigada de Gendarmería o Comisaría de Policía más cercana a su domicilio o alojamiento en Argelia. Se recomienda la atenta lectura del apartado “Seguridad” de esta Recomendación de Viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Si precisa entrar en Argelia con determinados tipos de medicamentos, tenga en cuenta que hacerlo sin informe médico ni receta puede acarrear graves consecuencias penales, independientemente de las cantidades transportadas. Se recomienda la atenta lectura del apartado “Sanidad” de esta Recomendación de Viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Determinados objetos como cámaras de vídeo, prismáticos, estaciones radioeléctricas o drones, entre otros, precisan autorización de la autoridad competente argelina. Se recomienda la atenta lectura del apartado “Otros” de esta Recomendación de Viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Si entra en Argelia en barco con su vehículo, el régimen de importación temporal de vehículos para no residentes es de 90 días, prorrogables otros 90 con autorización de las autoridades aduaneras argelinas. Una vez transcurrido ese plazo, es obligatorio que el vehículo salga de Argelia con la persona que lo importó temporalmente. Se recomienda la atenta lectura del apartado “Otros” de esta Recomendación de Viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Se recuerda la necesidad de respetar los usos y costumbres locales, especialmente durante el mes de Ramadán y días festivos religiosos. Para mayor información, puede consultar el apartado “Otros” de esta Recomendación de Viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Las autoridades argelinas consideran a los titulares de doble nacionalidad de hecho hispano-argelina como ciudadanos argelinos plenos, quedando la nacionalidad española latente. El ejercicio de las funciones de asistencia y protección consular a dobles nacionales hispano-argelinos durante su estancia en Argelia puede verse limitado."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se aconseja viajar con un seguro médico completo, que incluya repatriación en avión medicalizado y que cuente con la cobertura más amplia posible que permita acudir a los mejores hospitales del país y cubrir cualquier incidencia."
+   },
+   {
+    "kind": "text",
+    "text": "La entrada en territorio argelino con cierto tipo de medicamentos, como psicofármacos, tranquilizantes, medicamentos paliativos de dolor u otros, sin estar provisto de receta e informe médico, puede acarrear graves consecuencias penales por tráfico de estupefacientes, independientemente de las cantidades transportadas."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "Obligatorias: ninguna"
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: Tétanos, difteria, poliomielitis, tos ferina, fiebre tifoidea, hepatitis A y B, Coronavirus."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, puede consultarse la página web del Ministerio de Sanidad."
+   },
+   {
+    "kind": "heading",
+    "text": "Sistema sanitario"
+   },
+   {
+    "kind": "text",
+    "text": "En Argelia existe una amplia red hospitalaria de centros tanto públicos como privados, que cuentan en general con medios para tratar dolencias leves. Los centros privados exigen presentar una garantía financiera antes de empezar el tratamiento (tarjeta de crédito o pago por adelantado). Por lo tanto, es altamente recomendable disponer de un seguro médico y de viaje completo, que incluya repatriación en avión medicalizado y que cuente con la cobertura más amplia posible para poder acudir a los mejores hospitales del país y cubrir cualquier incidencia. En caso de necesidad, póngase en contacto con su empresa aseguradora para que le indiquen a qué establecimiento hospitalario acudir."
+   },
+   {
+    "kind": "heading",
+    "text": "Farmacias y abastecimiento de medicamentos"
+   },
+   {
+    "kind": "text",
+    "text": "En las farmacias se pueden encontrar medicamentos de uso común. En el caso de que usted se encuentre bajo tratamiento médico, es conveniente viajar con medicinas suficientes, incluso para el caso de que su estancia en Argelia pudiera verse prolongada por cualquier motivo. En las farmacias argelinas pueden no estar disponibles tratamientos comunes en España."
+   },
+   {
+    "kind": "text",
+    "text": "Con el fin de evitar cualquier eventualidad en la frontera, es recomendable viajar con copia de las recetas correspondientes, así como con un breve informe traducido al inglés o francés que detalle la necesidad de importar esos medicamentos."
+   }
+  ],
+  "entry": []
+ }
+}

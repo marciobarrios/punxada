@@ -1,0 +1,232 @@
+{
+ "iso": "JM",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over, arriving from countries at risk for yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of countries at risk for yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Jamaica",
+  "updated": "2026-10-27",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "La temporada de huracanes 2026 comenzó el pasado 1 de junio y se extenderá previsiblemente hasta el próximo 30 de noviembre. Rogamos permanezcan siempre atentos a los partes meteorológicos y se sigan siempre las recomendaciones de las autoridades locales, en caso de resultar necesario."
+   },
+   {
+    "kind": "heading",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS, ESPECIALMENTE DE NOCHE."
+   },
+   {
+    "kind": "text",
+    "text": "Tras el paso del huracán Melissa en octubre de 2025, se recomienda extremar la precaución al viajar a determinadas zonas del país, especialmente en Saint Elizabeth, Westmoreland, Manchester, Hanover, Trelawny y St. James que fueron algunas de las más afectadas."
+   },
+   {
+    "kind": "text",
+    "text": "En estas áreas, las infraestructuras viarias y la atención sanitaria continúan presentando ciertas deficiencias."
+   },
+   {
+    "kind": "text",
+    "text": "Se aconseja viajar con precaución a estas regiones y contactar previamente con los establecimientos hoteleros antes de realizar cualquier reserva, ya que una parte de la planta hotelera permanece cerrada o funciona con servicios restringidos. Por su parte, el norte turístico (Montego Bay y Ocho Ríos) opera en gran medida con normalidad."
+   },
+   {
+    "kind": "text",
+    "text": "La situación es susceptible de cambios, puesto que el país se encuentra aún en una fase de recuperación y reconstrucción progresiva, con avances desiguales según la zona."
+   },
+   {
+    "kind": "heading",
+    "text": "Formulario de entrada digital"
+   },
+   {
+    "kind": "text",
+    "text": "Todos los pasajeros que viajen a Jamaica deberán cumplimentar un nuevo formulario de entrada digital antes de su llegada al país."
+   },
+   {
+    "kind": "heading",
+    "text": "Seguridad"
+   },
+   {
+    "kind": "text",
+    "text": "Se aconseja seguir en todo momento las recomendaciones de las autoridades locales. Se recomienda especialmente evitar viajar a determinadas áreas. Para ver un listado detallado de las zonas de riesgo, por favor lea el apartado titulado “Seguridad”."
+   },
+   {
+    "kind": "heading",
+    "text": "Visado"
+   },
+   {
+    "kind": "text",
+    "text": "Los ciudadanos españoles no necesitan visado para estancias turísticas. (Máximo 90 días)."
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono de emergencia consular: +1 876 577 9719"
+   },
+   {
+    "kind": "text",
+    "text": "Este teléfono está limitado exclusivamente a ciudadanos españoles en Jamaica, Bahamas, Antigua y Barbuda, Dominica y San Cristóbal y Nieves, en caso de requerir protección consular inmediata y urgente por causa grave."
+   },
+   {
+    "kind": "text",
+    "text": "A continuación, se proporcionan recomendaciones detalladas sobre los requisitos de entrada y estancia, la sanidad, la seguridad, entre otros asuntos importantes. Por favor, lea con atención el resto de estas recomendaciones de viaje."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se recomienda encarecidamente la contratación de un seguro de atención médica válido en el país, con cobertura suficiente para toda su estancia, especialmente si va a practicar deportes de riesgo. El seguro deberá incluir, entre otras prestaciones, la hospitalización e intervención quirúrgica, y la repatriación, en caso necesario."
+   },
+   {
+    "kind": "heading",
+    "text": "Enfermedades tropicales"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda seguir los consejos expuestos a continuación y extremar las precauciones para evitar las picaduras de los mosquitos."
+   },
+   {
+    "kind": "text",
+    "text": "Para evitar la picadura del mosquito y las posibles infecciones por dengue, la Organización Mundial de la Salud (OMS/OPS) recomienda, tanto a las personas que habitan en zonas donde hay casos, como a los viajeros y especialmente a embarazadas:"
+   },
+   {
+    "kind": "item",
+    "text": "Cubrir la piel expuesta con camisas de manga larga, pantalones y sombreros, especialmente en las zonas más húmedas, donde se recomienda el uso de ropa de lino y los colores claros"
+   },
+   {
+    "kind": "item",
+    "text": "Usar repelentes recomendados por las autoridades de salud y aplicar como indican las etiquetas"
+   },
+   {
+    "kind": "item",
+    "text": "Dormir en lugares que estén protegidos con mosquiteras."
+   },
+   {
+    "kind": "heading",
+    "text": "Dengue"
+   },
+   {
+    "kind": "text",
+    "text": "El dengue es una enfermedad de tipo gripal que afecta a bebés, niños pequeños y adultos."
+   },
+   {
+    "kind": "text",
+    "text": "En el pasado han existido brotes de dengue en el país, en particular en la temporada de lluvias que se inicia el 1 de junio y se extiende hasta finales de noviembre/inicios de diciembre."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda, en cualquier caso, estar atentos a las informaciones que emitan las autoridades locales."
+   },
+   {
+    "kind": "text",
+    "text": "Algunos de los síntomas más frecuentes son la fiebre, los dolores de cabeza, de articulaciones y de músculos. Se recomienda el descanso y una adecuada hidratación."
+   },
+   {
+    "kind": "text",
+    "text": "Aquellas personas entre cuyos síntomas se incluyan fiebre aguda, vómitos, fuertes dolores abdominales, hemorragias bajo la piel, debilidad general o desorientación, deben buscar atención médica inmediata."
+   },
+   {
+    "kind": "heading",
+    "text": "Viruela del mono"
+   },
+   {
+    "kind": "text",
+    "text": "El 6 de julio de 2022, Jamaica confirmó un primer caso de la viruela del mono. No existe riesgo en la actualidad. Para más información, no obstante, puede visitar la página web oficial del"
+   },
+   {
+    "kind": "text",
+    "text": "Ministerio de Sanidad de Jamaica."
+   },
+   {
+    "kind": "text",
+    "text": "Si debe tomar alguna medicación por prescripción médica debe asegurarse que ésta se admite en el país. Los medicamentos deben ser transportados en su embalaje original, junto a la prescripción de su facultativo."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "•Obligatorias: solamente se exige certificado de vacunación contra la fiebre amarilla a los viajeros mayores de un año, procedentes de países con riesgo de transmisión de esta enfermedad y a los viajeros que hayan realizado tránsitos durante más de doce horas por aeropuertos de países con riesgo de transmisión por fiebre amarilla. Los viajeros provenientes de Panamá, por ejemplo, deben aportar el certificado de vacunación de fiebre amarilla a la llegada al aeropuerto en Jamaica."
+   },
+   {
+    "kind": "text",
+    "text": "España no se considera incluida en zona de riesgo. Compruebe en la siguiente lista de cuáles son esos países."
+   },
+   {
+    "kind": "text",
+    "text": "•Recomendadas: Ninguna. Es conveniente tener actualizado el calendario oficial de vacunaciones y comprobar en un Centro de Vacunación Internacional autorizado si necesita la prescripción de alguna vacuna de forma personalizada."
+   },
+   {
+    "kind": "text",
+    "text": "Recuerde que el hecho de que un país no exija vacunación contra la fiebre amarilla no implica que no exista riesgo de transmisión de la enfermedad."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Por otra parte, la situación sanitaria de Jamaica es aceptable, aunque en ciertas áreas rurales, así como en algunas zonas urbanas marginales pueden persistir lugares con condiciones higiénicas poco satisfactorias. El estándar de las instalaciones hospitalarias, con ciertas excepciones, no suele cumplir con las expectativas españolas, aunque varían depende de la zona del país."
+   },
+   {
+    "kind": "text",
+    "text": "El agua del grifo en Kingston es potable, aunque se ha registrado la presencia de bacterias en algunas zonas del país. Para una estancia corta es aconsejable tomarla embotellada, para evitar un eventual malestar estomacal."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, recomendamos consultar la web de la Organización Mundial de la Salud (OMS), así como la página web de Sanidad Exterior del Ministerio de Sanidad y la del Ministerio de Sanidad de Jamaica (Ministry of Health and Wellness)"
+   }
+  ],
+  "entry": []
+ }
+}

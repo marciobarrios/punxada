@@ -1,0 +1,134 @@
+{
+ "iso": "ST",
+ "malaria": {
+  "year": 2018,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": true
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": 0,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2015,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from countries with risk of yellow fever transmission, and for travellers having transited through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Santo+Tom%C3%A9+y+Pr%C3%ADncipe",
+  "updated": "2026-10-05",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "item",
+    "text": "En Santo Tomé y Príncipe hay riesgo alto de malaria en todo el país. Además, se han registrado algunos casos de dengue. Se aconseja a los viajeros que se informen de las medidas preventivas a adoptar, entre las cuales están el uso de repelente, ropa que cubra brazos y piernas y mosquiteras en puertas y ventanas."
+   },
+   {
+    "kind": "item",
+    "text": "Se recomienda precaución en los desplazamientos, en horarios nocturnos y en lugares deshabitados o marginales, así como seguir atentamente las posibles modificaciones de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "item",
+    "text": "Se recomienda la contratación de un seguro médico de viaje que incluya la repatriación en el lugar de origen."
+   },
+   {
+    "kind": "text",
+    "text": "En ocasiones las aerolíneas interrumpen temporalmente los vuelos que conectan la isla de Príncipe con Santo Tomé, donde se encuentra el único aeropuerto internacional del país. Se recomienda tener en cuenta esta circunstancia a la hora de planificar el viaje."
+   },
+   {
+    "kind": "item",
+    "text": "Se ha establecido el pago de una tasa turística de 25€ por visitante, que debe pagarse a la llegada al Aeropuerto Internacional de Santo Tomé y Príncipe. La tasa se paga en efectivo en euros o en dobras. Los menores de 12 años y los titulares de un permiso de residencia en el país están exentos del pago. Si el viaje continúa a la isla de Príncipe, es necesario pagar 10€ adicionales."
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono de emergencia (Embajada de España en Libreville): +241 66 44 47 47."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Infraestructura sanitaria: La estructura sanitaria es deficitaria, particularmente fuera de la capital, donde no hay garantías de la calidad de la asistencia médica. Se recomienda un seguro de viaje que cubra la repatriación, ya que las opciones médicas locales en caso de accidente o enfermedad grave son muy básicas. Muchos medicamentos no están disponibles en el país. Las enfermedades diarreicas y los parásitos intestinales son comunes."
+   },
+   {
+    "kind": "item",
+    "text": "En la capital: Hospital Ayres Menezes (Hospital central): +239 222 12 22"
+   },
+   {
+    "kind": "item",
+    "text": "Teléfono de emergencia (Embajada de España en Libreville):+241 06 44 47 47"
+   },
+   {
+    "kind": "text",
+    "text": "Es recomendable llevar un pequeño botiquín con medicamentos de primera necesidad."
+   },
+   {
+    "kind": "text",
+    "text": "Conviene iniciar la profilaxis contra la malaria quince días antes del viaje y continuarla quince días después. Es mejor dormir con mosquitera o aire acondicionado. Se han reportado algunos casos de dengue en el país. Se aconseja a los viajeros que se informen de las medidas preventivas a adoptar, entre las cuales están el uso de repelente, de ropa que cubra brazos y piernas y de mosquiteras en puertas y ventanas."
+   },
+   {
+    "kind": "text",
+    "text": "Durante la estancia se recomienda precaución en comidas y bebidas. Es recomendable beber agua embotellada. Las afecciones gastrointestinales son frecuentes en el archipiélago, por lo que debe prestarse especial atención a las normas básicas de higiene, evitando la ingesta de agua no embotellada o de hielo del que se desconozca su composición y el consumo de verduras crudas y frutas que no hayan sido previamente desinfectadas."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda consultar antes del viaje la página web del Ministerio de Sanidad de Santo Tomé y Príncipe para estar al tanto de posibles cambios en la evolución de la situación sanitaria en el país"
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Obligatorias: Los viajeros en vuelos directos procedentes de Europa están exentos de la vacunación contra la fiebre amarilla, que sigue siendo obligatoria para aquellos con origen o destino en otros países africanos o en países considerados de riesgo por la Organización Mundial de la Salud. En estos casos, los viajeros deben contar con un certificado internacional de vacunación en el que conste que la vacuna se ha administrado al menos 10 días antes de la entrada al país."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Fiebre amarilla, Hepatitis B y Tétanos."
+   }
+  ]
+ }
+}

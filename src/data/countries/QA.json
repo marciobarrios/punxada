@@ -1,0 +1,146 @@
+{
+ "iso": "QA",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over arriving from countries with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": "Proof of vaccination against poliomyelitis for all travellers arriving from endemic countries.",
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Catar",
+  "updated": "2026-12-09",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "LA REGIÓN DE ORIENTE PRÓXIMO SE ENCUENTRA AFECTADA POR UN CONFLICTO DE ALCANCE REGIONAL."
+   },
+   {
+    "kind": "heading",
+    "text": "SE ACONSEJA APLAZAR SU VIAJE A CATAR SALVO QUE SEA NECESARIO."
+   },
+   {
+    "kind": "heading",
+    "text": "EL ESPACIO AÉREO SE ENCUENTRA ABIERTO."
+   },
+   {
+    "kind": "text",
+    "text": "En el contexto de la inestabilidad por el conflicto regional, los vuelos están sujetos a modificaciones sin previo aviso. Las fronteras terrestres permanecen abiertas con Arabia Saudí. Para los ciudadanos españoles que se encuentren en Catar que deseen salir del país, existen opciones de vuelos comerciales activos."
+   },
+   {
+    "kind": "text",
+    "text": "Se ruega inscribirse en el Registro consular de la Embajada de España en Catar como transeúnte, en el caso de ciudadanos no residentes."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda leer con atención el resto de estas recomendaciones de viaje y consultar, para actualización, la cuenta de la Embajada de España en Catar en la red X (@EmbEspCatar)."
+   },
+   {
+    "kind": "text",
+    "text": "Ante la situación actual de tensión regional, se recomiendan las siguientes consignas de seguridad a los ciudadanos/as españoles que se encuentren en Catar:"
+   },
+   {
+    "kind": "item",
+    "text": "Mantenerse informado acerca de la evolución de la situación."
+   },
+   {
+    "kind": "item",
+    "text": "Evitar los lugares donde se puedan producir aglomeraciones, manifestaciones y protestas."
+   },
+   {
+    "kind": "item",
+    "text": "Hallarse en todo momento debidamente documentado e informado."
+   },
+   {
+    "kind": "item",
+    "text": "Si sigue un tratamiento médico, proveerse de medicinas suficientes."
+   },
+   {
+    "kind": "item",
+    "text": "Llevar, si es posible, un teléfono móvil para realizar llamadas a familiares, la agencia de viajes contratada y a la Embajada de España en Catar."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se recuerda la conveniencia de contratar un seguro de viaje. Catar exige la contratación de un seguro médico local para obtener el visado en el aeropuerto para estancias superiores a 30 días. Para cualquier duda relativa a seguros médicos, Catar ha habilitado el teléfono 16000."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de necesitar atención sanitaria urgente, se recuerda que el número de emergencias es el 999."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de que el viajero tenga necesidades médicas especiales, se recomienda que se contacte a la aerolínea para informar de esta circunstancia. La aerolínea de bandera catarí, Qatar Airways, puede requerirle la presentación de un formulario médico con carácter previo al embarque: Medical Assistance | Qatar Airways"
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias en Catar son las propias de un clima extremo, desértico, con tormentas de arena y con fuerte humedad. Las temperaturas durante los meses de mayo a septiembre oscilan entre los 45ºC y los 50ºC con tasas de humedad que superan en ocasiones el 80%. Resulta primordial mantenerse hidratado en todo momento."
+   },
+   {
+    "kind": "text",
+    "text": "Los servicios hospitalarios son buenos. La red de hospitales públicos (Hamad Medical Corporation) es amplia y también existen hospitales privados de calidad."
+   },
+   {
+    "kind": "text",
+    "text": "Es aconsejable beber agua mineral."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Ninguna"
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Ninguna"
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la siguiente página web."
+   }
+  ]
+ }
+}

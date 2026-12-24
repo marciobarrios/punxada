@@ -1,0 +1,232 @@
+{
+ "iso": "KR",
+ "malaria": {
+  "year": 2019,
+  "before": false,
+  "quote": "Limited malaria risk due exclusively to P. vivax exists mainly in the northern areas of Gangwon-do and Gyeonggi-do provinces and in Incheon City (towards the demilitarized zone or DMZ). WHO recommended prevention in risk areas: A KOREA, DEMOCRATIC PEOPLE’S REPUBLIC OF, see DEMOCRATIC PEOPLE’S REPUBLIC OF KOREA",
+  "level": "bites",
+  "types": [
+   "A"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2019,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "japaneseEncephalitis",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda la vacunación de encefalitis japonesa en algunas zonas rurales del país, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Corea",
+  "updated": "2026-12-14",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS, NO SE PUEDE VISITAR LA ZONA DESMILITARIZADA ENTRE LAS DOS COREAS (DMZ) Y HAY CONTROLES EN LA ZONA CONTIGUA. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "Asistencia sanitaria en el país"
+   },
+   {
+    "kind": "text",
+    "text": "La hospitalización se realiza previo pago de un depósito que cubra el coste previsible de la atención médica, y en algunos casos se exige declaración de aval prestada por un ciudadano coreano."
+   },
+   {
+    "kind": "text",
+    "text": "Los ciudadanos extranjeros que han permanecido en el país o vayan a residir en el mismo durante más de seis meses serán inscritos obligatoriamente en el sistema coreano de Seguridad Social, debiendo abonar las correspondientes contribuciones."
+   },
+   {
+    "kind": "text",
+    "text": "No se recomienda beber agua del grifo. Debe evitarse consumir pescado y marisco en puestos callejeros en verano."
+   },
+   {
+    "kind": "text",
+    "text": "En los últimos años ha habido un aumento de episodios estacionales de contaminación atmosférica por partículas en suspensión. La Embajada aconseja que consulte el estado del aire periódicamente y siga las indicaciones de las autoridades coreanas (usar mascarilla, evitar actividades al aire libre…) en función de los niveles de polución. En casos de contaminación extrema, puede recibir alertas a través de la aplicación “Emergency Ready App”, que se puede descargar en el apartado anterior."
+   },
+   {
+    "kind": "text",
+    "text": "Principales hospitales:"
+   },
+   {
+    "kind": "text",
+    "text": "En Seúl:"
+   },
+   {
+    "kind": "item",
+    "text": "Asan Medical Center (서울아산병원): 88, Olympic-ro 43-gil, Songpa-gu, Seúl. Teléfono: 02-3010-5001. Estación de metro más cercana: Jamsilaru. Página web."
+   },
+   {
+    "kind": "item",
+    "text": "Cha General Hospital- Gangnam (강남차병원): 566 Nonhyon-ro, Gangnam, Seúl Teléfono: 02-3468-2632. Estación de metro más cercana: Eonju. Página web."
+   },
+   {
+    "kind": "item",
+    "text": "Hanyang University Hospital ( 한양대학교병원): 222, Wangsimni 2-dong, Seongdong-gu, Seúl Teléfono: 02-2290-9553. Estación de metro más cercana: Hanyang University. Página web."
+   },
+   {
+    "kind": "item",
+    "text": "Samsung Medical Center (삼성의료병원): 81 Irwon-ro Gangnam-gu, Seúl. Teléfono: 2-3410-0200 / 0226. Estación de metro más cercana: Página web."
+   },
+   {
+    "kind": "item",
+    "text": "Seoul National University Hospital (서울대학교병원): 101 Daehak-ro, Jongno-gu, Seúl. Teléfono: 02-2072-0505 (atención en inglés). Estación de metro más cercana: Hyehwa. Página web."
+   },
+   {
+    "kind": "item",
+    "text": "Seoul National University Children's Hospital (서울대학교어린이병원): 101 Daehak-ro, Jongno-gu, Seoul. Teléfono: 1588-5700. Estación de metro más cercana: Hyehwa. Página web."
+   },
+   {
+    "kind": "item",
+    "text": "St. Mary's Hospital Gangnam (가톨릭대학교 서울성모병원): 222 Banpo-daero, Seocho-gu, Seúl. Teléfono: 02-2258-5745(atención en inglés). Estación de metro más cercana: Express Bus Terminal. Página web."
+   },
+   {
+    "kind": "item",
+    "text": "SoonChunYang University Hospital ( 순천향대학교 중앙의료원): 59, Daesagwan-ro, Yongsan-gu, Seúl. Teléfono: 02-709-9158/9058 (atención en inglés). Emergencias 24-h: 02-709-9119 (solo en coreano) Este hospital cuenta con un médico que habla español. Página web."
+   },
+   {
+    "kind": "item",
+    "text": "Yonsei Severance Hospital (연세세브란스병원): 50-1, Yonsei-ro, Seodaemun-gu, Seúl. Teléfono: 02-2228-5800. Emergencias: 010-9948-0983"
+   },
+   {
+    "kind": "item",
+    "text": "Estación de metro más cercana: Sinchon. Página web."
+   },
+   {
+    "kind": "item",
+    "text": "Gangnam Severance Hospital (강남세브란스병원): 211Eonju-ro, Gangnam-gu, Seúl. Teléfono: 02019-3600 / 3690. Estación de metro más cercana: Maebong. Página web."
+   },
+   {
+    "kind": "text",
+    "text": "En Gyeonggi:"
+   },
+   {
+    "kind": "item",
+    "text": "Uijeongbu St. Mary's Hospital: 271 Cheonbo-ro, Uijeongbu-si, Gyeonggi-do. Teléfono: 031-820-3636 / 011-9931-3435 (urgencias). Página web."
+   },
+   {
+    "kind": "item",
+    "text": "St. Vincent's Hospital: 93 Jungbu-daero (Ji-dong), Paldal-gu, Suwon, Gyeonggi-do. Teléfono: 031-249-8016. Página web."
+   },
+   {
+    "kind": "item",
+    "text": "Ajou University Hospital: 164 World cup-ro, Yeongtong-gu, Suwon, Gyeonggi-do. Tel: 031-219-4010 / 4311~4313 / 7070. Página web."
+   },
+   {
+    "kind": "text",
+    "text": "En Incheon:"
+   },
+   {
+    "kind": "item",
+    "text": "Inha University Hospital: 27 Inhang-ro, Jung-gu, Incheon. Teléfono: 032-890-2080 / 2090. Página web."
+   },
+   {
+    "kind": "item",
+    "text": "Incheon St. Mary's Hospital: 59 Dongsu-ro, Bupyeong-gu, Incheon. Teléfono: 032-280-6442 / 6450 / 010-6351-6442. Página web."
+   },
+   {
+    "kind": "item",
+    "text": "International St. Mary's Hospital: Simgokro 100 gil, 25 Seo-gu, Incheon. Teléfono: 032-290-2652 / 2658. Página web."
+   },
+   {
+    "kind": "text",
+    "text": "En Daejeon:"
+   },
+   {
+    "kind": "item",
+    "text": "Konyang University Hospital: 158, Gwanjeodong-ro, Seo-gu, Daejeon. Teléfono: 042-600-6654 / 6655. Página web."
+   },
+   {
+    "kind": "item",
+    "text": "Daejeon Eulji University Hospital: 95 Dunsanseo-ro, Dunsan 2(i)-dong, Seo-gu, Daejeon. Teléfono: 1899-0001. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Chungnam National University Hospital: 282 Munhwa-ro, Jung-gu, Daejeon. Teléfono: 042-280-8429. Página web"
+   },
+   {
+    "kind": "text",
+    "text": "En Daegu:"
+   },
+   {
+    "kind": "item",
+    "text": "Keimyung University Dongsan Hospital: 1035 Dalgubeol-daero, Dalseo-gu, Daegu. Teléfono: 053-258-4001. Página web: eng.dsmc.or.kr"
+   },
+   {
+    "kind": "text",
+    "text": "En Busán:"
+   },
+   {
+    "kind": "item",
+    "text": "Pusan National University Hospital: 179 Gudeok-ro, Seo-gu, Busan-si. Teléfono: 051-240-7472 / 7473. Página web."
+   },
+   {
+    "kind": "item",
+    "text": "Busan Bumin Hospital: 59, Mandeok-daero, Buk-gu, Busan. Teléfono: 051-330-3078 / 051-602-8189. Página web"
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Ninguna."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Hepatitis B, para estancias de larga duración. En verano para niños pequeños y ancianos, encefalitis."
+   },
+   {
+    "kind": "text",
+    "text": "Para obtener información general sobre salud internacional, consulte la siguiente página web."
+   }
+  ]
+ }
+}

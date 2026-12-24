@@ -1,0 +1,138 @@
+{
+ "iso": "PG",
+ "malaria": {
+  "year": 2019,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country below 1800 m. P. vivax resistance to chloroquine has been reported. WHO recommended prevention in risk areas: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": 0,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2019,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from countries with risk of yellow fever transmission, and for travellers having transited through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "chikungunya",
+   "quote": "Fiebre de Chikungunya: Transmisión: Por picadura de los mosquitos durante las horas diurnas. Profilaxis: Ninguna. Precauciones: Los viajeros deben adoptar medidas para evitar las picaduras de mosquitos tanto durante el día como durante la noche."
+  },
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Pap%C3%BAa+Nueva+Guinea",
+  "updated": "2026-04-15",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA EXTREMAR LA PRECAUCIÓN A LA HORA DE VIAJAR. SE RECOMIENDA LIMITAR LOS VIAJES ÚNICAMENTE A AQUELLOS DE ESTRICTA NECESIDAD. SE DESACONSEJAN EN TODO CASO LOS VIAJES DE TURISMO."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "En Papúa Nueva Guinea, el nivel de criminalidad y violencia es elevado, por lo que deben tomarse precauciones, tanto de día como de noche, y especialmente si se viaja en coche, procurando asegurar todas las puertas."
+   },
+   {
+    "kind": "text",
+    "text": "En las grandes ciudades, la seguridad se ha deteriorado significativamente y la inestabilidad política del país genera brotes de violencia extrema en momentos puntuales."
+   },
+   {
+    "kind": "text",
+    "text": "Se aconseja leer detenidamente el apartado de estas recomendaciones de viaje dedicado a la seguridad."
+   },
+   {
+    "kind": "text",
+    "text": "Es recomendable que los viajeros informen al Consulado General de España en Sídney de su estancia en el país (ver abajo, Direcciones y teléfonos de interés)."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "La red sanitaria es extremadamente limitada. Resulta imprescindible contratar un seguro de cobertura total, que incluya en todo caso la repatriación y evacuación médica en caso de emergencia. El 111 es el número de emergencias. En todo caso, ante cualquier complicación en el estado de salud, se recomienda contactar con el seguro médico que se haya contratado y procurar ser evacuado a la mayor brevedad."
+   },
+   {
+    "kind": "text",
+    "text": "Hay riesgo de contraer malaria, especialmente en las zonas selváticas. Se aconseja seguir un tratamiento profiláctico, usar repelentes específicos y vestir con ropa que aunque sea ligera cubra la mayor parte del cuerpo, sobre todo las articulaciones, teniendo especial cuidado en las horas del amanecer y del atardecer."
+   },
+   {
+    "kind": "text",
+    "text": "Algunas otras enfermedades presentes son la fiebre del dengue, la hepatitis A, la fiebre tifoidea, el VIH, el cólera y la tuberculosis."
+   },
+   {
+    "kind": "text",
+    "text": "La Organización Mundial de la Salud y el Departamento de Salud de Papúa Nueva Guinea han lanzado una alerta por epidemia de poliomielitis. Los viajeros deben demostrar que están vacunados contra esta enfermedad al entrar en el país. En caso de permanecer más de cuatro semanas en él, deben demostrarlo también al salir."
+   },
+   {
+    "kind": "text",
+    "text": "Se aconseja consumir agua embotellada, o en su defecto hervida o filtrada, y no utilizar hielos ni ingerir vegetales si no se conocen las circunstancias en que se han lavado y manipulado."
+   },
+   {
+    "kind": "text",
+    "text": "Se han confirmado casos de infecciones causadas por virus chikungunya y por virus zika."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas:"
+   },
+   {
+    "kind": "item",
+    "text": "Obligatorias: fiebre amarilla y cólera para viajeros procedentes de países donde existan esas enfermedades. Los viajeros deben demostrar que están vacunados contra la poliomielitis al entrar en el país. En caso de permanecer más de cuatro semanas en él."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: tratamiento profiláctico para la malaria en determinadas zonas. Es conveniente tener actualizado el calendario oficial de vacunaciones. Pueden ser recomendables otras vacunas, cuya prescripción deberá realizarse de forma personalizada en cualquiera de los centros de vacunación internacional autorizados."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, puede consultar la página del Ministerio de Sanidad"
+   }
+  ],
+  "entry": []
+ }
+}

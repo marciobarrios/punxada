@@ -1,0 +1,224 @@
+{
+ "iso": "GT",
+ "malaria": {
+  "year": 2021,
+  "before": false,
+  "quote": "Malaria risk due almost exclusively to P. vivax (99.9%) exists throughout the year below 1500 m. Malaria risk is highest in the departments of Escuintla (especially in the municipalities of Gomera, Masagua, Santa Lucia Cotzumalguapa and Tiquisate) and Alta Verapaz (in the municipalities of Telemán, Panzós and La Tinta). Malaria risk is moderate in the departments of Suchitepéquez, Retalhuleu and Izabal. Malaria risk is low in the rest of the departments (Chiquimula, Zacapa, Baja Verapaz, San Marcos, Peten, Jutiapa, Jalapa, El Progreso, Santa Rosa, Guatemala, Chimaltenango, Huehuetenango and Quiche). WHO recommended prevention in risk areas: B",
+  "level": "medication",
+  "types": [
+   "B"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "leishmaniasis",
+   "quote": "Leishmaniasis. Transmisión: La infección se transmite por la picadura de flebotomos hembras o moscas de la arena. También es posible la transmisión de persona a persona por sangre inyectada o jeringas y agujas contaminadas. Precauciones: Evitar las picaduras de flebotomos o moscas de la arena especialmente después de anochecer, usando repelentes y mosquiteras impregnadas de insecticidas. La picadura deja una papula roja sin inflamación."
+  },
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Guatemala",
+  "updated": "2026-05-08",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "SE RECOMIENDA VIAJAR CON EXTREMA PRECAUCIÓN Y ABSTENERSE DE"
+   },
+   {
+    "kind": "heading",
+    "text": "HACERLO POR DETERMINADAS ZONAS."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de estas Recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Desde el 17 de febrero rige el estado de prevención, renovado quincenalmente, y restringido desde el 21 de abril a los departamentos de Guatemala, Escuintla, Izabal, San Marcos y Huehuetenango, por la amenaza del crimen organizado. Este estado permite operativos conjuntos entre la policía y el ejército."
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones de seguridad en Guatemala no son buenas. Se producen muchos incidentes de asaltos, robos y otros delitos."
+   },
+   {
+    "kind": "text",
+    "text": "Dadas las condiciones de seguridad, en caso de viajes de turismo, se recomienda contratar viajes organizados a través de agencias especializadas."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda viajar provisto de un seguro médico y de viaje, que incluya gastos de hospitalización y repatriación médica. La atención sanitaria pública en Guatemala es deficiente y las clínicas privadas de la capital, con un nivel de asistencia cercano a las españolas, son muy costosas."
+   },
+   {
+    "kind": "text",
+    "text": "Está activa la prohibición para los viajeros de traer en el equipaje productos de porcino."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "Situación sanitaria general en Guatemala"
+   },
+   {
+    "kind": "text",
+    "text": "La atención sanitaria pública es de muy baja calidad y aunque algunos hospitales privados de la capital son homologables a los españoles, su coste es muy elevado. Se hace así muy necesaria la contratación de un seguro de viaje que contemple atención médica y eventual repatriación."
+   },
+   {
+    "kind": "text",
+    "text": "Consulte las recomendaciones de la página de sanidad exterior antes de su viaje a Guatemala."
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones higiénico-sanitarias son buenas tanto en la capital como en las zonas eminentemente turísticas. En el resto del país, son más precarias, existiendo el riesgo de contraer infecciones, especialmente del aparato digestivo. En este sentido, se recomienda vivamente no beber agua directamente de la red, y tomar precauciones con las verduras y frutas frescas, salvo que estos productos sean adquiridos en establecimientos que ofrezcan garantías. Se desaconseja muy especialmente consumir alimentos o bebidas en puestos callejeros. Los riesgos de padecer enfermedades gastrointestinales severas son altos. Se desaconseja asimismo el consumo de frutas y verduras crudas por ese mismo riesgo."
+   },
+   {
+    "kind": "text",
+    "text": "Por el número de hospitales y de especialistas cualificados existentes, la atención sanitaria de índole privada es calificable como buena en la capital. Por el contrario, en el resto del país la atención es de muy inferior calidad. Se aconseja viajar siempre con un seguro médico internacional que cubra una eventual repatriación por razones médicas."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "No es obligatoria ninguna vacuna para ingresar a Guatemala. Sin embargo, se recomienda, sobre todo a las personas que van a lugares recónditos del país, vacunarse contra la Hepatitis A y B, Tétanos y Fiebre Tifoidea. En cuanto a la fiebre amarilla, tal y como indica la Organización Mundial de la Salud en el Country list: 2021 updates, de la publicación “International Travel and Health”, en Guatemala no se recomienda la vacunación de fiebre amarilla. Sin embargo, sí que se exige certificado de vacunación contra la fiebre amarilla a los viajeros de más de 1 año de edad procedentes de países con riesgo de transmisión de la enfermedad o que hayan transitado durante más de 12 horas por un aeropuerto de un país con riesgo de transmisión de la enfermedad."
+   },
+   {
+    "kind": "text",
+    "text": "Para evitar la malaria y otras enfermedades transmitidas por picadura de mosquito (zika, dengue, chikungunya) se recomienda no descuidar el uso de repelentes."
+   },
+   {
+    "kind": "heading",
+    "text": "Dengue, chinkungunya y zika"
+   },
+   {
+    "kind": "text",
+    "text": "Durante los meses de más calor y lluvias es habitual que aumente la incidencia de infecciones por los virus del Dengue, Chikungunya y Zika, (enfermedades transmitidas por los mosquitos \"Aedes aegypti\" y \"Aedes albopictus”). Normalmente no son enfermedades mortales, aunque implican riesgos diversos, en especial para personas con el sistema inmunológico debilitado, embarazadas, niños y ancianos. La OMS además ha alertado sobre los riesgos en la salud del feto en caso de que embarazadas contraigan el zika."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, recomendamos consultar la web de la OMS y la página de Sanidad Exterior del Ministerio de Sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "Medidas preventivas recomendadas"
+   },
+   {
+    "kind": "item",
+    "text": "Evitar conservar el agua en los recipientes en el exterior (macetas, botellas, envases que puedan acumular agua) para evitar que se conviertan en criaderos de mosquitos."
+   },
+   {
+    "kind": "item",
+    "text": "Tapar los tanques o depósitos de agua de uso doméstico para que no entren los mosquitos."
+   },
+   {
+    "kind": "item",
+    "text": "Evitar acumular basura, tirarla en bolsas de plástico cerradas y mantener en cubos cerrados."
+   },
+   {
+    "kind": "item",
+    "text": "Eliminar los desagües que pueden dejar el agua estancada."
+   },
+   {
+    "kind": "item",
+    "text": "Utilizar mallas/mosquiteras en ventanas y puertas contribuye a disminuir el contacto del mosquito con las personas."
+   },
+   {
+    "kind": "item",
+    "text": "Cubrir la piel expuesta con camisas de manga larga, pantalones largos y sombreros."
+   },
+   {
+    "kind": "item",
+    "text": "Usar repelentes con al menos hasta 35-45% de DEET (no se recomienda en niños menores de tres meses de edad, pero se puede utilizar en concentraciones de hasta 50% en las mujeres embarazadas) siguiendo las instrucciones de aplicación del fabricante y reaplicar el mismo atendiendo a las indicaciones recogidas en el prospecto."
+   },
+   {
+    "kind": "item",
+    "text": "Dormir en alojamientos con aire acondicionado (utilizar preferentemente estos alojamientos con aire acondicionado pues los mosquitos tienden a evitar clima frío) o en su defecto, en zonas rurales en camas rociadas con insecticidas o protegidas con mosquiteras impregnadas con repelentes."
+   },
+   {
+    "kind": "item",
+    "text": "Las viajeras embarazadas, viajeros con trastornos inmunitarios o enfermedades crónicas graves, o viajeros que viajen con niños pequeños deben consultar en un Centro de Vacunación Internacional antes de viajar para recibir recomendaciones sobre el uso de repelentes y otras medidas preventivas."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información consulte la página web del Ministerio de Sanidad."
+   },
+   {
+    "kind": "heading",
+    "text": "Medicamentos"
+   },
+   {
+    "kind": "text",
+    "text": "En el caso de que sea preciso viajar con medicamentos desde España, los turistas podrán llevar consigo un tratamiento completo del medicamento prescrito en equipaje de mano siempre que sea para uso personal o de la persona que viaje bajo su cuidado. Las medicinas prescritas deben encontrarse dentro de su envase original con las etiquetas visibles en las que se indique el producto y su contenido, junto con una prescripción/informe del médico que justifique el tratamiento."
+   },
+   {
+    "kind": "text",
+    "text": "Debe tenerse en cuenta que la legislación española no permite enviar medicamentos por correo. De acuerdo con el artículo 73 de la Ley 29/2006, de 26 de julio, de garantías y uso racional de los medicamentos y productos sanitarios, sólo podrán exportar medicamentos los laboratorios y las entidades de distribución que cumplan los requisitos legalmente establecidos."
+   },
+   {
+    "kind": "text",
+    "text": "No están por tanto permitidos los envíos de paquetes postales por parte de particulares y otras empresas distintas a las anteriores, ya que no están incluidos en la normativa al no ser posible garantizar la calidad y seguridad de los mismos. Debe tenerse igualmente en cuenta que la Embajada tampoco puede facilitar el envío de medicamentos desde España."
+   },
+   {
+    "kind": "text",
+    "text": "IMPORTANTE: En el caso de medicamentos estupefacientes o psicótropos, los pacientes deberán solicitar a la Agencia Española de Medicamentos y Productos Sanitarios, un permiso para poder viajar con su medicación. Los interesados pueden dirigirse a la siguiente dirección de correo electrónico: estupefacientes@aemps.es."
+   }
+  ],
+  "entry": []
+ }
+}

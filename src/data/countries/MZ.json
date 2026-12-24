@@ -1,0 +1,279 @@
+{
+ "iso": "MZ",
+ "malaria": {
+  "year": 2020,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": true
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "cholera",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta indicada en viajeros con alto riesgo, sanitarios y personal de ayuda humanitaria y en estrecho contacto con la población."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "schistosomiasis",
+   "quote": "Esquistosomiasis: Se adquiere por contacto con agua dulce que contiene larvas que penetran en la piel. Riesgo para el viajero: al nadar, lavar, vadear en aguas dulces contaminadas. Precauciones: Evitar el contacto directo con agua dulce potencialmente contaminada. En caso de exposición accidental, secar enérgicamente la piel."
+  },
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Mozambique",
+  "updated": "2026-12-14",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "SE RECOMIENDA EXTREMAR LA PRECAUCIÓN DURANTE EL VIAJE. EN TODO CASO, SE DEBERÁN EVITAR LOS VIAJES A LA PROVINCIA DE CABO DELGADO."
+   },
+   {
+    "kind": "text",
+    "text": "Entre octubre de 2024 y enero de 2025 Mozambique atravesó una crisis post-electoral marcada por la inestabilidad política y social, con la convocatoria de protestas y manifestaciones que llegaron a afectar considerablemente el normal funcionamiento del país."
+   },
+   {
+    "kind": "text",
+    "text": "Actualmente la situación se ha estabilizado."
+   },
+   {
+    "kind": "text",
+    "text": "No obstante, las causas estructurales que motivaron las protestas se mantienen y la situación podría cambiar de nuevo rápidamente, por lo que se mantiene la recomendación de extremar la precaución, especialmente en los viajes por carretera."
+   },
+   {
+    "kind": "text",
+    "text": "También se recuerda a todos aquellos españoles que visiten Mozambique, la importancia de registrarse en el Registro de Viajeros."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendamos seguir con atención las redes sociales de esta Embajada, así como los medios de comunicación locales, para mantenerse informados en todo momento."
+   },
+   {
+    "kind": "text",
+    "text": "Se mantiene la recomendación de NO VIAJAR a la PROVINCIA DE CABO DELGADO, así como al este de la provincia de Niassa y al norte de la provincia de Nampula."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda encarecidamente la contratación de un seguro médico completo, que incluya evacuaciones médicas de emergencia, y seguro de viaje que incluya repatriación (ver condiciones específicas) antes de viajar a Mozambique."
+   },
+   {
+    "kind": "text",
+    "text": "La nacionalidad española no impide en ningún caso que, en caso de cometer un delito, sea de aplicación la ley mozambiqueña."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de detención, tiene derecho a comunicar su situación a la Embajada a través del teléfono de emergencia consular (+258 84 6328 2900 desde fuera de Mozambique y 84 6328 2900 desde un teléfono de Mozambique)."
+   },
+   {
+    "kind": "heading",
+    "text": "DOCUMENTACIÓN Y VISADOS"
+   },
+   {
+    "kind": "heading",
+    "text": "Turismo y negocios"
+   },
+   {
+    "kind": "text",
+    "text": "Se recuerda que el pasaporte debe tener una validez superior a los seis meses."
+   },
+   {
+    "kind": "text",
+    "text": "De acuerdo con el Decreto nº 10/2023, de 31/3/2023, losciudadanos españoles titulares de pasaporte ordinario no necesitan visado de entrada a Mozambique para estancias con fines de turismo o de negocios hasta un máximo de 30 días."
+   },
+   {
+    "kind": "text",
+    "text": "No obstante, tras la reciente puesta en marcha de una nueva plataforma digital para solicitud de permisos de entrada el pasado 11 de febrero, se advierte de que todos los españoles que viajen a Mozambique para estancias de turismo o negocios deben tramitar el permiso de entrada en la página web oficial de Mozambique eVisa (https://evisa.gov.mz/). Se recomienda tramitar la solicitud al menos cinco días antes del viaje."
+   },
+   {
+    "kind": "text",
+    "text": "En el momento del pago en línea, se emitirá un recibo que deberá conservarse y presentarse tanto a la entrada como a la salida del país, so pena de tener que volver a pagar la tasa y posibles multas adicionales."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de duda, se recomienda verificar requisitos de entrada con la compañía aérea, o con la embajada de Mozambique en Madrid."
+   },
+   {
+    "kind": "text",
+    "text": "Si va a visitar Mozambique, recomendamos que se inscriba en el Registro de Viajeros."
+   },
+   {
+    "kind": "heading",
+    "text": "Otros motivos de viaje"
+   },
+   {
+    "kind": "text",
+    "text": "Si viene a Mozambique con fines distintos al turismo o los negocios, deberá tramitar previamente el correspondiente visado con las autoridades mozambiqueñas."
+   },
+   {
+    "kind": "text",
+    "text": "Podrá hacerlo en la Embajada de Mozambique en Madrid o a través del Portal evisa."
+   },
+   {
+    "kind": "heading",
+    "text": "TERRORISMO"
+   },
+   {
+    "kind": "text",
+    "text": "Desde octubre de 2017 existe un conflicto en la provincia de Cabo Delgado, zona norte del país fronteriza con Tanzania, con la presencia de grupos insurgentes vinculados al extremismo islámico, que desde entonces ha provocado cientos de muertos más de un millón de desplazados."
+   },
+   {
+    "kind": "text",
+    "text": "La situación está lejos de mejorar y se siguen produciendo ataques a civiles, secuestros y enfrentamientos armados entre los grupos terroristas y las fuerzas armadas. El conflicto se ha extendido al norte de la provincia de Nampula y el este de la provincia de Niassa."
+   },
+   {
+    "kind": "text",
+    "text": "Por todo ello, SE RECOMIENDA NO VIAJAR a la provincia de Cabo Delgado. La misma recomendación opera para el este de la provincia de Niassa (distritos de Mecula y Marrupa), y el norte de la Provincia de Nampula (distritos de Memba y Erati). Asimismo, se recomienda evitar transitar por las carreteras entre Pemba y Nampula debido a la actividad terrorista registrada en esas zonas."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias del país son muy deficientes, así como los sistemas de saneamiento y tratamiento de aguas."
+   },
+   {
+    "kind": "text",
+    "text": "En época de lluvia, y por supuesto en caso de desastres naturales o inundaciones pueden surgir brotes de cólera, malaria o cualquier otra enfermedad de origen hídrico. Se recomienda extremar la precaución y reforzar las medidas básicas de higiene, así como beber únicamente agua embotellada o tratada, y evitar el consumo de hielo."
+   },
+   {
+    "kind": "text",
+    "text": "La asistencia sanitaria pública en Mozambique es precaria. Hay pocos hospitales y escasez de personal cualificado y medicamente, especialmente en zonas rurales. Existen algunas clínicas y hospitales privados, fundamentalmente en Maputo, que ofrecen un mejor servicio, de precios elevados. Se recomienda encarecidamente contratar un seguro médico lo más amplio posible que cubra posibles evacuaciones de emergencia a Sudáfrica o a España."
+   },
+   {
+    "kind": "text",
+    "text": "Ante una urgencia médica en Maputo, puede acudirse a los siguientes hospitales privados:"
+   },
+   {
+    "kind": "text",
+    "text": "• Instituto do Coração – ICOR - Av. Kenneth Kaunda, Tel. (+258) 84 327 4800"
+   },
+   {
+    "kind": "text",
+    "text": "•Hospital Privado de Maputo: (urgencias 24 horas) - Rua do Rio Inhamiara, Sommerschield II; Tel. (+258) 84 303 0967/68/69"
+   },
+   {
+    "kind": "text",
+    "text": "•Clínica Sommerschield - Rua da Frente de Libertação de Moçambique, 52. Tel. (+258) 21 493924/5/6 y (+258) 82356240"
+   },
+   {
+    "kind": "text",
+    "text": "También están abiertas las 24 horas y ofrecen servicios aceptables:"
+   },
+   {
+    "kind": "item",
+    "text": "Clinicare - Rua Angelo Azarias Chichava (antes Duarte Galvão, 50) - Maputo. Tel (+258) 82 000 3344"
+   },
+   {
+    "kind": "item",
+    "text": "Cruz Azul - Avda. Karl Marx, 414 - Maputo. Tel. (+258) 82 304 0050"
+   },
+   {
+    "kind": "heading",
+    "text": "Riesgos sanitarios"
+   },
+   {
+    "kind": "text",
+    "text": "En las zonas rurales hay brotes esporádicos de cólera y meningitis, normalmente vinculados a las consecuencias de desastres naturales y la falta de saneamiento."
+   },
+   {
+    "kind": "text",
+    "text": "La malaria es endémica en todo el país, por lo que se recomienda dormir con mosquiteras y usar repelentes de mosquitos, especialmente al caer el sol. También hay incidencia de enfermedades respiratorias como la tuberculosis y de VIH."
+   },
+   {
+    "kind": "text",
+    "text": "Las principales ciudades del país y núcleos rurales carecen de soluciones constructivas para facilitar el acceso de las personas que tienen limitaciones de movilidad. De igual modo, la accesibilidad acústica para el cruce de calles no existe."
+   },
+   {
+    "kind": "heading",
+    "text": "Agua potable"
+   },
+   {
+    "kind": "text",
+    "text": "Oficialmente el agua corriente en Maputo y otras ciudades es potable. No obstante, dado el mal estado de las canalizaciones, la falta de mantenimiento y la carencia de un control público adecuado de la calidad del agua, se recomienda beber agua mineral embotellada o, alternativamente, hervida y filtrada. Fuera de las ciudades o en restaurantes de baja calidad, deben tomarse precauciones con el hielo, y las frutas y verduras crudas, ya que pueden provocar diversas afecciones gastrointestinales."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Mozambique no exige ninguna vacuna para entrar en el país, salvo la de la fiebre amarilla, siempre y cuando en los tres meses inmediatamente anteriores a la entrada en Mozambique se haya visitado alguno de los países endémicos de fiebre amarilla. En ese caso, deberá llevar consigo el Certificado Internacional de vacunación que así lo acredite. Si transita durante más de 12 horas por la zona internacional del aeropuerto de un país endémico de fiebre amarilla (por ejemplo, Addis Abeba, Etiopía), deberá mostrar la prueba de la vacuna."
+   },
+   {
+    "kind": "text",
+    "text": "Las autoridades aeroportuarias mozambiqueñas pueden exigir que el viajero se vacune en el Aeropuerto Internacional de Maputo como condición para entrar en el país."
+   },
+   {
+    "kind": "text",
+    "text": "Vacunas recomendadas (sobre todo para estancias prolongadas): Tifus, hepatitis A y B, meningitis y profilaxis de malaria. En el caso de niños pequeños, se recomienda consultar con el pediatra la oportunidad de vacunar contra la tuberculosis, enfermedad endémica en el país y no incluida en el calendario español de vacunación."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información:"
+   },
+   {
+    "kind": "text",
+    "text": "• Ministerio de Sanidad"
+   },
+   {
+    "kind": "text",
+    "text": "• Organización Mundial de la Salud"
+   }
+  ]
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "iso": "TG",
+ "malaria": {
+  "year": 2020,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country. WHO recommended prevention: C TOKELAU SEE NEW ZEALAND",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": true
+ },
+ "yellowFever": {
+  "entry": "all",
+  "ageMonths": 9,
+  "transitHours": null,
+  "advice": "yes",
+  "atRisk": true,
+  "year": 2020,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for all travellers aged 9 months or over. WHO vaccination recommendation: yes"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "polio",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna a las personas no inmunizadas previamente y en viajes a zonas de prevalecía de esta enfermedad."
+  },
+  {
+   "id": "meningitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta recomendada si va a mantener un contacto estrecho con la población, en lugares masificados donde se producen aglomeraciones, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Togo",
+  "updated": "2026-12-11",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "La situación de seguridad de Togo se ha venido deteriorando durante los últimos años, sobre todo en el norte del país debido a las incursiones terroristas desde Burkina Faso, las operaciones militares de las autoridades togolesas, y el riesgo de secuestro. Son zonas de riesgo muy alto (se recomienda no viajar) las zonas de las Triples Fronteras (Burkina/Togo/Benín y Burkina/Togo/Ghana), así como el paso fronterizo en Cinkassé y en Mandouri."
+   },
+   {
+    "kind": "text",
+    "text": "Es zona de riesgo alto (se recomienda no viajar salvo razón imperiosa) la región de Savanes, donde el gobierno togolés ha declarado estado de urgencia desde 2022. Los desplazamientos de extranjeros a esa región están condicionados a obtener una autorización previa del Ministerio de Defensa, solicitada con al menos 30 días de antelación. En caso excepcional y por motivos de necesidad imperiosa,"
+   },
+   {
+    "kind": "text",
+    "text": "Por ello, se recomienda a todos los viajeros que respeten rigurosamente las instrucciones de seguridad impuestas por las autoridades, que actúen con prudencia y se mantengan vigilantes."
+   },
+   {
+    "kind": "heading",
+    "text": "Sanidad"
+   },
+   {
+    "kind": "text",
+    "text": "Para viajar a Togo es obligatorio contar con la pauta de la fiebre amarilla. Las condiciones sanitarias del país son generalmente deficientes y existen varias enfermedades endémicas y de fácil transmisión (malaria, esquistosomiasis, cólera…). Se recomienda extremar la precaución y adoptar medidas de higiene, lavarse frecuentemente las manos y vigilar el consumo de alimentos frescos."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda a todos aquellos que viajen a Togo que se den de alta en el “Registro de Viajeros” de la página Web del Ministerio de Asuntos Exteriores y de Cooperación y, asimismo, comuniquen los datos introducidos en el registro a la propia Embajada escribiendo un correo electrónico a emb.accra@maec.es."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se subraya la conveniencia de contratar un seguro médico, cuya cobertura sea lo más amplia posible e incluya la repatriación en caso de accidente, enfermedad o deceso."
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias son generalmente deficientes y alejadas de los estándares europeos. Se recomienda, por tanto, extremar la precaución y tomar una serie de medidas mínimas en materia de higiene y prevención de riesgos. Deben tenerse en cuenta los riesgos de todo tipo, como infecciones en establecimientos sanitarios rurales y de pequeñas localidades."
+   },
+   {
+    "kind": "text",
+    "text": "Así, se recomienda, por ejemplo, mantener una higiene adecuada, lavarse frecuentemente las manos, beber sólo agua embotellada y evitar verduras y frutas si no se han lavado previamente con producto desinfectante."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "Los viajeros deben estar vacunados contra la fiebre amarilla para su entrada en Togo. Asimismo, se recomiendan las vacunas contra la fiebre tifoidea, tétanos, difteria, Hepatitis A y B, meningitis, cólera y COVID-19. Se recomienda hacer la profilaxis contra la malaria."
+   },
+   {
+    "kind": "heading",
+    "text": "Enfermedades"
+   },
+   {
+    "kind": "text",
+    "text": "Togo es zona endémica de malaria, incluido el tipo de malaria resistente (plasmodium falciparum). Se recomienda consultar con su centro de vacunación internacional para obtener información acerca de las medidas profilácticas a tener en cuenta durante el viaje. En todo caso, se aconseja adoptar medidas preventivas contra las picaduras de mosquitos a través del uso de repelentes, mosquiteras y ropa que cubra las extremidades, especialmente al amanecer y atardecer."
+   },
+   {
+    "kind": "text",
+    "text": "También es endémica la esquistosomiasis, transmitida por unos gusanos parásitos presentes en el agua dulce. Se recomienda, por tanto, evitar el baño y cualquier otra actividad doméstica o lúdica en lagos y ríos."
+   },
+   {
+    "kind": "text",
+    "text": "El cólera, la meningitis y varias enfermedades tropicales están también presentes en el país."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Los viajeros deben estar vacunados contra la fiebre amarilla para su entrada en Togo. Asimismo, se recomiendan las vacunas contra la fiebre tifoidea, tétanos, difteria, Hepatitis A y B, meningitis, cólera y COVID-19. Se recomienda hacer la profilaxis contra la malaria."
+   }
+  ]
+ }
+}

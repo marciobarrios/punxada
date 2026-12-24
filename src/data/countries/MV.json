@@ -1,0 +1,165 @@
+{
+ "iso": "MV",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": "Proof of polio vaccination is required for persons travelling to and from countries exporting poliovirus as well as for Hajj and Umrah pilgrims.",
+ "who": {
+  "status": "certified",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  },
+  {
+   "id": "chikungunya",
+   "quote": "Fiebre de Chikungunya: Transmisión: Por picadura de los mosquitos durante las horas diurnas. Profilaxis: Ninguna. Precauciones: Los viajeros deben adoptar medidas para evitar las picaduras de mosquitos tanto durante el día como durante la noche."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Maldivas",
+  "updated": "2026-06-18",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Para entrar y salir de Maldivas no es necesario gestionar un visado con antelación al viaje a Maldivas, ya que el visado de turista para 30 días se puede obtener de forma gratuita a la llegada en el aeropuerto internacional de Malé. Previamente todos los viajeros deberán rellenar un formulario online (Traveller Declaration) 96 horas antes del viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Asimismo, se exige a todos los turistas que deseen viajar a Maldivas tener una reserva confirmada, para toda su estancia en el país, en una instalación turística registrada ante las autoridades competentes."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte el siguiente enlace con las preguntas frecuentes de entrada a Maldivas."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda a todos los españoles que se encuentren en el país o vayan a viajar próximamente al país que sigan en todo momento las instrucciones de las autoridades locales y estén atentos a las actualizaciones en el país que la Embajada publica en sus redes sociales (Twitter, Instagram y Facebook)."
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono de emergencia consular: + 91 98101 74160 (limitado exclusivamente a ciudadanos españoles que requieran protección consular inmediata por causa grave, tales como fallecimiento, accidente, detención, robo con violencia, etc.)."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "heading",
+    "text": "Enfermedades"
+   },
+   {
+    "kind": "text",
+    "text": "El principal riesgo para el visitante lo constituyen las enfermedades vectoriales (dengue, zika) o los accidentes durante la práctica de deportes acuáticos."
+   },
+   {
+    "kind": "heading",
+    "text": "Condiciones sanitarias"
+   },
+   {
+    "kind": "text",
+    "text": "Los servicios médicos locales son limitados y muy caros. En los resorts turísticos hay atención primaria en caso de enfermedad o indisposición no grave. Para casos más graves, habría que dirigirse a la capital u optar por la repatriación médica."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda en todo caso viajar provisto de seguro médico que cubra una repatriación, incluido el traslado a España del cadáver en caso de fallecimiento. Hay que tener en cuenta que estas situaciones en ausencia de seguro pueden requerir un gran desembolso del ciudadano, y que el Estado no se hace responsable de esos gastos en ningún caso. El Sistema de Sanidad Pública español no cubre la atención sanitaria en Maldivas. La Tarjeta Sanitaria Europea no tiene validez en este país."
+   },
+   {
+    "kind": "heading",
+    "text": "Centros médicos"
+   },
+   {
+    "kind": "item",
+    "text": "Hospitales (solo en Malé): IGMH (Indhira Gandhi Memorial Hospital): +960 333 53 51 / +960 333 53 35"
+   },
+   {
+    "kind": "heading",
+    "text": "ADK HOSPITAL:+960 331 3553"
+   },
+   {
+    "kind": "heading",
+    "text": "AMDC CLINIC:+960 332 5979"
+   },
+   {
+    "kind": "heading",
+    "text": "Cámaras de descompresión:"
+   },
+   {
+    "kind": "item",
+    "text": "Bandos Island Resort - North Male Atoll: +960 6 640 088, +960 44 00 88"
+   },
+   {
+    "kind": "item",
+    "text": "Kuramathi Island Resort - Rasdhoo Atoll: +960 6 660 527"
+   },
+   {
+    "kind": "item",
+    "text": "Kandolu Island Resort - North Ari Atoll: +960 773 485"
+   },
+   {
+    "kind": "item",
+    "text": "Kuredu Island Resort- Lhaviyani Atoll: +960 6 620 337"
+   },
+   {
+    "kind": "item",
+    "text": "Shangri-La's Villingili Resort - Addu Atoll: +960 6 897 888"
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Únicamente se exige vacuna contra la fiebre amarilla a los viajeros procedentes de Sudamérica y África. Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ]
+ }
+}

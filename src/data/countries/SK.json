@@ -1,0 +1,209 @@
+{
+ "iso": "SK",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2019,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "tickEncephalitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda la vacunación de encefalitis por garrapatas en algunas zonas rurales del país, si van a visitar o trabajar en zonas boscosas, campos o pastos, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Eslovaquia",
+  "updated": "2024-01-30",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A LOS VIAJES A ESTE PAÍS."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de las recomendaciones de viaje que se indican a continuación y consultar la página web de la Embajada de España en la República Eslovaca."
+   },
+   {
+    "kind": "text",
+    "text": "Es fundamental que la información que figura en el Registro de Matrícula Consular, esto es, la que proporcionan los mismos españoles cuando se inscriben en la Embajada (como residentes o no residentes), esté actualizada, en particular los datos de contacto."
+   },
+   {
+    "kind": "text",
+    "text": "Los españoles residentes en Eslovaquia deben inscribirse en el Registro de Matrícula Consular de la Embajada de España en Bratislava. Se aconseja a los españoles que se encuentren temporalmente en Eslovaquia (por un periodo inferior a un año) que se inscriban en el Registro de Matrícula Consular de la Embajada como \"no residentes\"."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de que se vaya a permanecer por menos de noventa días en Eslovaquia, no es necesario inscribirse en el Registro de Matrícula Consular, pero es recomendable hacerlo en el Registro de Viajeros del Ministerio."
+   },
+   {
+    "kind": "heading",
+    "text": "MANTÉNGASE AL TANTO DE NOVEDADES EN NUESTRAS REDES SOCIALES:"
+   },
+   {
+    "kind": "text",
+    "text": "FACEBOOK: https://www.facebook.com/EmbajadaEspanaEslovaquia/?locale=es_ES"
+   },
+   {
+    "kind": "heading",
+    "text": "TWITTER:"
+   },
+   {
+    "kind": "text",
+    "text": "https://twitter.com/EmbEsEslovaquia"
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se recuerda la conveniencia de contratar un seguro lo más amplio posible que cubra todas las eventuales incidencias, y se recomienda obtener y llevar siempre la Tarjeta Sanitaria Europea (TSE). Esta acredita el derecho a recibir las prestaciones sanitarias que resulten necesarias durante su estancia temporal de acuerdo con la legislación del país. No obstante, si no ha viajado con la TSE, existe la posibilidad de conseguir el certificado provisional sustitutorio (CPS) de la TSE, una vez en la República Eslovaca."
+   },
+   {
+    "kind": "text",
+    "text": "De igual forma, se recomienda visitar el apartado Sanidad Exterior en la página web del Ministerio de Sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "Para mayor información se puede consultar la página web: https://www.who.int/countries/svk/"
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "Obligatorias: ninguna."
+   },
+   {
+    "kind": "text",
+    "text": "En la República Eslovaca está presente la encefalitis centro-europea, transmisible a través de la picadura de garrapata principalmente en los meses de verano y en las zonas rurales y boscosas o por el consumo de leche no pasteurizada de cabra y de sus derivados. La región con más casos es Banska Bystrica. Menos de 1% de la población está vacunada contra la encefalitis."
+   },
+   {
+    "kind": "heading",
+    "text": "Pandemia COVID-19"
+   },
+   {
+    "kind": "text",
+    "text": "El 22 de febrero de 2022 se levantó el estado de emergencia declarado en 2021, y en la actualidad no existen requisitos sanitarios específicos para la entrada en Eslovaquia (https://www.minv.sk/?entry-of-foreigners-into-the-territory-of-the-slovak-republic-during-an-emergency-situation y https://www.mic.iom.sk/en/news/637-covid-19-measures.html). La obligación de portar mascarillas se suprimió en su totalidad el 15 de mayo de 2023 (https://korona.gov.sk/povinnost-nosit-ruska-a-respiratory/"
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, se ruega consulte la web: www.korona.gov.sk"
+   },
+   {
+    "kind": "text",
+    "text": "Igualmente, visite la página web del Ministerio de Sanidad."
+   },
+   {
+    "kind": "heading",
+    "text": "Otras enfermedades"
+   },
+   {
+    "kind": "text",
+    "text": "Las enfermedades más comunes son las relacionadas con el aparato respiratorio (asma, bronquitis, alergias), debido a los altos niveles de contaminación en los núcleos urbanos más importantes (Bratislava y Kosice), que cuentan con un gran cinturón industrial. Pueden ser recomendables otras vacunas, cuya prescripción deberá realizarse de forma personalizada en cualquiera de los Centros de Vacunación Internacional autorizados."
+   },
+   {
+    "kind": "text",
+    "text": "El agua presenta una elevada concentración de cal y salinidad, lo que puede causar problemas de riñón y dermatológicos."
+   },
+   {
+    "kind": "text",
+    "text": "Los principales hospitales en Bratislava son:"
+   },
+   {
+    "kind": "text",
+    "text": "• Ružinov: http://www.unb.sk/nemocnica-ruzinov/"
+   },
+   {
+    "kind": "text",
+    "text": "•Kramáre: https://www.unb.sk/nemocnica-akademika-ladislava-derera/ (tiene, además, un centro oncológico y un hospital infantil)"
+   },
+   {
+    "kind": "text",
+    "text": "• Petržalka: http://www.unb.sk/nemocnica-sv-cyrila-a-metoda/ (Antolská)"
+   },
+   {
+    "kind": "text",
+    "text": "• Staré Mesto: http://www.unb.sk/nemocnica-stare-mesto/ (Mickiewiczova)"
+   },
+   {
+    "kind": "text",
+    "text": "•Podunajské Biskupice: http://www.unb.sk/specializovana-geriatricka-nemocnica-podunajske-biskupice/ (hospital especializado en geriatría)"
+   },
+   {
+    "kind": "text",
+    "text": "• Bori: https://nemocnica-bory.sk/en/"
+   },
+   {
+    "kind": "text",
+    "text": "Principales hospitales en Kosice"
+   },
+   {
+    "kind": "text",
+    "text": "• Univerzitná nemocnica Louisa Pasteura Košice. Se divide en dos lugares de trabajo:"
+   },
+   {
+    "kind": "text",
+    "text": "- Stará nemocnica. Rastislavova 43, 041 90 Košice. +421 55/615 3111"
+   },
+   {
+    "kind": "text",
+    "text": "- Nová nemocnica. Trieda SNP 1, 041 66 Košice. +421 55 / 640 2111"
+   },
+   {
+    "kind": "text",
+    "text": "• Poliklinika Terasa. Toryska 1, 040 11 Košice. (+421 55) 16 183, 28 51 777, 28 51 700"
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web"
+   }
+  ],
+  "entry": []
+ }
+}

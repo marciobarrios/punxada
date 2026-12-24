@@ -1,0 +1,273 @@
+{
+ "iso": "SD",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": ".: malaria risk due predominantly to P. falciparum exists throughout the year in the entire country. Risk is low and seasonal in the north; it is higher in the central and southern parts of the country. Malaria risk on the Red Sea coast is very limited. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": true
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "someAreas",
+  "atRisk": true,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: yes Recommended for all travellers aged 9 months or over going to areas south of the Sahara Desert. Not recommended for travellers whose itineraries are limited to areas within the Sahara Desert and the city of Khartoum."
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "polio",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna a las personas no inmunizadas previamente y en viajes a zonas de prevalecía de esta enfermedad."
+  },
+  {
+   "id": "meningitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta recomendada si va a mantener un contacto estrecho con la población, en lugares masificados donde se producen aglomeraciones, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  },
+  {
+   "id": "cholera",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta indicada en viajeros con alto riesgo, sanitarios y personal de ayuda humanitaria y en estrecho contacto con la población."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "schistosomiasis",
+   "quote": "Esquistosomiasis: Se adquiere por contacto con agua dulce que contiene larvas que penetran en la piel. Riesgo para el viajero: al nadar, lavar, vadear en aguas dulces contaminadas. Precauciones: Evitar el contacto directo con agua dulce potencialmente contaminada. En caso de exposición accidental, secar enérgicamente la piel."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Sud%C3%A1n",
+  "updated": "2025-02-28",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "SE DESACONSEJA EL VIAJE A SUDÁN BAJO CUALQUIER CIRCUNSTANCIA, SI LO HACE SERÁ POR SU CUENTA Y RIESGO."
+   },
+   {
+    "kind": "text",
+    "text": "Debido a los enfrentamientos en Jartum y otras localidades del país entre las Fuerzas Armadas Sudanesas y las Fuerzas de Apoyo Rápido, se recomienda a todos los españoles que eviten cualquier desplazamiento al país."
+   },
+   {
+    "kind": "text",
+    "text": "El aeropuerto de Jartum permanece cerrado hasta nuevo aviso y las fronteras terrestres están cerradas para extranjeros. La única vía de entrada y salida en funcionamiento es el aeropuerto civil de Port Sudán."
+   },
+   {
+    "kind": "text",
+    "text": "La Embajada de España en Sudán ha cerrado temporalmente la atención al público y ha suspendido sus actividades en el país hasta que las condiciones de seguridad permitan su reapertura. No se pueden ofrecer por el momento protección y asistencia consular sobre el terreno a los españoles que se encuentren en Sudán. Para situaciones de emergencia pueden contactar con la División de Emergencia Consular del Ministerio de Asuntos Exteriores, Unión Europea y Cooperación (unidaddecrisis@maec.es / +34 910001249)"
+   },
+   {
+    "kind": "text",
+    "text": "Se ruega tener en cuenta que, en las actuales circunstancias, y hasta que vuelva a ser posible viajar al país en condiciones de seguridad, no se puede asegurar que lo recogido en los siguientes apartados sobre condiciones de entrada y otra normativa, así como contactos de interés, como hospitales u otros, sea de plena aplicación y vigencia."
+   },
+   {
+    "kind": "heading",
+    "text": "Información de interés"
+   },
+   {
+    "kind": "text",
+    "text": "Dada la situación de conflicto activo en Jartum y otros puntos del país, se recomienda mantenerse en lugares seguros (domicilios, hoteles) evitando cualquier salida al exterior. Se recomienda evitar ventanas, puertas y espacios abiertos. Ante las cada vez más frecuentes dificultades de abastecimiento, se insta a aprovisionarse de toda la comida y agua que sea posible."
+   },
+   {
+    "kind": "text",
+    "text": "Actualmente, solo se dan unas mínimas condiciones de seguridad en Port Sudán, capital administrativa de facto, y sus alrededores. El norte y este de Sudán permanecen relativamente estables, si bien esta situación puede cambiar con rapidez y sin previo aviso."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda evitar las aglomeraciones, y en caso de encontrarse con una protesta o manifestación popular, abandonar la zona inmediatamente, respetar el estado de emergencia y los toques de queda que se puedan decretar puntualmente, así como las demás consignas de las autoridades."
+   },
+   {
+    "kind": "text",
+    "text": "Además del correspondiente visado, se exigen permisos específicos para todo desplazamiento fuera de Port Sudán y para la utilización de equipos de filmación/fotografía. Los periodistas internacionales deberán contar con el visado correspondiente y acreditarse como tales a su llegada al país ante las autoridades locales (Ministerio de Información)."
+   },
+   {
+    "kind": "text",
+    "text": "Se requiere, a su vez, el registro de todo extranjero que llega a Sudán en los 3 días siguientes a su entrada en el país. Actualmente no hay constancia de que las oficinas de registro de extranjeros sigan operando con normalidad debido al conflicto en vigor."
+   },
+   {
+    "kind": "text",
+    "text": "El consumo y compraventa de alcohol están penados severamente por la ley, su importación desde el extranjero está terminantemente prohibida. Si bien no hay registros recientes de ataques contra personas del colectivo LGBTIQ+, la homosexualidad está severamente tipificada (cadena perpetua). Lo mismo ocurre con otros actos sexuales que la ley sudanesa califica como indecentes o contrarios a la moral pública."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda no viajar a Sudán bajo ninguna circunstancia. En el caso de los españoles que decidan desplazarse a Sudán, deberán contar con un seguro médico y de viaje de cobertura internacional que incluya países en guerra y repatriación. Se recomienda informar del viaje al Ministerio de Asuntos Exteriores, Unión Europea y Cooperación y mantenerse en contacto durante la duración de aquél, así como inscribirse en el Registro de Viajeros."
+   },
+   {
+    "kind": "text",
+    "text": "No se admite el uso de tarjetas de crédito extranjeras en ningún establecimiento o cajero de Sudán y resulta muy complicado hacer transferencias desde el extranjero a cuentas sudanesas. Es posible traer divisa (Euros o Dólares) y cambiar por moneda local en los bancos y oficinas habilitadas al efecto, si bien actualmente muchas permanecen cerradas por el conflicto en vigor. Oficialmente, solo se pueden introducir hasta 3000 dólares/euros en el país."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se recomienda realizar las consultas médicas oportunas antes de viajar y contratar un seguro médico en origen con cobertura internacional con cobertura lo más amplia posible, que incluya gastos de asistencia sanitaria y evacuación y/o repatriación."
+   },
+   {
+    "kind": "text",
+    "text": "Desde el inicio del conflicto armado, se han documentado varios brotes de cólera en distintos puntos del país."
+   },
+   {
+    "kind": "text",
+    "text": "Se ruega seguir atentamente las recomendaciones sanitarias establecidas por las autoridades sanitarias locales."
+   },
+   {
+    "kind": "text",
+    "text": "Debido al conflicto iniciado el pasado 15 de abril, el sistema sanitario sudanés permanece colapsado. La mayoría de hospitales y centros sanitarios se han visto afectados por los ataques entre ambos bandos y la falta de suministros impide la llegada de medicinas. No es posible garantizar en estos médicos atención sanitaria en Sudán, ni siquiera de emergencia. En todo caso, hospitales y médicos suelen exigir el pago en efectivo por adelantado del tratamiento."
+   },
+   {
+    "kind": "text",
+    "text": "Centros hospitalarios recomendados por las Embajadas europeas en Jartum (No se dispone actualmente de información veraz sobre la situación de los mencionados centros sanitarios y si se encuentran o no operativos)."
+   },
+   {
+    "kind": "item",
+    "text": "Royal Care International Hospital, Burri Al Daraisa, Jartum, Tlf. +249 156 550 150, +249 156 550 151"
+   },
+   {
+    "kind": "item",
+    "text": "Dar Alelaj Hospital. Ebeid Khatim, detrás de la Cafetería Luxury. Tlf. +249 18 352 2616"
+   },
+   {
+    "kind": "item",
+    "text": "Doctor’s Clinic, Amarat, Africa road, Tlf. +249 183 464419/ +249 183 47 19 73"
+   },
+   {
+    "kind": "item",
+    "text": "Yastabchiroun, barrio Riyad, Tlf. +249 183 23 78 04, +249 183 237 805"
+   },
+   {
+    "kind": "item",
+    "text": "Fedail Hospital, Hawadith St. Jartum, Tlf. +249 183 766 661"
+   },
+   {
+    "kind": "item",
+    "text": "Otras clínicas recomendados por las Embajadas europeas en Jartum y que atienden en inglés"
+   },
+   {
+    "kind": "item",
+    "text": "Maxpert Dental Clinic, Al Nus St. Riyad, Jartum, Tlf. +249 155 187 300"
+   },
+   {
+    "kind": "item",
+    "text": "Davinci Dental Center, Africa Road, Jartum, Tlf. +249 183 469 582"
+   },
+   {
+    "kind": "item",
+    "text": "M Noor Optical Center, Mecca St. Riyad, Jartum, Tlf. +249 183 254 585, +249 154 954 585"
+   },
+   {
+    "kind": "item",
+    "text": "Ambulancias: 976 (funcionamiento irregular, en árabe)"
+   },
+   {
+    "kind": "item",
+    "text": "Central Ambulance (Bahri): +249 185 337 224"
+   },
+   {
+    "kind": "item",
+    "text": "Central Ambulance (Jartum): +249 183 432 500"
+   },
+   {
+    "kind": "item",
+    "text": "Central Ambulance (Omdurman): +249 187 551 100"
+   },
+   {
+    "kind": "text",
+    "text": "La capital administrativa de facto, Port Sudán, carece de instalaciones hospitalarias que cumplan unos requerimientos mínimos. Salvo para cuestiones menores o emergencias, se recomienda que cualquier visita médica se realice fuera del país."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "item",
+    "text": "Obligatorias: Ninguna. Aquellos visitantes que provengan de áreas con riesgo de infección de fiebre amarilla o deseen entrar en Egipto procedentes de Sudán deben aportar prueba de la vacuna contra esta fiebre."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Para desplazamientos que se limiten a Jartum y a las zonas turísticas del desierto de Sahara (por ejemplo a las pirámides de Meroe) no se recomienda la vacuna contra la fiebre amarilla, sí para visitas a otras zonas del país. Es conveniente tener actualizado el calendario oficial de vacunaciones. Pueden ser recomendables otras vacunas, cuya prescripción deberá realizarse de forma personalizada en cualquiera de los Centros de Vacunación Internacional autorizados en España."
+   },
+   {
+    "kind": "text",
+    "text": "Es recomendable la profilaxis contra la malaria, aunque el riesgo en Jartum y en el desierto del Sahara (pirámides de Meroe) es bajo."
+   },
+   {
+    "kind": "text",
+    "text": "Las autoridades declararon recientemente la existencia de casos de fiebre chikungunya en el Este del país, especialmente en la región de Kasala. En septiembre de 2019, las autoridades sudanesas declararon la existencia de varios casos de cólera en el Estado de Nilo Azul."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "heading",
+    "text": "Salubridad"
+   },
+   {
+    "kind": "text",
+    "text": "En cuanto a las normas de salubridad, el viajero debe procurar beber agua embotellada y tener precaución ante el consumo de verduras crudas y frutas sin pelar. La bilarcia (parásito que vive en aguas estancadas o fangosas, especialmente en algunos puntos del Nilo) está muy extendida y representa un grave riesgo de infección cutánea y ocular. Se puede prevenir evitando el baño en los ríos o embalses y el andar descalzo en zonas pantanosas."
+   },
+   {
+    "kind": "text",
+    "text": "Si se viaja fuera de la capital es recomendable llevar consigo pastillas potabilizadoras y sales de rehidratación oral."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Ninguna. Aquellos visitantes que provengan de áreas con riesgo de infección de fiebre amarilla o deseen entrar en Egipto y algunos otros países procedentes de Sudán deben aportar prueba de la vacuna contra esta fiebre."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Para desplazamientos que se limiten a Port Sudán, Jartum y a las zonas turísticas del desierto de Sahara (por ejemplo a las pirámides de Meroe) no es necesaria la vacuna contra la fiebre amarilla, pero sí se recomienda para visitas a otras zonas del país. Es conveniente tener actualizado el calendario oficial de vacunaciones. Pueden ser recomendables otras vacunas, cuya prescripción deberá realizarse de forma personalizada en cualquiera de los Centros de Vacunación Internacional autorizados en España."
+   },
+   {
+    "kind": "text",
+    "text": "Es recomendable la profilaxis contra la malaria, aunque el riesgo en Jartum es bajo."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ]
+ }
+}

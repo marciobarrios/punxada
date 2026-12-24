@@ -1,0 +1,167 @@
+{
+ "iso": "KH",
+ "malaria": {
+  "year": 2020,
+  "before": false,
+  "quote": "Malaria risk due to P. falciparum and P. vivax exists throughout the year in forested rural areas. Phnom Penh and areas close to Tonle Sap (Siem Reap) are not at risk. Risk within the tourist area surrounding Angkor Wat is negligible. P. falciparum resistance to artesunate, mefloquine, lumefantrine, and piperaquine has been reported in western Cambodia and extends to the centre of the country. P. vivax resistance to chloroquine has been reported in eastern Cambodia. WHO recommended prevention in risk areas: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2020,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/cambodia",
+  "areas": [
+   "Primarily isolated to pockets in rural and forested areas",
+   "Rare cases in non-forested areas",
+   "No (or negligible) malaria transmission in the cities of Phnom Penh (the capital) and Siem Reap",
+   "No (or negligible) malaria transmission at the main temple complex at Angkor Wat"
+  ],
+  "prophylaxis": [
+   "Rural and forested areas: Atovaquone-proguanil, doxycycline, primaquine, tafenoquine",
+   "Areas with rare cases: No chemoprophylaxis recommended (insect bite precautions and mosquito avoidance only)"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  },
+  {
+   "id": "japaneseEncephalitis",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda la vacunación de encefalitis japonesa en algunas zonas rurales del país, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  },
+  {
+   "id": "flu",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se aconseja la vacunación frente a la gripe."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Camboya",
+  "updated": "2026-07-22",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "Debido a las tensiones fronterizas intermitentes entre Camboya y Tailandia, y a los enfrentamientos que han tenido lugar lugar en determinadas zonas limítrofes del país, se recomienda evitar todo desplazamiento a las zonas fronterizas entre Camboya y Tailandia, incluyendo pasos terrestres, que permanecen cerrados. También se recomienda mantenerse informado acerca de la evolución de la situación y atento a las indicaciones de las autoridades locales."
+   },
+   {
+    "kind": "text",
+    "text": "Algunas zonas de provincias limítrofes podrían verse puntualmente afectadas por restricciones horarias en los desplazamientos y en el funcionamiento de medios de transporte."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de estas recomendaciones de viaje"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda encarecidamente, en cualquier caso, viajar a Camboya con un seguro médico cuya cobertura sea lo más amplia posible. Es asimismo muy importante cumplir con los requisitos de pasaporte y visado que se indican en el epígrafe siguiente 'Documentación y visados'."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Las infraestructuras sanitarias de Camboya no son de nivel equiparable al europeo y los centros privados cobran precios elevados. Se recomienda encarecidamente contratar un seguro con suficiente cobertura antes de viajar al país. En caso de accidente o enfermedad, es recomendable trasladarse a Tailandia, cuya red hospitalaria es sensiblemente superior."
+   },
+   {
+    "kind": "text",
+    "text": "Camboya es zona con alta prevalencia de dengue y de malaria en algunas zonas. También se registran casos de zika, chikungunya y encefalitis japonesa. Es muy aconsejable tomar precauciones para evitar la picadura de mosquitos (uso de repelentes, mosquiteras, ropas que cubran brazos y piernas, etc.). En caso de presentar síntomas (fiebre alta, escalofríos, náuseas, dolor muscular), se debe acudir inmediatamente al médico y no automedicarse. Tomar aspirinas (ácido acetilsalicílico) puede ser peligroso en caso de dengue (aunque se cura con reposo, en ciertas variantes puede ser mortal)."
+   },
+   {
+    "kind": "text",
+    "text": "El VIH/SIDA y otras enfermedades de transmisión sexual tienen una incidencia significativa. Se recomienda evitar contactos de riesgo y usar los profilácticos necesarios."
+   },
+   {
+    "kind": "text",
+    "text": "No debe beberse agua del grifo, sólo embotellada o previamente hervida y filtrada. Se recomienda no comer pescado crudo (para evitar riesgo de contraer opistorquiasis), ni frutas o verduras que no hayan sido previamente peladas y lavadas con desinfectante."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda mantenerse alejado de los mercados de aves, reservas naturales con aves y granjas, por la incidencia de la gripe aviar. El mismo cuidado debe tenerse con los cerdos, así como con la ingesta de huevos, carne de ave y porcina, en particular cruda. La rabia es también endémica en el país, tanto en zonas rurales como urbanas."
+   },
+   {
+    "kind": "text",
+    "text": "Existe igualmente riesgo de contraer esquistosomiasis (enfermedad causada por cierto tipo de gusanos con los que se entra en contacto al nadar o bañarse en agua dulce contaminada, particularmente en el río Mekong)."
+   },
+   {
+    "kind": "text",
+    "text": "En las zonas de elevadas temperaturas, especialmente Siem Reap, es aconsejable mantener en todo momento una buena hidratación y usar protección solar."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Obligatorias: No es obligatoria ninguna vacuna, salvo la de la fiebre amarilla, si se viaja desde zonas de riesgo (más información en este enlace)."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: Las autoridades sanitarias recomiendan la vacunación contra el tétanos, fiebre tifoidea, encefalitis japonesa, hepatitis A y B, tifus y rabia."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la siguiente página web"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda encarecidamente contratar un seguro de viaje con amplia cobertura. En caso de accidente o enfermedad, puede ser recomendable trasladarse a Tailandia, cuya red hospitalaria es sensiblemente superior."
+   }
+  ]
+ }
+}

@@ -1,0 +1,630 @@
+[
+  {
+    "id": "sanidad-exterior-barcelona",
+    "province": "Barcelona",
+    "name": "Sanidad Exterior Barcelona",
+    "unit": "Centro de Vacunación Internacional",
+    "address": "Carrer de Bergara, 12, 1a planta",
+    "postcode": "08002",
+    "city": "Barcelona",
+    "lat": 41.3861855,
+    "lng": 2.1685975,
+    "phones": ["93 520 96 63"],
+    "email": "cvi.barcelona@correo.gob.es",
+    "hours": {
+      "ca": "De dilluns a divendres, de 9 a 14 h. A l'estiu l'horari pot canviar.",
+      "es": "De lunes a viernes, de 9 a 14 h. En verano el horario puede cambiar."
+    },
+    "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+    "website": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/catalunya/servicios/sanidad",
+    "fee": {
+      "ca": "Taxa única de 19,46 € per pauta vacunal completa.",
+      "es": "Tasa única de 19,46 € por pauta vacunal completa."
+    },
+    "notes": {
+      "ca": "Cal cita prèvia.",
+      "es": "Es necesaria cita previa."
+    },
+    "inMinistryList": true,
+    "status": "confirmed",
+    "changes": "Canal Salut lists only 93 520 96 63 (ministry also 93 520 97 11 and ...64). Summer hours differ between official pages (2025 delegation page: 8:30-14:30, 1 May-15 Sep).",
+    "sources": [
+      "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
+      "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/vacunacio/",
+      "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/catalunya/servicios/sanidad",
+      "https://mptmd.gob.es/content/dam/mpt/delegaciones_gobierno/cvi/Listado-CVIs-horario-2019-sin-verano.pdf",
+      "https://www.sanidad.gob.es/areas/sanidadExterior/laSaludTambienViaja/centrosVacunacionInternacional/sisaex-vac.htm"
+    ],
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "id": "drassanes-vall-dhebron",
+    "province": "Barcelona",
+    "name": "Drassanes Vall d'Hebron",
+    "unit": "Unitat de Salut Internacional",
+    "address": "Carrer de Sant Oleguer, 17, 1r pis",
+    "postcode": "08001",
+    "city": "Barcelona",
+    "lat": 41.3772713,
+    "lng": 2.1720038,
+    "phones": ["93 489 44 08"],
+    "email": "ccee.drassanes@vallhebron.cat",
+    "hours": {
+      "ca": "Cites: de dilluns a divendres, de 8 a 19.30 h.",
+      "es": "Citas: de lunes a viernes, de 8 a 19.30 h."
+    },
+    "bookingUrl": "https://ecap.ics.gencat.cat/VacunacioInternacionalInternet/Identificacio.aspx",
+    "website": "https://hospital.vallhebron.com/en/about-us/centers/local-specialist-centres/drassanes-vall-dhebron-centre-international-health-and-infectious-diseases",
+    "fee": {
+      "ca": "Visita 60 €, administració de vacunes 45 €, taxa de vacunació obligatòria (febre groga) 19,46 €, visita urgent 140 € (no a tots els centres). Menors de 14 anys exempts.",
+      "es": "Visita 60 €, administración de vacunas 45 €, tasa de vacunación obligatoria (fiebre amarilla) 19,46 €, visita urgente 140 € (no en todos los centros). Menores de 14 años exentos."
+    },
+    "notes": {
+      "ca": "Cal cita prèvia; es recomana demanar-la almenys un mes abans del viatge.",
+      "es": "Es necesaria cita previa; se recomienda pedirla al menos un mes antes del viaje."
+    },
+    "inMinistryList": true,
+    "status": "changed",
+    "changes": "Email domain is now vallhebron.cat (ministry: ccee.drassanes@vhebron.net). Online booking available. Hospital page says under-5s free, Canal Salut fee page says under-14s exempt.",
+    "sources": [
+      "https://hospital.vallhebron.com/en/about-us/centers/local-specialist-centres/drassanes-vall-dhebron-centre-international-health-and-infectious-diseases",
+      "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
+      "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/vacunacio/"
+    ],
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "id": "hospital-bellvitge",
+    "province": "Barcelona",
+    "name": "Hospital Universitari de Bellvitge",
+    "unit": "Centre de Salut Internacional",
+    "address": "Feixa Llarga, s/n",
+    "postcode": "08907",
+    "city": "L'Hospitalet de Llobregat",
+    "lat": 41.345361,
+    "lng": 2.1047859,
+    "phones": ["933 268 901", "93 260 75 57"],
+    "email": "vacunes@bellvitgehospital.cat",
+    "hours": {
+      "ca": "De dilluns a divendres, de 8 a 14 h; dilluns també de 15.15 a 18 h.",
+      "es": "De lunes a viernes, de 8 a 14 h; los lunes también de 15.15 a 18 h."
+    },
+    "bookingUrl": "https://bellvitgehospital.cat/node/5298",
+    "website": "https://bellvitgehospital.cat/index.php/ca/atencio-al-viatger",
+    "fee": {
+      "ca": "Visita 60 €, administració de vacunes 45 €, taxa de vacunació obligatòria (febre groga) 19,46 €, visita urgent 140 € (no a tots els centres). Menors de 14 anys exempts.",
+      "es": "Visita 60 €, administración de vacunas 45 €, tasa de vacunación obligatoria (fiebre amarilla) 19,46 €, visita urgente 140 € (no en todos los centros). Menores de 14 años exentos."
+    },
+    "notes": {
+      "ca": "Cal cita prèvia.",
+      "es": "Es necesaria cita previa."
+    },
+    "inMinistryList": true,
+    "status": "changed",
+    "changes": "Appointment phone is 933 268 901 (hospital page); Canal Salut lists 93 260 75 57; ministry had 93 260 75 00 ext. 2498. Online request form. Canal Salut gives postcode 08901; ministry's 08907 kept.",
+    "sources": [
+      "https://bellvitgehospital.cat/index.php/ca/atencio-al-viatger",
+      "https://bellvitgehospital.cat/en/bellvitge-travel/schedule-a-visit",
+      "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
+      "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/vacunacio/"
+    ],
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "id": "hospital-clinic-savi",
+    "province": "Barcelona",
+    "name": "Hospital Clínic",
+    "unit": "Servei d'Atenció al Viatger Internacional (SAVI)",
+    "address": "Carrer de Casanova, 150, baixos",
+    "postcode": "08036",
+    "city": "Barcelona",
+    "lat": 41.3895352,
+    "lng": 2.1538438,
+    "phones": ["93 227 93 00"],
+    "email": null,
+    "hours": {
+      "ca": "Atenció telefònica: de dilluns a divendres, de 8.30 a 15 h.",
+      "es": "Atención telefónica: de lunes a viernes, de 8.30 a 15 h."
+    },
+    "bookingUrl": "https://savi.clinic.cat/es",
+    "website": "https://www.clinicbarcelona.org/ca/servei-atencio-al-viatger-internacional",
+    "fee": {
+      "ca": "2026: visita 37 €, visita i vacunació 60 €, taxa de febre groga 20 €. 2027: 40 €, 65 € i 20 €. S'aplica la tarifa del dia de la visita.",
+      "es": "2026: visita 37 €, visita y vacunación 60 €, tasa de fiebre amarilla 20 €. 2027: 40 €, 65 € y 20 €. Se aplica la tarifa del día de la visita."
+    },
+    "notes": {
+      "ca": "Cal cita prèvia, idealment 4-6 setmanes abans del viatge. La visita pot ser presencial o en línia.",
+      "es": "Es necesaria cita previa, idealmente 4-6 semanas antes del viaje. La visita puede ser presencial o en línea."
+    },
+    "inMinistryList": true,
+    "status": "changed",
+    "changes": "Phone hours now 8:30-15:00 (ministry: 8:30-15:30, summer to 20:30; Canal Salut still shows the old ones). Booking page and fees published.",
+    "sources": [
+      "https://savi.clinic.cat/es",
+      "https://www.clinicbarcelona.org/ca/servei-atencio-al-viatger-internacional/que-oferim",
+      "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/"
+    ],
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "id": "parc-tauli-sabadell",
+    "province": "Barcelona",
+    "name": "Parc Taulí",
+    "unit": "Unitat de Salut Internacional i Consell al Viatger",
+    "address": "Parc Taulí, s/n, Edifici Taulí Nou, planta baixa, sala 0F",
+    "postcode": "08208",
+    "city": "Sabadell",
+    "lat": 41.5568465,
+    "lng": 2.1091939,
+    "phones": ["93 723 10 10"],
+    "email": "atencioviatger@tauli.cat",
+    "hours": {
+      "ca": "Taulells 7 i 8: de 8.30 a 16.30 h.",
+      "es": "Mostradores 7 y 8: de 8.30 a 16.30 h."
+    },
+    "bookingUrl": null,
+    "website": "https://www.tauli.cat/organitzacio-assistencial/serveis-i-unitats/malalties-infeccioses/salut-internacional-i-consell-al-viatger",
+    "fee": {
+      "ca": "Visita completa (visita i vacunes) 55 €; menors de 18 anys 35 €; només visita 35 €; taxa de febre groga 20 €.",
+      "es": "Visita completa (visita y vacunas) 55 €; menores de 18 años 35 €; solo visita 35 €; tasa de fiebre amarilla 20 €."
+    },
+    "notes": {
+      "ca": "Cal cita prèvia (opció 1 i després 1). En demanar-la, indiqueu el país de destinació.",
+      "es": "Es necesaria cita previa (opción 1 y después 1). Al pedirla, indique el país de destino."
+    },
+    "inMinistryList": true,
+    "status": "changed",
+    "changes": "Now has an email (atencioviatger@tauli.cat), in-person counters and published fees; unit renamed.",
+    "sources": [
+      "https://www.tauli.cat/organitzacio-assistencial/serveis-i-unitats/malalties-infeccioses/salut-internacional-i-consell-al-viatger",
+      "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/"
+    ],
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "id": "usi-metropolitana-nord-badalona",
+    "province": "Barcelona",
+    "name": "CAP La Salut",
+    "unit": "Unitat de Salut Internacional Metropolitana Nord",
+    "address": "Passatge dels Encants, s/n",
+    "postcode": "08914",
+    "city": "Badalona",
+    "lat": 41.4434852,
+    "lng": 2.2267821,
+    "phones": ["93 462 86 13", "93 392 22 13"],
+    "email": null,
+    "hours": {
+      "ca": "Programació: de dilluns a divendres, de 8 a 22 h. Atenció: dilluns, dimarts, dijous i divendres, de 9 a 14 h.",
+      "es": "Programación: de lunes a viernes, de 8 a 22 h. Atención: lunes, martes, jueves y viernes, de 9 a 14 h."
+    },
+    "bookingUrl": "https://ecap.ics.gencat.cat/VacunacioInternacionalInternet/Identificacio.aspx",
+    "website": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
+    "fee": {
+      "ca": "Visita 60 €, administració de vacunes 45 €, taxa de vacunació obligatòria (febre groga) 19,46 €, visita urgent 140 € (no a tots els centres). Menors de 14 anys exempts.",
+      "es": "Visita 60 €, administración de vacunas 45 €, tasa de vacunación obligatoria (fiebre amarilla) 19,46 €, visita urgente 140 € (no en todos los centros). Menores de 14 años exentos."
+    },
+    "notes": {
+      "ca": "Cal cita prèvia.",
+      "es": "Es necesaria cita previa."
+    },
+    "inMinistryList": true,
+    "status": "changed",
+    "changes": "Phones are 93 462 86 13 / 93 392 22 13 (ministry: 93 326 89 01 / 902 111 444). Booking URL taken from the ministry list.",
+    "sources": [
+      "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
+      "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/vacunacio/"
+    ],
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "id": "cap-osona-vic",
+    "province": "Barcelona",
+    "name": "CAP Osona",
+    "unit": "Unitat de Salut Internacional Osona",
+    "address": "Plaça de la Divina Pastora, 6",
+    "postcode": "08500",
+    "city": "Vic",
+    "lat": 41.9306079,
+    "lng": 2.2608405,
+    "phones": ["93 326 89 01"],
+    "email": null,
+    "hours": {
+      "ca": "Programació: de dilluns a divendres, de 8 a 22 h.",
+      "es": "Programación: de lunes a viernes, de 8 a 22 h."
+    },
+    "bookingUrl": "https://ecap.ics.gencat.cat/VacunacioInternacionalInternet/Identificacio.aspx",
+    "website": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
+    "fee": {
+      "ca": "Visita 60 €, administració de vacunes 45 €, taxa de vacunació obligatòria (febre groga) 19,46 €, visita urgent 140 € (no a tots els centres). Menors de 14 anys exempts.",
+      "es": "Visita 60 €, administración de vacunas 45 €, tasa de vacunación obligatoria (fiebre amarilla) 19,46 €, visita urgente 140 € (no en todos los centros). Menores de 14 años exentos."
+    },
+    "notes": {
+      "ca": "Cal cita prèvia.",
+      "es": "Es necesaria cita previa."
+    },
+    "inMinistryList": true,
+    "status": "confirmed",
+    "changes": "Canal Salut does not list the 902 111 444 number.",
+    "sources": [
+      "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
+      "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/vacunacio/"
+    ],
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "id": "hospital-terrassa",
+    "province": "Barcelona",
+    "name": "Hospital de Terrassa",
+    "unit": "Unitat de Salut Internacional",
+    "address": "Carretera de Torrebonica, s/n",
+    "postcode": "08227",
+    "city": "Terrassa",
+    "lat": 41.556189,
+    "lng": 2.0525042,
+    "phones": ["93 700 36 79", "93 736 87 73"],
+    "email": "salutimes@cst.cat",
+    "hours": {
+      "ca": "Programació: de dilluns a divendres, de 9.30 a 18.30 h. Atenció: dilluns i dimecres, de 15 a 19 h.",
+      "es": "Programación: de lunes a viernes, de 9.30 a 18.30 h. Atención: lunes y miércoles, de 15 a 19 h."
+    },
+    "bookingUrl": "https://salutimes.cat/instruccions-cita-online/",
+    "website": "https://salutimes.cat/unitat-de-salut-internacional/",
+    "fee": {
+      "ca": "Primera visita 40 € (a partir de 15 anys), 30 € (menors de 15), gratuïta (menors de 5); revacunació amb infermeria 15 €.",
+      "es": "Primera visita 40 € (a partir de 15 años), 30 € (menores de 15), gratuita (menores de 5); revacunación con enfermería 15 €."
+    },
+    "notes": {
+      "ca": "Cal cita prèvia, 4-6 setmanes abans. Abans de la visita cal enviar el qüestionari del viatger a smutues@cst.cat.",
+      "es": "Es necesaria cita previa, 4-6 semanas antes. Antes de la visita hay que enviar el cuestionario del viajero a smutues@cst.cat."
+    },
+    "inMinistryList": true,
+    "status": "changed",
+    "changes": "Phone, email and hours differ: ministry had 93 731 00 07, atencioalciutada@cst.cat, Mon-Fri 8:30-15:00. Unit now run under CST's Salut i Més brand.",
+    "sources": [
+      "https://cst.cat/preguntes-frequents/",
+      "https://salutimes.cat/instruccions-cita-online/",
+      "https://salutimes.cat/unitat-de-salut-internacional/",
+      "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/"
+    ],
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "id": "hospital-del-mar",
+    "province": "Barcelona",
+    "name": "Hospital del Mar",
+    "unit": "Unitat d'Atenció al Viatger",
+    "address": "Passeig Marítim, 25-29, edifici A (consultes externes), despatxos 28-31",
+    "postcode": "08003",
+    "city": "Barcelona",
+    "lat": 41.3837082,
+    "lng": 2.1939577,
+    "phones": ["93 248 38 82"],
+    "email": "atencioalviatger@hmar.cat",
+    "hours": {
+      "ca": "De dilluns a dijous, de 15 a 20 h. Telèfon: de 15 a 18.30 h.",
+      "es": "De lunes a jueves, de 15 a 20 h. Teléfono: de 15 a 18.30 h."
+    },
+    "bookingUrl": null,
+    "website": "https://www.parcdesalutmar.cat/en/usuaris/atencio-viatger-vacunes/",
+    "fee": {
+      "ca": "Visita 40,55 €; visita i vacuna 57,05 €; visita i febre groga 63,30 €; visita i vacunes amb febre groga 76,25 €; visita urgent i vacuna 132,70 €.",
+      "es": "Visita 40,55 €; visita y vacuna 57,05 €; visita y fiebre amarilla 63,30 €; visita y vacunas con fiebre amarilla 76,25 €; visita urgente y vacuna 132,70 €."
+    },
+    "notes": {
+      "ca": "Cal cita prèvia. Atén tothom, visqui on visqui.",
+      "es": "Es necesaria cita previa. Atiende a cualquier persona, viva donde viva."
+    },
+    "inMinistryList": true,
+    "status": "changed",
+    "changes": "Email is now @hmar.cat (ministry: @hospitaldelmar.cat; Canal Salut: @psmar.cat). Hours Mon-Thu 15-20 (ministry: Mon-Fri 14:30-18). The hospital's Catalan page still shows Mon and Thu only, building B; the English page and Canal Salut agree on Mon-Thu, building A.",
+    "sources": [
+      "https://www.parcdesalutmar.cat/en/usuaris/atencio-viatger-vacunes/",
+      "https://www.hospitaldelmar.cat/ca/usuaris/atencio-viatger-vacunes/",
+      "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/"
+    ],
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "id": "hospital-santa-caterina-salt",
+    "province": "Girona",
+    "name": "Hospital Santa Caterina",
+    "unit": "Unitat de Salut Internacional",
+    "address": "Parc Hospitalari Martí i Julià, C/ Dr. Castany, s/n",
+    "postcode": "17190",
+    "city": "Salt",
+    "lat": 41.969571,
+    "lng": 2.7972475,
+    "phones": ["972 18 25 00"],
+    "email": null,
+    "hours": {
+      "ca": "Visites: de dilluns a divendres, de 9 a 19 h.",
+      "es": "Visitas: de lunes a viernes, de 9 a 19 h."
+    },
+    "bookingUrl": "http://www.ias.cat/ca/contacta/1059",
+    "website": "https://www.ias.cat/ca/contingut/hospital/641",
+    "fee": {
+      "ca": "Visita 60 €, vacunes recomanades 45 €, febre groga 19,50 €, visita urgent 140 €. En visites familiars, els menors de 18 anys només paguen l'injectable.",
+      "es": "Visita 60 €, vacunas recomendadas 45 €, fiebre amarilla 19,50 €, visita urgente 140 €. En visitas familiares, los menores de 18 años solo pagan el inyectable."
+    },
+    "notes": {
+      "ca": "La cita només es demana amb el formulari web. El telèfon (ext. 1254) és només per a dubtes posteriors a la vacunació i d'agenda. Urgent: menys de 10 dies abans del viatge.",
+      "es": "La cita solo se pide con el formulario web. El teléfono (ext. 1254) es solo para dudas posteriores a la vacunación y de agenda. Urgente: menos de 10 días antes del viaje."
+    },
+    "inMinistryList": true,
+    "status": "changed",
+    "changes": "Appointments only via web form; phone is 972 18 25 00 ext. 1254 (ministry: 972 18 26 00).",
+    "sources": [
+      "https://www.ias.cat/ca/contingut/hospital/641",
+      "http://www.ias.cat/ca/contacta/1059",
+      "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/"
+    ],
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "id": "espai-salut-lleida",
+    "province": "Lleida",
+    "name": "Espai Salut",
+    "unit": "Centre de Vacunacions Internacionals",
+    "address": "Avinguda de les Garrigues, 21",
+    "postcode": "25001",
+    "city": "Lleida",
+    "lat": 41.6114459,
+    "lng": 0.6323894,
+    "phones": ["973 03 22 86"],
+    "email": "espaisalut.lleida.ics@gencat.cat",
+    "hours": {
+      "ca": "Dilluns, dimarts, dimecres i divendres, de 8 a 15 h; dijous, de 8 a 20 h.",
+      "es": "Lunes, martes, miércoles y viernes, de 8 a 15 h; jueves, de 8 a 20 h."
+    },
+    "bookingUrl": "https://ecap.ics.gencat.cat/VacunacioInternacionalInternet/Identificacio.aspx",
+    "website": "https://icsgsslleidapirineu.cat/atencio-primaria-i-comunitat-lleida/centre-vacunacions-internacionals-lleida",
+    "fee": {
+      "ca": "Visita 60 €, administració de vacunes 45 €, taxa de vacunació obligatòria (febre groga) 19,46 €, visita urgent 140 € (no a tots els centres). Menors de 14 anys exempts.",
+      "es": "Visita 60 €, administración de vacunas 45 €, tasa de vacunación obligatoria (fiebre amarilla) 19,46 €, visita urgente 140 € (no en todos los centros). Menores de 14 años exentos."
+    },
+    "notes": {
+      "ca": "Cal cita prèvia, idealment 4-6 setmanes abans del viatge.",
+      "es": "Es necesaria cita previa, idealmente 4-6 semanas antes del viaje."
+    },
+    "inMinistryList": true,
+    "status": "changed",
+    "changes": "Phone is 973 03 22 86 (ministry: 973 116 025). Hours published. Email is the ministry's: the official page hides its address from automated readers.",
+    "sources": [
+      "https://icsgsslleidapirineu.cat/atencio-primaria-i-comunitat-lleida/centre-vacunacions-internacionals-lleida",
+      "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
+      "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/vacunacio/"
+    ],
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "id": "sanidad-exterior-tarragona",
+    "province": "Tarragona",
+    "name": "Sanidad Exterior Tarragona",
+    "unit": "Centro de Vacunación Internacional",
+    "address": "Plaça Imperial Tàrraco, 4, 3a planta",
+    "postcode": "43005",
+    "city": "Tarragona",
+    "lat": 41.1187598,
+    "lng": 1.2450371,
+    "phones": ["977 99 90 80", "977 99 90 84"],
+    "email": "cvi.tarragona@correo.gob.es",
+    "hours": {
+      "ca": "De dilluns a divendres, de 9 a 14 h.",
+      "es": "De lunes a viernes, de 9 a 14 h."
+    },
+    "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+    "website": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
+    "fee": {
+      "ca": "Taxa única de 19,46 € per pauta vacunal completa.",
+      "es": "Tasa única de 19,46 € por pauta vacunal completa."
+    },
+    "notes": {
+      "ca": "Cal cita prèvia.",
+      "es": "Es necesaria cita previa."
+    },
+    "inMinistryList": true,
+    "status": "changed",
+    "changes": "Postcode 43005 (ministry: 43071). Email not on the pages read; ministry value kept.",
+    "sources": [
+      "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
+      "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/vacunacio/",
+      "https://mptmd.gob.es/en/portal/delegaciones_gobierno/delegaciones/catalunya/sub_tarragona/servicios/directorio",
+      "https://mptmd.gob.es/content/dam/mpt/delegaciones_gobierno/cvi/Listado-CVIs-horario-2019-sin-verano.pdf"
+    ],
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "id": "usi-terres-ebre-tortosa",
+    "province": "Tarragona",
+    "name": "Hospital Verge de la Cinta",
+    "unit": "Unitat de Salut Internacional Terres de l'Ebre",
+    "address": "Carrer de les Esplanetes, 14",
+    "postcode": "43500",
+    "city": "Tortosa",
+    "lat": 40.8113635,
+    "lng": 0.5251999,
+    "phones": ["93 326 89 01", "977 51 92 53"],
+    "email": null,
+    "hours": {
+      "ca": "Programació: de dilluns a divendres, de 8 a 15 h. Atenció: dimarts, dimecres i divendres, de 9 a 14 h.",
+      "es": "Programación: de lunes a viernes, de 8 a 15 h. Atención: martes, miércoles y viernes, de 9 a 14 h."
+    },
+    "bookingUrl": "https://ecap.ics.gencat.cat/VacunacioInternacionalInternet/Identificacio.aspx",
+    "website": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
+    "fee": {
+      "ca": "Visita 60 €, administració de vacunes 45 €, taxa de vacunació obligatòria (febre groga) 19,46 €, visita urgent 140 € (no a tots els centres). Menors de 14 anys exempts.",
+      "es": "Visita 60 €, administración de vacunas 45 €, tasa de vacunación obligatoria (fiebre amarilla) 19,46 €, visita urgente 140 € (no en todos los centros). Menores de 14 años exentos."
+    },
+    "notes": {
+      "ca": "Cal cita prèvia.",
+      "es": "Es necesaria cita previa."
+    },
+    "inMinistryList": true,
+    "status": "changed",
+    "changes": "Extra phone 977 51 92 53; visits only Tue, Wed, Fri 9-14 (ministry: Mon-Fri 8-15, which is the scheduling window); 902 111 444 not listed.",
+    "sources": [
+      "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
+      "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/vacunacio/"
+    ],
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "id": "usi-anoia-vilanova-del-cami",
+    "province": "Barcelona",
+    "name": "CAP Vilanova del Camí",
+    "unit": "Unitat de Salut Internacional Anoia",
+    "address": "Carretera de la Pobla, 74",
+    "postcode": "08788",
+    "city": "Vilanova del Camí",
+    "lat": 41.57402,
+    "lng": 1.6420945,
+    "phones": ["93 326 89 01"],
+    "email": null,
+    "hours": {
+      "ca": "Programació: de dilluns a divendres, de 8 a 22 h.",
+      "es": "Programación: de lunes a viernes, de 8 a 22 h."
+    },
+    "bookingUrl": null,
+    "website": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
+    "fee": null,
+    "notes": {
+      "ca": "Cal cita prèvia. No administra la vacuna de la febre groga.",
+      "es": "Es necesaria cita previa. No administra la vacuna de la fiebre amarilla."
+    },
+    "inMinistryList": false,
+    "status": "changed",
+    "changes": "Not in the ministry's list; listed by Canal Salut (updated 05.03.2026).",
+    "sources": [
+      "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/"
+    ],
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "id": "usi-metropolitana-sud-gornal",
+    "province": "Barcelona",
+    "name": "CAP Gornal",
+    "unit": "Unitat de Salut Internacional Metropolitana Sud",
+    "address": "Carrer dels Joncs, 20-26",
+    "postcode": "08902",
+    "city": "L'Hospitalet de Llobregat",
+    "lat": 41.3572574,
+    "lng": 2.1165813,
+    "phones": ["93 326 89 01"],
+    "email": null,
+    "hours": {
+      "ca": "Atenció: de 9 a 13 h i de 15 a 19 h. Programació: de dilluns a divendres, de 8 a 20 h.",
+      "es": "Atención: de 9 a 13 h y de 15 a 19 h. Programación: de lunes a viernes, de 8 a 20 h."
+    },
+    "bookingUrl": null,
+    "website": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
+    "fee": null,
+    "notes": {
+      "ca": "Cal cita prèvia. No administra la vacuna de la febre groga.",
+      "es": "Es necesaria cita previa. No administra la vacuna de la fiebre amarilla."
+    },
+    "inMinistryList": false,
+    "status": "changed",
+    "changes": "Not in the ministry's list; listed by Canal Salut (updated 05.03.2026).",
+    "sources": [
+      "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/"
+    ],
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "id": "usi-bages-bergueda-manresa",
+    "province": "Barcelona",
+    "name": "CAP Bages",
+    "unit": "Unitat de Salut Internacional Bages-Berguedà",
+    "address": "Carrer de Soler i March, 6",
+    "postcode": "08242",
+    "city": "Manresa",
+    "lat": 41.7308941,
+    "lng": 1.8250563,
+    "phones": ["93 326 89 01"],
+    "email": null,
+    "hours": {
+      "ca": "Programació: de dilluns a divendres, de 8 a 20 h.",
+      "es": "Programación: de lunes a viernes, de 8 a 20 h."
+    },
+    "bookingUrl": null,
+    "website": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
+    "fee": null,
+    "notes": {
+      "ca": "Cal cita prèvia. No administra la vacuna de la febre groga.",
+      "es": "Es necesaria cita previa. No administra la vacuna de la fiebre amarilla."
+    },
+    "inMinistryList": false,
+    "status": "changed",
+    "changes": "Not in the ministry's list; listed by Canal Salut (updated 05.03.2026).",
+    "sources": [
+      "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/"
+    ],
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "id": "capi-baix-a-mar-vilanova",
+    "province": "Barcelona",
+    "name": "CAPI Baix-a-Mar",
+    "unit": "Unitat de Salut Internacional",
+    "address": "Plaça Boleranys, 5",
+    "postcode": "08800",
+    "city": "Vilanova i la Geltrú",
+    "lat": 41.2160848,
+    "lng": 1.7283061,
+    "phones": ["93 810 05 15"],
+    "email": null,
+    "hours": {
+      "ca": "Programació: de dilluns a divendres, de 8 a 20 h.",
+      "es": "Programación: de lunes a viernes, de 8 a 20 h."
+    },
+    "bookingUrl": null,
+    "website": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
+    "fee": null,
+    "notes": {
+      "ca": "Cal cita prèvia. No administra la vacuna de la febre groga.",
+      "es": "Es necesaria cita previa. No administra la vacuna de la fiebre amarilla."
+    },
+    "inMinistryList": false,
+    "status": "changed",
+    "changes": "Not in the ministry's list; listed by Canal Salut (updated 05.03.2026).",
+    "sources": [
+      "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/"
+    ],
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "id": "hospital-olot",
+    "province": "Girona",
+    "name": "Hospital d'Olot",
+    "unit": "Consells i vacunacions a viatgers internacionals",
+    "address": "Avinguda dels Països Catalans, 86",
+    "postcode": "17800",
+    "city": "Olot",
+    "lat": 42.1874622,
+    "lng": 2.4675162,
+    "phones": ["972 26 18 00"],
+    "email": "vacunes@hospiolot.cat",
+    "hours": {
+      "ca": "Telèfon: de dilluns a divendres, de 9 a 16 h.",
+      "es": "Teléfono: de lunes a viernes, de 9 a 16 h."
+    },
+    "bookingUrl": "https://hospiolot.com/contacte-per-a-vacunacions/",
+    "website": "https://hospiolot.com/consells-i-vacunacions-a-viatgers-internacionals/",
+    "fee": {
+      "ca": "Primera visita sense vacunes 35 €, amb vacunes 60 €, urgent 80 €, menors de 14 anys 20 €.",
+      "es": "Primera visita sin vacunas 35 €, con vacunas 60 €, urgente 80 €, menores de 14 años 20 €."
+    },
+    "notes": {
+      "ca": "Cal cita prèvia. No administra la vacuna de la febre groga.",
+      "es": "Es necesaria cita previa. No administra la vacuna de la fiebre amarilla."
+    },
+    "inMinistryList": false,
+    "status": "changed",
+    "changes": "Not in the ministry's list; listed by Canal Salut (updated 05.03.2026). Also confirmed by the hospital's own page.",
+    "sources": [
+      "https://hospiolot.com/consells-i-vacunacions-a-viatgers-internacionals/",
+      "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/"
+    ],
+    "checkedOn": "2026-12-24"
+  }
+]

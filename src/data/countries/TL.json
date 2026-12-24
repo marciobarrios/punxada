@@ -1,0 +1,154 @@
+{
+ "iso": "TL",
+ "malaria": {
+  "year": 2019,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": true
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2019,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "certified",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "polio",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna a las personas no inmunizadas previamente y en viajes a zonas de prevalecía de esta enfermedad."
+  },
+  {
+   "id": "japaneseEncephalitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda la vacunación de encefalitis japonesa en algunas zonas rurales del país, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Timor+Oriental",
+  "updated": "2025-06-18",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Lea con detenimiento el resto de estas recomendaciones de viaje. La Embajada de España en Yakarta acreditada también ante Timor Oriental cuenta con una línea de teléfono disponible las 24 horas para atender situaciones de emergencia que afecten a ciudadanos españoles. (+62 81380013988). Esta Embajada también es competente para el resto de servicios consulares."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "La atención sanitaria en Timor Oriental es muy limitada. Por ello, antes de viajar, se recomienda la contratación de un seguro de viaje que cubra los gastos médicos y la posibilidad de evacuación aérea en caso de urgencia. En situaciones de emergencia, la evacuación a Singapur o a Darwin (Australia) es la mejor opción posible."
+   },
+   {
+    "kind": "text",
+    "text": "No todos los medicamentos disponibles en España, con o sin receta, son legales en Timor Oriental, y algunos pueden ser considerados sustancias controladas. Se recomienda consultar con la Embajada o el Consulado de Timor Oriental antes de viajar con medicación, llevar suficiente cantidad para todo el viaje y tener una copia de la receta médica y una carta del doctor que detalle el medicamento, la dosis y que su uso es personal."
+   },
+   {
+    "kind": "text",
+    "text": "Se ha detectado rabia en Timor Oriental y en la vecina región de Timor Occidental (Indonesia). La rabia es una enfermedad mortal si no se administra tratamiento posterior a la exposición dentro de las primeras 24 horas. Es recomendable evitar el contacto con perros, gatos, monos, murciélagos y otros mamíferos sean animales domésticos o no. En caso de mordedura o arañazo, debe buscarse atención médica urgente."
+   },
+   {
+    "kind": "text",
+    "text": "La tuberculosis está presente en todo el país y la lepra es aún prevalente en el distrito de Oecussi."
+   },
+   {
+    "kind": "text",
+    "text": "El riesgo de paludismo (malaria) es medio y se recomiendan medidas de protección contra las picaduras de los mosquitos mediante el uso de repelentes y mosquiteras en combinación con la profilaxis de la malaria. Antes de viajar, conviene consultar con un médico en España o con un centro de medicina tropical."
+   },
+   {
+    "kind": "text",
+    "text": "El riesgo de contagio de la fiebre del dengue existe todo el año, aunque se manifiesta con particular virulencia durante los meses de noviembre a abril (temporada de lluvias). No se recomienda tomar medicamentos que contengan aspirina en caso de fiebre, a menos que sean recetados por un médico, ya que podrían agravar enfermedades como el dengue hemorrágico. Se recomienda el uso de ropa que cubra brazos y piernas y utilizar repelente antimosquitos por todo el cuerpo. El uso de mosquiteras es muy recomendable. No se recomienda caminar descalzo ni nadar en ríos, arroyos o lagos, por el riesgo de transmisión de enfermedades."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información sobre las condiciones sanitarias de Timor Oriental puede consultar la página web de la OMS."
+   },
+   {
+    "kind": "text",
+    "text": "Evite la deshidratación bebiendo abundante agua y utilizando protector solar con factor de protección alto. Por otro lado, las enfermedades transmitidas por el agua, los alimentos y otras enfermedades infecciosas están muy extendidas. Entre ellas, gastroenteritis, fiebre tifoidea y hepatitis. Se recomienda no consumir alimentos crudos, frutas no peladas ni bebidas no envasadas industrialmente, así como beber solamente agua embotellada y evitar los hielos en las bebidas."
+   },
+   {
+    "kind": "text",
+    "text": "Para consultas médicas o primeros auxilios se puede acudir a los siguientes centros sanitarios en Dili:"
+   },
+   {
+    "kind": "text",
+    "text": "1.Hospital Nacional: teléfono de recepción: 33.11.000; Telf. de emergencias: 33.10.541"
+   },
+   {
+    "kind": "text",
+    "text": "2.Clínica Australia: teléfono de recepción: 33.11.555"
+   },
+   {
+    "kind": "text",
+    "text": "3.Clínica Cooperación Portuguesa: teléfono recepción: 33.10.110"
+   },
+   {
+    "kind": "text",
+    "text": "Existen farmacias en donde se pueden adquirir antibióticos u otros medicamentos básicos. En caso de ser un viajero con diabetes, se recomienda consultar previamente con un médico si se desea viajar a Timor Oriental."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Obligatorias: Ninguna salvo para aquellos viajeros procedentes de una zona del mundo en la que haya fiebre amarilla. Estos viajeros deberán acreditar que están vacunados contra la fiebre amarilla."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: Hepatitis A, B, tifus, difteria, tétanos, poliomelitis, dengue."
+   },
+   {
+    "kind": "text",
+    "text": "La vacunación contra la encefalitis japonesa está recomendada para aquellos viajeros que deseen permanecer más de cuatro semanas en una zona rural."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, puede consultarse la siguiente página web."
+   }
+  ]
+ }
+}

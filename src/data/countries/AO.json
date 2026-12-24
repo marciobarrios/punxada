@@ -1,0 +1,187 @@
+{
+ "iso": "AO",
+ "malaria": {
+  "year": 2018,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": true
+ },
+ "yellowFever": {
+  "entry": "all",
+  "ageMonths": 9,
+  "transitHours": null,
+  "advice": "yes",
+  "atRisk": true,
+  "year": 2015,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for all travellers aged 9 months or over. WHO vaccination recommendation: yes"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/angola",
+  "areas": [
+   "All"
+  ],
+  "prophylaxis": [
+   "Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "polio",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna a las personas no inmunizadas previamente y en viajes a zonas de prevalecía de esta enfermedad."
+  },
+  {
+   "id": "meningitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta recomendada si va a mantener un contacto estrecho con la población, en lugares masificados donde se producen aglomeraciones, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  },
+  {
+   "id": "cholera",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta indicada en viajeros con alto riesgo, sanitarios y personal de ayuda humanitaria y en estrecho contacto con la población."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Angola",
+  "updated": "2026-11-27",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "RECOMENDACIÓN GENERAL: SE RECOMIENDA EXTREMAR LA PRECAUCIÓN Y EVITAR DETERMINADAS ZONAS."
+   },
+   {
+    "kind": "text",
+    "text": "En los últimos tiempos han aumentado los asaltos a ciudadanos extranjeros en varios puntos del país y especialmente en la ciudad de Luanda. Estos asaltos, en su mayor parte realizados con arma blanca, se están produciendo tanto de noche como a plena luz del día. Ante este aumento de la criminalidad y de la inseguridad ciudadana en Angola, se recomienda extremar las precauciones y evitar en la medida de lo posible los desplazamientos a pie a cualquier hora del día."
+   },
+   {
+    "kind": "text",
+    "text": "El 23 de mayo de 2026, el Centro Africano para el Control y la Prevención de Enfermedades (CDC de África) incluyó a Angola entre los “países de alto riesgo\" ante la epidemia de ébola declarada en el este de la vecina República Democrática del Congo (RDC). Se recomienda seguir las informaciones de la Organización Mundial de la Salud y de las autoridades sanitarias e informarse sobre eventuales controles fronterizos."
+   },
+   {
+    "kind": "text",
+    "text": "No hay que olvidar la incidencia en Angola de otras enfermedades, especialmente la malaria y el cólera. En agosto de 2026, las autoridades sanitarias angoleñas han informado de un aumento de casos de viruela del mono, especialmente en la provincia de Cabinda."
+   },
+   {
+    "kind": "text",
+    "text": "Se aconseja evitar las aglomeraciones, sobre todo las que presenten contenido político."
+   },
+   {
+    "kind": "text",
+    "text": "En cualquier circunstancia, conviene no oponer nunca resistencia, abstenerse de actitudes hostiles así como mantener la calma y la cortesía."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda evitar los desplazamientos a pie, especialmente por la noche. No obstante, si dichos desplazamientos resultan inevitables, es aconsejable llevar un teléfono móvil y un cargador, además de una fotocopia compulsada del pasaporte con visado (en caso de ser exigible) en vigor."
+   },
+   {
+    "kind": "text",
+    "text": "En Luanda, así como en ciudades grandes de otras provincias como Benguela, Huambo y Lubango, se percibe un aumento de la criminalidad en los últimos meses, por lo que se aconseja extremar las precauciones."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se recomienda el estricto cumplimiento de las vacunaciones obligatorias y recomendadas, así como el refuerzo de medidas profilácticas contra la malaria y el dengue, y, en particular, las medidas barrera contra el vector (mosquito), tales como repelentes, uso de mosquiteras y ropa adecuada (evitar la manga corta)."
+   },
+   {
+    "kind": "text",
+    "text": "En últimos meses se han incrementado los casos de cólera en el país, incluida la capital. Se recomienda tomar las precauciones básicas para prevenir la enfermedad, especialmente el lavado regular de manos y el consumo de agua potable y alimentos bien cocinados, tal y como aconsejan las autoridades sanitarias."
+   },
+   {
+    "kind": "text",
+    "text": "Por lo general, las condiciones sanitarias del país son deficientes. Hay riesgo de malaria/paludismo y de algunas enfermedades tropicales, tales como el dengue, el zika y el cólera (especialmente en la época de lluvias). Puntualmente aparecen brotes de nuevas enfermedades infecciosas y parasitarias, como la viruela del mono (con especial incidencia actualmente en la provincia de Cabinda)."
+   },
+   {
+    "kind": "text",
+    "text": "Además de la obligatoriedad de vacunarse contra la fiebre amarilla, es recomendable vacunarse de hepatitis, tétanos, tifoidea, polio, meningitis C y realizar la profilaxis de la malaria. La mejor opción es acudir a los servicios de Sanidad Exterior en España, donde se facilitan dichas vacunas y se obtiene el debido asesoramiento."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda consumir agua embotellada o filtrada. Además, deben extremarse las precauciones en el consumo de frutas y alimentos naturales, sobre todo verduras, siendo recomendable desinfectarlas previamente."
+   },
+   {
+    "kind": "text",
+    "text": "En el pasado ha habido numerosos casos de rabia en algunas ciudades de Angola, especialmente en la capital. Se recomienda por ello tomar las precauciones necesarias y acudir inmediatamente al hospital en caso de mordedura."
+   },
+   {
+    "kind": "text",
+    "text": "El sistema de salud pública es precario, situación que se agrava en las provincias."
+   },
+   {
+    "kind": "text",
+    "text": "En Luanda existen varias clínicas que ofrecen atención sanitaria razonable, aunque a precios muy elevados y previo pago en metálico. Por todo lo anterior, es recomendable que el viajero vaya provisto de un seguro de viaje y accidentes que incluya la evacuación aérea."
+   },
+   {
+    "kind": "text",
+    "text": "Para información sobre clínicas en Angola, puede consultarse el siguiente enlace."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "El certificado internacional de vacunación es obligatorio."
+   },
+   {
+    "kind": "text",
+    "text": "Obligatorias: fiebre amarilla."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: hepatitis, tétanos, tifoidea, polio y meningitis C."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, puede consultarse la siguiente página web."
+   }
+  ]
+ }
+}

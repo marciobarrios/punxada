@@ -1,0 +1,172 @@
+{
+ "iso": "EC",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "Malaria risk due to P. vivax (67%) and P. falciparum (33%) exists throughout the year below 1500 m, with moderate risk in coastal provinces. Risk is low in Quito and in provinces that are part of the Inter-Andean or Sierra region. Risk of P. vivax malaria is present in some provinces of the country, predominantly in the Amazon region, especially the provinces of Morona Santiago, Pastaza, Orellana and Sucumbíos. Risk of P. falciparum malaria is present in some provinces of the country with predominance on the coast, especially the province of Esmeraldas, as well as in the Amazon region, especially the provinces of Pastaza and Morano Santiago. WHO recommended prevention in risk areas: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": 12,
+  "advice": "someAreas",
+  "atRisk": true,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over, arriving from Brazil, Democratic Republic of the Congo and Uganda and for travellers having transited for more than 12 hours through an airport of the same countries. WHO vaccination recommendation: yes Recommended for all travellers aged 9 months or over going to the following provinces east of the Andes below 2300 m: Morona-Santiago, Napo, Orellana, Pastaza, Sucumbios and Zamora-Chinchipe, and the province west of the cordillera, Esmeraldas. Generally not recommended for travellers whose itineraries are limited to the following provinces west of the Andes including below 2300 m: Guayas, Los Rios, Santa Helena and Santo Domingo de los Tsachilas, and designated areas of Azuay, Bolivar, Canar, Carchi, Chimborazo, Cotopaxi, El Oro, Imbabura, Loja, Pichincha and Tungurahua. Not recommended for travellers whose itineraries are limited to all areas above 2300 m, the cities of Guayaquil and Quito, and the Galápagos Islands. It should be noted that, although urban areas (cities) and the Galapagos Islands are not risk areas for yellow fever, the jungle area of the Amazon Region of Ecuador – where the provinces of Orellana, Sucumbios, Pastaza, Napo, Morona Santiago, Zamora Chinchipe and the coastal province of Esmeraldas are found and where the vectors Haemagogus spp. and Sabethes spp. are transmitters of the disease – is considered risky and endemic for the circulation of the virus."
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/ecuador",
+  "areas": [
+   "Areas <1,500 m (<5,000 ft) elevation in the provinces of Cotopaxi, Esmeraldas, Morona-Santiago, Orellana, Pastaza, and Sucumbíos",
+   "Rare cases <1,500 m (<5,000 ft) in all other provinces",
+   "No malaria transmission in the cities of Guayaquil or Quito (the capital)",
+   "No malaria transmission on the Galápagos Islands"
+  ],
+  "prophylaxis": [
+   "Transmission areas in the provinces of Cotopaxi, Esmeraldas, Morona-Santiago, Orellana, Pastaza, and Sucumbíos: Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine",
+   "All other areas with reported malaria transmission: No chemoprophylaxis recommended (insect bite precautions and mosquito avoidance only)"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "chagas",
+   "quote": "Enfermedad de Chagas: Se transmite por insectos triatomineos hematófagos. Principalmente en áreas rurales donde vive en las paredes de viviendas de adobe. Riesgo para el viajero: Están expuestos cuando practican trekking, camping o utilizan viviendas de baja calidad. Precauciones: Usar mosquiteras sobres las camas de viviendas rurales y campamentos, así como el uso de insecticidas residuales en las viviendas."
+  },
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Ecuador",
+  "updated": "2026-07-29",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS (VER APARTADO DE SEGURIDAD). DADAS LAS CIRCUNSTANCIAS QUE SE EXPONEN A CONTINUACIÓN, SE RECOMIENDA PRESTAR ATENCIÓN A LAS COMUNICACIONES DE LAS AUTORIDADES Y SEGUIR SUS INDICACIONES."
+   },
+   {
+    "kind": "heading",
+    "text": "Seguridad"
+   },
+   {
+    "kind": "text",
+    "text": "En los últimos años, Ecuador ha sufrido un notable aumento de la inseguridad, que sus autoridades han afrontado con distintas medidas, destacando la aplicación de sucesivos estados de excepción. En enero de 2024, el gobierno dio un salto cualitativo, declarando la existencia en todo el territorio nacional de un “conflicto armado interno\" contra los grupos de crimen organizado que actúan en el país, otorgando a las Fuerzas Armadas y la Policía Nacional atribuciones específicas para luchar contra estos grupos."
+   },
+   {
+    "kind": "text",
+    "text": "Estos estados de excepción, que afectan sistemáticamente a las provincias de la costa, adoptan la forma jurídica de Decretos Ejecutivos firmados por el Presidente de la República, suelen tener una vigencia temporal de sesenta días y habitualmente conllevan la suspensión de los derechos a la inviolabilidad del domicilio y de la correspondencia. En determinadas ocasiones, también prevén la aplicación de toque de queda nocturno o la suspensión del derecho de reunión. Para consultar la vigencia de los estados de excepción en cada momento, se sugiere consultar la página web de la Presidencia de la República, tecleando “estados de excepción\" en el buscador de Decretos Ejecutivos."
+   },
+   {
+    "kind": "text",
+    "text": "Para más detalles, ver apartado \"Seguridad\"."
+   },
+   {
+    "kind": "heading",
+    "text": "Alerta por incidencia del fenómeno climático de “El Niño”"
+   },
+   {
+    "kind": "text",
+    "text": "Desde el mes de septiembre, Ecuador se encuentra en estado de alerta roja por la especial incidencia de “El Niño”, fenómeno climático natural que se caracteriza por un aumento significativo de la temperatura de las aguas del Océano Pacifico, provocando precipitaciones excepcionalmente intensas, fundamentalmente en zonas costeras del país, pero también en la Sierra, donde también pueden registrarse sequías anómalas."
+   },
+   {
+    "kind": "text",
+    "text": "El fenómeno se ha recrudecido a lo largo del mes de octubre, previéndose su agudización en los próximos meses. Las fuertes precipitaciones y tormentas han venido acompañadas -tanto en provincias costeras como serranas, incluyendo sectores de las ciudades de Quito y Guayaquil- de inundaciones, deslizamientos de tierra puntuales y consecuentes incidentes como cortes de carreteras, interrupciones del suministro eléctrico o cierre de espacios públicos."
+   },
+   {
+    "kind": "text",
+    "text": "Para más detalles, ver apartado “Desastres naturales”."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Ante la reciente aparición de casos de tosferina y fiebre amarilla, el Gobierno ecuatoriano ha adoptado medidas sanitarias y preventivas específicas. Se recomienda, por ello, seguir con especial atención las recomendaciones de las autoridades."
+   },
+   {
+    "kind": "heading",
+    "text": "Epidemia de dengue"
+   },
+   {
+    "kind": "text",
+    "text": "El pasado mes de enero, el Gobierno presentó el “Plan Nacional contra el Dengue” para 2026, basándose en la situación epidemiológica de 2025, cuando se registró formalmente una epidemia de dengue en el país,"
+   },
+   {
+    "kind": "text",
+    "text": "en el contexto de la extensión de la enfermedad por el continente americano desde 2024. Los casos de dengue crecieron notablemente en el país en 2024, pasando de 27.838 casos en 2023 a 61.329, registrándose 76 muertes."
+   },
+   {
+    "kind": "text",
+    "text": "Durante el primer semestre de 2025, se identificaron más de 23.000 casos y 32 fallecimientos. El 90% se concentró en diez provincias, en la Costa y en la Amazonía. Napo, Orellana, Guayas y Manabí encabezaron la lista."
+   },
+   {
+    "kind": "text",
+    "text": "Ante esta situación, las autoridades están ejecutando el mencionado Plan en dos etapas: la fase de Prevención y Preparación (en curso) y la Fase de Respuesta ante Casos y Brotes. Como recomendaciones generales, se aconseja: “evitar la acumulación de agua estancada, lugar en los cuales el mosquito Aedes Aegypti se reproduce. Eliminar los criaderos de mosquitos que suelen permanecer en llantas, botellas y macetas. Usar repelente de mosquitos y ropa que cubra la mayor parte del cuerpo. Es muy importante que, en el caso de presentar síntomas de dengue como fiebre, dolor de cabeza, erupciones de la piel, dolor muscular y articular acuda al Centro de Salud más cercano y no se automedique.\""
+   },
+   {
+    "kind": "text",
+    "text": "Vacunas recomendadas según el Ministerio de Sanidad español:"
+   },
+   {
+    "kind": "item",
+    "text": "Fiebre amarilla: recomendada para todos los viajeros a partir de nueve meses de edad que viajen a las siguientes provincias del este de los Andes a altitudes por debajo de los 2.300m: Morona-Santiago, Napo, Orellana, Pastaza, Sucumbíos, Zamora-Chinchipe y en Esmeraldas, en la provincia al oeste de la cordillera."
+   },
+   {
+    "kind": "item",
+    "text": "Es conveniente tener actualizado el calendario oficial de vacunaciones. Pueden ser recomendables otras vacunas, cuya prescripción deberá realizarse de forma personalizada en cualquiera de los Centros de Vacunación Internacional autorizados"
+   },
+   {
+    "kind": "heading",
+    "text": "Enfermedades tropicales"
+   },
+   {
+    "kind": "text",
+    "text": "En Ecuador existe riesgo de dengue (ver primer párrafo de este apartado sobre la situación actual), paludismo, fiebre amarilla, chikungunya y virus zika, en las zonas húmedas de la costa, donde el sistema de gestión de aguas y saneamiento es muy deficitario o inexistente. Normalmente, no son enfermedades mortales (media de 2-3 muertes por 2.000 casos de contagios), aunque implican riesgos diversos, en especial para personas con su sistema inmunológico debilitado, embarazadas, niños o ancianos."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web"
+   }
+  ],
+  "entry": []
+ }
+}

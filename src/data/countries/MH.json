@@ -1,0 +1,144 @@
+{
+ "iso": "MH",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2013,
+  "before": true,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Islas+Marshall",
+  "updated": "2024-07-04",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "Se recomienda viajar con precaución. Lea con detenimiento estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda evitar la temporada de lluvias, especialmente de julio a noviembre. Las lluvias pueden provocar inundaciones, corrimientos de tierra y limitan bastante los servicios de las islas."
+   },
+   {
+    "kind": "text",
+    "text": "En algunos atolones del país, especialmente Bikini, sigue habiendo una muy elevada radioactividad debido a los ensayos nucleares que tuvieron lugar entre 1946 y 1958."
+   },
+   {
+    "kind": "text",
+    "text": "Para entrar en el país se requiere pasaporte con vigencia superior a seis meses. No se precisa de visado. La estancia máxima permitida sin visado es de 30 días."
+   },
+   {
+    "kind": "text",
+    "text": "Se aconseja encarecidamente la contratación de un seguro médico de viaje lo más amplio posible, que incluya la repatriación médica."
+   },
+   {
+    "kind": "text",
+    "text": "Se deben declarar al entrar o al salir del país, cantidades de dinero mayores o iguales a 10.000 dólares estadounidenses."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se aconseja encarecidamente la contratación de un seguro médico de viaje lo más amplio posible, que incluya la repatriación médica, dadas las dificultades que pueden surgir en caso de problemas serios de salud en lugares sin infraestructura sanitaria o necesidad de traslado urgente fuera del país."
+   },
+   {
+    "kind": "text",
+    "text": "El régimen de atención sanitaria de la Seguridad Social española no es aplicable en Islas Marshall."
+   },
+   {
+    "kind": "text",
+    "text": "Si toma alguna medicación, es necesario que lleve consigo cantidad suficiente para toda la estancia, la receta original y una copia de la misma junto con una nota del médico explicando el tipo de medicamento, sus efectos y las dosis que debe tomar."
+   },
+   {
+    "kind": "text",
+    "text": "Siguen existiendo unos pocos atolones (especialmente Bikini) afectados por la radioactividad provocada por los ensayos nucleares entre los años 1946 y 1958."
+   },
+   {
+    "kind": "text",
+    "text": "Las siguientes enfermedades prevalecen en Islas Marshall:"
+   },
+   {
+    "kind": "text",
+    "text": "Tuberculosis, Hepatitis A y B, Virus del Zika, paperas, Chikungunya, dengue, Lepra y fiebre tifoidea.Desde 2020 se viene desarrollando un brote de dengue en el país, recuerde cumplir con las medidas de prevención."
+   },
+   {
+    "kind": "text",
+    "text": "Hay un hospital público, una clínica privada y una farmacia en Majuro y un hospital público en Ebeye. Estos centros son adecuados sólo para procedimientos rutinarios, pero las complicaciones médicas pueden requerir de evacuación a Honolulú. Se aconseja que las personas que se desplacen a Islas Marshall y sigan un tratamiento, lleven con ellas sus medicinas ya que es difícil conseguirlas."
+   },
+   {
+    "kind": "text",
+    "text": "El agua del grifo no es saludable en Islas Marshall y no se recomienda para lavarse los dientes. Hay agua embotellada en las tiendas. El lago Majuro ha dado positivo en bacterias e.coli. Se aconseja extremar la precaución para no ingerir agua del lago mientras se nada."
+   },
+   {
+    "kind": "text",
+    "text": "Las situaciones por alerta de dengue y virus del Zika pueden ocurrir en ciertas regiones. En caso de embarazo, consulte a su médico antes de viajar a las Islas Marshall y evite zonas afectadas por enfermedades."
+   },
+   {
+    "kind": "text",
+    "text": "Los datos del Majuro Hospital son: teléfono: (692) 625 7710. Fax: (692) 625 7710. Correo electrónico: rmimohreports@rmihealth.org"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda ir provisto de un seguro médico de viaje que cubra el traslado por ambulancia aérea, dada la dificultad y muy elevado coste en caso de emergencia médica. Se insiste en lo anterior sobre todo si se van a realizar deportes acuáticos de riesgo."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Visite el enlace a Sanidad Exterior para consultar las vacunas obligatorias y recomendadas."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Sarampión para todas las personas entre 6 meses y 62 años de edad. Los padres de niños menores de 5 años deben asegurarse de que las vacunas de sus hijos estén actualizadas antes de venir a Islas Marshall."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Los viajeros que provengan de zonas afectadas por la viruela, el cólera o fiebre amarilla, deberán presentar un certificado internacional de vacunación."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda vacuna contra la hepatitis A, tifoidea y hepatitis B. Para más información, consulte la siguiente página web."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ]
+ }
+}

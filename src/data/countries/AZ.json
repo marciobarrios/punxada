@@ -1,0 +1,231 @@
+{
+ "iso": "AZ",
+ "malaria": {
+  "year": 2019,
+  "before": false,
+  "quote": "Malaria risk due exclusively to P. vivax exists from June through October in lowland areas, mainly in the area between the Kura and Arax rivers. There is no malaria transmission in Baku city (the capital city). No locally acquired cases have been reported since 2013. WHO recommended prevention in risk areas: A",
+  "level": "bites",
+  "types": [
+   "A"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2019,
+  "before": false,
+  "quote": "Country requirement at entry: no . WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "certified",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Azerbaiy%C3%A1n",
+  "updated": "2026-06-12",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "heading",
+    "text": "AVISO"
+   },
+   {
+    "kind": "text",
+    "text": "La situación en torno a Irán no ha afectado de modo significativo a las recomendaciones de viaje para la República de Azerbaiyán. La frontera terrestre entre Azerbaiyán e Irán se encuentra cerrada al paso de personas, necesitando de un permiso especial para su cruce desde Irán a Azerbaiyán."
+   },
+   {
+    "kind": "text",
+    "text": "Por la situación de seguridad en torno a Irán, pudieran ocurrir eventuales perturbaciones del tráfico aéreo, aunque a fecha de la presente recomendación de viaje el espacio aéreo de Azerbaiyán se ha mantenido abierto y el aeropuerto de Bakú plenamente operativo."
+   },
+   {
+    "kind": "heading",
+    "text": "ZONAS A LAS QUE SE RECOMIENDA NO VIAJAR"
+   },
+   {
+    "kind": "text",
+    "text": "Desde la Declaración de paz de Washington del 8 de agosto de 2025, Azerbaiyán y Armenia continúan avanzando en el proceso de normalización de sus relaciones. La situación en la frontera entre ambos países es aún compleja y el proceso de delimitación fronteriza aún no ha concluido. Por este motivo, se recomienda evitar los desplazamientos a las áreas próximas a la frontera, manteniendo una distancia mínima de 5 kilómetros. Esta recomendación no se aplica al tramo fronterizo entre el exclave azerbaiyano de Najichevan (Nakchivan) y Armenia, donde no hay un problema de delimitación fronteriza."
+   },
+   {
+    "kind": "heading",
+    "text": "ZONAS A LAS QUE SE RECOMIENDA NO VIAJAR EXCEPTO NECESIDAD"
+   },
+   {
+    "kind": "text",
+    "text": "Esta recomendación se aplica a las regiones o “rayons” de Kelbajar, Loachin, Qubadli, Zengilan, Jabrayil, Fuzuli, Khojavand, Shusha, Khojali, Khankendi, Aghdam y Tartar."
+   },
+   {
+    "kind": "heading",
+    "text": "EL RESTO DE LAS ZONAS DE AZERBAIYÁN SON CONSIDERADAS SEGURAS PARA VIAJAR."
+   },
+   {
+    "kind": "heading",
+    "text": "ENTRADA EN EL PAÍS"
+   },
+   {
+    "kind": "heading",
+    "text": "FRONTERA TERRESTRE DE AZERBAIYÁN CON ARMENIA"
+   },
+   {
+    "kind": "text",
+    "text": "Como expresado anteriormente, se reitera la recomendación de no acercarse a menos de 5 km de la delimitación fronteriza entre ambos países."
+   },
+   {
+    "kind": "text",
+    "text": "RESTO DE FRONTERAS TERRESTRES Y POR FERROCARRIL (fronteras con la Federación de Rusia, Georgia e Irán):"
+   },
+   {
+    "kind": "text",
+    "text": "Azerbaiyán tiene, desde la pandemia, cerradas sus fronteras terrestres y por ferrocarril con todos sus vecinos (Rusia, Georgia, Armenia e Irán) por lo que no es posible entrar en el país a través de sus puestos fronterizos mediante automóvil, autobús o ferrocarril. Pese a que algunas páginas web no oficiales señalan que se puede solicitar una excepción a tal prohibición, en la práctica sólo se conceden excepciones a titulares de pasaportes diplomáticos."
+   },
+   {
+    "kind": "text",
+    "text": "Los viajes entre Azerbaiyán y sus vecinos deben hacerse, por tanto, mediante avión o ferry."
+   },
+   {
+    "kind": "heading",
+    "text": "AEROPUERTOS"
+   },
+   {
+    "kind": "text",
+    "text": "Al estar cerrada la entrada y salida por carretera y ferrocarril, los principales puestos de entrada a Azerbaiyán son los 8 aeropuertos internacionales con los que cuenta el país, siendo el Aeropuerto Internacional Heydar Aliyev (Baku) el que tiene mayor frecuencia de vuelos."
+   },
+   {
+    "kind": "heading",
+    "text": "ENTRADA POR MAR"
+   },
+   {
+    "kind": "text",
+    "text": "Azerbaiyán tiene conexiones por barco (“ferry”) con otros países ribereños del Mar Caspio, a través del Puerto de Alat (Bakú) con Turkmenistan y Kazajstán. Es necesario tener en cuenta que los barcos que operan están pensados, fundamentalmente, para el tráfico de mercancías por lo que - si bien no se desaconseja totalmente su uso por pasajeros - hay que tener presente que los viajes no son predecibles en cuanto duración ni frecuencia. No hay horarios regulares para las salidas, sino que vienen marcadas por el momento en que el barco ha alcanzado su capacidad máxima de carga. Es frecuente que, por las condiciones climáticas, deban pertenecer en mar más tiempo del previsto. Es necesario visado para los tres países ribereños del Mar Caspio, y su validez se puede ver afectada si los visados cuentan con un límite temporal y hay –como indicado- cambios en los días y horarios previstos."
+   },
+   {
+    "kind": "heading",
+    "text": "Otras informaciones importantes"
+   },
+   {
+    "kind": "text",
+    "text": "Todo el territorio de Azerbaiyán y, en particular, su capital cuenta con un desarrollado y extendido sistema de videovigilancia que utiliza cámaras analógicas y digitales para monitorizar los espacios públicos, calles y carreteras"
+   },
+   {
+    "kind": "text",
+    "text": "La posesión de drogas de cualquier tipo conlleva duras penas, incluyendo multas y largas condenas, que pueden variar entre los tres y los siete años de internamiento."
+   },
+   {
+    "kind": "text",
+    "text": "La realización de grafitis, pintadas o cualquier otra actividad similar está castigada con multas y penas de prisión, siendo las autoridades de Azerbaiyán especialmente estrictas al respecto."
+   },
+   {
+    "kind": "text",
+    "text": "Las autoridades de Azerbaiyán aplican rigurosamente las normas relativas al respeto a monumentos y memoriales, en particular aquellos vinculados al conflicto del Karabaj. En agosto de 2025, tres turistas fueron detenidos y posteriormente condenados a tres meses de prisión tras publicar en redes sociales grabaciones consideradas irrespetuosas realizadas en la Avenida de los Mártires, en Bakú."
+   },
+   {
+    "kind": "text",
+    "text": "La Policía lleva a cabo controles rutinarios de identidad, por lo que se recomienda llevar el pasaporte consigo en todo momento."
+   },
+   {
+    "kind": "text",
+    "text": "Es necesario tramitar un certificado de exportación para llevarse alfombras o cualquier otro objeto que sea considerado como antigüedad fuera de Azerbaiyán, como por ejemplo samovares, objetos de cobre o cuadros. La misma regla se aplica a obras de arte, incluso modernas. Estos certificados pueden obtenerse del vendedor pero su obtención puede necesitar de días de trámite."
+   },
+   {
+    "kind": "text",
+    "text": "Asimismo, sólo es posible sacar del país un máximo de 125 gr. de caviar, 3 litros de bebidas alcohólicas, dos cartones de cigarrillos, un máximo de 1000 euros en efectivo (si se excede de esta cantidad hay que pagar un 1.5% de aduanas) y oro por valor de un máximo de 1000 euros (en este caso también si se excede de esta cantidad hay que pagar un 1.5% de aduanas)."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda encarecidamente abstenerse de tomar fotografías de bases militares o de cualquier tipo de instalación militar, así como de instalaciones petrolíferas, puesto que son consideradas como áreas sensibles y pueden acarrear multas o penas de prisión."
+   },
+   {
+    "kind": "text",
+    "text": "Si bien las relaciones con el mismo sexo no son punibles en Azerbaiyán, siendo la homosexualidad despenalizada en el año 2001, existe un vacío en la protección legal para la comunidad LGBTQ+."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias en Azerbaiyán son, en general, aceptables y hay disponibilidad de servicios médicos privados."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda contratar antes del desplazamiento un seguro médico que cubra los gastos médicos y la repatriación médica y que incluya expresamente Azerbaiyán (la mayoría de las compañías españolas no lo incluyen)."
+   },
+   {
+    "kind": "text",
+    "text": "En el caso de llevar a cabo actividades de riesgo (submarinismo, viajes en globo, parapente, escalada, actividades relacionadas con el mundo del motor, actividades náuticas de cualquier clase, etc) es conveniente informarse sobre si el clausulado de la póliza suscrita en España cubre tales actividades o bien es necesario contratar un seguro adicional para tales actividades."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de viajar sin seguro, o con uno que no cubra tales actividades, los gastos de hospitalización, tratamiento médico y eventual evacuación a España han de ser asumidos por el paciente y pueden llegar a ser muy elevados."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda contratar un seguro médico de viaje que cubra la evacuación en caso de emergencia. Las instalaciones médicas fuera de Bakú son muy limitadas, e incluso una emergencia médica en Bakú puede conllevar la necesidad de una evacuación a Turquía o a Europa Occidental. Por este motivo es aún más necesario el viajar con un seguro médico. Si necesita asistencia médica urgente durante su viaje que precise de una ambulancia, marque el 103. Una vez ingresado en el centro médico contacte con su seguro médico para averiguar si éste cubre su estancia en el mismo."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de fallecimiento, nada parece impedir de conformidad con la legislación azerí la incineración de los cadáveres aunque es probable que no existan crematorios a disposición del público al no ser ésta una práctica común en Azerbaiyán."
+   },
+   {
+    "kind": "text",
+    "text": "Las enfermedades más comunes en Azerbaiyán son las transmitidas por los alimentos y el agua: fiebres tifoideas y paratíficas, hepatitis vírica, siendo en verano cuando se registra un notorio incremento en los trastornos gastrointestinales."
+   },
+   {
+    "kind": "text",
+    "text": "En el consumo de alimentos deben observarse ciertas precauciones, especialmente en verano. Es conveniente hervir las verduras o lavarlas con una gota de lejía de uso alimentario si se consumen crudas. Se recomienda igualmente tener prudencia con el consumo de pescado y ensaladas durante los meses de verano. Se recomienda utilizar exclusivamente agua mineral embotellada para beber. Evítese, igualmente, el consumo de cubitos de hielo si no se tiene la certeza de que han sido preparados con agua mineral embotellada."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "La página web del Ministerio de Sanidad, Asuntos Sociales e Igualdad tiene una herramienta en la que podrá consultar las vacunas necesarias para su viaje."
+   },
+   {
+    "kind": "text",
+    "text": "En el pasado, se han dado casos de gripe aviar por lo que estas autoridades recomiendan consultar antes de viajar la página web del Ministerio de Sanidad, Servicios Sociales e Igualdad y la de la Organización Mundial de la Salud. Se recomienda mantenerse alejado de los mercados de aves, reservas naturales con aves y granjas, así como tener especial cuidado con la ingesta de huevos y carne de ave y porcina, en particular cruda."
+   }
+  ],
+  "entry": []
+ }
+}

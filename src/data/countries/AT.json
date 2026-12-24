@@ -1,0 +1,169 @@
+{
+ "iso": "AT",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "tickEncephalitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda la vacunación de encefalitis por garrapatas en algunas zonas rurales del país, si van a visitar o trabajar en zonas boscosas, campos o pastos, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Austria",
+  "updated": "2025-04-29",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS. Se sugiere leer con atención el resto de estas Recomendaciones de Viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Debido a los actuales acontecimientos en Oriente Medio, se ruega prestar atención a la información que faciliten las autoridades de seguridad austriacas y seguir sus indicaciones. Ante esta situación, Austria ha incrementado la presencia de policía en lugares públicos."
+   },
+   {
+    "kind": "text",
+    "text": "Además, Austria ha cerrado dos docenas de pasos fronterizos con sus vecinos Hungría y Eslovaquia para contener la propagación de la fiebre aftosa y evitar que entre en el país, enfermedad que afecta al ganado y se detectó en tres granjas eslovacas."
+   },
+   {
+    "kind": "text",
+    "text": "La enfermedad, que no supone peligro para los humanos, afecta sobre todo al ganado vacuno y a otros animales de pezuña hendida como cerdos, ovejas y cabras. Los brotes suelen provocar restricciones comerciales y el sacrificio de parte del ganado."
+   },
+   {
+    "kind": "text",
+    "text": "Las autoridades sanitarias austriacas realizan controles rigurosos en los pocos pasos fronterizos abiertos con Hungría y Eslovaquia. Los coches tienen que cruzar por encima de una alfombra epidémica para evitar la propagación del virus. Esta medida también se aplica a los peatones que cruzan la frontera a pie. La Policía también está registrando los vehículos en los puntos fronterizos en busca de productos cárnicos."
+   },
+   {
+    "kind": "text",
+    "text": "Las autoridades austriacas están concentrando sus recursos policiales en la frontera mientras persista esta emergencia."
+   },
+   {
+    "kind": "text",
+    "text": "Los países vecinos pueden decidir restringir los movimientos a través de sus fronteras en cualquier momento, incluso para el tránsito. Consulte las recomendaciones de viaje de los países por los que vaya a transitar: República Checa, Hungría y Eslovaquia."
+   },
+   {
+    "kind": "text",
+    "text": "A la hora de planificar su viaje, puede consultar, además:"
+   },
+   {
+    "kind": "item",
+    "text": "Sitio web de Meteoalarm que proporciona alertas ante una situación de tiempo extremo (excepcional) que se espere pueda ocurrir en cualquier lugar de Europa."
+   },
+   {
+    "kind": "item",
+    "text": "Solicitud o renovación de la Tarjeta Sanitaria Europea (TSE) y Certificado Provisional Sustitutorio de la Tarjeta Sanitaria Europea (CPS), para el titular del derecho a asistencia sanitaria y sus beneficiarios."
+   },
+   {
+    "kind": "item",
+    "text": "La TSE en Austria"
+   },
+   {
+    "kind": "text",
+    "text": "Si desea cancelar o cambiar el viaje que ha reservado, debe comunicarse con su agencia de viajes o compañía de transportes y tratar con ellas eventuales reembolsos y cancelaciones. Las empresas de viajes toman sus propias decisiones sobre si ofrecer o no un reembolso a los clientes. El Ministerio de Asuntos Exteriores, Unión Europea y Cooperación y sus embajadas no son responsables por la información que procuran solo a modo de consejo."
+   },
+   {
+    "kind": "text",
+    "text": "Por ello, se reitera a todos los viajeros, independientemente de su destino o las circunstancias de su viaje, la recomendación de mantenerse informado en todo momento, de viajar con prudencia y de contar con un seguro que cubra todas las eventualidades durante el viaje, incluida la repatriación."
+   },
+   {
+    "kind": "text",
+    "text": "Se reitera la responsabilidad que tiene todo viajero de custodiar adecuadamente sus documentos oficiales de identidad y mantenerlos en vigor durante todo el tiempo que dure su viaje. La pérdida de un DNI o pasaporte no es una emergencia consular."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "Hospitales y farmacias"
+   },
+   {
+    "kind": "text",
+    "text": "La calidad de las prestaciones hospitalarias es buena en general. Existe en todo el país buena infraestructura de hospitales y centros clínicos.En todas las ciudades y en gran parte de las poblaciones más pequeñas hay servicios médicos y farmacias."
+   },
+   {
+    "kind": "text",
+    "text": "Las farmacias abren por turnos también de noche y los domingos; las farmacias que están cerradas informan sobre la farmacia abierta más cercana."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de emergencia marque el 112 y pida una ambulancia."
+   },
+   {
+    "kind": "text",
+    "text": "Póngase rápidamente en contacto con su seguro o compañia de asistencia médica si le derivan a un centro médico para recibir tratamiento."
+   },
+   {
+    "kind": "text",
+    "text": "Para obtener información sobre servicios médicos de urgencia, lo mejor es dirigirse a la policía local, los gendarmes o el servicio de información telefónica. Todas las poblaciones de montaña disponen de servicio de salvamento de montaña."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda la obtención de la Tarjeta Sanitaria Europea antes de viajar al país o, en su defecto, el Certificado Provisional Sustitutorio, que garantiza la asistencia sanitaria en igualdad de condiciones a las otorgadas a los asegurados en Austria. Para más información, consulte el siguiente enlace y la siguiente página web."
+   },
+   {
+    "kind": "text",
+    "text": "Puede acudir a los servicios médicos de la sanidad pública de Austria sólo en caso de necesitar de atención médica urgente (sólo le cubrirá estos servicios). Acuda a uno de los muchos hospitales públicos en el país. Acuda a un médico concertado con el organismo austriaco del seguro de enfermedad (Österreichische Gesusdheitskasse). Sus servicios son gratuitos. Se suelen identificar por el distintivo Kassenarzt (médico concertado) o Alle Kassen."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de asistir a un médico particular, tenga en cuenta que es importante que éste cubra la seguridad social pública, para que luego en España le puedan reembolsar el importe. Si por cualquier prestación le pasan alguna factura se aconseja que la mantenga y que la presente de vuelta a España a su sanidad pública para ver si tiene reembolso."
+   },
+   {
+    "kind": "text",
+    "text": "Principales hospitales: Pueden consultar la lista de contactos de los principales hospitales tanto en Viena como en el resto del país en el siguiente enlace."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "Obligatorias: ninguna."
+   },
+   {
+    "kind": "text",
+    "text": "Austria forma parte de la zona endémica de garrapatas, que transmiten la encefalitis centro europea, por lo que se recomienda, en caso de que vaya a viajar a zonas verdes, la vacunación contra la enfermedad viral de la encefalitis centroeuropea (FSME en alemán)."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web"
+   }
+  ],
+  "entry": []
+ }
+}

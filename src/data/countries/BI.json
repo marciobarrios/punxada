@@ -1,0 +1,255 @@
+{
+ "iso": "BI",
+ "malaria": {
+  "year": 2020,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": true
+ },
+ "yellowFever": {
+  "entry": "all",
+  "ageMonths": 9,
+  "transitHours": null,
+  "advice": "yes",
+  "atRisk": true,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for all travellers aged 9 months or over. WHO vaccination recommendation: yes"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/burundi",
+  "areas": [
+   "All"
+  ],
+  "prophylaxis": [
+   "Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "polio",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna a las personas no inmunizadas previamente y en viajes a zonas de prevalecía de esta enfermedad."
+  },
+  {
+   "id": "meningitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta recomendada si va a mantener un contacto estrecho con la población, en lugares masificados donde se producen aglomeraciones, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  },
+  {
+   "id": "cholera",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta indicada en viajeros con alto riesgo, sanitarios y personal de ayuda humanitaria y en estrecho contacto con la población."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "schistosomiasis",
+   "quote": "Esquistosomiasis: Se adquiere por contacto con agua dulce que contiene larvas que penetran en la piel. Riesgo para el viajero: al nadar, lavar, vadear en aguas dulces contaminadas. Precauciones: Evitar el contacto directo con agua dulce potencialmente contaminada. En caso de exposición accidental, secar enérgicamente la piel."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Burundi",
+  "updated": "2026-05-06",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN Y ABSTENERSE DE HACERLO A LAS SIGUIENTES ZONAS: la frontera con RDC, las provincias de Cibitoke y Bubanza, el Parque Nacional de Ruvubu y el Parque Nacional de Kibira."
+   },
+   {
+    "kind": "heading",
+    "text": "Fiebre amarilla:"
+   },
+   {
+    "kind": "text",
+    "text": "Es obligatoria la vacuna contra la fiebre amarilla. Se debe viajar con el certificado internacional de vacunación (niños a partir de un año)."
+   },
+   {
+    "kind": "heading",
+    "text": "BROTE EBOLA RDC"
+   },
+   {
+    "kind": "text",
+    "text": "En septiembre de 2025 se declaró un brote de ébola en la provincia de Kasaï. En los primeros meses de 2026 se han registrado algunos casos de viruela del mono."
+   },
+   {
+    "kind": "heading",
+    "text": "Normativa sobre prohibición de bolsas de plástico:"
+   },
+   {
+    "kind": "text",
+    "text": "Se advierte a los viajeros que desde agosto de 2019 está vigente esta normativa, por lo que no se pueden portar bolsas o embalajes de plásticos ni en las maletas ni en los equipajes de mano."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda a los viajeros que se pongan en contacto con la Embajada de España en Dar es Salaam (Tanzania), acreditada ante Burundi."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "Es conveniente contratar un seguro de viaje con la mayor cobertura posible."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda que el viajero se provea de un seguro de asistencia médica con una cobertura lo más amplia posible, que incluya cobertura tanto de gastos médicos como de evacuación y repatriación sanitaria."
+   },
+   {
+    "kind": "text",
+    "text": "Los servicios sanitarios son deficientes. No se recomienda tratar en Burundi los casos clínicos que revistan cierta gravedad"
+   },
+   {
+    "kind": "heading",
+    "text": "Riesgos sanitarios"
+   },
+   {
+    "kind": "text",
+    "text": "En septiembre de 2025 se declaró un brote de ébola en la provincia de Kasaï."
+   },
+   {
+    "kind": "text",
+    "text": "En los primeros meses de 2026 se han registrado algunos casos de viruela del mono."
+   },
+   {
+    "kind": "text",
+    "text": "Para la malaria endémica, los expertos recomiendan la toma de profilácticos (consultar con el centro de vacunación internacional). Con los primeros síntomas de fiebre se ha de acudir al médico o dispensario más próximo. Se aconseja vivamente adoptar medidas preventivas contra las picaduras de mosquitos utilizando tanto el uso de repelentes como mosquiteras y ropa larga desde el atardecer hasta el amanecer."
+   },
+   {
+    "kind": "text",
+    "text": "Existen casos de cólera y difteria en todo el país, especialmente en la época de lluvias, por lo que se recomienda extremar las medidas higiénicas, consumir sólo productos cocinados y el uso, sin excepciones, de agua embotellada o previamente hervida y filtrada. También debe evitarse beber leche no pasteurizada y comer carne de vacuno cuando no ofrezca un mínimo de garantías higiénicas."
+   },
+   {
+    "kind": "text",
+    "text": "Existen casos de dengue, por lo que debe extremarse la prevención de la picadura del mosquito transmisor de la enfermedad con el uso de repelentes y mosquiteras, y vigilar la aparición de síntomas como enrojecimiento de la piel, dolor de las articulaciones y fiebres altas, ante lo que se deberá acudir inmediatamente a un médico."
+   },
+   {
+    "kind": "text",
+    "text": "El virus Zika también está presente en el país."
+   },
+   {
+    "kind": "text",
+    "text": "Si viaja al lago Tanganica, el baño en sus aguas no está recomendado por la presencia de esquistosomiasis o bilharziasis."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "Se aconseja visitar el centro de vacunación internacional, puesto que esta información es de carácter orientativo y las medidas preventivas específicas deben ser indicadas por personal cualificado."
+   },
+   {
+    "kind": "text",
+    "text": "Es obligatoria la vacuna contra la fiebre amarilla, así como viajar con el certificado internacional de vacunación (niños a partir de un año)."
+   },
+   {
+    "kind": "text",
+    "text": "Están altamente recomendadas las vacunas de difteria, tétanos, poliomielitis, hepatitis A, tifoidea y cólera."
+   },
+   {
+    "kind": "text",
+    "text": "También son recomendadas la tuberculosis, hepatitis B, rabia y meningitis"
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web"
+   },
+   {
+    "kind": "text",
+    "text": "Puede resultarle también de utilidad la página web de la Organización Mundial de la Salud."
+   },
+   {
+    "kind": "heading",
+    "text": "Atención médica en el país"
+   },
+   {
+    "kind": "text",
+    "text": "Las prestaciones médicas de calidad son escasas. Para cualquier problema que revista cierta gravedad es recomendable salir del país. En Bujumbura los principales centros hospitalarios privados son:"
+   },
+   {
+    "kind": "heading",
+    "text": "POLYCLINIQUE CENTRALE DE BUJUMBURA"
+   },
+   {
+    "kind": "text",
+    "text": "39 Boulevard de l'Uprona, Bujumbura, Burundi"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono de urgencias: +257 76 50 50 30"
+   },
+   {
+    "kind": "heading",
+    "text": "HÔPITAL BUMEREC"
+   },
+   {
+    "kind": "text",
+    "text": "Avenue du Cercle-Nautique, Bujumbura, Burundi"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono: +257 22 27 56 32/+257 22 27 56 36"
+   },
+   {
+    "kind": "heading",
+    "text": "KIRA HOSPITAL"
+   },
+   {
+    "kind": "text",
+    "text": "Avenue Nzero, Bujumbura, Burundi"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono: +257 22 25 50 00 /+257 71 61 06 10"
+   },
+   {
+    "kind": "text",
+    "text": "Servicio de urgencias"
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "La vacunación contra la fiebre amarilla es obligatoria."
+   }
+  ]
+ }
+}

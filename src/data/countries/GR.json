@@ -1,0 +1,244 @@
+{
+ "iso": "GR",
+ "malaria": {
+  "year": 2017,
+  "before": false,
+  "quote": "Very limited malaria risk (P. vivax only) may exist from May through October in certain high-risk agricultural areas. WHO recommended prevention in high-risk agricultural areas: A",
+  "level": "bites",
+  "types": [
+   "A"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Grecia",
+  "updated": "2026-07-29",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Conviene, sin embargo, adoptar las medidas de precaución habituales para todo viaje al extranjero."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de encontrarse en Grecia en una situación de emergencia consular de gravedad (defunciones, accidentes y hospitalizaciones, detenciones, desapariciones inquietantes, robo de documentación) puede llamar al siguiente número de teléfono de la Embajada de España en Atenas: (+30) 694 570 4001. Si no es el caso, se ruega contacte con la Embajada en horario laboral de lunes a viernes no festivos con objeto de no ocupar la línea telefónica citada a la que puedan tener que acceder ciudadanos en situación de riesgo."
+   },
+   {
+    "kind": "text",
+    "text": "Durante el verano en Grecia aumenta considerablemente el riesgo y número de incendios forestales, la situación sobre el terreno puede cambiar rápidamente y a veces provocan el cierre de carreteras. Para mayor información, consulte el apartado “Seguridad\" de esta Recomendación de viaje.."
+   },
+   {
+    "kind": "text",
+    "text": "Grecia se encuentra sobre una zona sísmica activa por lo que se dan terremotos y temblores de tierra con cierta frecuencia. Para mayor información, consulte el apartado “Seguridad\" de esta Recomendación de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones meteorológicas extremas pueden afectar a zonas de Grecia durante todo el año, incluido el largo periodo estival, lo que puede ocasionar cancelaciones de vuelos y/o ferris. Para mayor información, consulte el apartado “Seguridad\" de esta Recomendación de viaje."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "heading",
+    "text": "Restricciones COVID-19"
+   },
+   {
+    "kind": "text",
+    "text": "No existen en este momento en Grecia restricciones específicas relacionadas con el COVID19 (pruebas de vacunación, de recuperación o pruebas negativas, formularios…), y el uso de mascarilla sólo es obligatorio en instalaciones sanitarias y residencias de ancianos."
+   },
+   {
+    "kind": "text",
+    "text": "Pueden consultar las recomendaciones de las autoridades griegas a este respecto aquí."
+   },
+   {
+    "kind": "text",
+    "text": "Recuerde que si viaja a otro lugar desde Grecia deberá consultar eventuales restricciones COVID en el país de destino."
+   },
+   {
+    "kind": "heading",
+    "text": "Atención sanitaria"
+   },
+   {
+    "kind": "text",
+    "text": "Atención sanitaria en centros públicos y privados: es altamente recomendable viajar a Grecia en posesión de la Tarjeta Sanitaria Europea, con la que se puede recibir cobertura gratuita en cualquiera de los centros del sistema de la red de Seguridad Social griega (IKA). Dicha tarjeta cubrirá los gastos de los servicios médicos que son cubiertos por la Seguridad Social griega, que no son necesariamente los mismos que los cubiertos por la sanidad pública española. La sanidad pública, no obstante, no tiene un nivel óptimo. Sí existen clínicas privadas de buena calidad, aunque de elevado coste. Por ello es igualmente muy recomendable viajar a Grecia habiendo contratado un seguro médico de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "En el apartado \"Direcciones y teléfonos de interés\" podrá consultar el listado de los principales centros sanitarios."
+   },
+   {
+    "kind": "heading",
+    "text": "Enfermedades"
+   },
+   {
+    "kind": "text",
+    "text": "Aunque reducido, en Grecia existe el riesgo de contraer el virus del Nilo Occidental. La mayoría de las personas infectadas por este virus no presentan síntomas, pero en casos raros puede conducir a enfermedades neurológicas graves como la encefalitis o meningitis. Se recomienda tomar medidas preventivas para evitar picaduras de mosquitos. Asimismo, existe un riesgo muy limitado de malaria o paludismo desde mayo a octubre en ciertas zonas agrícolas. Se recomienda, igualmente, tomar medidas preventivas para evitar picaduras de mosquitos."
+   },
+   {
+    "kind": "heading",
+    "text": "Viajar con medicamentos. requisitos legales y recomendaciones prácticas:"
+   },
+   {
+    "kind": "heading",
+    "text": "Condiciones generales"
+   },
+   {
+    "kind": "text",
+    "text": "Según la legislación griega, los viajeros pueden introducir medicamentos para uso personal bajo ciertas condiciones reguladas por la Ley 1316/1983 y la Ley 4139/2013, en coordinación con la Organización Nacional de Medicamentos (EOF)."
+   },
+   {
+    "kind": "item",
+    "text": "Se permite llevar hasta 5 medicamentos diferentes, con un máximo de 2 envases de cada uno, exclusivamente para uso personal."
+   },
+   {
+    "kind": "item",
+    "text": "Los medicamentos deben ir siempre:"
+   },
+   {
+    "kind": "item",
+    "text": "En su envase original,"
+   },
+   {
+    "kind": "item",
+    "text": "Acompañados de una receta médica,"
+   },
+   {
+    "kind": "item",
+    "text": "Y, preferiblemente, con una carta del médico que indique el nombre del paciente, el tratamiento, la duración y el motivo terapéutico."
+   },
+   {
+    "kind": "heading",
+    "text": "Sustancias controladas"
+   },
+   {
+    "kind": "text",
+    "text": "Algunos fármacos como opiáceos (codeína, morfina), benzodiacepinas (diazepam, lorazepam) o estimulantes (metilfenidato, anfetaminas), están clasificados como sustancias controladas en Grecia."
+   },
+   {
+    "kind": "item",
+    "text": "Puede ser necesario solicitar autorización previa al EOF o a OKANA (Organización contra las Drogas)."
+   },
+   {
+    "kind": "item",
+    "text": "Esta autorización debe gestionarse antes del viaje, justificando el tratamiento con documentación médica adecuada."
+   },
+   {
+    "kind": "heading",
+    "text": "Uso de receta electrónica europea (ePrescription/eDispensation)"
+   },
+   {
+    "kind": "text",
+    "text": "En determinados casos, se pueden adquirir medicamentos en farmacias griegas mediante una receta electrónica emitida en otro país de la UE, como España. No obstante, es importante tener en cuenta que:"
+   },
+   {
+    "kind": "item",
+    "text": "El medicamento debe comercializarse en Grecia bajo el mismo principio activo."
+   },
+   {
+    "kind": "item",
+    "text": "No debe estar clasificado como sustancia controlada en el país receptor."
+   },
+   {
+    "kind": "item",
+    "text": "Debe estar disponible en el mercado local: algunas formulaciones habituales en España pueden estar fuera de stock o no ser distribuidas en Grecia, incluso si el principio activo es común."
+   },
+   {
+    "kind": "text",
+    "text": "Por tanto, si se planea obtener el tratamiento durante la estancia en Grecia, se recomienda verificar con antelación la disponibilidad del medicamento y confirmar su estatus legal."
+   },
+   {
+    "kind": "text",
+    "text": "Puede consultar más información sobre la receta electrónica europea en este enlace."
+   },
+   {
+    "kind": "heading",
+    "text": "En aduanas"
+   },
+   {
+    "kind": "text",
+    "text": "A su llegada a Grecia, las autoridades aduaneras pueden:"
+   },
+   {
+    "kind": "item",
+    "text": "Solicitar que muestre los medicamentos y su documentación."
+   },
+   {
+    "kind": "item",
+    "text": "Exigir una justificación médica en caso de duda o exceso de cantidad."
+   },
+   {
+    "kind": "item",
+    "text": "Requerir, en algunos casos, un permiso formal expedido por el EOF."
+   },
+   {
+    "kind": "heading",
+    "text": "Más información en:"
+   },
+   {
+    "kind": "text",
+    "text": "EOF – Εθνικός Οργανισμός Φαρμάκων (Organización Nacional de Medicamentos)"
+   },
+   {
+    "kind": "item",
+    "text": "Email: clearance@eof.gr"
+   },
+   {
+    "kind": "item",
+    "text": "Teléfono: +30 213 2040395"
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Para viajar a Grecia no hace falta vacuna alguna, tampoco la del COVID."
+   }
+  ]
+ }
+}

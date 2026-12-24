@@ -1,0 +1,236 @@
+{
+ "iso": "NI",
+ "malaria": {
+  "year": 2018,
+  "before": false,
+  "quote": "Malaria risk due to P. vivax (79.2%) and P. falciparum (20.8%) exists throughout the year in a number of municipalities, mainly in Región Autónoma del Atlántico Norte, with sporadic transmission also reported in Boaca, Chinandega, Jinoteca, Léon and Matagalpa. Cases are reported from other municipalities in the central and western departments but the risk in these areas is considered to be very low or negligible. Risk due to P. falciparum is high mainly in Región Autónoma del Atlántico Norte, specifically in the municipalities of Rosita, Siuna, Bonanza, Puerto Cabezas and Waspán. No chloroquine-resistant P. falciparum reported. WHO recommended prevention in risk areas: B in P. vivax risk areas; C in P. falciparum risk areas",
+  "level": "medication",
+  "types": [
+   "B",
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from countries with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "chagas",
+   "quote": "Enfermedad de Chagas: Se transmite por insectos triatomineos hematófagos. Principalmente en áreas rurales donde vive en las paredes de viviendas de adobe. Riesgo para el viajero: Están expuestos cuando practican trekking, camping o utilizan viviendas de baja calidad. Precauciones: Usar mosquiteras sobres las camas de viviendas rurales y campamentos, así como el uso de insecticidas residuales en las viviendas."
+  },
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Nicaragua",
+  "updated": "2026-05-26",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "RECOMENDACIÓN GENERAL:"
+   },
+   {
+    "kind": "heading",
+    "text": "SE RECOMIENDA EXTREMAR LA PRECAUCIÓN DURANTE SU VIAJE A NICARAGUA."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Se ruega a los ciudadanos españoles que viajen a Nicaragua que comuniquen, por correo electrónico a la Embajada de España emb.managua.sc@maec.es), sus fechas de estancia en el país y el recorrido previsto. Asimismo, una vez en Nicaragua, se recomienda su inscripción en el registro de transeúntes del Consulado con el fin de facilitar su localización en caso de necesidad de asistencia."
+   },
+   {
+    "kind": "heading",
+    "text": "Principales requisitos de entrada"
+   },
+   {
+    "kind": "text",
+    "text": "Para entrar en Nicaragua, es necesario completar el formulario migratorio en caso de entrada terrestre o marítima y enviarlo con siete días de antelación a la siguiente dirección de correo electrónico: solicitudes@mint.gob.ni"
+   },
+   {
+    "kind": "text",
+    "text": "También es posible completar el formulario en línea."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de llegada por vía aérea, la aerolínea facilitará un enlace para completar el formulario migratorio. Este deberá cumplimentarse y enviarse en el plazo que establezca la compañía, que se encarga de remitirlo a las autoridades nicaragüenses. No obstante, algunas aerolíneas transmiten directamente los datos del pasajero a las autoridades migratorias nicaragüenses, sin necesidad de que el viajero cumplimente ningún formulario en línea."
+   },
+   {
+    "kind": "text",
+    "text": "Los ciudadanos españoles residentes en Nicaragua deberán tramitar un visado de salida al abandonar el país, ya sea en las oficinas de Migración y Extranjería o en el puesto fronterizo correspondiente. El coste es de 10 dólares estadounidenses."
+   },
+   {
+    "kind": "text",
+    "text": "De conformidad con la normativa nicaragüense vigente, la entrada o salida irregular del país - eludiendo controles migratorios o utilizando puntos fronterizos no habilitados - puede ser sancionada con penas de prisión de dos a seis años y multas de seiscientos a mil días."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte el epígrafe “Documentación”."
+   },
+   {
+    "kind": "heading",
+    "text": "Seguridad"
+   },
+   {
+    "kind": "text",
+    "text": "La legislación nicaragüense prohíbe a los extranjeros participar en actividades de carácter político, incluidas manifestaciones o concentraciones."
+   },
+   {
+    "kind": "text",
+    "text": "El desarrollo de actividades audiovisuales o cinematográficas de cualquier índole, tanto por personas físicas como jurídicas, está sujeto a la autorización previa de la Cinemateca Nacional. Su incumplimiento puede dar lugar a sanciones y a la confiscación del material filmado."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda extremar las medidas de precaución ante el riesgo de asaltos y hurtos."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte el epígrafe “Seguridad”."
+   },
+   {
+    "kind": "heading",
+    "text": "Riesgo de catástrofes naturales"
+   },
+   {
+    "kind": "text",
+    "text": "En Nicaragua son frecuentes los fenómenos atmosféricos adversos (lluvias torrenciales, huracanes), así como los seísmos de diversa intensidad."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte el epígrafe “Seguridad”."
+   },
+   {
+    "kind": "heading",
+    "text": "Otras restricciones"
+   },
+   {
+    "kind": "text",
+    "text": "Se prohíbe la entrada en Nicaragua con binoculares de visión nocturna y con medios no tripulados, ya sean aéreos, navales o terrestres (drones). Para más información, consulte el epígrafe “Documentación y visados."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Si se encuentra en Nicaragua, asegúrese de contar con cobertura sanitaria. Se recomienda encarecidamente viajar provisto de un seguro médico privado que cubra gastos médicos, hospitalarios y de repatriación, especialmente en centros privados, que son los que ofrecen una atención más adecuada."
+   },
+   {
+    "kind": "text",
+    "text": "El sistema público de salud ofrece atención gratuita, pero presenta carencias significativas y, en caso de enfermedad grave o accidente, puede no garantizar niveles de atención y condiciones de higiene equiparables a los de España. Por su parte, los hospitales privados, aunque de mayor calidad, tienen costes elevados y, por lo general, no atienden sin garantía previa de pago o sin seguro médico."
+   },
+   {
+    "kind": "text",
+    "text": "Entre los principales riesgos sanitarios para el viajero se encuentran las enfermedades diarreicas, los parásitos intestinales y las conjuntivitis. Se registran brotes esporádicos de leptospirosis, cólera y malaria. El dengue y el chikunguña son endémicos en todo el país, incluida Managua, y el virus del Zika está presente desde 2016."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda extremar las precauciones frente a las picaduras de mosquitos, especialmente durante la estación lluviosa, así como tener en cuenta las limitaciones de la atención sanitaria en zonas rurales. En el caso de mujeres embarazadas o en edad reproductiva, se aconseja informarse específicamente sobre los riesgos asociados al virus del Zika."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, recomendamos consultar la web de la OMS y la página de Sanidad Exterior del Ministerio de Sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "En cualquier caso, se recomienda:"
+   },
+   {
+    "kind": "text",
+    "text": "•Utilizar ropa de manga larga y pantalones largos."
+   },
+   {
+    "kind": "text",
+    "text": "•Emplear repelentes de insectos."
+   },
+   {
+    "kind": "text",
+    "text": "•Evitar, en la medida de lo posible, lugares y horarios con alta presencia de mosquitos."
+   },
+   {
+    "kind": "text",
+    "text": "•Mantener tapados los recipientes que contengan agua."
+   },
+   {
+    "kind": "text",
+    "text": "Asimismo, se aconseja extremar las medidas higiénicas: consumir únicamente agua embotellada, lavar cuidadosamente frutas y verduras (preferiblemente con unas gotas de lejía apta para uso alimentario) y actuar con precaución al ingerir alimentos en establecimientos públicos."
+   },
+   {
+    "kind": "text",
+    "text": "Los principales hospitales privados se encuentran en Managua:"
+   },
+   {
+    "kind": "text",
+    "text": "•Hospital Vivian Pellas (km 9 ¾ Carretera a Masaya)."
+   },
+   {
+    "kind": "text",
+    "text": "•Hospital Militar Escuela Dr. Alejandro Dávila Bolaños (Loma de Tiscapa)."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "item",
+    "text": "Obligatorias: fiebre amarilla. Toda persona procedente de países identificados por la Organización Mundial de la Salud (OMS) como riesgo de transmisión de fiebre amarilla (Argentina, Bolivia, Brasil, Colombia, Ecuador, Guyana Francesa, Panamá, Paraguay, Perú, Venezuela, Surinam, Trinidad y Tobago, así como los países africanos) deberán portar el certificado original de vacunación, conforme a lo dispuesto en la Resolución Ministerial número 18-2017 del MINSA. Este requisito es indispensable para la entrada en Nicaragua. Para más información, puede consultarse el siguienteenlace."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: polio, DTP (difteria, tétanos y tos ferina), triple vírica (rubeola, sarampión y parotiditis). En el caso de menores, se recomienda asimismo la vacunación contra la tuberculosis."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "•Obligatorias: fiebre amarilla. Toda persona procedente de países identificados por la Organización Mundial de la Salud (OMS) como riesgo de transmisión de fiebre amarilla (Argentina, Bolivia, Brasil, Colombia, Ecuador, Guyana Francesa, Panamá, Paraguay, Perú, Venezuela, Surinam, Trinidad y Tobago, así como los países africanos) deberán portar el certificado original de vacunación, conforme a lo dispuesto en la Resolución Ministerial número 18-2017 del MINSA. Este requisito es indispensable para la entrada en Nicaragua. Para más información, puede consultarse el siguiente enlace."
+   },
+   {
+    "kind": "text",
+    "text": "•Recomendadas: polio, DTP (difteria, tétanos y tos ferina), triple vírica (rubeola, sarampión y parotiditis). En el caso de menores, se recomienda asimismo la vacunación contra la tuberculosis."
+   }
+  ]
+ }
+}

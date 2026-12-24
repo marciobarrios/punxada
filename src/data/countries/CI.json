@@ -1,0 +1,225 @@
+{
+ "iso": "CI",
+ "malaria": {
+  "year": 2018,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": true
+ },
+ "yellowFever": {
+  "entry": "all",
+  "ageMonths": 9,
+  "transitHours": null,
+  "advice": "yes",
+  "atRisk": true,
+  "year": 2013,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for all travellers aged 9 months or over. WHO vaccination recommendation: yes"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/ivory-coast",
+  "areas": [
+   "All"
+  ],
+  "prophylaxis": [
+   "Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "polio",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna a las personas no inmunizadas previamente y en viajes a zonas de prevalecía de esta enfermedad."
+  },
+  {
+   "id": "meningitis",
+   "required": true,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta recomendada si va a mantener un contacto estrecho con la población, en lugares masificados donde se producen aglomeraciones, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "schistosomiasis",
+   "quote": "Esquistosomiasis: Se adquiere por contacto con agua dulce que contiene larvas que penetran en la piel. Riesgo para el viajero: al nadar, lavar, vadear en aguas dulces contaminadas. Precauciones: Evitar el contacto directo con agua dulce potencialmente contaminada. En caso de exposición accidental, secar enérgicamente la piel."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Costa+de+Marfil",
+  "updated": "2025-06-09",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "heading",
+    "text": "Documentación y visados"
+   },
+   {
+    "kind": "text",
+    "text": "Para entrar en Costa de Marfil se exige pasaporte con una vigencia mínima de 6 meses para toda la duración del viaje y visado válido y en vigor, independientemente del tipo de pasaporte. (Ver apartado DOCUMENTACION Y VISADOS)"
+   },
+   {
+    "kind": "heading",
+    "text": "Seguridad y criminalidad"
+   },
+   {
+    "kind": "text",
+    "text": "Dada la amenaza terrorista en la zona fronteriza con Burkina Faso y Malí, se desaconseja el viaje al norte de las regiones de Zanzan, Savanes y Denguélé, así como como al Parque Nacional de la Comoé."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda extremar la precaución al conducir, evitar los desplazamientos nocturnos por carretera y, en general, no viajar en solitario. Asimismo, se desaconseja portar grandes cantidades de dinero en efectivo o exhibir objetos de valor. En las zonas costeras, se aconseja especial prudencia al bañarse en el mar, debido a la peligrosidad de las corrientes. (Ver apartado SEGURIDAD)."
+   },
+   {
+    "kind": "heading",
+    "text": "Sanidad"
+   },
+   {
+    "kind": "text",
+    "text": "Para entrar en Costa de Marfil es obligatoria la vacuna contra la fiebre amarilla. Se aconseja asimismo la vacuna contra la Hepatitis A y B, fiebre tifoidea, tétanos, meningitis, poliomelitis y difteria. Es recomendable la contratación de un seguro de viaje internacional."
+   },
+   {
+    "kind": "text",
+    "text": "Brote de cólera: en junio de 2025 se ha declarado un brote de cólera en el distrito sanitario de Port-Bouët-Vridi (Abiyán). Ante esta situación, se recomienda consumir exclusivamente agua embotellada y evitar tanto el agua del grifo como la vendida en bolsas de plástico. Es fundamental proteger los alimentos de las moscas, lavar cuidadosamente frutas y verduras antes de su consumo, y asegurarse de que los alimentos estén bien cocinados."
+   },
+   {
+    "kind": "text",
+    "text": "Asimismo, se aconseja extremar las medidas de higiene: lavarse las manos con frecuencia utilizando agua y jabón, utilizar baños en buen estado de limpieza y desinfectar regularmente las superficies. Se recomienda seguir en todo momento las indicaciones de las autoridades locales y acudir a un centro médico en caso de presentar síntomas como diarrea o vómitos."
+   },
+   {
+    "kind": "text",
+    "text": "(Ver apartado SANIDAD)."
+   },
+   {
+    "kind": "text",
+    "text": "En el apartado otras recomendaciones se ofrece información sobre restricciones aduaneras, animales de compañía, legislación LGBTI, permiso de conducir e importación de vehículos, desplazamientos en transporte público, delitos sexuales y estafas."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se subraya la conveniencia de contratar un seguro médico, cuya cobertura sea lo más amplia posible e incluya la repatriación en caso de accidente, enfermedad o deceso."
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias son aceptables en Abiyán, pero deficientes en el resto del país. Deben tenerse en cuenta los riesgos de todo tipo, como infecciones en establecimientos sanitarios rurales y de pequeñas localidades."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "Obligatorias: Fiebre amarilla. A la llegada al Aeropuerto de Abiyán se exige la presentación de la cartilla internacional de vacunación contra la fiebre amarilla."
+   },
+   {
+    "kind": "text",
+    "text": "Debe consultarse con un médico las posibles vacunas a administrar antes de viajar a Costa de Marfil. Se recomendará estar vacunado contra: hepatitis A y B, fiebre tifoidea, tétanos, meningitis, poliomelitis y difteria."
+   },
+   {
+    "kind": "text",
+    "text": "En esta página web encontrará el centro de vacunación internacional más cercano de su domicilio."
+   },
+   {
+    "kind": "heading",
+    "text": "Enfermedades"
+   },
+   {
+    "kind": "text",
+    "text": "En junio de 2025 se ha declarado un brote de cólera en el distrito sanitario de Port-Bouët-Vridi (Abiyán). Ante esta situación, se recomienda consumir exclusivamente agua embotellada y evitar tanto el agua del grifo como la vendida en bolsas de plástico. Es fundamental proteger los alimentos de las moscas, lavar cuidadosamente frutas y verduras antes de su consumo, y asegurarse de que los alimentos estén bien cocinados. Asimismo, se aconseja extremar las medidas de higiene: lavarse las manos con frecuencia utilizando agua y jabón, utilizar baños en buen estado de limpieza y desinfectar regularmente las superficies. Se recomienda seguir en todo momento las indicaciones de las autoridades locales y acudir a un centro médico en caso de presentar síntomas como diarrea o vómitos."
+   },
+   {
+    "kind": "text",
+    "text": "En Costa de Marfil existe riesgo de infección por paludismo (malaria), enfermedad transmitida por la picadura del mosquito del género Anopheles y potencialmente mortal si no es tratada con celeridad. En caso de presentar síntomas (fiebre, cefalea y escalofríos), que suelen aparecer a los 10-15 días de la picadura del mosquito infectante, se recomienda acudir al centro médico más cercano. Se recomienda asimismo consultar con su centro de vacunación internacional para obtener información acerca de las medidas profilácticas a tener en cuenta durante el viaje. En todo caso, se aconseja adoptar medidas preventivas contra las picaduras de mosquitos a través del uso de repelentes, mosquiteras y ropa que cubra las extremidades, especialmente al amanecer y atardecer."
+   },
+   {
+    "kind": "text",
+    "text": "Existe el riesgo de infección de dengue, enfermedad transmitida por la picadura de mosquito. Por lo que deben observarse medidas de prevención tales como el uso de repelentes y mosquiteras, así como visitar el centro médico más cercano en caso de presentar síntomas (enrojecimiento de la piel, dolor de las articulaciones y fiebres altas)."
+   },
+   {
+    "kind": "text",
+    "text": "Debido a los brotes recurrentes de viruela símica (mpox) en países de la región, así como a la aparición de nuevas variantes, se recomienda mantenerse informado sobre la evolución de la situación a nivel local y regional. Las medidas de prevención son fundamentales, especialmente evitando el contacto estrecho con personas o animales enfermos, así como el consumo de carne de animales salvajes."
+   },
+   {
+    "kind": "text",
+    "text": "Costa de Marfil es un país donde existe riesgo de contagio de chikungunya, que se transmite a través de la picadura de mosquito infectado. Los síntomas son similares a los de la gripe. No existe tratamiento contra esta enfermedad. Se recomienda tomar medidas preventivas contra la picadura de los mosquitos."
+   },
+   {
+    "kind": "text",
+    "text": "Se han dado contagios de zika, enfermedad viral transmitida por la picadura de mosquitos tipo Aedes. Se tiene asimismo constancia de casos de transmisión por vía sexual."
+   },
+   {
+    "kind": "text",
+    "text": "Los síntomas de la enfermedad son, en general, moderados (fiebre, dolor de cabeza, dolor en las articulaciones, erupciones cutáneas). Sin embargo, pueden producirse complicaciones como casos de microcefalia en bebés nacidos de mujeres infectadas o complicaciones neurológicas como el síndrome de Guillain Barré."
+   },
+   {
+    "kind": "text",
+    "text": "La tasa de prevalencia del VIH en Costa de Marfil es elevada (por encima del 4% de la población adulta), por lo que se recomienda extremar la precaución ante cualquier encuentro de naturaleza sexual. Enlace a página Web del Ministerio de Sanidad y Consumo sobre VIH/SIDA."
+   },
+   {
+    "kind": "text",
+    "text": "Para evitar enfermedades gastrointestinales se recomienda extremar las medidas higiénicas, consumir sólo productos cocinados y el uso, sin excepciones, de agua embotellada o previamente hervida y filtrada. También debe evitarse beber leche no pasteurizada y comer carnes y pescados cuando no ofrezcan un mínimo de garantías higiénicas."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulten la ficha-país de la OMS."
+   },
+   {
+    "kind": "text",
+    "text": "En el apartado “Direcciones y teléfonos de interés” de estas recomendaciones de viaje figuran los datos de contacto de los principales centros hospitalarios de Costa de Marfil."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información sobre la vacunación, la cartilla amarilla y solicitar cita previa para obtenerla, consulten con el servicio de Sanidad Exterior."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Para entrar en el país es obligatorio presentar la cartilla internacional de vacunación (cartilla amarilla), que se verifica en el aeropuerto, siendo obligatoria la vacuna de la fiebre amarilla y recomendadas Hepatitis a y B, fiebre tifoidea, tétanos, meningitis, poliomelitis y difteria."
+   },
+   {
+    "kind": "text",
+    "text": "En esta página web encontrará el centro de vacunación internacional más cercano de su domicilio."
+   }
+  ]
+ }
+}

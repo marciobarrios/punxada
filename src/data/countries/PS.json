@@ -1,0 +1,125 @@
+{
+ "iso": "PS",
+ "malaria": null,
+ "yellowFever": null,
+ "otherRequirements": null,
+ "who": null,
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Palestina",
+  "updated": "2026-12-15",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "LA REGIÓN DE ORIENTE PRÓXIMO SE ENCUENTRA AFECTADA POR UN CONFLICTO DE ALCANCE REGIONAL."
+   },
+   {
+    "kind": "item",
+    "text": "SE DESACONSEJA EL VIAJE SALVO POR RAZONES DE EXTREMA NECESIDAD. EN TODO CASO, SE DEBERÁN EVITAR DETERMINADAS ZONAS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "item",
+    "text": "SE DESACONSEJA EL VIAJE BAJO CUALQUIER CIRCUNSTANCIA A LA FRANJA DE GAZA Y LAS CIUDADES DEL NORTE DE PALESTINA QUE VIENEN SIENDO OBJETO DE OPERACIONES MILITARES, EN PARTICULAR, JENÍN Y TULKAREM. Se sugiere leer con atención el resto de estas recomendaciones de viaje.EL ESPACIO AÉREO SE ENCUENTRA ABIERTO EN ISRAEL Y JORDANIA"
+   },
+   {
+    "kind": "text",
+    "text": "Las autoridades palestinas no controlan los puntos de acceso a su territorio, que están sometidos a las normas y procedimientos de Israel, y controlados por sus autoridades. En el apartado \"Otros\" se ofrece información adicional sobre las formas de acceso a Palestina. Debido a la actual situación de seguridad, los pasos fronterizos entre Cisjordania e Israel, las fronteras terrestres con Jordania, así como el tráfico aéreo en el aeropuerto más cercano al Estado de Israel (Ben Gurion, en Israel) pueden quedar interrumpidos en cualquier momento. Los accesos a Gaza desde Egipto e Israel están cerrados. Se señala que el territorio de Palestina se encuentra ocupado militarmente por Israel desde 1967."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de encontrarse en Palestina, se desaconseja desplazarse fuera de los núcleos urbanos."
+   },
+   {
+    "kind": "text",
+    "text": "Se ruega inscribirse en el Registro consular del Consulado General del España en Jerusalén como transeúnte en el caso de ciudadanos no residentes."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda leer con atención el resto de estas recomendaciones de viaje y consultar para actualización la cuenta del Consulado General de España en Jerusalén en la red X (@ ConsuladoEspJer)."
+   },
+   {
+    "kind": "text",
+    "text": "Ante la situación actual de tensión regional, se recomiendan las siguientes consignas de seguridad a los ciudadanos/as españoles que se encuentren en Palestina:"
+   },
+   {
+    "kind": "text",
+    "text": "• Mantenerse informado acerca de la evolución de la situación."
+   },
+   {
+    "kind": "text",
+    "text": "• Evitar los lugares donde se puedan producir aglomeraciones, manifestaciones y protestas."
+   },
+   {
+    "kind": "text",
+    "text": "• Hallarse en todo momento debidamente documentado e informado."
+   },
+   {
+    "kind": "text",
+    "text": "• Si sigue un tratamiento médico, proveerse de medicinas suficientes."
+   },
+   {
+    "kind": "text",
+    "text": "• Llevar, si es posible, un teléfono móvil para realizar llamadas a familiares, la agencia de viajes contratada y al Consulado General de España en Jerusalén"
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "La infraestructura hospitalaria y las condiciones sanitarias son aceptablemente buenas en Jerusalén, aunque no tanto en Cisjordania y prácticamente inexistentes en Gaza."
+   },
+   {
+    "kind": "text",
+    "text": "No existe convenio con la Seguridad Social Española, por lo que es altamente recomendable contratar un seguro médico de viaje. Se recomienda que la cobertura de dicho seguro no sea inferior a los 30.000 euros y que incluya la repatriación en caso de necesidad. En Jerusalén, se puede acudir a diversos hospitales como el Saint Joseph o el Hadassah Medical Organization o el Saare Zedek. Cabe mencionar en Ramallah el Palestine Medical Complex y el Al-Istishari Arab Hospital; en Nablus, el An-Najah National University Hospital; y en Belén, el Bethlehem Arab Society for Rehabilitation y el Beit Jala Governmental Hospital."
+   },
+   {
+    "kind": "text",
+    "text": "Ante la reaparición de casos de \"Fiebre del Nilo\" (enfermedad transmitida por los mosquitos cuyos síntomas son similares a los de la gripe y que en personas mayores o niños de corta edad puede tener consecuencias muy graves, incluida la muerte), se recomienda precaución y la utilización de productos repelentes de mosquitos."
+   },
+   {
+    "kind": "text",
+    "text": "Existe riesgo de complicaciones cardíacas en la zona del Mar Muerto por la altura respecto al nivel del Mediterráneo, agravándose la situación por la ausencia de infraestructuras hospitalarias adecuadas en los alrededores."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Ninguna."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Ninguna."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la página web del Ministerio de Sanidad."
+   }
+  ]
+ }
+}

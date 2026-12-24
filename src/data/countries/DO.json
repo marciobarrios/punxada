@@ -1,0 +1,176 @@
+{
+ "iso": "DO",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "Malaria risk due exclusively to P. falciparum exists throughout the year, especially in the provinces of Santo Domingo and San Juan. Risk in other areas is low to negligible. No evidence of P. falciparum resistance to any antimalarial drug has been reported. WHO recommended prevention in risk areas: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from the states of Mina Gerais, Espirito Santo, Sao Paulo and Rio de Janeiro in Brazil and for travellers having transited for more than 12 hours through an airport of the same states in Brazil. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/dominican-republic",
+  "areas": [
+   "Primarily in the provinces (including resort areas) of Azua, Elias Piña, La Altagracia, San Juan, and Santo Domingo",
+   "In the Distrito Nacional, city of Santo Domingo (the capital), primarily in the La Ciénaga and Los Tres Brazos areas",
+   "Rare transmission in other provinces"
+  ],
+  "prophylaxis": [
+   "Provinces (including resort areas) of Azua, Elias Piña, La Altagracia, San Juan, and Santo Domingo: Atovaquone-proguanil, chloroquine, doxycycline, mefloquine, tafenoquine",
+   "All other areas: No chemoprophylaxis recommended (insect bite precautions and mosquito avoidance only)"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "schistosomiasis",
+   "quote": "Esquistosomiasis: Se adquiere por contacto con agua dulce que contiene larvas que penetran en la piel. Riesgo para el viajero: al nadar, lavar, vadear en aguas dulces contaminadas. Precauciones: Evitar el contacto directo con agua dulce potencialmente contaminada. En caso de exposición accidental, secar enérgicamente la piel."
+  },
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Rep%C3%BAblica+Dominicana",
+  "updated": "2026-05-21",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAIS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "heading",
+    "text": "Entrada y salida en República Dominicana"
+   },
+   {
+    "kind": "text",
+    "text": "Es necesario completar un formulario electrónico (e-ticket) de migración antes de ingresar a República Dominicana. El formulario debe rellenarse antes de cada viaje de entrada y salida del país a través de la web de la Dirección General de Migración, y genera un código QR que será requerido en el control de migración, pudiendo también exigirlo las compañías aéreas al facturar o embarcar. El formulario es completamente gratuito y se cumplimenta en la citada página oficial de la Dirección General de Migración, debiendo evitarse otras webs fraudulentas que pueden llegar a cobrar el servicio ilegalmente."
+   },
+   {
+    "kind": "text",
+    "text": "En el caso de menores que cuenten con nacionalidad dominicana (incluidos dobles nacionales) o extranjeros con residencia legal en el país, si no viajan acompañados de ambos padres o tutores legales es necesario presentar un documento que acredite la autorización para el viaje. Se puede consultar la información sobre la autorización requerida en la web de la Dirección General de Migración."
+   },
+   {
+    "kind": "heading",
+    "text": "Recomendaciones"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda encarecidamente viajar provisto de un seguro de viaje y médico, que incluya los gastos de hospitalización y eventual repatriación médica. Hay que tener en cuenta que el sistema sanitario dominicano no es homologable al español, tanto en equipos como en especialistas, especialmente en hospitales públicos. Las clínicas privadas con un nivel de asistencia equiparable a las españolas pueden tener un coste muy elevado."
+   },
+   {
+    "kind": "heading",
+    "text": "Emergencia consular"
+   },
+   {
+    "kind": "text",
+    "text": "El Consulado General de España en Santo Domingo cuenta con un teléfono disponible 24 horas, 365 días al año para atender emergencias de ciudadanos españoles que se encuentren en República Dominicana. El número de este teléfono de emergencia consular es +1 809-697-30 35 (sin necesidad de marcar el +1 si se llama desde República Dominicana)"
+   },
+   {
+    "kind": "text",
+    "text": "El servicio de emergencia consular está limitado exclusivamente a ciudadanos ESPAÑOLES en República Dominicana que requieran protección consular INMEDIATA y URGENTE por CAUSA GRAVE (fallecimiento, detención, desaparición, accidente grave, etc.)"
+   },
+   {
+    "kind": "heading",
+    "text": "Cierre de fronteras con Haití"
+   },
+   {
+    "kind": "text",
+    "text": "Los vuelos comerciales entre República Dominicana y Haití están suspendidos."
+   },
+   {
+    "kind": "text",
+    "text": "La frontera terrestre entre ambos países permanece cerrada."
+   },
+   {
+    "kind": "text",
+    "text": "Excepcionalmente las autoridades dominicanas pueden permitir el cruce por tierra a Haití en casos de viaje de carácter humanitario o esencial. Se recomienda contactar con las autoridades dominicanas (MIREX – viceministerio para Asuntos Consulares y Migratorios- y DG Migración) para mayor información sobre el procedimiento a seguir."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "No existe Convenio con la Seguridad Social Dominicana. La asistencia sanitaria se lleva a cabo en hospitales privados a precios muy elevados. Es totalmente recomendable disponer de un seguro médico a todo riesgo válido en el extranjero que incluya la atención y en su caso la repatriación durante la estancia en la República Dominicana. La asistencia pública en el país es deficiente y la privada puede resultar costosa."
+   },
+   {
+    "kind": "text",
+    "text": "Para el caso de viajeros que requieran medicación habitual, conviene traerla de España dado el elevado coste de los medicamentos y de la existencia de adulteraciones fuera de los circuitos farmacéuticos."
+   },
+   {
+    "kind": "heading",
+    "text": "Enfermedades transmitidas por picadura de mosquito"
+   },
+   {
+    "kind": "text",
+    "text": "Como en el resto de países de la zona, existe riesgo de contraer dengue (particularmente en época de lluvias) o malaria así como otras enfermedades transmitidas por picadura de mosquito como zika o chikungunya, por lo que se recomienda tomar medidas profilácticas y no descuidar el uso de repelentes. Conviene extremar la precaución para evitar, en la medida de lo posible, la picadura de mosquitos mediante el uso de repelentes adecuados siguiendo las indicaciones de sus prospectos, de mosquiteras para dormir, así como ropa fresca que cubra la mayor parte del cuerpo, como camisas y blusas de manga larga y pantalones largos. Según los datos de la Dirección General de Epidemiología del Ministerio de Salud, en 2025 se registraron en todo el país alrededor de 850 casos de malaria y unos 320 de dengue."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, se recomienda consultar la web de la OMS, la página del Ministerio de Salud Pública de la República Dominicana y la página de Sanidad Exterior del Ministerio de Sanidad."
+   },
+   {
+    "kind": "heading",
+    "text": "Agua y alimentos"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda adoptar medidas de higiene, especialmente en la manipulación de alimentos, consumir sólo agua embotellada, evitar el baño en aguas estancadas, el contacto directo con lodo, y lavar los envases de productos enlatados antes de abrirlos. El agua corriente no es potable, por lo que se aconseja consumir agua embotellada y mantener precaución con el hielo."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Ninguna."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Ninguna. Se recomienda consultar la página de Sanidad Exterior del Ministerio de Sanidad."
+   }
+  ]
+ }
+}

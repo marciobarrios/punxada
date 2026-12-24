@@ -1,0 +1,275 @@
+{
+ "iso": "KE",
+ "malaria": {
+  "year": 2018,
+  "before": true,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country. Normally, there is little risk in the city of Nairobi and in the highlands (above 2500 m) of Central, Eastern, Nyanza, Rift Valley and Western provinces. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": true
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": null,
+  "advice": "someAreas",
+  "atRisk": true,
+  "year": 2013,
+  "before": true,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from countries with risk of yellow fever transmission. WHO vaccination recommendation: yes Recommended for all travellers aged 9 months or over, except as mentioned below. Generally not recommended for travellers whose itineraries are limited to the following areas: the entire North Eastern Province; the states of Kilifi, Kwale, Lamu, Malindi and Tanariver in Coastal Province; and the cities of Nairobi and Mombasa."
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "polio",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna a las personas no inmunizadas previamente y en viajes a zonas de prevalecía de esta enfermedad."
+  },
+  {
+   "id": "meningitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta recomendada si va a mantener un contacto estrecho con la población, en lugares masificados donde se producen aglomeraciones, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  },
+  {
+   "id": "cholera",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Esta vacuna esta indicada en viajeros con alto riesgo, sanitarios y personal de ayuda humanitaria y en estrecho contacto con la población."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "schistosomiasis",
+   "quote": "Esquistosomiasis: Se adquiere por contacto con agua dulce que contiene larvas que penetran en la piel. Riesgo para el viajero: al nadar, lavar, vadear en aguas dulces contaminadas. Precauciones: Evitar el contacto directo con agua dulce potencialmente contaminada. En caso de exposición accidental, secar enérgicamente la piel."
+  },
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Kenia",
+  "updated": "2026-10-14",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS"
+   },
+   {
+    "kind": "heading",
+    "text": "PROTESTAS Y MANIFESTACIONES PÚBLICAS"
+   },
+   {
+    "kind": "text",
+    "text": "En Kenia tienen lugar con cierta frecuencia manifestaciones, concentraciones o protestas públicas, especialmente en Nairobi y otras ciudades del país, que pueden tornarse violentas. Se desaconseja participar en actos o concentraciones políticas. Se recomienda no transitar cerca de los lugares donde tienen lugar las protestas, seguir las indicaciones de las autoridades locales, así como las comunicaciones de la Embajada, incluyendo sus redes sociales."
+   },
+   {
+    "kind": "heading",
+    "text": "BROTE DE ÉBOLA EN ÁFRICA ORIENTAL"
+   },
+   {
+    "kind": "text",
+    "text": "En el mes de mayo de 2026, la Organización Mundial de la Salud declaró una Emergencia de Salud Pública de Importancia Internacional el brote de ébola (cepa Bundibugyo) que, actualmente, afecta profundamente a República Democrática del Congo. El 6 de octubre de 2026 el Ministerio de Sanidad de Kenia informó de la existencia de un caso importado de República Democrática del Congo. La persona afectada ha resultado fallecida. Ante esta situación, las autoridades están aplicando protocolos de control y medidas de precaución. Se recomienda permanecer atento a la evolución de la situación sanitaria a través de medios oficiales y, en todo caso, adoptar las medidas de precaución e higiene señaladas en el apartado “Sanidad” de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "heading",
+    "text": "ALERTA POR FUERTES LLUVIAS E INUNDACIONES"
+   },
+   {
+    "kind": "text",
+    "text": "Durante los meses de abril y mayo, Kenia suele experimentar fuertes lluvias e inundaciones en distintas partes del país incluida la capital Nairobi y zonas frecuentadas por turistas, como los parques nacionales. Se recomienda a todos los ciudadanos que tengan previsto viajar a Kenia durante esta época de lluvias que tomen todas las precauciones necesarias antes de emprender su viaje y que consulten a las agencias de viajes y a los proveedores de alojamiento y transporte para asegurarse de que el viaje pueda realizarse según lo previsto. Siga siempre las instrucciones de las autoridades locales. Puede encontrar información sobre las condiciones climáticas aquí."
+   },
+   {
+    "kind": "heading",
+    "text": "SANIDAD"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda contratar un seguro médico internacional de viaje con la mayor cobertura posible, incluida la repatriación en caso de fallecimiento. Es aconsejable que cubra también el traslado por avión-ambulancia desde cualquier punto de Kenia hasta Nairobi, pues en caso de ser necesario, tal traslado puede resultar enormemente difícil y caro. También se recomienda que incluya el servicio de repatriación en aviones medicalizados, para casos de emergencias."
+   },
+   {
+    "kind": "heading",
+    "text": "TERRORISMO"
+   },
+   {
+    "kind": "text",
+    "text": "La alerta por atentado terrorista es alta en todo el país, con especial intensidad en las zonas fronterizas con Somalia donde se desaconseja viajar, extendiéndose el área afectada hasta 100 Km al interior del país e incluyendo los condados de Garissa, Wajir, Mandera y Lamu. En Nairobi y en las grandes ciudades (Mombasa y Kisumu, entre otras) es aconsejable extremar la vigilancia tanto en los desplazamientos por carretera como en los lugares públicos, en particular en los frecuentados por extranjeros como centros comerciales, bares y hoteles. Se ruega seguir las indicaciones de las autoridades locales, así como las comunicaciones de la Embajada, incluyendo sus redes sociales. Para más información, revise la pestaña de “Seguridad\"."
+   },
+   {
+    "kind": "text",
+    "text": "La principal amenaza proviene de Al-Shabab, un grupo terrorista que opera en Somalia, opuesto al gobierno somalí y que ha lanzado amenazas públicas contra Kenia debido a la intervención militar de Kenia en Somalia en el marco de la operación de la Unión Africana en Somalia, AUSSOM."
+   },
+   {
+    "kind": "text",
+    "text": "Al Shabaab ha cometido graves atentados terroristas en Kenia en los últimos años (1998, 2002, 2013, 2015, 2019) y ha llevado a cabo secuestros de extranjeros en zonas próximas a la frontera con Somalia."
+   },
+   {
+    "kind": "text",
+    "text": "Hasta ahora no se han producido ataques terroristas en los parques y reservas naturales del país, que constituyen el itinerario principal de los turistas. Aún así, se recomienda no viajar al condado de Lamu."
+   },
+   {
+    "kind": "text",
+    "text": "Ante emergencias, contacte con el teléfono de Emergencia Consular: +254 733 631 144 desde España - 0733 631 144 desde Kenia"
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "De forma adicional al seguro médico de viaje obligatorio que debe adquirirse a través de la página web eTA o en esta página web, se recomienda contratar un seguro médico internacional de viaje con la mayor cobertura posible, incluida la repatriación en caso de fallecimiento. Es aconsejable que cubra también el traslado por avión-ambulancia desde cualquier punto de Kenia hasta Nairobi, pues en caso de ser necesario, tal traslado puede resultar enormemente difícil y caro. También se recomienda que incluya el servicio de repatriación en aviones medicalizados, para casos de emergencias."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "Obligatorias: No hay vacunas obligatorias para los viajeros procedentes de España. Se exige certificado de vacunación contra la Fiebre Amarilla a los viajeros, mayores de un año de edad, procedentes de países o en los que se haya hecho escala con riesgo de transmisión de la fiebre amarilla (países africanos o de América Latina)."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: Fiebre amarilla, hepatitis A y B, fiebre tifoidea, polio, tétanos-difteria y enfermedad meningocócica. También se recomienda la vacunación contra la rabia, esta última solamente en caso de estar en contacto físico directo con animales salvajes. En lo que respecta al tratamiento farmacológico para la malaria, es recomendable contactar con un médico u hospital especializado en medicina de viaje antes de la salida."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, puede consultarse la siguiente página web."
+   },
+   {
+    "kind": "heading",
+    "text": "Riesgos sanitarios"
+   },
+   {
+    "kind": "text",
+    "text": "Kenia experimenta periódicamente brotes epidémicos de varios tipos de enfermedades como cólera, sarampión y fiebre amarilla entre otros, por lo que se recomienda informarse previamente de la situación sanitaria del país."
+   },
+   {
+    "kind": "text",
+    "text": "En este sentido, el 6 de octubre de 2026, el Ministerio de Sanidad de Kenia informó de la existencia de un caso de infección por ébola (cepa Bundibugyo) importado de República Democrática del Congo. Ante esta situación, las autoridades están aplicando protocolos de control y medidas de precaución. Se recomienda permanecer atento a la evolución de la situación sanitaria a través de medios oficiales y, en todo caso, adoptar las medidas de precaución e higiene señaladas más adelante."
+   },
+   {
+    "kind": "text",
+    "text": "La fiebre amarilla es endémica en el centro y oeste de Kenia. Se recomienda encarecidamente la vacunación, administrada en centros homologados. En principio, la vacunación contra la fiebre amarilla sólo es obligatoria para las personas que provengan de un país donde esta fiebre sea endémica, o para las personas que hayan transitado durante más de 12 horas por uno de estos países. Para evitar cualquier inconveniente, se recomienda estar al día con la vacunación contra la fiebre amarilla y estar en posesión del certificado internacional de vacunación."
+   },
+   {
+    "kind": "text",
+    "text": "La malaria está muy presente en las orillas del Lago Victoria y en la costa. En las demás zonas, los contagios se producen durante la temporada de lluvias y en las áreas de menos de 1.500 metros de altitud. Se recomienda tomar todas las precauciones necesarias para evitar la picadura de mosquitos en todo el país (dormir con mosquitera, usar repelente). En lo que respecta al tratamiento farmacológico, es recomendable contactar con un médico u hospital especializado en medicina de viaje antes de la salida."
+   },
+   {
+    "kind": "text",
+    "text": "Tome las precauciones habituales para evitar la exposición al VIH-SIDA y otras infecciones de transmisión sexual. Kenia ha presentado tradicionalmente una alta prevalencia de VIH-SIDA. Aunque la tasa ha ido en descenso constante, ese descenso se ha estancado en los últimos años."
+   },
+   {
+    "kind": "heading",
+    "text": "Medidas de precaución e higiene"
+   },
+   {
+    "kind": "item",
+    "text": "Tomar agua mineral o hervida y refrescos embotellados. Consumir únicamente leche pasteurizada o hervida."
+   },
+   {
+    "kind": "item",
+    "text": "Evitar tomar hielo y helados si se desconoce su procedencia."
+   },
+   {
+    "kind": "item",
+    "text": "Evitar las verduras crudas y las frutas si pelar, así como en general los alimentos crudos o poco cocinados (pescado, carne, aves, leche)."
+   },
+   {
+    "kind": "item",
+    "text": "Evitar el contacto con personas enfermas."
+   },
+   {
+    "kind": "item",
+    "text": "Evitar nadar en agua estancada (riesgo de infección parasitaria)."
+   },
+   {
+    "kind": "item",
+    "text": "Evitar caminar descalzo sobre arena y suelo mojado."
+   },
+   {
+    "kind": "item",
+    "text": "Manténgase alejado de animales muertos, animales y sus excrementos."
+   },
+   {
+    "kind": "item",
+    "text": "No acercarse a animales y perros callejeros (riesgo de mordeduras y rabia); no acaricie a los animales encontrados."
+   },
+   {
+    "kind": "item",
+    "text": "Agite la ropa, las sábanas y el saco de dormir para evitar las picaduras de escorpiones o serpientes."
+   },
+   {
+    "kind": "item",
+    "text": "No consuma medicinas compradas en la calle."
+   },
+   {
+    "kind": "heading",
+    "text": "Servicios médicos"
+   },
+   {
+    "kind": "text",
+    "text": "Nairobi cuenta con hospitales y médicos de calidad. Los dos hospitales más importantes de la capital son el Aga Khan Hospital y el Nairobi Hospital. En el resto de las ciudades, los hospitales son mediocres. En las zonas rurales sólo hay ambulatorios de atención primaria y dispensarios."
+   },
+   {
+    "kind": "text",
+    "text": "Pueden encontrar más información en la página de Sanidad Exterior, así como en la página web de la Organización Mundial de la Salud (OMS)."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "No hay vacunas obligatorias para los viajeros procedentes de España. Se exige certificado de vacunación contra la Fiebre Amarilla a los viajeros, mayores de un año de edad, procedentes de países o en los que se haya hecho escala con riesgo de transmisión de la fiebre amarilla (países africanos o de América Latina)."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, puede consultarse la siguiente página web."
+   }
+  ]
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "iso": "YE",
+ "malaria": {
+  "year": 2022,
+  "before": true,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year, but mainly from September through February, in the entire country below 2000 m. There is no risk in Sanaʼa city. Malaria risk on Socotra Island is very limited. WHO recommended prevention in risk areas: C; Socotra Island: A",
+  "level": "medication",
+  "types": [
+   "A",
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "meningitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta recomendada si va a mantener un contacto estrecho con la población, en lugares masificados donde se producen aglomeraciones, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Yemen",
+  "updated": "2026-02-05",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "SE DESACONSEJA EL VIAJE BAJO CUALQUIER CIRCUNSTANCIA (INCLUYENDO A DESTINOS COMO LA ISLA DE SOCOTRA) Y SE RECOMIENDA A QUIENES TENGAN LA NACIONALIDAD ESPAÑOLA Y QUE SE ENCUENTREN EN EL PAÍS QUE LO ABANDONEN LO ANTES POSIBLE. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "La infraestructura sanitaria en el país es deficiente y carece de material y medicamentos homologables a los estándares europeos."
+   },
+   {
+    "kind": "text",
+    "text": "Si surgiera finalmente la necesidad de viajar a Yemen, se recomienda encarecidamente, contratar un seguro sanitario completo, de calidad y que incluya la repatriación."
+   },
+   {
+    "kind": "text",
+    "text": "Se debe tener mucho cuidado con el agua y los alimentos que se adquieran en la calle. Asimismo, la obtención de medicamentos es complicada."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de accidente grave se recomienda la repatriación."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas recomendadas: Hepatitis A y B, tétanos, fiebre tifoidea y meningitis"
+   },
+   {
+    "kind": "heading",
+    "text": "Casos particulares:"
+   },
+   {
+    "kind": "heading",
+    "text": "\"Fiebre del Valle de Rifts\""
+   },
+   {
+    "kind": "text",
+    "text": "Se trata de una enfermedad concentrada en la región noroeste del país, fronteriza con Arabia Saudí, que se transmite por las picaduras de mosquitos"
+   },
+   {
+    "kind": "text",
+    "text": "Como precaución es conveniente la utilización de repelentes, usar ropas que cubran el cuerpo y dormir con mosquitera."
+   },
+   {
+    "kind": "heading",
+    "text": "Malaria"
+   },
+   {
+    "kind": "text",
+    "text": "Yemen presenta una incidencia por malaria del tipo Plasmodium Falciparum en un 85% de los casos, siendo ésta la más agresiva y resistente a los fármacos dentro de las cuatro variedades existentes y que es común también al continente africano."
+   },
+   {
+    "kind": "text",
+    "text": "La mayor parte el país presenta un alto riesgo de infección por malaria, siendo la capital, Sana´a, y la isla de Socotra, los únicos lugares de riesgo bajo de infección. Ninguna de las grandes ciudades está libre de malaria y en la región de Tais se registraron más de 50.000 casos en el año 2025."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda el uso de medicamentos como la cloroquina y proguanil para paliar sus efectos."
+   },
+   {
+    "kind": "heading",
+    "text": "SIDA-VIH"
+   },
+   {
+    "kind": "text",
+    "text": "Si la estancia de un extranjero dura más de un mes, puede solicitarse por parte de las autoridades yemeníes certificación médica de no ser portador del virus."
+   },
+   {
+    "kind": "heading",
+    "text": "Polio"
+   },
+   {
+    "kind": "text",
+    "text": "Aunque Yemen está libre de polio desde 2022, es muy recomendable estar vacunado contra esta enfermedad, especialmente los niños."
+   },
+   {
+    "kind": "heading",
+    "text": "Cólera"
+   },
+   {
+    "kind": "text",
+    "text": "El virus del cólera está extendido por el país, que ha sufrido olas de infecciones desde 2018. Entre marzo de 2024 y agosto de 2025 se han registrado 332.000 casos sospechosos de cólera y 1.073 muertes relacionadas con esta enfermedad. Yemen se ha convertido en el tercer país del mundo con mayor número de infecciones. Es otra de las causas por las que se desaconseja viajar al país."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "heading",
+    "text": "Obligatorias: Ninguna."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Hepatitis A y B, tétanos, fiebre tifoidea y meningitis. Se recomienda igualmente vacunarse contra la fiebre amarilla si se planea viajar a países de África Occidental desde Yemen."
+   }
+  ]
+ }
+}

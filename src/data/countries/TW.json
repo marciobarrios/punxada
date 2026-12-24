@@ -1,0 +1,121 @@
+{
+ "iso": "TW",
+ "malaria": null,
+ "yellowFever": null,
+ "otherRequirements": null,
+ "who": null,
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "japaneseEncephalitis",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda la vacunación de encefalitis japonesa en algunas zonas rurales del país, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Taiw%C3%A1n",
+  "updated": "2026-03-17",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "Requisitos de entrada"
+   },
+   {
+    "kind": "text",
+    "text": "No existen restricciones de entrada por motivos sanitarios. Para obtener información detallada se recomienda consultar las páginas web del Centro de Control de Epidemias (CDC) y de las Oficinas de Asuntos Consulares y de Inmigración de Taiwán."
+   },
+   {
+    "kind": "text",
+    "text": "En España, para obtener información adicional puede dirigirse a la página web de la Oficina Cultural y Económica de Taipéi en Madrid."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de emprender el viaje a Taiwán, considere la situación regional de seguridad en dicho momento."
+   },
+   {
+    "kind": "heading",
+    "text": "Movilidad interna"
+   },
+   {
+    "kind": "text",
+    "text": "No existe ninguna restricción de movilidad en Taiwán."
+   },
+   {
+    "kind": "text",
+    "text": "Desde el 19 de mayo se ha levantado la obligatoriedad del uso de mascarillas en hospitales y clínicas, así como en residencias de ancianos por lo que han finalizado todas las restricciones al respecto en Taiwán. No obstante, su uso continúa siendo generalizado por la población dentro de estos edificios."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda seguir igualmente todas las indicaciones de las autoridades sanitarias de la Isla, que podrá consultar en la página web del Ministerio de Sanidad de Taiwán."
+   },
+   {
+    "kind": "text",
+    "text": "Asimismo, podrá encontrar más información sobre recomendaciones sanitarias en la página web del Ministerio de Sanidad o en la de la Organización Mundial de la Salud."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "La atención sanitaria en todo el país es generalmente buena. Debe tenerse en cuenta que, a diferencia de en España, la sanidad no es gratuita, por lo que es altamente recomendable la contratación de un seguro de viaje que cubra la atención médica y hospitalaria, la repatriación médica y otras eventuales necesidades. Todos estos gastos pueden ser muy elevados, ascendiendo en algunos casos a miles de euros."
+   },
+   {
+    "kind": "text",
+    "text": "Se han dado casos de dengue en el verano de 2023 (especialmente en el sur de Taiwán), virus Zika en el 2016 y encefalitis japonesa, enfermedades que son transmitidas por la picadura del mosquito aedes aegypt, por lo que las autoridades sanitarias recomiendan estar alerta ante síntomas tales como dolor abdominal, vómitos constantes, hemorragia nasal y de las encías. No hay vacuna disponible contra el dengue o el virus Zika."
+   },
+   {
+    "kind": "text",
+    "text": "Para protegerse de la picadura de mosquitos se recomienda: comprobar que su alojamiento esté libre de insectos, usar repelente y vestirse con mangas y pantalones largos en su caso y de colores claros (especialmente en zonas rurales o de selva)."
+   },
+   {
+    "kind": "text",
+    "text": "Puede encontrar una información más amplia en la página web (en inglés) del Centro de Control de Enfermedades de Taiwán."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda, asimismo, que visite el enlace a Sanidad Exterior para consultar las vacunas obligatorias y recomendadas."
+   },
+   {
+    "kind": "text",
+    "text": "La entrada de medicamentos en Taiwán está sujeta a límites específicos. En general, los viajeros pueden introducir para uso personal medicamentos sin receta hasta 12 envases por tipo y un máximo total de 36 envases. En el caso de medicamentos con receta, se admite normalmente hasta dos meses de tratamiento si no se presenta prescripción, y hasta seis meses si se aporta receta o justificante médico. Se recomienda viajar con la medicación en su envase original y con copia de la receta, especialmente en caso de fármacos sujetos a control. Algunas medicinas con receta están restringidas en Taiwán. Su entrada en el país no declarada puede ser objeto de multas y sanciones. Se aconseja visitar la siguiente página web para más información."
+   },
+   {
+    "kind": "text",
+    "text": "Puede encontrar el Listado de hospitales en Taiwán (Por orden alfabético) en el apartado \"Direcciones\"."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Ninguna"
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Hepatitis A y B. Las autoridades locales recomiendan la vacuna contra la encefalitis japonesa en época estival y la vacuna de la gripe en invierno."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información sobre vacunación internacional puede consultarse la web del Ministerio de Sanidad."
+   }
+  ]
+ }
+}

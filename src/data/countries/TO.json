@@ -1,0 +1,134 @@
+{
+ "iso": "TO",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2013,
+  "before": true,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Tonga",
+  "updated": "2026-06-03",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Puede también consultar a la Embajada a través del correo electrónico emb.wellington.sc@maec.es o, en caso de necesitar respuesta urgente, a través del teléfono de emergencia (+6421836725)."
+   },
+   {
+    "kind": "heading",
+    "text": "Otra información importante"
+   },
+   {
+    "kind": "text",
+    "text": "Al igual que en otros muchos países de la zona, las autoridades tienen una política muy estricta sobre importación de plantas, frutas, verduras o vegetales, así como tierra, animales o productos animales. Por ello, se recomienda prestar especial atención a las instrucciones e indicaciones de los servicios de aduanas para evitar inconvenientes."
+   },
+   {
+    "kind": "text",
+    "text": "Es conveniente contratar un seguro médico, cuya cobertura sea lo más amplia posible e incluya la repatriación en caso de accidente, enfermedad o deceso. Las condiciones sanitarias no son equiparables a las españolas por lo que en casos de gravedad es necesario el traslado a otros países como Australia o Nueva Zelanda, para recibir tratamiento. Además, la distancia con España hace que el tipo y número de emergencias sea potencialmente mayor y más grave."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "Seguro de viaje"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda un seguro médico de amplia cobertura que incluya la evacuación medicalizada en caso de necesidad. Conviene confirmar las circunstancias no cubiertas en su póliza y contratar cobertura durante todo el tiempo que estará fuera de España. Considere su estado general de salud antes de viajar, especialmente si padece de alguna enfermedad permanente."
+   },
+   {
+    "kind": "heading",
+    "text": "Riesgos sanitarios"
+   },
+   {
+    "kind": "text",
+    "text": "Aunque no hay ninguna vacuna obligatoria, se recomienda la de la Hepatitis A y la del Tifus, para prevenir contraerlas en caso de ingesta de comida o bebidas intoxicadas, y la de la Hepatitis B. Solamente es obligatoria la vacuna contra la fiebre amarilla y la vacuna contra el cólera para viajeros procedentes de países donde existen esas enfermedades."
+   },
+   {
+    "kind": "text",
+    "text": "En febrero de 2025 el Ministerio de Salud de Tonga declaró un la existencia de un brote de fiebre del dengue. Además, en los últimos años se ha alertado sobre casos confirmados de chikungunya y zika, por lo que conviene adoptar precauciones contra las picaduras de mosquito."
+   },
+   {
+    "kind": "text",
+    "text": "Se ha comprobado que el virus de zika acarrea malformaciones cerebrales en los fetos durante el período de gestación, por lo que se recomienda a mujeres embarazadas consultar con su médico antes de decidir si visitar el país."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda consumir solamente agua embotellada, se deberá evitar hielo en las bebidas y comer verduras o alimentos sin cocinar. Se recomienda visitar inmediatamente al médico en caso de fiebre o diarrea."
+   },
+   {
+    "kind": "heading",
+    "text": "Calidad de la atención médica"
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias no son equiparables a las españolas, por lo que en algunos casos de gravedad es necesario el traslado a otros países, como Australia o Nueva Zelanda, para recibir tratamiento."
+   },
+   {
+    "kind": "heading",
+    "text": "Principales hospitales"
+   },
+   {
+    "kind": "text",
+    "text": "Las instalaciones sanitarias y hospitales son limitados en Tonga, pero adecuados para problemas menores. Hay hospitales en Tongatapu, Ha'apai, and Vava'u. Las consultas son gratis para los locales, pero los extranjeros deben pagar un precio mínimo. En Tonga no existen cámaras de descompresión para problemas derivados de la práctica del submarinismo."
+   },
+   {
+    "kind": "heading",
+    "text": "Sanidad exterior de España"
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web"
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Solamente son obligatorias la vacuna contra la fiebre amarilla y la vacuna contra el cólera para viajeros procedentes de países donde existen esas enfermedades."
+   }
+  ]
+ }
+}

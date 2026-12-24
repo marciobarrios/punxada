@@ -1,0 +1,171 @@
+{
+ "iso": "GA",
+ "malaria": {
+  "year": 2021,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": true
+ },
+ "yellowFever": {
+  "entry": "all",
+  "ageMonths": 9,
+  "transitHours": null,
+  "advice": "yes",
+  "atRisk": true,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for all travellers aged 9 months or over. WHO vaccination recommendation: yes"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "schistosomiasis",
+   "quote": "Esquistosomiasis: Se adquiere por contacto con agua dulce que contiene larvas que penetran en la piel. Riesgo para el viajero: al nadar, lavar, vadear en aguas dulces contaminadas. Precauciones: Evitar el contacto directo con agua dulce potencialmente contaminada. En caso de exposición accidental, secar enérgicamente la piel."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Gab%C3%B3n",
+  "updated": "2026-06-01",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda mantenerse alejado de agrupaciones de personas o protestas, realizar un seguimiento de las noticias locales y garantizar que, en todo momento, se cumplen las normas establecidas por las autoridades del país. Se recomienda permanecer atento a las comunicaciones oficiales por si se anunciaran restablecimientos del toque de queda en momentos puntuales o posibles cierres temporales de fronteras (sobre todo en torno a las fechas de procesos electorales)."
+   },
+   {
+    "kind": "text",
+    "text": "Se recuerda que el número de emergencia de esta embajada es: +241 66 44 47 47 (desde Gabón 066 44 47 47)."
+   },
+   {
+    "kind": "heading",
+    "text": "Otras informaciones:"
+   },
+   {
+    "kind": "text",
+    "text": "•Los ciudadanos de Estados miembros de la UE ya no están exentos del requisito de visado para entrar en el país. Para la entrada en Gabón es preciso tramitar el visado antes de su viaje en la Embajada de Gabón en su país de residencia (opción recomendada) o a través del servicio en línea e-visa. El servicio e-visa genera en ocasiones complicaciones y retrasos, por lo que se recomienda encarecidamente tramitar el visado en la Embajada de Gabón de su país de residencia. En caso de tramitar el visado mediante e-visa, es importante comprobar que se ha recibido por correo electrónico la autorización de entrada (“autorisation d’entrée”). Una vez recibida esta autorización, el visado se expide a la llegada a Libreville, tras pago en efectivo de la tasa correspondiente."
+   },
+   {
+    "kind": "text",
+    "text": "•Es necesario presentar una carta de invitación, reserva de hotel o prueba de alojamiento y un certificado de vacunación contra la fiebre amarilla para los pasajeros de más de nueve meses (apartado vacunas). Para facilitar los trámites en el aeropuerto, se recomienda llevar impresa toda la documentación justificativa del viaje. Los controles por parte de Policía de Fronteras y Gendarmería suelen ser estrictos, incluso en vuelos internos."
+   },
+   {
+    "kind": "text",
+    "text": "•Se recomienda contratar un seguro de viaje amplio que cubra gastos médicos en el país, la repatriación/evacuación médica y la repatriación de cadáveres. La infraestructura sanitaria del país es deficiente en el caso de un accidente grave."
+   },
+   {
+    "kind": "text",
+    "text": "•Se recomienda la atenta lectura del apartado sanidad, en particular en lo relativo a afecciones como el paludismo."
+   },
+   {
+    "kind": "text",
+    "text": "•La situación de seguridad se ha deteriorado en los últimos tiempos. Se recomienda leer con atención el apartado correspondiente y extremar las precauciones."
+   },
+   {
+    "kind": "text",
+    "text": "•Se ha producido un recrudecimiento del riesgo de ataques de piratería marítima en la zona sur del golfo de Guinea, incluyendo el espacio marítimo gabonés. Se desaconseja la navegación de recreo."
+   },
+   {
+    "kind": "text",
+    "text": "•No se recomienda el paso por vía terrestre a Guinea Ecuatorial desde la frontera gabonesa."
+   },
+   {
+    "kind": "text",
+    "text": "•Debido a la situación en Oriente Próximo y a su impacto en los precios del queroseno, algunas compañías aéreas están suspendiendo temporalmente las conexiones con Libreville. Se aconseja tener en cuenta esta circunstancia a la hora de efectuar las reservas de vuelos."
+   },
+   {
+    "kind": "text",
+    "text": "A las personas que se desplacen a Gabón, se recomienda que se inscriban en el Registro de Viajeros de este Ministerio y que señalen su presencia en este país a la Embajada en Libreville a través del correo emb.libreville@maec.es o del teléfono +241.11.72.12.64 (011.72.12.64 desde Gabón). El número de teléfono de emergencia consular es el +241.66.44.47.47 (066.44.47.47 desde Gabón)."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "Principales riesgos"
+   },
+   {
+    "kind": "text",
+    "text": "Por su situación geográfica Gabón tiene enfermedades propias de la zona ecuatorial, entre ellas el paludismo o malaria, diversos tipos de parásitos desconocidos en Europa y, en algunas zonas rurales, la enfermedad del sueño. Conviene iniciar la profilaxis contra el paludismo o malaria quince días antes del viaje y continuarla quince días después. Se aconseja consultar un servicio médico competente antes del viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda consultar antes del viaje la página del Ministerio de Sanidad y Asuntos Sociales gabonés para estar al tanto de posibles cambios en la evolución de la situación sanitaria en el país. También resulta aconsejable consultar antes del viaje la página de la Organización Mundial de la Salud para informarse sobre el posible efecto en Gabón de emergencias sanitarias regionales, como el ébola."
+   },
+   {
+    "kind": "text",
+    "text": "En lo relativo al agua, aunque es potable en Libreville, se recomienda beber agua embotellada. También se recomienda no comer verduras crudas o frutas que no hayan sido lavadas o peladas previamente."
+   },
+   {
+    "kind": "heading",
+    "text": "Servicios de emergencias y centros hospitalarios"
+   },
+   {
+    "kind": "text",
+    "text": "Existe una línea de emergencias con la que puede contactarse en el número 177, así como un servicio de ambulancias SMUR (1333) y un servicio de bomberos (18 si se llama desde un teléfono fijo; 011 76 15 20 o 011 74 09 55 si se llama desde un teléfono móvil)."
+   },
+   {
+    "kind": "text",
+    "text": "Existen cuatro hospitales públicos con ciertas garantías en la capital: el Hospital Militar y los Centros Hospitalarios Universitarios de Libreville, Angondjé y Owendo. También existen dos policlínicas privadas: Chambrier y El Rapha. En el interior de país la cobertura sanitaria es más deficiente."
+   },
+   {
+    "kind": "text",
+    "text": "Es muy conveniente contratar un seguro médico con una cobertura lo más amplia posible y que cubra la repatriación médica urgente."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Fiebre amarilla. La vacunación debe realizarse al menos 10 días antes de la fecha prevista de llegada a Gabón."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas (en función de la duración de la estancia y las condiciones de higiene): DTP (difteria-tétanos y poliomielitis), fiebre tifoidea, meningitis bacteriana y hepatitis A y B."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la página web de Sanidad Exterior del Ministerio de Sanidad."
+   }
+  ]
+ }
+}

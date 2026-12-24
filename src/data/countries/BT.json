@@ -1,0 +1,149 @@
+{
+ "iso": "BT",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "malaria risk exists throughout the year in the southern belt of the country, which comprises seven districts: Chukha, Dagana, Pemagatshel, Samdrup Jongkhar, Samtse, Sarpang and Zhemgang. No transmission occurs in the four following districts: Bumthang, Gasa, Paro and Thimphu. Seasonal transmission during the rainy summer months occurs in focal areas in the rest of the country. WHO recommended prevention in risk areas and seasons: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "zero",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=But%C3%A1n",
+  "updated": "2026-04-08",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Es obligatorio disponer de visado en regla para entrar y salir del país. No es posible tramitar el visado a la llegada en el aeropuerto."
+   },
+   {
+    "kind": "text",
+    "text": "Bután ya no exige que los viajeros reserven su viaje a través de un turoperador acreditado, pero el Departamento de Turismo lo recomienda por su conocimiento del país."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información puede consultar la página web del Departamento de Turismo."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda a todos los ciudadanos españoles que se encuentren en el país que sigan las instrucciones de las autoridades locales en todo caso, y que contacten con la Embajada de España en Nueva Delhi en caso de emergencia. España no cuenta con un Consulado Honorario en el país."
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono de emergencia consular: + 91 98101 74160 (limitado exclusivamente a ciudadanos españoles que requieran protección consular inmediata por causa grave, tales como fallecimiento, accidente, detención, robo con violencia, etc.)."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Debido a la altitud del país, pueden darse casos de mal de altura."
+   },
+   {
+    "kind": "text",
+    "text": "Es aconsejable llevar protector solar y vestimenta adecuada para las fuertes radiaciones solares, incluso en invierno."
+   },
+   {
+    "kind": "text",
+    "text": "Los servicios médicos locales son limitados. Es posible recibir asistencia básica en casos de emergencia. Para intervenciones quirúrgicas complejas es aconsejable salir del país, con posibilidad de servicios de calidad en Tailandia. Por ello, se recomienda a los viajeros que suscriban una póliza médica de amplia cobertura que cubra, además:"
+   },
+   {
+    "kind": "item",
+    "text": "la repatriación a España en caso de accidente;"
+   },
+   {
+    "kind": "item",
+    "text": "el rescate por avión cuando se tenga la intención de realizar actividades de montaña;"
+   },
+   {
+    "kind": "item",
+    "text": "e incluso el traslado a España del cadáver en caso de fallecimiento."
+   },
+   {
+    "kind": "text",
+    "text": "Hay que tener en cuenta que estas situaciones en ausencia de seguro pueden requerir un gran desembolso del ciudadano y que el Estado español no se hace responsable de la falta de seguro."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de emergencia, es posible acudir al Jigme Dorji Wangchuck National Referral Hospital en Timpu."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países en la página web del Ministerio de Sanidad."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Obligatorias: Fiebre amarilla para viajeros procedentes de áreas donde sea enémica."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: COVID19 (ver más abajo), Hepatitis A y B, tétanos, fiebre tifoidea, difteria y encefalitis japonesa si se viaja más de 3 semanas entre junio y enero. Puede considerar un tratamiento profiláctico anti-malaria si viaja al sur del país."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la página web del Ministerio de Sanidad."
+   }
+  ]
+ }
+}

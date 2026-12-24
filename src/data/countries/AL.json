@@ -1,0 +1,174 @@
+{
+ "iso": "AL",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from countries with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Albania",
+  "updated": "2026-12-01",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "Información muy importante"
+   },
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Prevención ante actos vandálicos: Desde el 13/10/26 se han registrado actos vandálicos durante manifestaciones convocadas en Tirana, que han afectado a algunas de las principales avenidas de la capital"
+   },
+   {
+    "kind": "text",
+    "text": "La embajada recomienda a los españoles que se encuentren en el país, evitar las vías públicas en que existan concentraciones de personas y optar por rutas / visitas a atracciones turísticas alternativas. En la mayor parte de la ciudad de momento la situación es de normalidad y no se han registrado incidentes en el aeropuerto."
+   },
+   {
+    "kind": "text",
+    "text": "Documentación: Se recomienda llevar consigo el pasaporte y el DNI. Aunque es posible viajar a Albania sólo con DNI, hacerlo con los dos documentos puede evitarle problemas en frontera. Existe un problema habitual con los DNIs, incluso aunque le hayan permitido embarcar en España. Las autoridades albanesas rechazan los documentos de identidad cuya pérdida o sustracción se haya denunciado en algún momento (DNI “señalado\"). Albania obliga a los viajeros afectados a regresar en el primer vuelo a su lugar de origen, y en ningún caso les permite ingresar en territorio albanés ni abandonar la zona de embarque. Más detalles en la sección “Documentación y visados\"."
+   },
+   {
+    "kind": "text",
+    "text": "Multas: Si la policía le impone una multa de tráfico, se recomienda el pago en el acto. A quien no lo hace así, la documentación le es retirada por las autoridades. Recuperarla exigirá la contratación de un abogado para ocuparse de unos trámites que pueden prolongarse días. Una vez haya abonado la multa, si lo estima pertinente, puede presentar la reclamación que corresponda. Para más detalles, consulte el apartado \"Seguridad\"."
+   },
+   {
+    "kind": "text",
+    "text": "Severas sanciones por consumo de drogas y alcohol: La conducción de vehículos bajo los efectos del alcohol o las drogas están penados y los controles en carretera son muy frecuentes. La tasa de alcoholemia permitida es “0\" y no se permite el consumo de drogas. Los infractores son detenidos y sometidos a juicio, tiempo durante el cual no pueden abandonar Albania. Las penas pueden ser severas. Para más detalles, consulte el apartado \"Otros\"."
+   },
+   {
+    "kind": "text",
+    "text": "La posesión de drogas, cualquiera que sea su tipo, e incluso en muy pequeñas cantidades, puede conllevar penas de cárcel. El código penal albanés no fija ningún mínimo de droga permitida para uso personal."
+   },
+   {
+    "kind": "text",
+    "text": "Prostitución severamente castigada: Tanto la contratación de servicios de prostitución como el ejercicio de la actividad están castigados con la misma pena de hasta 3 años de prisión."
+   },
+   {
+    "kind": "text",
+    "text": "Largas demoras en los juicios: Cualquier delito o infracción tarda meses en ser juzgado, no pudiendo abandonarse territorio albanés hasta que se dicte sentencia. La reforma judicial en curso ha reducido a menos de la mitad el número de jueces en Albania, siendo muy largos los tiempos de espera de juicio. Se recomienda un respeto riguroso de la legislación del país."
+   },
+   {
+    "kind": "text",
+    "text": "Para conducir en Albania se exige estar en posesión del carnet de conducir internacional."
+   },
+   {
+    "kind": "text",
+    "text": "GESTACIÓN SUBROGADA: la nueva Instrucción de 28/04/25 la Dirección General de Seguridad Jurídica y Fe Pública del Ministerio de Justicia, establece que el Encargado del Registro Civil en Tirana no puede en ningún caso inscribir el nacimiento de los menores nacidos mediante esta técnica de reproducción asistida sobre la base de documentación emitida por autoridades extranjeras."
+   },
+   {
+    "kind": "text",
+    "text": "Asimismo, con arreglo a la nueva Instrucción, los solicitantes podrán obtener de dichas autoridades, si procede, el pasaporte y permisos correspondientes para que los menores puedan viajar a España. En este sentido se recomienda encarecidamente informarse con antelación suficiente sobre los procedimientos y los plazos para eventualmente obtener los citados pasaporte y permisos de viaje de las autoridades albanesas competentes, destacándose no obstante las serias dificultades que existen para la obtención de dichos documentos, sin los cuales no sería posible el traslado de los menores a España."
+   },
+   {
+    "kind": "text",
+    "text": "Llegado el caso, una vez en España, la determinación de la filiación del menor se efectuará a través de los medios ordinarios previstos en el ordenamiento español."
+   },
+   {
+    "kind": "text",
+    "text": "TURISMO SANITARIO: Se recomienda a aquellos turistas que viajen a Albania para recibir tratamiento médico o quirúrgico que lean el apartado dedicado a esta cuestión en la sección \"Sanidad\" de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda leer con atención el resto de estas recomendaciones de viaje."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Corren siempre a cargo del particular los gastos derivados de la hospitalización, el traslado de heridos o el traslado de cadáveres. La embajada no dispone de presupuesto para cubrir estas eventualidades."
+   },
+   {
+    "kind": "text",
+    "text": "Seguro de atención médica - No existe Convenio entre Albania y España en materia de sanidad y la Tarjeta Sanitaria Europea tampoco es válida. Antes de viajar, debe asegurarse de que cuenta con un seguro de atención médica válido en Albania lo más amplio posible."
+   },
+   {
+    "kind": "heading",
+    "text": "Condiciones infraestructura sanitaria"
+   },
+   {
+    "kind": "item",
+    "text": "Las condiciones de las infraestructuras sanitarias son inferiores a las españolas. El trato médico es correcto, y en el sector público los médicos han recibido una adecuada formación, pero la falta de medios dificulta una atención de calidad. No se recomienda el tratamiento de afecciones graves en Albania, tampoco en el sector privado."
+   },
+   {
+    "kind": "item",
+    "text": "No existe ninguna exigencia aplicable a los españoles en materia de vacunas."
+   },
+   {
+    "kind": "item",
+    "text": "Las redes de agua potable no ofrecen seguridad suficiente (riesgo de aguas contaminadas). Se recomienda beber agua embotellada."
+   },
+   {
+    "kind": "item",
+    "text": "Se puede consultar un listado de los principales hospitales públicos y privados de Tirana y Albania al final de estas recomendaciones (teléfonos y direcciones de interés)."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web"
+   },
+   {
+    "kind": "heading",
+    "text": "Turismo sanitario"
+   },
+   {
+    "kind": "text",
+    "text": "El viaje a Albania de ciudadanos españoles para someterse a intervenciones, a menudo de naturaleza odontológica o plástica, puede entrañar peligros para la salud de la persona o diferendos económicos en cuanto a los pagos a realizar. Se recomienda comprobar el nivel de calidad de las clínicas y facultativos elegidos, y obtener todo tipo de garantías legales y económicas debidamente documentadas antes de emprender el viaje."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Obligatorias: Ninguna."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: Ninguna."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la siguiente página web."
+   }
+  ]
+ }
+}

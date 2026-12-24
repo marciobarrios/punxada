@@ -1,0 +1,119 @@
+{
+ "iso": "CZ",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "tickEncephalitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda la vacunación de encefalitis por garrapatas en algunas zonas rurales del país, si van a visitar o trabajar en zonas boscosas, campos o pastos, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Rep%C3%BAblica+Checa",
+  "updated": "2025-10-21",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "EL PAÍS ES TOTALMENTE SEGURO PARA LOS VIAJEROS."
+   },
+   {
+    "kind": "text",
+    "text": "NO HACE FALTA VISADO DE NINGÚN TIPO PARA ACCEDER AL PAÍS. BASTA CON CARNET DE IDENTIDAD O PASAPORTE ESPAÑOL EN VIGOR. SE RECOMIENDA VIAJAR CON LOS DOS DOCUMENTOS PARA EVITAR PROBLEMAS EN CASO DE ROBO O EXTRAVÍO DE UNO DE ELLOS."
+   },
+   {
+    "kind": "text",
+    "text": "LA ATENCIÓN SANITARIA ES PROPIA DE UN PAÍS DE LA UE. PARA EL VIAJERO ES IMPORTANTE LLEVAR LA TARJETA SANITARIA EUROPEA EN VIGOR. ES RECOMENDABLE VIAJAR CON SEGURO DE VIAJE"
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Condiciones normales. Para más información, consulte el capítulo 6, “Otros”, en su apartado “Asistencia Sanitaria” y la web de Sanidad Exterior."
+   },
+   {
+    "kind": "text",
+    "text": "Conviene viajar con la Tarjeta Sanitaria Europea en vigor. En todo caso, es recomendable viajar con seguro de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "El hospital de referencia en la capital checa es el Hospital Universitario Motol en Praga, el cual suele contar con facultativos que atienden en inglés."
+   },
+   {
+    "kind": "text",
+    "text": "A largo de 2025 se ha detectado un aumento de casos de infección por hepatitis A por todo el país, pero especialmente en la ciudad de Praga. Se recomienda extremar la higiene, especialmente el lavado de manos, tras haber estado en lugares y medios de transporte públicos."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información sobre la situación de enfermedad en país y las recomendaciones de las autoridades checas pueden consular los siguientes links:"
+   },
+   {
+    "kind": "text",
+    "text": "Ministerio de Salud"
+   },
+   {
+    "kind": "text",
+    "text": "Instituto Nacional de Salud Pública"
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "•Obligatorias: Ninguna"
+   },
+   {
+    "kind": "text",
+    "text": "•Recomendadas: En caso de visitar zonas verdes se aconseja tener cuidado, debido a la presencia endémica en República Checa del parásito (arácnido) vulgarmente conocido como \"garrapata\" transmisor de la encefalitis centroeuropea. Gran parte de la población está vacunada contra este parásito. Existen repelentes en las farmacias locales y medicamentos en caso de picadura, recomendándose en todo caso acudir al hospital más cercano. Asimismo, ante el aumento de casos de hepatitis A es recomendable estar vacunado contra esta enfermedad."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": []
+ }
+}

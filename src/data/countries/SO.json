@@ -1,0 +1,133 @@
+{
+ "iso": "SO",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country. Risk is relatively low and seasonal in the north; it is higher in the central and southern parts of the country. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": true
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "rarely",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: in general, no Generally not recommended for travellers going to the following regions: Bakool, Banaadir, Bay, Gado, Galgadud, Hiran, Lower Juba, Middle Juba, Lower Shabelle and Middle Shabelle. Not recommended for all other areas not listed above."
+ },
+ "otherRequirements": "Application of requirements according to relevant Temporary Recommendations, issued in the context of the Public Health Emergency of International Concern (PHEIC) related to the international spread of poliovirus, avaible through: https://www.who.int/groups/poliovirus-ihr-emergency-committee.",
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "polio",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna a las personas no inmunizadas previamente y en viajes a zonas de prevalecía de esta enfermedad."
+  },
+  {
+   "id": "meningitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta recomendada si va a mantener un contacto estrecho con la población, en lugares masificados donde se producen aglomeraciones, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  },
+  {
+   "id": "cholera",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta indicada en viajeros con alto riesgo, sanitarios y personal de ayuda humanitaria y en estrecho contacto con la población."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Somalia",
+  "updated": "2026-05-28",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE DESACONSEJA EL VIAJE BAJO CUALQUIER CIRCUNSTANCIA. Se recomienda la atenta lectura del resto de estas Recomendaciones de Viaje."
+   },
+   {
+    "kind": "text",
+    "text": "LA SITUACIÓN DE GRAVE INSEGURIDAD PERSISTE Y LA AMENAZA TERRORISTA ES MUY ALTA. EN PARTICULAR, EXISTE UN SERIO RIESGO DE QUE SE PRODUZCAN ATAQUES VIOLENTOS Y SECUESTROS EN TODO EL PAÍS, ASÍ COMO RIESGO DE PIRATERÍA EN LA COSTA. Para más información, puede consultarse el apartado \"Seguridad\" de esta Recomendación de Viaje."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de emergencia, contacte con el teléfono de emergencia consular de la Embajada de España en Nairobi (Kenia): +254733631144 desde España o Somalia y 0733631144 desde Kenia."
+   },
+   {
+    "kind": "text",
+    "text": "Es necesario tener en cuenta que la prestación de asistencia consular desde la Embajada de España en Kenia, que es la competente, es extremadamente difícil en Somalia"
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Las instalaciones hospitalarias son muy escasas y su estado es deplorable. En caso de encontrarse en Somalia, conviene haber contratado un seguro médico cuya cobertura sea lo más amplia posible, incluyendo evacuación médica y haber viajado con un botiquín completo. Las farmacias en general tienen un inventario muy limitado."
+   },
+   {
+    "kind": "text",
+    "text": "Hay que subrayar la recomendación de vacunarse contra la fiebre amarilla, hepatitis A y B, fiebre tifoidea, cólera, polio, dengue, tétanos-difteria y enfermedad meningocócica, como también tomar medidas profilácticas contra la malaria."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Somalia en principio no exige el certificado de vacunación contra la fiebre amarilla, pero es muy probable que los países de tránsito en los que se deberá hacer escala para llegar a Somalia sí que exijan ese certificado de vacunación contra la fiebre amarilla, y por lo tanto el viajero deberá de disponer del mismo."
+   },
+   {
+    "kind": "text",
+    "text": "Vacunas recomendadas: Fiebre amarilla, hepatitis A y B, fiebre tifoidea, cólera, polio, dengue, tétanos-difteria y enfermedad meningocócica."
+   },
+   {
+    "kind": "text",
+    "text": "También se recomienda tomar medidas profilácticas contra la malaria."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, puede consultarse la página web del Ministerio de Sanidad."
+   }
+  ]
+ }
+}

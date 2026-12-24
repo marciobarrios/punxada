@@ -1,0 +1,150 @@
+{
+ "iso": "KZ",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": null,
+  "transitHours": 0,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2020,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers arriving from countries with risk of yellow fever transmission, and for travellers having transited through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "flu",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se aconseja la vacunación frente a la gripe."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Kazajst%C3%A1n",
+  "updated": "2026-11-18",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Debe tenerse especial precaución durante el período invernal en el que las temperaturas alcanzan niveles extremos en determinados puntos del país."
+   },
+   {
+    "kind": "text",
+    "text": "SEGURIDAD. Conviene actuar y desplazarse con prudencia y se recomienda comunicar previamente a la Embajada de España vía correo electrónico (emb.astana@maec.es) la intención de visitarlo.. Más información en el apartado de SEGURIDAD."
+   },
+   {
+    "kind": "text",
+    "text": "GESTACIÓN POR SUBSTITUCIÓN. Aunque Kazajstán permite la gestación subrogada para los matrimonios heterosexuales, se han detectado un aumento de casos de gestaciones subrogadas encubiertas o no reconocidas por las autoridades kazajas."
+   },
+   {
+    "kind": "text",
+    "text": "Se recuerda que estas prácticas pueden venir alentadas por redes criminales de trata de personas y son susceptibles constituir un crimen bajo la legislación kazaja."
+   },
+   {
+    "kind": "text",
+    "text": "En España los contratos de gestación subrogada son ilegales, contrarios al orden público y, por lo tanto, nulos de pleno derecho."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda la atenta lectura de la Instrucción de 28 de abril de 2025, de la Dirección General de Seguridad Jurídica y Fe Pública, sobre actualización del régimen registral de la filiación de los nacimientos mediante gestación por sustitución."
+   },
+   {
+    "kind": "text",
+    "text": "En virtud de dicha Instrucción, la oficina consular del Registro Civil de la embajada de España en Kazajstán no admite como título apto para la inscripción del nacimiento y filiación de los nacidos en Kazajstan mediante gestación subrogada ni una certificación registral local, ni la simple declaración acompañada de certificación médica relativa al nacimiento del menor, ni tampoco sentencia firme de las autoridades judiciales kazajas."
+   },
+   {
+    "kind": "text",
+    "text": "Los interesados podrán obtener de las autoridades locales, si procede, el pasaporte y los permisos para que el menor pueda viajar a España, y una vez allí, la determinación de la filiación se efectuará a través de los medios previstos por el ordenamiento español: filiación biológica respecto de alguno de los progenitores de intención, o filiación adoptiva posterior cuando se pruebe la existencia de un núcleo familiar con suficientes garantías."
+   },
+   {
+    "kind": "text",
+    "text": "En consecuencia, mientras no esté acreditada su filiación conforme a los medios ordinarios contemplados en la ley española, los menores no podrán ni ser inscritos en un Registro Civil español, ni ser documentados con pasaporte o salvoconducto españoles."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Es muy conveniente tener contratado un seguro de viaje que incluya repatriación en caso de urgente necesidad. Evite beber agua del grifo no filtrada. Consuma preferentemente verduras hervidas o cocidas y la fruta bien lavada y pelada. Evite comer carne o productos perecederos en mercados o bazares."
+   },
+   {
+    "kind": "text",
+    "text": "El sistema sanitario nacional está en proceso de reforma, presentando en la actualidad ciertas limitaciones fuera de las principales ciudades. Hay hospitales públicos y clínicas privadas que pueden atender bien los casos no graves. Para los casos graves, hay que tener en cuenta que la calidad de la atención sanitaria es desigual, dependiendo fundamentalmente de las características de cada centro sanitario específico. En general, la atención médica en las principales ciudades es sensiblemente superior a la existente en el medio rural."
+   },
+   {
+    "kind": "text",
+    "text": "Las farmacias están bien provistas en las ciudades principales. Es conveniente, sin embargo, viajar con un pequeño botiquín que contenga lo más necesario o las medicinas de uso más frecuente. Se recomienda no obstante reforzar la precaución si se tiene previsto cruzar la frontera entre Kazajstán y Uzbekistán por vía terrestre, pues ha habido casos de requisiciones de medicamentos a turistas que no llevaban recetas para ellos."
+   },
+   {
+    "kind": "text",
+    "text": "Los principales hospitales del país situados en la capital son: Centro Nacional de Neurocirugía, Centro de la República de Kazajstán para niños y adolescentes, Centro Nacional de Investigación de Salud Materno-Infantil, Centro Médico Nacional de Investigación, Hospital Presidencial, Centro Médico del Presidente de la República de Kazajstán."
+   },
+   {
+    "kind": "text",
+    "text": "No existe ningún convenio bilateral entre España y Kazajstán en materia de sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Existe información adicional disponible en la ficha país de Kazajstán en la página web de la Organización Mundial de la Salud."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "No hay ninguna vacuna obligatoria si se viaja desde España. A los viajeros procedentes de zonas endémicas de fiebre amarilla se les exige certificado de vacunación."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda vacunarse contra la hepatitis A y B y el tétanos, y en todo caso consultar las recomendaciones de las autoridades sanitarias españolas en la página web del Ministerio de Sanidad."
+   }
+  ]
+ }
+}

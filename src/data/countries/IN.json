@@ -1,0 +1,325 @@
+{
+ "iso": "IN",
+ "malaria": {
+  "year": 2019,
+  "before": false,
+  "quote": "Malaria risk due to P. falciparum and P. vivax exists throughout the year in the entire country below 2000 m. The majority of malaria in India is reported from the eastern and central parts of the country and from states which have large forest, hilly and tribal areas. These states include Odisha, Chhattisgarh, Jharkhand, Madhya Pradesh, Maharashtra and some north-eastern states such as Tripura, Meghalaya and Mizoram. There is no transmission in parts of the states of Himachal Pradesh, Jammu and Kashmir, and Sikkim. WHO recommended prevention in risk areas: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2019,
+  "before": false,
+  "quote": "Country requirement at entry: anyone (except infants up to the age of 9 months) arriving by air or sea without proof of vaccination against yellow fever is detained in isolation for up to 6 days if that person (i) arrives within 6 days of departure from an area with risk of yellow fever transmission, or (ii) has been in such an area in transit (except those passengers and members of the crew who, while in transit through an airport situated in an area with risk of yellow fever transmission, remained within the airport premises during the period of their entire stay and the Health Officer agrees to such exemption), or (iii) arrives on a ship that started from or touched at any port in an area with risk of yellow fever transmission up to 30 days before its arrival in India, unless such a ship has been disinsected in accordance with the procedure laid down by WHO, or (iv) arrives on an aircraft that has been in an area with risk of yellow fever transmission and has not been disinsected in accordance with the Indian Aircraft Public Health Rules, 1954, or as recommended by WHO. Countries and areas regarded as having risk of yellow fever transmission are, in Africa: Angola, Benin, Burkina Faso, Burundi, Cameroon, Central African Republic, Chad, Congo, Côte dʼIvoire, Democratic Republic of the Congo, Equatorial Guinea, Ethiopia, Gabon, Gambia, Ghana, Guinea, Guinea-Bissau, Kenya, Liberia, Mali, Mauritania, Niger, Nigeria, Rwanda, Senegal, Sierra Leone, South Sudan, Sudan, Togo and Uganda; and in the Americas: Argentina, Bolivia, Brazil, Colombia, Ecuador, French Guiana, Guyana, Panama, Paraguay, Peru, Suriname, Trinidad and Tobago (Trinidad only) and Venezuela (Bolivarian Republic of). Note: When a case of yellow fever is reported from any country, that country is regarded by the Government of India as a country with risk of yellow fever transmission and is added to the above list. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": "Proof of oral polio vaccination at least 4 weeks before departure for resident national travellers from polio- endemic countries (Afghanistan, Nigeria, Pakistan) and countries with poliovirus circulation following importation (Democratic Republic of the Congo, Ethiopia, Kenya, Somalia, Syrian Arab Republic) is required.",
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "polio",
+   "required": true,
+   "longTripsOnly": false,
+   "quote": "Otros requisitos: Vacunación oral contra la poliomielitis al menos cuatro semanas antes de la salida para viajeros nacionales residentes en países donde la poliomielitis es endémica (Afganistán, Nigeria y Pakistán) y los países con circulación del virus de la poliomielitis tras su importación (Etiopía, Kenia, Somalia, República Árabe de Siria)."
+  },
+  {
+   "id": "cholera",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta indicada en viajeros con alto riesgo, sanitarios y personal de ayuda humanitaria y en estrecho contacto con la población."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  },
+  {
+   "id": "japaneseEncephalitis",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda la vacunación de encefalitis japonesa en algunas zonas rurales del país, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura del mosquitos Aedes Aegypti, que pica durante la horas diurnas. Distribución: Por regiones tropicales y subtropicales de América Central y del Sur, el Sudeste y Sur de Asia, así como en zonas de África. Precauciones: Adoptar medidas para evitar las picaduras e los mosquitos tanto durante el día como al atardecer, utilizando repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada, pantalones largos y camisas de manga larga."
+  },
+  {
+   "id": "chikungunya",
+   "quote": "Fiebre de Chikungunya: Transmisión: Por picadura de los mosquitos durante las horas diurnas. Profilaxis: Ninguna. Precauciones: Los viajeros deben adoptar medidas para evitar las picaduras de mosquitos tanto durante el día como durante la noche."
+  },
+  {
+   "id": "leishmaniasis",
+   "quote": "Leishmaniasis. Transmisión: La infección se transmite por la picadura de flebotomos hembras o moscas de la arena. También es posible la transmisión de persona a persona por sangre inyectada o jeringas y agujas contaminadas. Precauciones: Evitar las picaduras de flebotomos o moscas de la arena especialmente después de anochecer, usando repelentes y mosquiteras impregnadas de insecticidas. La picadura deja una papula roja sin inflamación."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=India",
+  "updated": "2026-09-04",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "CIERRE FRONTERA INDIA-PAKISTÁN. Desde el atentado terrorista de Pahalgam (Jammu y Cachemira) del 22 de abril de 2025, las autoridades indias decretaron el cierre de la frontera entre India y Pakistán en el cruce de Attari-Wagah."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda no realizar desplazamientos que no sean indispensables a Jammu y Cachemira, Ladakh, así como zonas fronterizas con Pakistán de los estados de Punjab, Rajastán y Gujarat."
+   },
+   {
+    "kind": "text",
+    "text": "Los ciudadanos españoles necesitan visado para entrar en India y para tránsitos aeroportuarios que impliquen cambio de terminal. Para más información, se recomienda consultar la sección de Documentación y Visados de estas recomendaciones."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda a todos los ciudadanos españoles que se encuentren en el país que sigan las instrucciones de las autoridades locales en todo caso, y que contacten con la Embajada de España en Nueva Delhi o con el Consulado General en Mumbai en caso de emergencia."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Puede consultar también información facilitada por el National Center for Disease Control a través de su página web."
+   },
+   {
+    "kind": "heading",
+    "text": "Condiciones sanitarias generales"
+   },
+   {
+    "kind": "text",
+    "text": "En general, las condiciones sanitarias del país no son equiparables a las españolas. Con todo, en algunos hospitales privados en las grandes ciudades es posible recibir asistencia médica comparable de buena calidad. Su precio es elevado. Se exige el pago por adelantado de los servicios médicos."
+   },
+   {
+    "kind": "text",
+    "text": "No resulta posible recibir en India prestaciones de la Seguridad Social española. Se recomienda por ello a los viajeros que suscriban una póliza médica de amplia cobertura que incluya gastos de hospitalización, repatriación a España, en avión medicalizado si fuera el caso también, o el rescate por avión si se tiene la intención de realizar actividades de montaña, e incluso el traslado a España del cadáver. El Estado no se hace responsable de los gastos derivados de los servicios sanitarios que pueda requerir un viajero."
+   },
+   {
+    "kind": "text",
+    "text": "Si tiene pensado viajar a India y toma algún tipo de medicación, se aconseja llevar también la prescripción médica para justificar la importación. Si tiene dudas contacte con la Embajada de la India en España o consulte la página de aduanas."
+   },
+   {
+    "kind": "heading",
+    "text": "Enfermedades"
+   },
+   {
+    "kind": "text",
+    "text": "El dengue es endémico en todo el país, especialmente en los meses de verano. No tiene tratamiento."
+   },
+   {
+    "kind": "text",
+    "text": "También tienen incidencia en India las fiebres tifoideas, malaria, hepatitis (A, B, C y E), Chikinguya, Zika, Nipah y tuberculosis."
+   },
+   {
+    "kind": "text",
+    "text": "Protéjase de los mosquitos, principalmente durante el monzón y en zonas húmedas."
+   },
+   {
+    "kind": "text",
+    "text": "Hay que tener especial cuidado también con los muy abundantes animales callejeros (perros y monos principalmente). La rabia sigue presente en India. Se desaconseja absolutamente acercarse a los animales callejeros con intención de acariciarlos, alimentarlos o hacerse fotos con ellos. En caso de ser mordido, debe acudir a un centro médico cuanto antes para evaluar el riesgo de rabia y seguir el tratamiento más adecuado."
+   },
+   {
+    "kind": "heading",
+    "text": "COVID 19"
+   },
+   {
+    "kind": "text",
+    "text": "Las autoridades indias recomiendan viajar a India preferentemente con la pauta completa de vacunación (dos primeras dosis), aunque ya no se exige presentar el certificado de vacunación."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda consultar la página web del Ministerio de Sanidad de India en la que se publican y actualizan los requisitos de entrada en el país en relación con la COVID19."
+   },
+   {
+    "kind": "heading",
+    "text": "Diarrea del viajero"
+   },
+   {
+    "kind": "text",
+    "text": "La diarrea es el problema más frecuente entre los viajeros a la India. Se recomienda no comprar comida en los puestos callejeros, lavarse las manos antes de consumir alimentos, beber solo agua embotellada y abierta ante el cliente y evitar los alimentos crudos, incluyendo frutas y verduras, o el pescado a no ser que se consuman en un restaurante que ofrezca ciertas garantías."
+   },
+   {
+    "kind": "text",
+    "text": "El agua del grifo no puede ser consumida en ningún caso salvo que haya sido filtrada previamente."
+   },
+   {
+    "kind": "heading",
+    "text": "Contaminación del aire"
+   },
+   {
+    "kind": "text",
+    "text": "La contaminación del aire en la mayoría de las ciudades indias ha crecido fulgurantemente en los últimos años. Nueva Delhi es una de las capitales con el aire más sucio del mundo. El resto de grandes capitales indias copan los primeros puestos de las clasificaciones de ciudades con el aire más perjudicial para la salud. Si se dispone a viajar a la India tenga en cuenta que la contaminación puede agravar enfermedades respiratorias existentes o provocar alergias. Se recomienda mantenerse informado de los niveles de polución del aire, en especial en invierno, cuando los niveles se disparan."
+   },
+   {
+    "kind": "text",
+    "text": "Puede obtener más información en este enlace."
+   },
+   {
+    "kind": "text",
+    "text": "Cuando la contaminación sea alta se desaconseja a niños, personas mayores y personas con enfermedades respiratorias una exposición prolongada o la práctica de deporte al aire libre. Se recomienda el uso de máscaras antipolución en los grandes centros urbanos, y hospedarse en hoteles que tengan instalado un sistema de purificación o purificadores de aire."
+   },
+   {
+    "kind": "heading",
+    "text": "Centros espirituales"
+   },
+   {
+    "kind": "text",
+    "text": "Algunas prácticas espirituales, yoga o meditación pueden resultar en experiencias muy intensas. Antes de acudir a algún centro espiritual asegúrese de su reputación y nunca acepte o consuma drogas. Además de ser ilegales en India, su combinación puede tener graves consecuencias tanto mentales como físicas."
+   },
+   {
+    "kind": "heading",
+    "text": "Centros médicos"
+   },
+   {
+    "kind": "text",
+    "text": "En caso de enfermedad o problemas médicos, se puede acudir, entre otros, a los siguientes hospitales:"
+   },
+   {
+    "kind": "text",
+    "text": "Nueva Delhi"
+   },
+   {
+    "kind": "item",
+    "text": "Indraprastha Apollo Hospital. Mathura Road, Sarita Vihar, Nueva Delhi 110044. Tel. +91 11 26 92 58 58."
+   },
+   {
+    "kind": "item",
+    "text": "Max Medcentre. 110 Panscheel Park, Nueva Delhi. Tel. +91 11 26 49 98 70"
+   },
+   {
+    "kind": "item",
+    "text": "Max Devki Devi Heart and Vascular Institute. 2 Press Enclave, Saket, Nueva Delhi. Tel.+91 11 26 52 55 55"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital East-West Medical Centre. B-28 Greater Kailash I, Nueva Delhi. Tel. +91 11 29 24 37 01."
+   },
+   {
+    "kind": "item",
+    "text": "Primus Super Speciality Hospital, Chandragupta Marg, Chanakya Puri, New Delhi, Tel +91 1126112622"
+   },
+   {
+    "kind": "text",
+    "text": "Mumbai"
+   },
+   {
+    "kind": "item",
+    "text": "Bombay Hospital & Research Centre. 16, New Marine Lines, Mumbai, 400 020. Tel. +91 22 22 06 76 76"
+   },
+   {
+    "kind": "item",
+    "text": "Balabhai Nanavati General Hospital. S.V. Road-Vile Parle (V), Mumbay, 400 056. Tel. +91 22 26 12 55 55."
+   },
+   {
+    "kind": "item",
+    "text": "Breach Candy Hospital Trust, 60 A Bhulabhai Desai Road, Mumbai, 400 026. Tel +91 22 23667949."
+   },
+   {
+    "kind": "item",
+    "text": "Dr. L Hiranandani Hospital, Hill Side Avenue, Hirannandani Gardens Powai, Mumbai 400 076. Tel +91 22 25763300/33"
+   },
+   {
+    "kind": "item",
+    "text": "Lilavati Hospital and Research Centre, A-791, Bandra Reclamatioon, Bandra (W),Mumbai, 400 050. Tel +91 22 2675 1000."
+   },
+   {
+    "kind": "item",
+    "text": "Saifee Hospital, 15/17, Maharshi Karve Marg, Mumbai 400 004. Tel +91 22 6757 0111."
+   },
+   {
+    "kind": "item",
+    "text": "Jaslok Hospital, 15, Pedder Rd, IT Colony, Cumballa Hill, Mumbai, Maharashtra 400026, India, Teléfono: +91 22 6657 3014"
+   },
+   {
+    "kind": "item",
+    "text": "Kokilaben Dhirubhai Ambani Hospital and Medical Research Institute,Rao Saheb, Achutrao Patwardhan Marg, Four Bungalows, Andheri West, Mumbai, Maharashtra 400053, India +91 22 3069 6969"
+   },
+   {
+    "kind": "text",
+    "text": "Kolkata"
+   },
+   {
+    "kind": "item",
+    "text": "Woodlands Nursing Home. 8/5 Alipore Road, Calcuta 700 027. Tel. +91 33 24 56 70 75."
+   },
+   {
+    "kind": "item",
+    "text": "Apollo Gleneagles Clinic. 48/1F, Leela Roy Sarani, Calcuta 700 029. Tel. +91 33 23 2030 40"
+   },
+   {
+    "kind": "text",
+    "text": "Chennai"
+   },
+   {
+    "kind": "item",
+    "text": "Apollo Hospital. 21, Greams Lane, Off Greams Road, Chennai 600 006. Tel. +91 44 28 29 02 00"
+   },
+   {
+    "kind": "item",
+    "text": "Fortis Malar Hospital. 52, First Main Road, Gandhi Nagar, Adyar Chennai 600 020. Tel. +91 44 24 91 40 2"
+   },
+   {
+    "kind": "text",
+    "text": "Puede encontrar más información sobre salud en las páginas web del Ministerio de Sanidad y de la Organización Mundial de la Salud."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Vacunas obligatorias: No hay ninguna vacuna obligatoria para los viajeros procedentes de España. No obstante, se exige estar vacunado contra la fiebre amarilla a los viajeros procedentes de áreas infectadas."
+   },
+   {
+    "kind": "text",
+    "text": "Vacunas recomendadas: Covid19, Hepatitis A y B, Tétanos, fiebre tifoidea."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la siguiente página web del Ministerio de Sanidad de España."
+   },
+   {
+    "kind": "text",
+    "text": "En el actual contexto de emergencia por Ébola decretada por la OMS, las autoridades indias están solicitando cumplimentación de formulario al menos 72 horas antes de la llegada prevista a territorio indio. Para más información acerca de la Air Suvidha Self Declaration Form: Official portal for Air Suvidha Self Declaration Form"
+   }
+  ]
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "iso": "CR",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "Very low malaria risk was historically due almost exclusively to P. vivax. Negligible or no risk of malaria transmission exists in the country. WHO recommended prevention in risk areas: A",
+  "level": "bites",
+  "types": [
+   "A"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over arriving from countries with risk of yellow fever transmission, with the addition of Tanzania and Zambia in the African region; the exception of Argentina and Panama in the Americas; and the following specifications for the following countries: Colombia (the entire country except Bogotá (the capital), Barranquilla, Cali, Cartagena, Medellín, and San Andrés Providencia); Ecuador (applies only to Morona- Santiago, Napo, Orellana, Pastaza, Sucumbíos, and Zamora-Chinchipe); Paraguay (the entire country except Asunción (the capital)); Peru (the entire country except Lima (the capital), Cajamarca, Cuzco, Lambayeque, Machu Picchu, Ruta de los Incas, Piura, Tumbes); Trinidad and Tobago (the entire country except the urban areas of Port of Spain (the capital), and for travellers in transit or whose itineraries are limited to the island of Tobago). WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/costa-rica",
+  "areas": [
+   "Present in the provinces of Alajuela and Limón",
+   "Rare to no transmission in other parts of the country"
+  ],
+  "prophylaxis": [
+   "Alajuela and Limón Provinces: Atovaquone-proguanil, chloroquine, doxycycline, mefloquine, tafenoquine",
+   "All other areas: No chemoprophylaxis recommended (insect bite precautions and mosquito avoidance only)"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Costa+Rica",
+  "updated": "2026-04-30",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Se recuerda que el número de teléfono para emergencias consulares de la Embajada en Costa Rica es el (00506) 60509853 y se encuentra activo 24/7."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "Dengue, chikungunya, zika y malaria"
+   },
+   {
+    "kind": "text",
+    "text": "Se ha detectado un incremento de casos de dengue en Costa Rica."
+   },
+   {
+    "kind": "text",
+    "text": "También se producen casos de Chikungunya, zika y malaria. Para más información sobre estas tres enfermedades, sus síntomas, y para hacer un seguimiento de su evolución, consulte la página web del Ministerio de salud de Costa Rica, la del Ministerio de Sanidad (Situación sanitaria por países) y la Organización Mundial de la Salud."
+   },
+   {
+    "kind": "text",
+    "text": "La incidencia de estas enfermedades no desaparece en la estación seca y pueden resultar graves especialmente para personas con el sistema inmunológico debilitado, embarazadas, niños o ancianos. Finalmente, los síntomas de estas enfermedades pueden tardar algunos días en desarrollarse, por lo que pueden manifestarse una vez haya vuelto a España."
+   },
+   {
+    "kind": "text",
+    "text": "También se recomienda que extremen las medidas de prevención contra las picaduras de mosquito, tales como:"
+   },
+   {
+    "kind": "item",
+    "text": "Utilizar camisas de manga larga y pantalones largos."
+   },
+   {
+    "kind": "item",
+    "text": "Utilizar repelentes de insectos."
+   },
+   {
+    "kind": "item",
+    "text": "Evitar lugares y horarios propensos a la proliferación de mosquitos en la medida de lo posible."
+   },
+   {
+    "kind": "item",
+    "text": "Tapar las botellas de refrescos y todo recipiente en el que se almacene agua o líquidos."
+   },
+   {
+    "kind": "text",
+    "text": "Más concretamente, en cuanto al zika, la Organización Mundial de la Salud (OMS) ha alertado sobre riesgos en la salud del feto en caso de que embarazadas lo contraigan. También existen evidencias de su transmisión por vía sexual y de su vinculación con el síndrome de Guillian Barré. Para más información sobre la enfermedad,se recomienda consultar la web de la OMS y la página del Ministerio de Sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "Cabe añadir que existe riesgo de malaria todo el año en las provincias de Limón y Puntarenas, especialmente en los cantones Guácimo, Limón, Matina y Talamanca (provincia de Limón) y Garabito (provincia de Puntarenas)."
+   },
+   {
+    "kind": "heading",
+    "text": "Contratación de un seguro médico"
+   },
+   {
+    "kind": "text",
+    "text": "Aunque el sistema de sanidad pública es de los mejores de Iberoamérica, algunos aspectos de la atención al usuario e instalaciones se sitúan por debajo de los parámetros europeos. Hay que advertir que no existe convenio con la Seguridad Social española. Todo lo cual, unido a las elevadas tarifas de los establecimientos privados (que exigen la acreditación de la capacidad de pago con anterioridad a cualquier tratamiento, con independencia de la condición del paciente), se desaconseja vivamente viajar sin un seguro médico que cubra los gastos de hospitalización y repatriación."
+   },
+   {
+    "kind": "heading",
+    "text": "Consumo de agua"
+   },
+   {
+    "kind": "text",
+    "text": "Conviene tener cuidado con el consumo de agua en las zonas rurales, consumirla preferentemente embotellada."
+   },
+   {
+    "kind": "text",
+    "text": "En términos generales, antes de viajar, se recomienda consultar siempre las siguientes páginas: Ministerio de Sanidad y Ministerio de Salud Pública de Costa Rica."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Obligatorias: Ninguna si viaja directamente desde España."
+   },
+   {
+    "kind": "text",
+    "text": "Sin embargo, el gobierno costarricense exige la vacuna contra la fiebre amarilla para las personas que procedan de ciertas áreas geográficas, que puede consultar en la siguiente página del Ministerio de Salud Pública de Costa Rica."
+   },
+   {
+    "kind": "text",
+    "text": "Este requisito será verificado por la persona de la línea aérea encargada de la revisión de los documentos de salida."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: Ninguna."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la siguiente página web."
+   }
+  ]
+ }
+}

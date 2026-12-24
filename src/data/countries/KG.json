@@ -1,0 +1,173 @@
+{
+ "iso": "KG",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "certified",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Kirguist%C3%A1n",
+  "updated": "2026-06-22",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Seguridad: Se recomienda extremar la precaución en las zonas fronterizas entre la República Kirguisa y la República de Tayikistán. Aunque en marzo de 2025 las autoridades de Tayikistán y Kirguistán llegaron a un acuerdo para la delimitación de las fronteras, subsiste el riesgo de nuevos episodios de violencia y cierres de fronteras en cualquier momento. Debe permanecer alerta en las áreas fronterizas, muy especialmente en la zona de Batken (sur oeste del país) y verificar los informes de los medios locales antes de viajar."
+   },
+   {
+    "kind": "heading",
+    "text": "Gestación subrogada"
+   },
+   {
+    "kind": "text",
+    "text": "Aunque Kirguistán permite la gestación subrogada para las parejas heterosexuales, en España dicha práctica es ilegal, contraria al orden público y, por lo tanto, nula de pleno derecho."
+   },
+   {
+    "kind": "text",
+    "text": "Este Registro Civil Consular no practicará inscripciones de nacimiento de menores nacidos por gestación subrogada cuya filiación no haya sido determinada previamente en España, en cumplimiento de la normativa española. Se recomienda la atenta lectura de la normativa en la materia (en concreto la Instrucción de 28 de abril de 2025, de la Dirección General de Seguridad Jurídica y Fe Pública, sobre actualización del régimen registral de la filiación de los nacimientos mediante gestación por sustitución)."
+   },
+   {
+    "kind": "text",
+    "text": "En consecuencia, mientras no esté acreditada su filiación conforme a la ley española, los menores no podrán ni ser inscritos en un Registro Civil español, ni ser documentados con pasaporte o salvoconducto."
+   },
+   {
+    "kind": "text",
+    "text": "Por otro lado, se han detectado un aumento de casos de gestaciones subrogadas encubiertas o no reconocidas por las autoridades kirguisas. Se recuerda que estas prácticas pueden venir alentadas por redes criminales de trata de personas y son susceptibles constituir un crimen bajo la legislación kirguisa."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "El Ministerio de Sanidad de la República Kirguisa cuenta con un centro de atención telefónica en el que se puede realizar consultas llamando al siguiente número (atención en lenguas rusa, kazaja, inglesa y china):"
+   },
+   {
+    "kind": "item",
+    "text": "Desde fuera de Kirguistán con teléfono fijo: 00 996 312 66 06 63."
+   },
+   {
+    "kind": "item",
+    "text": "Desde Kirguistán y fuera de Kirguistán con teléfono móvil:.+996 312 66 06 63"
+   },
+   {
+    "kind": "item",
+    "text": "Desde Kirguistán con teléfono fijo: (312) 66 06 63"
+   },
+   {
+    "kind": "heading",
+    "text": "Otras cuestiones sanitarias:"
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "No existe ninguna vacuna obligatoria. En todo caso, se recomienda estar vacunado contra las siguientes enfermedades:"
+   },
+   {
+    "kind": "text",
+    "text": "Enfermedades comunes: gripe, varicela, poliomielitis, sarampión, rubeola, paperas, difteria, tétanos y tosferina. Hepatitis A, hepatitis B, rabia (especialmente si se va a dedicar gran cantidad de tiempo en entornos naturales), malaria (pueden producirse brotes de malaria con lo que es recomendable tomar las medidas profilácticas correspondientes), tuberculosis (a República Kirguisa es considerada un país con alta incidencia (superior a 300 casos por cada 100.000 habitantes) de Tuberculosis según el CDC estadounidense (Center for Disease Control and Prevention). Es conveniente tomar las medidas preventivas correspondientes)."
+   },
+   {
+    "kind": "text",
+    "text": "Los riesgos de contraer estas enfermedades aumentan en las zonas rurales."
+   },
+   {
+    "kind": "text",
+    "text": "Los servicios médicos en la República Kirguisa son limitados. Los viajeros de cierta edad o aquellos que tengan algunas afecciones de salud pueden encontrar problemas en este sentido. Medicinas básicas como la insulina o analgésicos pueden no encontrarse disponibles en la República Kirguisa en determinados momentos o lugares."
+   },
+   {
+    "kind": "text",
+    "text": "La Embajada de España en Astaná no tiene convenios ni acuerdos con ningún centro médico en territorio de la República Kirguisa."
+   },
+   {
+    "kind": "text",
+    "text": "Los principales hospitales del país son los siguientes:"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Nacional del Ministerio de Sanidad de la República Kirguisa: Togolok Moldo 1, Bishkek. Teléfonos: +996 312 621014 // +996 312 661008"
+   },
+   {
+    "kind": "item",
+    "text": "Centro Nacional de Cardiología y Terapia de M. Mirrahomov: Togolok Moldo 3, Bishkek. Teléfono: +996 312 622 764"
+   },
+   {
+    "kind": "item",
+    "text": "Centro Médico de la Academia de Medicina de I.K. Ahunbaev: Tynystanova 1, Bishkek. Teléfono: +996 (312) 56-55-52. Correo electrónico:"
+   },
+   {
+    "kind": "item",
+    "text": "Centro de Investigación Científica de Ortopedia y Traumatología: Krivonosov t 206, Bishkek. Teléfono: +996 312 211 864, +996 312 211 669"
+   },
+   {
+    "kind": "item",
+    "text": "Centro Médico Germano-Kirguiso: Panphilov 2 Bishkek. Teléfono: + 996 312 54-05-55"
+   },
+   {
+    "kind": "item",
+    "text": "Centro Diagnóstico Republicano: Kievskaïa 27, Bishkek. Teléfono: +996 312 435423"
+   },
+   {
+    "kind": "item",
+    "text": "Centro Quirúrgico Nacional: Abdraimova 25, Bishkek. Teléfonos: +996 312 219 996"
+   }
+  ],
+  "entry": []
+ }
+}

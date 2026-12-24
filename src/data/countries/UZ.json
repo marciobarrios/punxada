@@ -1,0 +1,181 @@
+{
+ "iso": "UZ",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "certified",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Uzbekist%C3%A1n",
+  "updated": "2026-10-29",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Se recomienda la atenta lectura del resto de estas Recomendaciones de Viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Uzbekistán es un país por lo general estable y seguro en el que existe una fuerte presencia policial en las principales ciudades turísticas, como son Samarcanda, Bujara, Jiva y Nukus. No obstante, nunca puede descartarse la comisión de un delito de robo, hurto o un atentado terrorista por lo que habrá que atenerse a las medidas elementales de seguridad que se señalan más adelante en estas recomendaciones de viaje. Asimismo, se aconseja seguir la actualidad política del país antes de viajar."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda encarecidamente al viajero contratar un seguro médico de viaje completo que contemple todo el espectro de asistencia médica durante su estancia, así como la repatriación en caso necesario."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda encarecidamente familiarizarse con las restricciones aduaneras respecto a la importación y exportación de bienes, y en particular con la importación de medicamentos, especialmente aquellos que contienen estupefacientes, sustancias psicotrópicas, narcóticos o sus precursores (Diazepam, Lorazepam, Tetrazepam, etc.). Si se importan éstos medicamentos siempre se debe viajar con las recetas correspondientes, un informe médico traducido al uzbeco o al ruso en el que estos medicamentos estén indicados con la cantidad recomendada para el tratamiento y declararlo en aduana. Los medicamentos y dispositivos médicos deben estar en el embalaje original del fabricante (más información en el apartado “Sanidad\")."
+   },
+   {
+    "kind": "text",
+    "text": "Se prohíbe la importación y circulación de cigarrillos electrónicos, así como los líquidos utilizados en estos. La violación de esta prohibición conlleva sanciones que van desde multas de hasta 206 millones de UZS (15.000 euros aprox.), hasta tres años de trabajo correccional, o penas de privación de libertad de tres a cinco años si se es reincidente."
+   },
+   {
+    "kind": "text",
+    "text": "La legislación uzbeka prohíbe la importación de drones."
+   },
+   {
+    "kind": "text",
+    "text": "La posesión de drogas es ilegal y puede conllevar pena de cárcel."
+   },
+   {
+    "kind": "text",
+    "text": "El cruce de la frontera con Afganistán está desaconsejado bajo cualquier circunstancia."
+   },
+   {
+    "kind": "text",
+    "text": "En Uzbekistán, las manifestaciones de afecto en público entre personas del mismo sexo pueden ser mal aceptadas socialmente e incluso pueden acarrear penas que van de multas hasta la detención y deportación."
+   },
+   {
+    "kind": "text",
+    "text": "Lleve consigo el pasaporte en todo momento, así como justificante de registro ante las autoridades locales (más información en el apartado “Documentación y Visados\"). Este es un requisito legal en Uzbekistán y la policía realiza controles con frecuencia."
+   },
+   {
+    "kind": "text",
+    "text": "Por otro lado, Uzbekistán se encuentra en zona de riesgo sísmico. Aunque de registro bajo, se producen frecuentes movimientos de este tipo. Por ello se recomienda estar familiarizado con las medidas elementales de autoprotección que se deben tomar en caso de terremoto."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Las condiciones y atención sanitarias en Uzbekistán pueden variar considerablemente según la región y no están a la altura de los estándares occidentales. Los centros de atención médica privada exigen el previo pago o garantía de los tratamientos médicos que van a dispensar. Por ello, se recomienda al viajero contratar un seguro médico de viaje completo que contemple todo el espectro de asistencia médica durante su estancia, incluida la hospitalización, así como la repatriación en caso necesario."
+   },
+   {
+    "kind": "text",
+    "text": "Se aconseja consultar la ficha del país para Uzbekistán del Ministerio de Sanidad de España y la página web de Sanidad Exterior."
+   },
+   {
+    "kind": "heading",
+    "text": "Listado no exhaustivo de clínicas y hospitales"
+   },
+   {
+    "kind": "item",
+    "text": "Clínica Internacional de Taskent (hablan inglés): Taskent International Medical Clinic (TIMC). 38, Sarikulskaya Street, Tashkent. Teléfono: +998 71 2910142 | +998 78 1201144. Urgencias y fines de semana: Teléfono: 998 90 327 3378. Fax: +998 71 2912246. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Servicio de urgencias de Samarcanda: Teléfono: +998 662 322 257. Calle Makhdumi Azam 18, Samarkanda"
+   },
+   {
+    "kind": "item",
+    "text": "Servicio de urgencias de Bujara: Teléfono: +998 652251026. Calle Bajouddina Naqshbandi 159, Bujara"
+   },
+   {
+    "kind": "heading",
+    "text": "Medicamentos"
+   },
+   {
+    "kind": "text",
+    "text": "Tenga en cuenta que si lleva consigo medicamentos a Uzbekistán deberá declararlos (formulario T-6) al entrar y podrá llevarlos consigo si estos están homologados en el territorio de la República de Uzbekistán. Se recomienda familiarizarse con las restricciones aduaneras respecto a la importación y exportación de medicamentos, especialmente aquellos con estupefacientes y sustancias psicotrópicas (Diazepam, Lorazepam, Tetrazepam, etc.). Algunos medicamentos, aparentemente inofensivos, como por ejemplo jarabes para la tos (que contengan codeína) pueden llevar en su composición sustancias de obligada declaración. Consulte con su médico si los medicamentos que necesita llevan algunas de estas sustancias."
+   },
+   {
+    "kind": "text",
+    "text": "Puede consultar un listado en inglés de sustancias prohibidas y restringidas en Uzbekistán, así como la resolución sobre el procedimiento de importación, exportación y circulación por el territorio de Uzbekistán de estupefacientes, sustancias psicotrópicas y precursores (texto legal en uzbeco y ruso, incluye listados de sustancias con las cantidades que determinarían la gravedad del delito)."
+   },
+   {
+    "kind": "text",
+    "text": "Para saber si se puede estar afectado, se recomienda consultar con la Embajada de Uzbekistán en Madrid. Para aquellos viajeros que precisen de alguna medicación, éstos deben llevar consigo la cantidad necesaria que cubra sus necesidades mientras estén en Uzbekistán. En todo caso, siempre debe viajar con las recetas correspondientes, informe médico traducido al uzbeco o ruso en el que estos medicamentos estén indicados con la cantidad recomendada para el tratamiento y declararlo en aduana. Los medicamentos y dispositivos médicos deben estar en el embalaje original del fabricante. En el caso de importación de estupefacientes y sustancias psicotrópicas y si éstos exceden los nombres y cantidades especificados en el documento emitido por la institución médica y declarados a la autoridad aduanera, el exceso estará sujeto a confiscación y destrucción de conformidad con los procedimientos establecidos."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información se recomienda visitar la página web de Sanidad Exterior en:"
+   },
+   {
+    "kind": "text",
+    "text": "Ministerio de Sanidad - Áreas - Áreas - Sanidad Exterior - Quiénes Somos"
+   },
+   {
+    "kind": "text",
+    "text": "Asistencia sanitaria para la ciudadanía española en el exterior y retornados - Carta España - Ministerio de Inclusión, Seguridad Social y Migraciones"
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "Obligatorias: No es obligatoria ninguna vacuna para entrar en el país."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: tétanos-difteria/tos ferina; triple vírica (sarampión, rubeola, parotiditis); hepatitis A y B; rabia; fiebre tifoidea."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad."
+   }
+  ],
+  "entry": []
+ }
+}

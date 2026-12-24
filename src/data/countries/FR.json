@@ -1,0 +1,116 @@
+{
+ "iso": "FR",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Francia",
+  "updated": "2026-10-29",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "Los pasados 17 y 18 de octubre de 2026 se registraron movimientos de protesta en diversas zonas del territorio francés, incluyendo París y sus alrededores. Están previstas nuevas manifestaciones en las próximas semanas y no se descarta que puedan producirse otras movilizaciones, particularmente en las principales áreas urbanas, pudiendo imponerse toques de queda parciales y de carácter localizado."
+   },
+   {
+    "kind": "text",
+    "text": "En este contexto, y con carácter general, se recomienda evitar concentraciones multitudinarias y aglomeraciones, así como observar estrictamente las indicaciones y directrices emitidas por las autoridades locales."
+   },
+   {
+    "kind": "text",
+    "text": "Para obtener información adicional actualizada sobre recorridos autorizados o posibles toques de queda, se invita a consultar el sitio web de la prefectura territorialmente competente."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se recomienda a quienes vayan a viajar a Francia que soliciten la Tarjeta Sanitaria Europea en cualquiera de los centros de atención e información de la Seguridad Social en España. La Tarjeta da derecho a su titular a recibir las prestaciones sanitarias que pueda necesitar durante una estancia temporal en Francia, independientemente del objeto de la estancia."
+   },
+   {
+    "kind": "text",
+    "text": "Esta tarjeta le da derecho a recibir prestaciones sanitarias en toda la red de sanidad pública francesa y en muchos establecimientos privados afiliados, en las mismas condiciones que los beneficiaros de la Seguridad Social francesa."
+   },
+   {
+    "kind": "text",
+    "text": "Estas condiciones incluyen en muchos casos un sistema de copago de las prestaciones médicas recibidas y los medicamentos adquiridos con receta. Los detalles concretos los puede consultar en este enlace."
+   },
+   {
+    "kind": "text",
+    "text": "La Tarjeta Sanitaria Europea no exime, por lo tanto, del copago de las prestaciones médicas, que en ocasiones llega a ser por cantidades elevadas y que, sin embargo, pueden ser cubiertas mediante la contratación de pólizas privadas de seguro de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "En efecto, en Francia los costes de hospitalización son muy altos, como lo pueden ser también los de repatriación en vehículos (terrestres o aéreos) medicalizados si hay necesidad de ellos para regresar a España por la condición del paciente. Dado que el Ministerio de Asuntos Exteriores, Unión Europea y Cooperación y los Consulados en el exterior no pueden asumir gastos de esa naturaleza, se recomienda encarecidamente a los españoles que viajen a Francia para estancias de más de 24 horas que, además de obtener la Tarjeta Sanitaria Europea, contraten una póliza privada de seguro de viaje que cubra las posibles contingencias de naturaleza médica que puedan surgirles durante su estancia en este país, incluidos los gastos de una posible repatriación en vehículos medicalizados."
+   },
+   {
+    "kind": "text",
+    "text": "Puede consultar cómo solicitar la Tarjeta Sanitaria Europea en la página web del Ministerio de Empleo y Seguridad Social:"
+   },
+   {
+    "kind": "text",
+    "text": "Información en Francia: Centre National des Liaisons Européennes et Internationales de Sécurité Sociale (consultar en este enlace)"
+   },
+   {
+    "kind": "item",
+    "text": "Información en español (consultar en este enlace)"
+   },
+   {
+    "kind": "item",
+    "text": "Información sobre cobertura de españoles en vacaciones en Francia (consultar en este enlace)"
+   },
+   {
+    "kind": "text",
+    "text": "Encontrará más información sobre vacunas y riesgos para la salud en los Departamentos y Colectividades de ultramar en la página web del Ministerio de Sanidad."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Ninguna."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Si viaja a los Departamentos y colectividades de ultramar, tenga en cuenta que puede ser necesario adoptar precauciones contra la malaria y otras enfermedades tropicales."
+   },
+   {
+    "kind": "text",
+    "text": "Atención al viajero: Más información en página web del Ministerio de Sanidad."
+   }
+  ]
+ }
+}

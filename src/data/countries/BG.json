@@ -1,0 +1,114 @@
+{
+ "iso": "BG",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2019,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Bulgaria",
+  "updated": "2026-12-21",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "No deje de consultar las actualizaciones de las recomendaciones de viaje a Bulgaria publicadas en la página web oficial de la Embajada de España, así como sus perfiles en Facebook y Twitter."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Antes de viajar, consulte la página web del Ministerio de Sanidad, Consumo y Bienestar Social y la de la Organización Mundial de la Salud (OMS)."
+   },
+   {
+    "kind": "text",
+    "text": "Por lo general, el país cuenta con profesionales altamente cualificados, aunque las infraestructuras e instalaciones del sistema sanitario público son inferiores a los estándares españoles. Se pueden encontrar con facilidad todo tipo de medicinas y material médico."
+   },
+   {
+    "kind": "text",
+    "text": "Para acceder al sistema de salud en Bulgaria, el ciudadano español deberá estar en posesión de la tarjeta sanitaria europea, que le permitirá acceder a la asistencia médica en las mismas condiciones que los ciudadanos búlgaros."
+   },
+   {
+    "kind": "text",
+    "text": "Sin embargo, debe tenerse en cuenta que hay ciertos centros médicos, en su mayoría de carácter privado, que no pertenecen a la Caja Sanitaria búlgara, que podrían cobrar por la prestación de sus servicios. Por ello, se aconseja acudir a centros de salud públicos y consultar de antemano sobre la validez de la tarjeta sanitaria europea."
+   },
+   {
+    "kind": "text",
+    "text": "Si no dispone de la tarjeta mencionada, deberá abonar los gastos derivados de las consultas médicas, medicamentos, o gastos hospitalarios de los que haga uso. Existen asimismo numerosos hospitales y clínicas privadas, en los que se admite el pago mediante tarjeta de crédito."
+   },
+   {
+    "kind": "text",
+    "text": "Es aconsejable la contratación de una póliza de seguro médico de viaje con la que poder acceder a clínicas privadas y cubrir una eventual repatriación."
+   },
+   {
+    "kind": "text",
+    "text": "Se puede consultar más información en el siguiente enlace: tarjeta sanitaria europea."
+   },
+   {
+    "kind": "text",
+    "text": "Si no dispone de la tarjeta sanitaria europea, puede solicitar un certificado provisional sustitutorio. Puede consultar los requisitos para este trámite en el siguiente enlace."
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono de emergencia: 112, atienden en inglés, español, alemán, francés, búlgaro y otros idiomas de países vecinos."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Obligatorias: Ninguna"
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: Ninguna."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la página web del Ministerio de Sanidad, Consumo y Bienestar Social."
+   }
+  ]
+ }
+}

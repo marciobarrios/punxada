@@ -1,0 +1,103 @@
+{
+ "iso": "CA",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Canad%C3%A1",
+  "updated": "2026-11-26",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "A partir del 1 de octubre de 2022, el Gobierno canadiense eliminó todos los requisitos, restricciones y medidas sanitarias establecidos en los puestos fronterizos sobre control y entrada de viajeros con ocasión de la pandemia Covid-19."
+   },
+   {
+    "kind": "text",
+    "text": "En general, las condiciones sanitarias son buenas. El sistema hospitalario canadiense es fundamentalmente público. Hay que tener en cuenta que en el caso de urgencias hospitalarias, pueden darse esperas de hasta 6-7 horas."
+   },
+   {
+    "kind": "text",
+    "text": "En época veraniega pueden darse en algunas zonas del sur del país, limítrofes o cercanas con los EEUU, casos de fiebre producida por el mosquito del Nilo."
+   },
+   {
+    "kind": "text",
+    "text": "Para información sobre temas de salud pública, puede consultar la página web de la Agencia canadiense de Salud Pública."
+   },
+   {
+    "kind": "text",
+    "text": "Igualmente se recomienda consultar la página web de Sanidad Exterior del Ministerio de Sanidad español o la ficha país de Canadá disponible en la página web de la Organización Mundial de la Salud."
+   },
+   {
+    "kind": "heading",
+    "text": "Seguro Médico"
+   },
+   {
+    "kind": "text",
+    "text": "Es fundamental ser titular de un seguro médico que cubra gastos lo más cuantiosos que sea posible (asistencia sanitaria, accidentes, repatriación), pues la asistencia sanitaria a no residentes no es gratuita, ni siquiera en casos de gran urgencia, sino que por el contrario puede llegar a ser realmente muy cara."
+   },
+   {
+    "kind": "text",
+    "text": "Así mismo, el acceso a la asistencia sanitaria para aquellos ciudadanos que emigran a Canadá como residentes no es inmediata, y dependiendo de la provincia, existe un periodo de carencia, generalmente de tres meses desde que se solicita la cobertura sanitaria, durante el cual los ciudadanos no tienen derecho a la prestación sanitaria de carácter público. Por ello, se recomienda contratar un seguro privado que cubra gastos (asistencia sanitaria, accidentes, repatriación) durante este periodo de carencia."
+   },
+   {
+    "kind": "text",
+    "text": "No existe convenio bilateral España-Canadá en materia de asistencia sanitaria."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "Obligatorias: En principio, no es necesaria ninguna vacuna para entrar en Canadá. No obstante, con carácter previo al viaje, se aconseja consultar la página web del Ministerio Canadiense de Sanidad (Health Canada)."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: Las Autoridades Sanitarias canadienses recomiendan, entre otras, la vacuna contra la gripe. Para más información, consulte la siguiente página web."
+   }
+  ],
+  "entry": []
+ }
+}

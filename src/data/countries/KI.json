@@ -1,0 +1,142 @@
+{
+ "iso": "KI",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2019,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Kiribati",
+  "updated": "2026-11-27",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Puede también contactar con la Embajada de España en Wellington a través del correo electrónico emb.wellington@maec.es o, en caso de necesitar respuesta urgente, a través del teléfono de emergencia (+6421836725)."
+   },
+   {
+    "kind": "heading",
+    "text": "Otra información importante"
+   },
+   {
+    "kind": "text",
+    "text": "Al igual que en otros muchos países de la zona, las autoridades tienen una política muy estricta sobre importación de plantas, frutas, verduras o vegetales, así como tierra, animales o productos animales. Por ello se recomienda prestar especial atención a las instrucciones e indicaciones de los servicios de aduanas para evitar inconvenientes."
+   },
+   {
+    "kind": "text",
+    "text": "Es conveniente contratar un seguro médico, cuya cobertura sea lo más amplia posible e incluya la repatriación en caso de accidente, enfermedad o deceso. La distancia con España hace que el tipo de emergencias sea potencialmente mayor y más grave."
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias no son equiparables a las españolas, por lo que, en casos de gravedad, es necesario el traslado a otros países, como Australia o Nueva Zelanda, para recibir tratamiento."
+   },
+   {
+    "kind": "text",
+    "text": "Las conexiones aéreas internacionales son limitadas y cualquier incidencia meteorológica o técnica puede provocar retrasos o cancelaciones prolongadas."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Riesgos sanitarios: Aunque no hay ninguna vacuna obligatoria, se recomienda la de la Hepatitis A y Tifus, para prevenir contraerlas en caso de ingesta de alimentos o bebidas contaminados, y la de la Hepatitis B."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "No existen cámaras de descompresión para problemas derivados de la práctica del submarinismo. En casos graves, debe procederse a la evacuación a Nueva Zelanda o Australia."
+   },
+   {
+    "kind": "text",
+    "text": "No hay casos recientes de malaria, pero deben tomarse precauciones con posibles brotes estacionales del dengue (enfermedad viral grave trasmitida por la picadura de mosquitos infectados) en Kiribati."
+   },
+   {
+    "kind": "text",
+    "text": "Los mosquitos también pueden transmitir chikungunya y zika. Se ha comprobado que el virus de zika acarrea malformaciones cerebrales en los fetos durante el período de gestación, por lo que se recomienda a mujeres embarazadas consultar con su médico antes de decidir si visitar las islas."
+   },
+   {
+    "kind": "text",
+    "text": "Evite comer marisco local o pesca de la laguna de Tarawa, ya que está contaminada. Por ese motivo, pregunte siempre antes de entrar al agua, especialmente al sur de Tarawa, y también en otras islas. Aunque las aguas parezcan limpias podrían estar contaminadas. Conviene desinfectar y tratar hasta las pequeñas heridas o picaduras de insectos, ya que pueden infectarse fácilmente."
+   },
+   {
+    "kind": "text",
+    "text": "Ha habido noticias de mordeduras de perros callejeros a turistas."
+   },
+   {
+    "kind": "text",
+    "text": "Finalmente, se recomienda hervir el agua antes de beber o beber solamente agua embotellada. También se deberá evitar hielo en las bebidas y comer verduras o alimentos sin cocinar. Visitar inmediatamente al médico en caso de fiebre o diarrea."
+   },
+   {
+    "kind": "text",
+    "text": "Seguro de viaje: se recomienda un seguro médico de amplia cobertura que incluya el traslado en avión sanitario."
+   },
+   {
+    "kind": "text",
+    "text": "Calidad de la atención médica: Las condiciones sanitarias no son equiparables a las españolas por lo que en algunos casos de gravedad es necesario el traslado a otros países como Australia o Nueva Zelanda, para recibir tratamiento."
+   },
+   {
+    "kind": "text",
+    "text": "Principales hospitales: Hay cuatro hospitales públicos en el país. El principal es el Hospital Central de Tarawa (Tungaru Central Hospital) Teléfono: (686) 28100. Los restantes son: Kiritimati Hospital (Xmas Hospital), Southern Kiribati Hospital (SKH) también llamado Kieia Ataei Hospital y un pequeño hospital, el Betio. El hospital de Tarawa tiene instalaciones modestas y servicios limitados. Además de los hospitales, hay otros puestos sanitarios, en general atendidos por enfermeros. Se recomienda llevar las medicinas de uso habitual, pues muchos medicamentos no están disponibles en el país."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere prestar especial atención a las recomendaciones de Sanidad Exterior."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "No se exige ninguna vacuna obligatoria para viajar al país. Se recomienda vacunación de Hepatitis A y B."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ]
+ }
+}

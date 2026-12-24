@@ -1,0 +1,193 @@
+{
+ "iso": "IE",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Irlanda",
+  "updated": "2026-06-10",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "No hay restricciones específicas de seguridad para viajar a Irlanda. Se recomienda precaución en las zonas turísticas más transitadas por la presencia de carteristas. Debido a la limitación de la oferta y los precios elevados en el sector del alquiler de viviendas, sobre todo en las grandes ciudades, no son infrecuentes las estafas -fundamentalmente vía Internet-."
+   },
+   {
+    "kind": "text",
+    "text": "En la actualidad el Gobierno de Irlanda no aplica controles sanitarios a los viajeros internacionales."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se recomienda viajar a Irlanda provisto de la Tarjeta Sanitaria Europea (TSE) y de un seguro médico amplio, que incluya la cobertura de los gastos de repatriación en caso de accidente grave y fallecimiento, sobre todo si uno planea practicar en Irlanda deportes u otras actividades de riesgo."
+   },
+   {
+    "kind": "text",
+    "text": "Con la TSE, tanto si trabaja y cotiza en España como si es dependiente de la tarjeta sanitaria de otra persona beneficiaria, el español tiene derecho a recibir asistencia sanitaria en Irlanda en los mismos términos que los irlandeses y durante un periodo de hasta 90 días. Puede obtener más información cómo solicitar y obtener la TSE en la página web de la Embajada."
+   },
+   {
+    "kind": "text",
+    "text": "Con carácter general, los servicios sanitarios irlandeses públicos presentan un grave problema de saturación. De resultas de ello, el español provisto de su TSE se puede ver a todos los efectos prácticos privado de la necesaria atención médica."
+   },
+   {
+    "kind": "text",
+    "text": "El español que presente la TSE o haya sido derivado por un médico de cabecera (GP) puede acceder al servicio de urgencias sin coste. En caso de acudir directamente a un servicio de urgencias sin derivación médica y sin disponer de la TSE, se aplica una tasa de 100 euros por la atención recibida."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda solicitar y conservar la factura del servicio recibido."
+   },
+   {
+    "kind": "text",
+    "text": "La mayoría de los fármacos no pueden adquirirse sin receta médica. Los antibióticos se recetan de manera restrictiva. Predominan los fármacos genéricos. Existen escasas farmacias abiertas 24 horas al día. Los medicamentos son más caros que en España."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Puede encontrar información en español sobre el sistema público de atención sanitaria en Irlanda en el siguiente enlace."
+   },
+   {
+    "kind": "text",
+    "text": "Figura a continuación una relación de los principales hospitales en Dublín, Cork y Galway."
+   },
+   {
+    "kind": "text",
+    "text": "Dublín"
+   },
+   {
+    "kind": "item",
+    "text": "Beaumont Hospital (Beaumont Road, Dublin 9)"
+   },
+   {
+    "kind": "item",
+    "text": "Blackrock Clinic (Rock Road, Blackrock, Co. Dublin)"
+   },
+   {
+    "kind": "item",
+    "text": "Central Mental Hospital (Portrane, Donabate, Co. Dublin )"
+   },
+   {
+    "kind": "item",
+    "text": "Coombe Women Hospital (Cork St, Phoenix Park, Dublin)"
+   },
+   {
+    "kind": "item",
+    "text": "Connolly Hospital Blanchardstown (Mill Rd, Abbotstown, Dublin 15)"
+   },
+   {
+    "kind": "item",
+    "text": "The Mater Misericordiae Hospital (Eccles St, Dublin 7)"
+   },
+   {
+    "kind": "item",
+    "text": "Rotunda Hospital (Parnell Square E, Rotunda, Dublin 1)"
+   },
+   {
+    "kind": "item",
+    "text": "St. James´s Hospital (James St, Phoenix Park, Dublin 8)"
+   },
+   {
+    "kind": "item",
+    "text": "Saint John of God Hospital (Stillorgan Rd, Blackrock, Dublin)"
+   },
+   {
+    "kind": "item",
+    "text": "St. Michael´s Hospital (George's Street Lower, Dún Laoghaire, Dublin)"
+   },
+   {
+    "kind": "item",
+    "text": "St. Vincent´s University Hospital (Elm Park, Dublin 4)"
+   },
+   {
+    "kind": "item",
+    "text": "Hanover Medical Centre (5 Lazer Lane, Dublin 2)"
+   },
+   {
+    "kind": "text",
+    "text": "Cork"
+   },
+   {
+    "kind": "item",
+    "text": "Cork University Hospital (Wilton, Cork)"
+   },
+   {
+    "kind": "item",
+    "text": "Mercy Hospital (Granville Place, Cork)"
+   },
+   {
+    "kind": "item",
+    "text": "South Infirmary Victoria Hospital (Old Blackrock Road, Cork)"
+   },
+   {
+    "kind": "text",
+    "text": "Galway"
+   },
+   {
+    "kind": "item",
+    "text": "University College Hospital (Newcastle Rd, Galway)"
+   },
+   {
+    "kind": "item",
+    "text": "Merlin Park Regional Hospital (Old Dublin Rd, Galway)"
+   },
+   {
+    "kind": "item",
+    "text": "Bon Secours Hospital (Renmore Road, Renmore, Galway)"
+   },
+   {
+    "kind": "item",
+    "text": "Galway Clinic (Doughiska, Co. Galway)"
+   },
+   {
+    "kind": "item",
+    "text": "Portiuncula University Hospital (Dunlo, Ballinasloe, Co. Galway)"
+   }
+  ],
+  "entry": []
+ }
+}

@@ -1,0 +1,217 @@
+{
+ "iso": "SZ",
+ "malaria": {
+  "year": 2018,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in all low veld areas (mainly Big Bend, Mhlume, Simunye and Tshaneni). Risk is highest from November through May. WHO recommended prevention in risk areas: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": 0,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2018,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over arriving from countries with risk of yellow fever transmission, and for travellers having transited through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/eswatini",
+  "areas": [
+   "Eastern areas bordering Mozambique and South Africa, including the entire region of Lubombo and the eastern half of Hhohho, Manzini, and Shiselweni Regions"
+  ],
+  "prophylaxis": [
+   "Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "cholera",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta indicada en viajeros con alto riesgo, sanitarios y personal de ayuda humanitaria y en estrecho contacto con la población."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Esuatini",
+  "updated": "2026-12-14",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda viajar con precaución por el país y seguir con atención las noticias de los medios locales. Se debe estar igualmente atento a las informaciones de las autoridades locales y de la Embajada de España en Maputo (Mozambique)."
+   },
+   {
+    "kind": "text",
+    "text": "En Esuatini se pueden producir ocasionalmente protestas públicas, manifestaciones y huelgas, principalmente en respuesta a cuestiones políticas o económicas. En ese caso, se recomienda evitar todas las protestas y marchas; estar atento a su entorno, especialmente después del anochecer; seguir los medios de comunicación locales y mantenerse al día de los acontecimientos."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "Calidad de la atención médico-sanitaria y hospitales"
+   },
+   {
+    "kind": "text",
+    "text": "La asistencia médica en Esuatini es limitada, sobre todo en las zonas rurales. Algunas clínicas privadas cuentan con personal médico cualificado y equipamientos razonables y suele haber disponibilidad de medicamentos. Para asistencias médicas de carácter menor, se puede acudir a:"
+   },
+   {
+    "kind": "text",
+    "text": "• Mbabane Clinic (en Mbabane):"
+   },
+   {
+    "kind": "text",
+    "text": "Telephone: (+268) 2404 2423/4/5"
+   },
+   {
+    "kind": "text",
+    "text": "Fax: +268 2404 5895."
+   },
+   {
+    "kind": "text",
+    "text": "Email: info@theclinicgroup.com"
+   },
+   {
+    "kind": "text",
+    "text": "Mkhonubovu Street, Checkers Area"
+   },
+   {
+    "kind": "text",
+    "text": "PO Box 3, Mbabane, Eswatini"
+   },
+   {
+    "kind": "text",
+    "text": "• Manzini (en Manzini)"
+   },
+   {
+    "kind": "text",
+    "text": "Telephone: +268 2505 7430"
+   },
+   {
+    "kind": "text",
+    "text": "Fax: +268 2505 7439"
+   },
+   {
+    "kind": "text",
+    "text": "Email: info@theclinicgroup.com"
+   },
+   {
+    "kind": "text",
+    "text": "Lugagageni Street (Old Siteki Road)"
+   },
+   {
+    "kind": "text",
+    "text": "PO Box 1658, Manzini, Eswatini"
+   },
+   {
+    "kind": "text",
+    "text": "• The Matsapha.Health Care Center (en Manzini)"
+   },
+   {
+    "kind": "text",
+    "text": "Telephone: +268 2518 4110"
+   },
+   {
+    "kind": "text",
+    "text": "Fax: +268 2518 4713"
+   },
+   {
+    "kind": "text",
+    "text": "Email: info@theclinicgroup.com"
+   },
+   {
+    "kind": "text",
+    "text": "Farm 34 Plot 43, Matsapha Crescent, Matsapha PO Box 1075, Manzini, Eswatini"
+   },
+   {
+    "kind": "text",
+    "text": "En casos más graves se recomienda la evacuación a Sudáfrica."
+   },
+   {
+    "kind": "heading",
+    "text": "Seguro médico"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda encarecidamente viajar provisto de un seguro médico internacional lo más amplio posible que cubra cualquier contingencia en el extranjero, incluida la evacuación. Los costes médicos pueden llegar a ser muy elevados."
+   },
+   {
+    "kind": "heading",
+    "text": "Riesgos sanitarios"
+   },
+   {
+    "kind": "text",
+    "text": "Hay brotes esporádicos de meningitis y cólera (especialmente en época de lluvias si se han producido inundaciones). La malaria es endémica en todo el país. Existen casos de tuberculosis. Hay una gran incidencia de SIDA."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "Obligatorias: Ninguna"
+   },
+   {
+    "kind": "text",
+    "text": "En relación con la fiebre amarilla se exige certificado de vacunación a los viajeros procedentes de países con riesgo de transmisión de la fiebre amarilla --aunque se trate de personas que sólo hayan realizado un transbordo aeroportuario en las capitales de los países de riesgo. Por ello, se recomienda consultar con anterioridad a la compañía aérea sobre el itinerario del viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: Si piensa viajar por el África Austral o ante la posibilidad de hacerlo es recomendable contar con un certificado de vacunación conveniente actualizado."
+   },
+   {
+    "kind": "text",
+    "text": "Paludismo (Malaria): Existe riesgo de paludismo durante todo el año y, en especial, en zonas de las mesetas esteparias de baja altitud --Big Bend, Mhlume, Simunye y Tsaheni."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda extremar las precauciones en el consumo de agua potable y de alimentos frescos para evitar enfermedades de origen hídrico (bacterias, como la fiebre tifoidea o el cólera; o parásitos)."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web"
+   }
+  ],
+  "entry": []
+ }
+}

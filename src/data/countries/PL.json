@@ -1,0 +1,154 @@
+{
+ "iso": "PL",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "tickEncephalitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda la vacunación de encefalitis por garrapatas en algunas zonas rurales del país, si van a visitar o trabajar en zonas boscosas, campos o pastos, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Polonia",
+  "updated": "2026-11-10",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "item",
+    "text": "Teléfonos Embajada de España en Polonia:"
+   },
+   {
+    "kind": "item",
+    "text": "Centralita. +48 22 583 40 00."
+   },
+   {
+    "kind": "item",
+    "text": "Emergencia consular: +48 605 075 475"
+   },
+   {
+    "kind": "text",
+    "text": "La situación en Ucrania, país fronterizo de Polonia, está siendo seguida muy de cerca por esta Embajada. La situación en Polonia es de completa normalidad, con un funcionamiento regular de todos los servicios públicos, incluidos los de comunicaciones y transporte internacional, así como los que presta esta Embajada."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda que se tengan muy presentes las circunstancias de seguridad en la región y, en cualquier caso, que se esté atento a la página web de esta Embajada, a estas recomendaciones de viaje a Polonia y a la información que se vaya difundiendo a través de redes sociales."
+   },
+   {
+    "kind": "heading",
+    "text": "Restricciones en vigor:"
+   },
+   {
+    "kind": "text",
+    "text": "Manténganse al tanto de novedades en nuestras redes sociales: X"
+   }
+  ],
+  "health": [
+   {
+    "kind": "item",
+    "text": "Listado de hospitales públicos polacos por provincias"
+   },
+   {
+    "kind": "item",
+    "text": "Listado de laboratorios en Polonia donde poder realizar pruebas relativas al coronavirus"
+   },
+   {
+    "kind": "item",
+    "text": "Listado orientativo de algunos centros médicos privados conocidos en Polonia con atención en inglés:"
+   },
+   {
+    "kind": "item",
+    "text": "Enelmed"
+   },
+   {
+    "kind": "item",
+    "text": "Medicover"
+   },
+   {
+    "kind": "item",
+    "text": "Luxmed"
+   },
+   {
+    "kind": "heading",
+    "text": "Tarjeta Sanitaria Europea (TSE)"
+   },
+   {
+    "kind": "text",
+    "text": "Si es Ud. ciudadano de la UE y tiene la Tarjeta Sanitaria Europea (TSE) puede obtener atención médica pública gratuita en Polonia. Esto incluye el acceso a la atención primaria de salud, atención especializada para pacientes ambulatorios, tratamiento hospitalario, tratamiento dental y transporte en ambulancia, siempre y cuando sean imprescindibles desde un punto de vista médico y ofrecidos por los proveedores de asistencia sanitaria que han firmado acuerdos para la prestación de tales servicios con el Fondo Nacional de Salud (NFZ). Los tratamientos en caso de emergencia son generalmente gratuitos."
+   },
+   {
+    "kind": "text",
+    "text": "La TSE no es válida si el motivo del desplazamiento a otro Estado es recibir un tratamiento médico específico; tampoco es el documento adecuado si trasladas tu residencia habitual a otro país. En este caso deberás empadronarte y solicitar ante las autoridades sanitarias polacas la inclusión en el sistema sanitario."
+   },
+   {
+    "kind": "text",
+    "text": "Puede encontrar la información relativa a la TSE en los siguientes enlaces:"
+   },
+   {
+    "kind": "item",
+    "text": "Seguridad social-TSE"
+   },
+   {
+    "kind": "item",
+    "text": "enlace"
+   },
+   {
+    "kind": "text",
+    "text": "Polonia reconoce la TSE en su territorio y el derecho de los ciudadanos comunitarios no residentes a ser atendidos en igualdad de condiciones que sus nacionales (en los términos y condiciones garantizados por la normativa de la TSE) e informa a sus ciudadanos de su existencia y de la manera de obtenerla en caso. Más información en el siguiente enlace."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Ninguna"
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: VACUNACIÓN CONTRA MENINGITIS PRODUCIDA POR GARRAPATAS. Aunque no hay riesgo evidente, se sugiere a los viajeros que se vacunen contra la meningitis que transmite la garrapata de algunos de los bosques y campos de Polonia, especialmente en el caso de que se hagan frecuentes salidas al campo."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ]
+ }
+}

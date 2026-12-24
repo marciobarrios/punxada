@@ -1,0 +1,196 @@
+{
+ "iso": "TH",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "Malaria risk exists throughout the year in rural (especially forested and hilly) areas of the country, mainly toward the international borders, including the southernmost provinces. There is no risk in cities (e.g. Bangkok, Chiang Mai and Pattaya), urban areas, Samui Island, and the main tourist resorts of Phuket Island. However, there is a risk in some other areas and islands. P. falciparum resistance to mefloquine and to quinine has been reported from areas near the borders with Cambodia and Myanmar. Artemisinin resistance has been reported near the border with Cambodia. P. vivax resistance to chloroquine has been reported. Human P. knowlesi infection has been reported. WHO recommended prevention in risk areas: A; in areas near Cambodia and Myanmar borders: C",
+  "level": "medication",
+  "types": [
+   "A",
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "japaneseEncephalitis",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda la vacunación de encefalitis japonesa en algunas zonas rurales del país, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  },
+  {
+   "id": "flu",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se aconseja la vacunación frente a la gripe."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Tailandia",
+  "updated": "2026-09-03",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "Debido a las tensiones fronterizas intermitentes entre Tailandia y Camboya, y a los enfrentamientos que han tenido lugar en determinadas zonas limítrofes del país, se recomienda evitar todo desplazamiento a dichas zonas fronterizas, incluyendo pasos terrestres, que permanecen cerrados. También se recomienda mantenerse informado acerca de la evolución de la situación y atento a las indicaciones de las autoridades locales."
+   },
+   {
+    "kind": "text",
+    "text": "Algunas zonas de provincias limítrofes podrían verse puntualmente afectadas por restricciones horarias en los desplazamientos y en el funcionamiento de medios de transporte."
+   },
+   {
+    "kind": "text",
+    "text": "Para mantenerse informado acerca de dichas restricciones, así como de la evolución de este escenario, se recomienda consultar este enlace."
+   },
+   {
+    "kind": "heading",
+    "text": "NUEVO RÉGIMEN DE EXENCIÓN DE VISADO PARA ESTANCIAS TURÍSTICAS:"
+   },
+   {
+    "kind": "text",
+    "text": "El 15 de septiembre de 2026 entra en vigor la reforma legal que regula un nuevo régimen de exención de visado para estancias turísticas en Tailandia de ciudadanos extranjeros."
+   },
+   {
+    "kind": "text",
+    "text": "A partir de esa fecha, los titulares de pasaporte español que viajen a Tailandia por motivos turísticos podrán hacerlo sin visado, pero su estancia en el país estará limitada a 30 días (en lugar de los 60 días vigentes antes de la reforma)."
+   },
+   {
+    "kind": "text",
+    "text": "Una vez en Tailandia, podrán solicitar una extensión de otros 30 días adicionales en las oficinas de inmigración. Dicha extensión estará sujeta a la decisión de las autoridades migratorias competentes."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Tarjera Digital de llegada a Tailandia (Thailand Digital Arrival Card - TDAC)"
+   },
+   {
+    "kind": "text",
+    "text": "Todos los ciudadanos extranjeros (no tailandeses) que entren a Tailandia por vía área, marítima o terrestre, deberán cumplimentar – tres días antes de su llegada - la “Tarjeta digital de llegada a Tailandia\" (TDAC), a través del siguiente enlace."
+   },
+   {
+    "kind": "text",
+    "text": "Este requisito es aplicable a todos los ciudadanos extranjeros que viajen a Tailandia, tanto por turismo, como por negocios o por residencia."
+   },
+   {
+    "kind": "text",
+    "text": "Puede encontrar más información sobre la TDAC en los siguientes enlaces:"
+   },
+   {
+    "kind": "text",
+    "text": "https://www.turismotailandes.com/actualizacion-importante-para-los-viajeros-a-tailandia/"
+   },
+   {
+    "kind": "text",
+    "text": "https://www.tatnews.org/2025/04/thailand-digital-arrival-card-system-set-to-launch-on-1-may-2025/"
+   },
+   {
+    "kind": "text",
+    "text": "En caso de que se produzca un episodio de actividad sísmica se recomienda seguir las informaciones publicadas por fuentes oficiales (@DDPMNews, @TATnews_Org, @PRDThailand) y permanecer atento a las consignas de las autoridades locales."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda encarecidamente, en cualquier caso, viajar a Tailandia con un seguro médico cuya cobertura sea lo más amplia posible."
+   },
+   {
+    "kind": "text",
+    "text": "Es asimismo muy importante cumplir con los requisitos de pasaporte y visado que se indican en el epígrafe siguiente 'Documentación y visados."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "En general, los hospitales privados, particularmente en Bangkok, son de alto nivel y con un personal competente. Debe tenerse en cuenta que sus tarifas son elevadas y que, aunque traten a turistas en caso de emergencia, luego exigirán el cobro de sus servicios. Además, no tienen obligación de atender a un extranjero si no está debidamente cubierto por un seguro. Por ello, se recomienda encarecidamente viajar por Tailandia con un seguro médico cuya cobertura sea lo más amplia posible."
+   },
+   {
+    "kind": "text",
+    "text": "Hay una alta prevalencia de dengue, especialmente en la época de lluvias, entre mayo y noviembre. Los síntomas del dengue son similares a los de la gripe (fiebre, dolor muscular, náuseas y escalofríos). En caso de fiebre, se debe acudir inmediatamente al médico y no automedicarse, ya que tomar aspirina (ácido acetilsalicílico) puede ser peligroso. Aunque el dengue se cura con reposo, en ciertas variantes puede ser mortal. Se aconseja evitar las picaduras de mosquitos, causantes de la transmisión de la enfermedad, utilizando repelentes especiales para zonas tropicales y otras medidas de autoprotección (mosquiteras)."
+   },
+   {
+    "kind": "text",
+    "text": "El uso de repelentes y evitar la exposición a la picadura de mosquitos también reduce el riesgo de contraer malaria y zika, que también están presentes en Tailandia, sobre todo en las zonas rurales y tropicales, aunque el riesgo de infección no es alto. Los síntomas del zika son similares a los del dengue, pero con graves consecuencia en los fetos cuando el contagio se produce en mujeres embarazadas. Por ello, se recomienda a las mujeres en estado de gestación mantenerse informadas sobre la evolución del zika en el país y, en todo caso, consultar con su médico habitual antes de viajar a Tailandia."
+   },
+   {
+    "kind": "text",
+    "text": "Hay una alta incidencia de enfermedades de transmisión sexual de toda clase, incluido el VIH/SIDA."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda beber agua embotellada o previamente filtrada o tratada. Se aconseja comer verduras y frutas previamente lavadas con agua y algún desinfectante y/o peladas."
+   },
+   {
+    "kind": "text",
+    "text": "El calor, especialmente en las regiones del interior, puede provocar deshidratación. Manténgase siempre hidratado y protegido del sol."
+   },
+   {
+    "kind": "text",
+    "text": "Entre los meses de enero y marzo la contaminación del aire empeora sustancialmente en el país y alcanza niveles muy elevados que resultan perjudiciales para la salud (especialmente en Bangkok y en Chiang Mai). Se recomienda mantenerse informado acerca de los niveles de polución del aire y, en el caso de que ésta sea elevada, seguir las recomendaciones de las autoridades locales en lo que se refiere a la exposición prolongada y/o la práctica de deporte al aire libre, así como al uso de máscaras y de purificadores de aire, entre otros."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de viajar a Tailandia, se recomienda consultar la página web del Ministerio de Sanidad, Servicios Sociales e Igualdad y la de la Organización Mundial de la Salud."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Fiebre amarilla para aquellas personas procedentes de áreas afectadas por esta enfermedad. Compruebe en este enlace la lista de países a los que aplica este requisito."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Hepatitis A y B, rabia, encefalitis japonesa, tétanos y BCG (tuberculosis)."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, puede consultar la siguiente página web."
+   }
+  ]
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "iso": "DK",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Dinamarca",
+  "updated": "2026-05-18",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A DINAMARCA. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Desde el 18 de junio de 2024 el Gobierno danés recomienda a la población el mantener un stock de suministros de tres días para casos de emergencia nacional. La Agencia danesa de gestión de emergencias (Danish Emergency Management Agency - DEMA) actualiza regularmente las informaciones sobre esta y otras cuestiones de gestión de emergencias en su página web, cuya lectura se recomienda."
+   },
+   {
+    "kind": "text",
+    "text": "Debido a los acontecimientos relacionados con la quema de libros sagrados delante de distintas Embajadas en Copenhague, se alerta del riesgo existente de atentados terroristas indiscriminados en territorio danés. Se recomienda por tanto evitar aglomeraciones y extremar la precaución ante esta eventualidad."
+   },
+   {
+    "kind": "text",
+    "text": "Para viajar a Dinamarca los ciudadanos españoles deberán estar provistos de DNI o pasaporte en vigor. Para entrar en Groenlandia y las Islas Feroe es necesario pasaporte en vigor."
+   },
+   {
+    "kind": "text",
+    "text": "Dinamarca es un país seguro y con un alto estándar sanitario. Consulte asimismo los apartados sobre seguridad y sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "Para aquellas personas que vayan a practicar deportes o actividades de riesgo, también en zonas árticas, se recomienda verificar la cobertura del seguro de viaje ante eventualidades que pudieran acaecer durante su ejercicio."
+   },
+   {
+    "kind": "text",
+    "text": "En verano, si viaja en avión, es recomendable que esté en el aeropuerto con al menos dos horas de antelación ante la previsión de colas y aglomeraciones. Es necesario que los pasajeros cuenten con un pasaporte en vigor en caso de que deseen proseguir su viaje a un país no comunitario. Dicho pasaporte no podrá ser expedido por la Embajada de España en Copenhague."
+   },
+   {
+    "kind": "text",
+    "text": "En otoño e invierno se recomienda verificar la predicción meteorológica antes de iniciar desplazamientos por carretera o mar debido a las posibles alertas de fuertes tormentas que pueden afectar a los medios de transporte entre islas y a infraestructuras como el puente del Gran Belt (Storebæltsforbindelsen), que conecta las islas danesas de Selandia y Fionia, y el puente de Oresund (Øresundsbroen) que une Dinamarca y Suecia."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias del país son buenas."
+   },
+   {
+    "kind": "text",
+    "text": "La atención médica en Dinamarca es de calidad y comparable a la atención médica de los países de Europa Occidental. Los hospitales están bien equipados, y los médicos y dentistas hablan inglés. En ocasiones, y dependiendo de las circunstancias, algunos hospitales incluso proporcionan un traductor al español si se considera necesario."
+   },
+   {
+    "kind": "text",
+    "text": "Para recibir tratamiento médico en el Servicio Nacional de Salud danés, los ciudadanos comunitarios que no residan permanentemente en Dinamarca (turistas) deben presentar siempre la Tarjeta Sanitaria Europea (TSE), conocida en Dinamarca como “tarjeta azul” (“blå kort”, en danés). En caso de no contar con dicha tarjeta, sólo podrá accederse a los servicios de urgencias de los hospitales, y si el centro médico considerase que la emergencia es resultado de una enfermedad previa, la persona que se encuentra como turista en el país puede verse obligada a pagar por los servicios recibidos."
+   },
+   {
+    "kind": "text",
+    "text": "La mayoría de los medicamentos está disponible en el mercado local, pero para la adquisición de la mayoría se requiere imprescindiblemente una receta de un médico danés. Los precios son generalmente más elevados que en España. Las personas que viajen a Dinamarca como turistas y que requieran de una medicación específica deben traer consigo las dosis necesarias en su envase original y con una copia de la receta médica española. No se pueden enviar medicinas por correo siendo confiscadas en dicho caso por las autoridades danesas."
+   },
+   {
+    "kind": "text",
+    "text": "Servicio de urgencias en hospitales públicos:"
+   },
+   {
+    "kind": "text",
+    "text": "Para situaciones de extrema emergencia (“emergencias de vida o muerte”) de toda naturaleza (incluidos accidentes y emergencias sanitarias) está disponible 24 horas al día el teléfono 112."
+   },
+   {
+    "kind": "text",
+    "text": "En el apartado \"Direcciones y Teléfonos de interés\" podrá encontrar un listado no exhaustivo de centros médicos y farmacias de guardia."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web"
+   }
+  ],
+  "entry": []
+ }
+}

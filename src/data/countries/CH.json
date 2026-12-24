@@ -1,0 +1,400 @@
+{
+ "iso": "CH",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Suiza",
+  "updated": "2025-09-10",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de estas recomendaciones de viaje, especialmente las indicaciones relativas a condiciones de Seguridad y Sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "Se aconseja inscribirse en el Consulado General correspondiente como no residente si la estancia es superior a 30 días, avisando del regreso a España por correo o personalmente."
+   },
+   {
+    "kind": "heading",
+    "text": "Condiciones generales de entrada"
+   },
+   {
+    "kind": "text",
+    "text": "En el caso de ciudadanos españoles y ciudadanos de otros países de la Unión Europea (UE), de manera general sólo se requiere presentación de DNI o pasaporte para estancias hasta 90 días. Las condiciones generales de entrada para ciudadanos UE pueden consultarse en el siguiente enlace."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "Asistencia sanitaria y seguros"
+   },
+   {
+    "kind": "text",
+    "text": "La atención sanitaria es buena. Los turistas titulares del derecho a asistencia sanitaria y beneficiarios a su cargo que cumplan los requisitos exigidos por la legislación española deberán, antes de desplazarse a Suiza, obtener la correspondiente Tarjeta Sanitaria Europea (TSE)."
+   },
+   {
+    "kind": "text",
+    "text": "Esta tarjeta es individual y certifica el derecho de su titular a recibir las prestaciones sanitarias que sean necesarias desde un punto de vista médico, durante su estancia temporal en Suiza y el Principado de Liechtenstein, teniendo en cuenta la naturaleza de las prestaciones y la duración prevista de la estancia."
+   },
+   {
+    "kind": "text",
+    "text": "El período de validez de la Tarjeta Sanitaria Europea es de dos años y consta en la misma su fecha de caducidad."
+   },
+   {
+    "kind": "text",
+    "text": "La asistencia sanitaria se recibirá en igualdad de condiciones con los asegurados del país al que se desplaza. En algunos casos, se deberá asumir una cantidad fija o un porcentaje de los gastos derivados de la asistencia sanitaria, al igual que los nacionales del Estado al que se desplaza. Estos importes no son reintegrables."
+   },
+   {
+    "kind": "text",
+    "text": "Se recuerda que la Tarjeta Sanitaria Europea no es válida si el motivo por el que el turista se desplaza a Suiza es recibir un tratamiento médico específico."
+   },
+   {
+    "kind": "text",
+    "text": "La TSE puede solicitarse por internet, a través de la Sede Electrónica de la Seguridad Social o, cuando sea necesario aportar la documentación que acredite el derecho a exportar las prestaciones sanitarias, dirigiéndose a los Centros de Atención e información de la Seguridad Social (CAISS), solicitando cita previa al CAISS elegido o en las Direcciones Provinciales o Locales del Instituto Social de la Marina (ISM)."
+   },
+   {
+    "kind": "text",
+    "text": "Cuando no sea posible la emisión de la TSE, o si su desplazamiento es inminente, podrá solicitar el Certificado Provisional Sustitutorio de la TSE. Este certificado es individual y acredita el derecho de su titular a recibir prestaciones sanitarias en las mismas condiciones que la TSE, desde el inicio hasta el fin de su validez, cuyas fechas constan en el propio certificado."
+   },
+   {
+    "kind": "text",
+    "text": "Para obtener más información sobre asistencia médica en Suiza en caso de urgencia, el interesado puede ponerse también en contacto con la Institución Común LAM al, Departamento de Coordinación Internacional de Seguros Médicos,"
+   },
+   {
+    "kind": "text",
+    "text": "Industriestrasse 78, 4600 Olten, teléfono 004132 625 3012, correo electrónico: customers@kvg.org y página web."
+   },
+   {
+    "kind": "text",
+    "text": "Se aconseja contratar un seguro médico y de viaje, que cubra las contingencias no incluidas en la TSE, dado el alto coste de los gastos médicos en Suiza. Los ciudadanos no españoles ni comunitarios con permiso de residencia en España y con derecho a la Sanidad Pública española podrían no estar cubiertos por la Sanidad Pública suiza, por lo que se recomienda contratar un seguro de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de actividades de montaña o deportes de invierno, conviene que el seguro cubra explícitamente los eventuales gastos de rescate y evacuación. Se subraya el elevado coste de los servicios médicos no incluidos, o la atención en clínicas o por profesionales privados, así como la repatriación en avión medicalizado. En Suiza existen varios servicios profesionales de rescate por helicóptero:"
+   },
+   {
+    "kind": "item",
+    "text": "REGA (para toda Suiza)."
+   },
+   {
+    "kind": "item",
+    "text": "Air-Glaciers."
+   },
+   {
+    "kind": "item",
+    "text": "Air Zermatt."
+   },
+   {
+    "kind": "text",
+    "text": "Se reitera la recomendación de evitar riesgos innecesarios, a través de una correcta planificación, por medio de clubes alpinos como, entre otros, Suisse Rando o el Club alpino suizo, y servicios meteorológicos como Meteo Suisse. Asimismo, se recomienda llevar consigo los medicamentos de consumo habitual necesarios, ya que para comprarlos en Suiza es indispensable presentar una receta expedida por un médico suizo."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "item",
+    "text": "Obligatorias: Ninguna fuera del calendario español."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Ninguna. En caso de practicar actividades como el senderismo, se puede valorar la oportunidad de vacunarse contra la encefalitis europea (transmitida por garrapatas, que viven en la maleza)."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Calidad de la atención médica: buena; al nivel de los países de su entorno. Se reitera la carestía de toda atención que no esté incluida en el sistema de Tarjeta Sanitaria Europea."
+   },
+   {
+    "kind": "heading",
+    "text": "Principales hospitales"
+   },
+   {
+    "kind": "heading",
+    "text": "Demarcación consular de Berna:"
+   },
+   {
+    "kind": "item",
+    "text": "Cantón de Berna:"
+   },
+   {
+    "kind": "item",
+    "text": "Inselspital: Freiburgstrasse 18, 3010 Bern. 0041 31 632 21 11. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Sonnenhof Spital: Buchserstrasse 30, 3006 Bern. 0041 31 358 11 11. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "City Notfall: Schanzenstrasse 4A, 3008 Bern. 0041 31 326 20 00. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Cantón de Basilea:"
+   },
+   {
+    "kind": "item",
+    "text": "Basel University Hospital: Petersgraben 4, 4031 Basel. 0041 61 265 25 25. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Bethesda Spital: Gellertstrasse 144, 4052 Basel. 0041 61 315 21 21. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Felix-Platter Spital: Burgfelderstrasse 101, 4002 Basel. 0041 61 326 41 41. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Cantón de Basilea-Campiña:"
+   },
+   {
+    "kind": "item",
+    "text": "Kantonspital Basilea-Campo: Rheinstrasse 26, 4410 Liestal. 0041 61 925 25 25. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Cantón de Jura:"
+   },
+   {
+    "kind": "item",
+    "text": "Hôpital du Jura Délemont: Fbg des Capucins 30, 2800 Delémont. 0041 32 421 21 21. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Hôpital du Jura Porrentruy: Chemin de l'Hôpital 9, 2900 Porrentruy. 0041 32 465 65 65. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Cantón de Soleura:"
+   },
+   {
+    "kind": "item",
+    "text": "Bürgerspital: Schöngrünstrasse 42, 4500 Solothurn. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Kantonsspital Olten: Baslerstrasse 150, 4600 Olten, 0041 62 311 41 11. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Cantón de Neuchâtel:"
+   },
+   {
+    "kind": "item",
+    "text": "Hôpital de la Providence: Fbg de l'Hôpital 81, 2000 Neuchâtel, 0041 32 720 30 00; Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Hôpital Pourtalès: Rue de la Maladière 45, 2000 Neuchâtel. 0041 32 713 30 00. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Cantón de Friburgo:"
+   },
+   {
+    "kind": "item",
+    "text": "Hôpital cantonal: Chem. des Pensionnats 2-6, 1752 Villars-sur-Glâne. 0041 26 306 00 00. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Hôpital intercantonal de La Broye: Avenue de la Colline 3, 1530 Payerne. 0041 26 662 80 11. Página web"
+   },
+   {
+    "kind": "heading",
+    "text": "Demarcación consular de Ginebra:"
+   },
+   {
+    "kind": "item",
+    "text": "Cantón de Ginebra:"
+   },
+   {
+    "kind": "item",
+    "text": "Hôpital Universitaire de Genève: Rue Gabrielle-Perret-Gentil 4, 1205 Genève. 0041 22 372 33 11. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Hôpital de La Tour: Avenue J.-D.-Maillard 3, 1217 Meyrin, 0041 22 719 61 11. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Cantón de Vaud:"
+   },
+   {
+    "kind": "item",
+    "text": "Centre hospitalier universitaire vaudois (CHUV): Rue du Bugnon 46, 1011 Lausanne, 0041 21 314 11 11. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Hôpital de Morges (EHC): Chemin du Crêt 2, 1110 Morges, 0041 21 804 22 11. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Hôpital Riviera-Chablais (HRC) Boulevard Paderewski 3, 1800 Vevey. 0041 21 923 40 00; Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Cantón de Valais:"
+   },
+   {
+    "kind": "item",
+    "text": "Hôpital du Valais (RSV) - Hôpital de Sion: Av. du Grand-Champsec 86, 1951 Sion, 0041 27 603 47 00. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Hôpital de Martigny, Avenue de la Fusion 27, 1920 Martigny. 0041 27 603 90 00. Página web"
+   },
+   {
+    "kind": "heading",
+    "text": "Demarcación consular de Zúrich:"
+   },
+   {
+    "kind": "item",
+    "text": "Cantón de Zúrich:"
+   },
+   {
+    "kind": "item",
+    "text": "UniversitätsspitalZurich: Rämistrasse 100-8091 Zürich. 0041 44 255 11 11. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Stadtspital Triemli: Birmensdorferstr. 497-8063 Zürich. 004144 416 11 11. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Waid Spital: Tiechestr. 99-8037 Zürich. 0041 44 366 22 11. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Universitäts KinderspitalZürich/Eleonorenstiftung Lenggstrasse 30-8008 Zürich 0041 44 249 49 49 Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Kantonsspital Winterthur: Brauerstr. 75-8400Winterthur. 004152 266 21 21. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Cantón de San Galo:"
+   },
+   {
+    "kind": "item",
+    "text": "Kantonsspital St.Gallen: Rorschacherstr. 85-9007 St. Gallen. 0041 71 494 11 11. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Cantón de Grisones:"
+   },
+   {
+    "kind": "item",
+    "text": "Kantonsspital Graubünden:. Loestrasse 170-7000 Chur. 0041 81 256 61 11. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Cantón de Glarus:"
+   },
+   {
+    "kind": "item",
+    "text": "Kantonsspital Glarus; Burgstra. 99-8750 Glarus. 0041 55 646 33 33. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Cantón de Argovia:"
+   },
+   {
+    "kind": "item",
+    "text": "Kantonsspital Aarau: Tellstr. 15-5001 Aarau, 0041 62 838 41 41. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Kantonsspital Baden: Im Ergel 1-5404 Baden, 0041 56 486 21 11. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Cantón de Tesino:"
+   },
+   {
+    "kind": "item",
+    "text": "Ospedale Regionale Locarno: Via dell`Ospedale 16600 Locarn, 0041 91 811 41 11. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Ospedale Regionale Bellinzona: Via Ospedale 12-6500 Bellinzona, 0041 91 811 91 11. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Ospedale Regionale Lugano: Via tesserete 46-6900 Lugano, 0041 91 811 61 11. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Cantón de Turgovia:"
+   },
+   {
+    "kind": "item",
+    "text": "Kantonsspital Frauenfeld: Pfaffenholzstrasse 4, 8500 Frauenfeld. 0041 52 723 77 11. Página web"
+   },
+   {
+    "kind": "item",
+    "text": "Cantón de Lucerna:"
+   },
+   {
+    "kind": "item",
+    "text": "Luzerner Kantonsspital: Spitalstrasse 6000, Luzern 16, 0041 41 205 11 11. Página web"
+   },
+   {
+    "kind": "text",
+    "text": "Más información en Sanidad Exterior del Ministerio de Sanidad."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "No se precisa ninguna vacuna añadida a las españolas."
+   }
+  ]
+ }
+}

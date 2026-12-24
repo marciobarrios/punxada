@@ -1,0 +1,126 @@
+{
+ "iso": "KP",
+ "malaria": {
+  "year": 2020,
+  "before": false,
+  "quote": "Limited malaria risk due exclusively to P. vivax exists in some southern areas. WHO recommended prevention in risk areas: A",
+  "level": "bites",
+  "types": [
+   "A"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2013,
+  "before": true,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from countries with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "japaneseEncephalitis",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda la vacunación de encefalitis japonesa en algunas zonas rurales del país, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  },
+  {
+   "id": "tickEncephalitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda valorar la vacunación de encefalitis por garrapatas alhaberse producido casos esporádicos en algunas zonas rurales del país, si van a visitar o trabajar en zonas boscosas, campos o pastos, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Corea+del+Norte",
+  "updated": "2026-12-02",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE DESACONSEJA EL VIAJE. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Las relaciones entre la República Popular Democrática de Corea y la República de Corea siguen siendo muy delicadas, con permanente riesgo de incidentes fronterizos."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "La infraestructura sanitaria es insuficiente y el acceso a muchos medicamentos básicos no está garantizado."
+   },
+   {
+    "kind": "text",
+    "text": "Hay un hospital para extranjeros en el barrio de Munsudong en Pionyang. La evacuación desde Pionyang puede demorarse varios días."
+   },
+   {
+    "kind": "text",
+    "text": "La diarrea, la hepatitis A, la tuberculosis, el cólera, la malaria, la rabia y la encefalitis presentan una incidencia relativamente alta entre la población."
+   },
+   {
+    "kind": "text",
+    "text": "Es recomendable consultar, antes de viajar, las páginas web del Ministerio de Sanidad y de la Organización Mundial de la Salud (OMS)."
+   },
+   {
+    "kind": "text",
+    "text": "En particular, se recomienda mantenerse alejados de los mercados de aves, las reservas naturales con aves y las granjas porcinas, entre otras, y evitar el contacto con animales callejeros. También conviene ser especialmente precavido con la ingesta de huevos y de carne de ave y cerdo."
+   },
+   {
+    "kind": "text",
+    "text": "Se debe evitar consumir alimentos crudos o poco cocinados, y es necesario lavarse las manos con regularidad. No es aconsejable beber agua, salvo que esté hervida o embotellada y precintada."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda contratar un seguro de enfermedad y viaje con amplia cobertura que incluya hospitalización y repatriación por enfermedad o fallecimiento, siniestros que pueden ser muy costosos en Corea del Norte."
+   },
+   {
+    "kind": "text",
+    "text": "En las actuales circunstancias, esta Embajada no tiene constancia de ninguna empresa que pueda prestar el servicio de evacuación desde Corea del Norte."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Ninguna"
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Tratamiento de prevención del paludismo tipo I."
+   }
+  ]
+ }
+}

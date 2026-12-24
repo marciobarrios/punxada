@@ -1,0 +1,226 @@
+{
+ "iso": "HN",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "Malaria risk due to P. vivax (79%), P. falciparum (20%) and mixed infections (~0.8%) exists. P. vivax transmission risk is high in the departments of Colon and Gracias a Dios and moderate in Atlántida, El Paraiso, Olancho and Yoro. P. falciparum transmission risk is high in Colon and Gracias a Dios. No chloroquine- resistant P. falciparum has been reported. WHO recommended prevention in risk areas: B in P. vivax and mixed-risk areas; C in P. falciparum risk areas.",
+  "level": "medication",
+  "types": [
+   "B",
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": null,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged between 1 and 60 years arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  },
+  {
+   "id": "leishmaniasis",
+   "quote": "Leishmaniasis. Transmisión: La infección se transmite por la picadura de flebotomos hembras o moscas de la arena. También es posible la transmisión de persona a persona por sangre inyectada o jeringas y agujas contaminadas. Precauciones: Evitar las picaduras de flebotomos o moscas de la arena especialmente después de anochecer, usando repelentes y mosquiteras impregnadas de insecticidas. La picadura deja una papula roja sin inflamación."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Honduras",
+  "updated": "2026-11-30",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON EXTREMA PRECAUCIÓN Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "La inseguridad en Honduras es muy elevada. Los casos de delincuencia común, particularmente en los grandes centros urbanos (Tegucigalpa, Ceiba y San Pedro Sula), son muy frecuentes. Se aconseja encarecidamente no viajar de noche por carretera y extremar la precaución a todas horas. Igualmente es necesario ser extremadamente cauto a la hora de desplazarse desde los principales aeropuertos a las ciudades y no tomar taxis en la calle. Existen alternativas en forma de servicios de empresas de taxis seguros."
+   },
+   {
+    "kind": "text",
+    "text": "Se ruega a los ciudadanos españoles que viajen a Honduras que comuniquen por correo electrónico (emb.tegucigalpa.sc@maec.es) a la Sección Consular de la Embajada de España sus fechas de estancia en el país y datos de contacto de los lugares donde tienen previsto hospedarse y que, una vez en el país, se inscriban en la Embajada para poder ser localizados en caso de necesitar asistencia."
+   },
+   {
+    "kind": "text",
+    "text": "Es habitual que se produzcan movilizaciones que pueden derivar en episodios violentos en distintas zonas, especialmente en las grandes ciudades. En caso de que ocurra, se recomienda permanecer alejados de aglomeraciones y estar atento y seguir las indicaciones de las autoridades competentes."
+   },
+   {
+    "kind": "heading",
+    "text": "Temporada de huracanes"
+   },
+   {
+    "kind": "text",
+    "text": "Entre el 1 de junio y el 30 de noviembre de cada año tiene lugar la temporada de huracanes. Durante la misma se produce una cantidad considerable y variable de tormentas tropicales, algunas de ellas susceptibles de convertirse en huracanes."
+   },
+   {
+    "kind": "heading",
+    "text": "Temporada de incendios"
+   },
+   {
+    "kind": "text",
+    "text": "Durante la temporada seca, en particular entre marzo y mayo, los incendios tienden a ser numerosos en Honduras, siendo la mayoría provocados. Una de las consecuencias más perjudiciales de estos incendios, sumado a otros factores como las altas temperaturas (fenómeno de El Niño) agudizadas en los últimos años por el cambio climático, es la contaminación del aire, muy particularmente en el Distrito Central (Tegucigalpa y Comayagüela), ciudad mediana de más de 1.300.000 habitantes. Su ubicación, a casi 1.000 metros de altura sobre el nivel del mar y encerrada en medio de un entramado de colinas, lomas, cerros y mogotes, propician la permanencia de la contaminación sobre la ciudad."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información pueden consultar en COPECO, Policía Nacional de Honduras y Secretaría de Salud."
+   },
+   {
+    "kind": "text",
+    "text": "Además, estas altas temperaturas pueden afectar también al suministro de energía por lo que se recomienda permanecer atentos a los anuncios del Centro Nacional de Despacho de la ENEE"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono Emergencia Consular: +(504) 9440-0000"
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se recuerda que el viaje se realiza siempre por cuenta y riesgo del viajero y que todos los gastos derivados de una eventual hospitalización, el traslado de heridos o la repatriación de cadáveres corren a cargo del particular. Las prestaciones de la Seguridad Social no operan en el extranjero, salvo en algunos países de la Unión Europea y del Espacio Económico Europeo, por lo que es muy necesaria la contratación de un seguro de viaje que cubra los gastos correspondientes."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de hospitalización, se recomienda acudir a un hospital privado. En las islas de la Bahía (Utila y Guanaja) no hay un hospital general, siendo necesario, y en caso de accidente de cierta gravedad, ser desplazado al continente."
+   },
+   {
+    "kind": "text",
+    "text": "Conviene extremar las precauciones en el consumo de alimentos para evitar el riesgo de contraer infecciones y problemas del aparato digestivo como gastroenteritis (amebas) y otros."
+   },
+   {
+    "kind": "text",
+    "text": "El agua debe consumirse embotellada. Frutas y verduras perfectamente lavadas. No es recomendable consumir alimentos en puestos callejeros."
+   },
+   {
+    "kind": "text",
+    "text": "La atención sanitaria en la capital es suficiente, lo cual no puede decirse de las zonas del interior."
+   },
+   {
+    "kind": "heading",
+    "text": "Dengue"
+   },
+   {
+    "kind": "text",
+    "text": "Desde 2019 se ha producido un incremento muy significativo de casos de dengue a nivel nacional. La Región Metropolitana de San Pedro Sula, Metropolitana del Distrito Central, Yoro, Atlántida, Ocotepeque y El Paraíso presentan mayor incidencia de casos de dengue grave."
+   },
+   {
+    "kind": "text",
+    "text": "Asimismo, se registran esporádicamente brotes de hepatitis A."
+   },
+   {
+    "kind": "text",
+    "text": "No hay vacunas obligatorias si se viaja a Honduras de forma directa desde España. Sin embargo, se exige vacuna contra la fiebre amarilla si se llega a Honduras desde uno de los países donde la enfermedad es considerada endémica por el gobierno hondureño o si se ha estado en uno de estos países durante las cuatro semanas anteriores al viaje a Honduras. Asimismo, se exige la vacuna cuando se hace una escala de más de 12 horas en esos países o si se sale del aeropuerto. En el siguiente enlace de la Secretaría de Salud puede consultar el listado de países endémicos. La vacuna debe aplicarse con diez días de antelación a la llegada a la zona endémica, para que pueda ser efectiva. A título informativo, estos son los países incluidos en la mencionada lista: Angola, Argentina, Benín, Bolivia, Brasil, Burkina Faso, Burundi, Camerún, Chad, Colombia, Congo, Costa de Marfil, Ecuador, Etiopia, Gabón, Gambia, Ghana, Guinea Ecuatorial, Guinea-Bissau, Guyana, Guyana Francesa, Kenia, Liberia, Malí, Mauritania, Níger, Nigeria, Panamá, Paraguay, Perú, República Centroafricana, República Democrática del Congo, Senegal, Sierra Leona, Sudán, Sudán del Sur, Surinam, Togo, Trinidad y Tobago, Uganda y Venezuela."
+   },
+   {
+    "kind": "text",
+    "text": "La Asociación Española de Vacunología recomienda vacunarse de Triple Vírica, Hepatitis A y Tétanos-difteria. Recomienda asimismo en situaciones especiales según las circunstancias del viaje Hepatitis B, Rabia, Gripe, Neumocócica, Fiebre tifoidea."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "En los siguientes enlaces podrá encontrar más información sobre sanidad en Honduras:"
+   },
+   {
+    "kind": "text",
+    "text": "• Secretaria de Salud, Honduras."
+   },
+   {
+    "kind": "text",
+    "text": "• Organización Mundial de la Salud."
+   },
+   {
+    "kind": "heading",
+    "text": "Principales hospitales del país:"
+   },
+   {
+    "kind": "text",
+    "text": "• Hospital Honduras Medical Center (Tegucigalpa): +(504) 2280-1500"
+   },
+   {
+    "kind": "text",
+    "text": "• Hospital Viera (Tegucigalpa): +(504) 2237-7136 y +(504) 2216 6400"
+   },
+   {
+    "kind": "text",
+    "text": "• Hospital La Policlínica (Tegucigalpa): +(504) 3260-9608"
+   },
+   {
+    "kind": "text",
+    "text": "• Hospital DIME (Tegucigalpa): +(504) 2239-9628 y +(504) 2239-9629"
+   },
+   {
+    "kind": "text",
+    "text": "• Hospital del Valle (San Pedro Sula): +(504) 2527-8400"
+   },
+   {
+    "kind": "text",
+    "text": "• Hospital CEMESA (San Pedro Sula): +(504) 2516-0174"
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Vacuna obligatoria: ninguna, si se viaja de forma directa desde España; pero se exige vacuna contra la fiebre amarilla si se llega a Honduras desde uno de los países donde la enfermedad es considerada endémica por el gobierno hondureño o si se ha estado en uno de estos países durante las cuatro semanas anteriores al viaje a Honduras. Asimismo, se exige la vacuna cuando se hace una escala de más de 12 horas en esos países o si se sale del aeropuerto. En el siguiente enlace de la Secretaría de Salud puede consultar el listado de países endémicos. La vacuna debe aplicarse con diez días de antelación a la llegada a la zona endémica, para que pueda ser efectiva."
+   },
+   {
+    "kind": "text",
+    "text": "A título informativo, estos son los países incluidos en la mencionada lista: Angola, Argentina, Benín, Bolivia, Brasil, Burkina Faso, Burundi, Camerún, Chad, Colombia, Congo, Costa de Marfil, Ecuador, Etiopia, Gabón, Gambia, Ghana, Guinea Ecuatorial, Guinea-Bissau, Guyana, Guyana Francesa, Kenia, Liberia, Malí, Mauritania, Níger, Nigeria, Panamá, Paraguay, Perú, República Centroafricana, República Democrática del Congo, Senegal, Sierra Leona, Sudán, Sudán del Sur, Surinam, Togo, Trinidad y Tobago, Uganda y Venezuela."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: la OMS recomienda las vacunas de la Hepatitis A y B y Toxoide tetánica. Para más información, consulte la siguiente página web."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ]
+ }
+}

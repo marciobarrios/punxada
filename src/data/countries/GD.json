@@ -1,0 +1,234 @@
+{
+ "iso": "GD",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Granada",
+  "updated": "2026-12-14",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "Seguridad: SE RECOMIENDA VIAJAR CON PRECAUCIÓN Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS. Se ha constatado un aumento de la delincuencia, sobre todo, en fechas próximas al Año Nuevo y al carnaval (en agosto)."
+   },
+   {
+    "kind": "text",
+    "text": "Visados de turismo: Los nacionales de la UE, así como de EE. UU, Reino Unido, Australia y Canadá, no precisan de visado para estancias inferiores a los tres meses."
+   },
+   {
+    "kind": "text",
+    "text": "Fiebre amarilla: Tenga en cuenta que las autoridades de Granada podrían exigirle el certificado de vacunación para entrar en el país si usted ha estado en un país con riesgo de transmisión de fiebre amarilla."
+   },
+   {
+    "kind": "text",
+    "text": "Dengue, el chikungunya y el zika: Ha aumentado la incidencia de las infecciones por los virus del dengue, el chikungunya y el zika, sobre todo durante los meses de más calor y lluvias, en gran parte de los países americanos. Normalmente, no son enfermedades mortales, aunque implican riesgos diversos, en especial para personas con su sistema inmunológico debilitado, embarazadas, niños o ancianos. En este país incide especialmente en época de lluvias (junio a diciembre)."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de emergencia médica o circunstancia excepcional, se ruega que se pongan en contacto con la Embajada en los siguientes teléfonos:"
+   },
+   {
+    "kind": "item",
+    "text": "Centralita: (+1 868) 625 79 38/ 622 11 51/ 628 25 60"
+   },
+   {
+    "kind": "item",
+    "text": "Teléfono móvil de emergencia consular 24 horas (Embajada de Trinidad y Tobago): (+1 868) 780 26 79"
+   },
+   {
+    "kind": "text",
+    "text": "Según la normativa de Granada, así como de otros Estados caribeños, está totalmente prohibida la importación o el uso de ropa de camuflaje ya sea de naturaleza militar o simplemente ropa de uso informal. La no observación de esta norma lleva aparejada considerables multas (de hasta 10.000 dólares caribeños –unos 3.000 €- y hasta un año de cárcel) así como la confiscación de las prendas."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se advierte sobre la necesidad de viajar provisto de un seguro de atención médica válido con la cobertura más amplia posible, que cubra todas las incidencias posibles, muy particularmente una eventual repatriación médica y la repatriación del cuerpo."
+   },
+   {
+    "kind": "text",
+    "text": "Tenga en cuenta que las autoridades de Granada podrían exigirle el certificado de vacunación para entrar en el país si Usted ha estado en un país con riesgo de transmisión de fiebre amarilla."
+   },
+   {
+    "kind": "text",
+    "text": "Los servicios médicos y hospitalarios son limitados y normalmente se requiere realizar pagos en efectivo antes de recibir atención sanitaria."
+   },
+   {
+    "kind": "text",
+    "text": "El agua es potable aunque es recomendable la utilización de agua mineral embotellada para mayor tranquilidad."
+   },
+   {
+    "kind": "text",
+    "text": "Especialmente en la época de lluvias junio-diciembre aumentan los casos de chikungunya en Granada por lo que se aconseja extremar las precauciones para evitar la picadura de mosquitos. La mayoría de las personas a quienes ha picado el mosquito infectado con el virus chikungunya suelen desarrollar los síntomas tras un periodo de 3 a 7 días de incubación. Tales síntomas pueden incluir: cansancio, fiebres altas (39º), fuerte dolor de las articulaciones y de los músculos, dolor de cabeza, sarpullidos en las extremidades, náuseas."
+   },
+   {
+    "kind": "text",
+    "text": "Todo el Caribe está potencialmente expuesto a la infección por virus del zika, que es transmitido por el mismo tipo de mosquito. Los síntomas más comunes del zika son similares a los del dengue o chikungunya, e incluyen fiebre leve y exantema (erupción en la piel o sarpullido). Suele acompañarse de conjuntivitis, dolor muscular o en las articulaciones, con un malestar general que comienza entre 2 y 7 días después de la picadura de un mosquito infectado."
+   },
+   {
+    "kind": "text",
+    "text": "Para evitar la picadura del mosquito y las posibles infecciones por dengue, chikungunya o zika la Organización Panamericana de la Salud / Organización Mundial de la Salud (OMS/OPS) recomienda tanto a personas que habitan en zonas donde hay casos como a los viajeros y especialmente a embarazadas:"
+   },
+   {
+    "kind": "item",
+    "text": "Cubrir la piel expuesta con camisas de manga larga, pantalones y sombreros"
+   },
+   {
+    "kind": "item",
+    "text": "Usar repelentes recomendados por las autoridades de salud y aplicar como indica las etiquetas"
+   },
+   {
+    "kind": "item",
+    "text": "Dormir en lugares que estén protegidos con mosquiteros."
+   },
+   {
+    "kind": "heading",
+    "text": "CENTROS MEDICOS Y HOSPITALARIOS DE GRANADA"
+   },
+   {
+    "kind": "item",
+    "text": "Grenada General Hospital: Dirección: Grand Etang Road, St George's, Granada. Teléfono: +1 473-440-2051"
+   },
+   {
+    "kind": "item",
+    "text": "Princess Alice Hospital: Dirección: Granada. Horario: Abierto 24 horas. Teléfono: +1 473-442-7251"
+   },
+   {
+    "kind": "item",
+    "text": "Princess Royal Hospital: Dirección: Granada. Teléfono: +1 473-443-7400"
+   },
+   {
+    "kind": "item",
+    "text": "Saint Augustine Medical Services: Dirección: The Bocas, Granada. Teléfono: +1 473-440-6173"
+   },
+   {
+    "kind": "item",
+    "text": "St. George's University General Hospital: Dirección: Saint George, Granada. Horario: Abierto 24 horas"
+   },
+   {
+    "kind": "item",
+    "text": "PM Health Clinic: Dirección: Granada"
+   },
+   {
+    "kind": "item",
+    "text": "Grand Bras Medical Centre: Dirección: Granada"
+   },
+   {
+    "kind": "item",
+    "text": "I Am god National Hospital: Dirección: Blaize, Grenada, Blaize, Granada."
+   },
+   {
+    "kind": "item",
+    "text": "Carriacou Health Services: Dirección: Main Street, Hillsborough, Carriacou, Granada. Horario: Cierra a las 16:30. Teléfono: +1 473-443-8247"
+   },
+   {
+    "kind": "item",
+    "text": "Happy Hill Medical Center: Dirección: Happy Hill, Granada."
+   },
+   {
+    "kind": "item",
+    "text": "Hillview Home For The Aged: Dirección: on top, Hills View Road, Gouyave, Granada. Horario: Abierto 24 horas. Teléfono: +1 473-444-8317."
+   },
+   {
+    "kind": "item",
+    "text": "Hermitage Medical Station: Hospital en Granada. Dirección: Hermitage, Mt Rose, Granada. Teléfono: +1 473-442-9437"
+   },
+   {
+    "kind": "item",
+    "text": "Central Medical Stores: Dirección: Mount Gay, Granada. Teléfono: +1 473-440-3098"
+   },
+   {
+    "kind": "item",
+    "text": "Sauteurs Health Centre: Dirección: La Fortune St.Patrick's, Sauteurs, Granada."
+   },
+   {
+    "kind": "item",
+    "text": "Mt. Gay Psychiatric Hospital: Servicio de salud mental en Granada. Dirección: St George's, Granada. Horario: Abierto 24 horas. Teléfono: +1 473-440-3272."
+   },
+   {
+    "kind": "item",
+    "text": "Grand Anse Medical Centre: Dirección: The Lime, Grenada, lime, The Lime, Granada. Horario: Cierra a las 15:30. Teléfono: +1 473-459-2384."
+   },
+   {
+    "kind": "item",
+    "text": "Union Medical Station: Dirección: Granada"
+   },
+   {
+    "kind": "item",
+    "text": "Grenadian Optical II: Dirección: Cannel Rd, Grenville St Andrew's, Granada. Teléfono: +1 473-440-3064"
+   },
+   {
+    "kind": "item",
+    "text": "Bellvue Health Center: Dirección: Thebaide, Granada Bellvue Health Center. Dirección: Thebaide, Granada"
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Obligatorias: Ninguna."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: Fiebre amarilla."
+   },
+   {
+    "kind": "text",
+    "text": "En cualquier caso, se recomienda la vacunación contra la fiebre amarilla a quien se proponga viajar a Granada."
+   },
+   {
+    "kind": "text",
+    "text": "En todo caso, la policía de fronteras exigirá prueba de vacunación contra la fiebre amarilla (certificado internacional de vacunación o profilaxis) a los viajeros que lleguen provenientes de países en los que la fiebre amarilla es endémica."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ]
+ }
+}

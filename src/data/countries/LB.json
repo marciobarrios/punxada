@@ -1,0 +1,206 @@
+{
+ "iso": "LB",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=L%C3%ADbano",
+  "updated": "2026-12-14",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "En la situación actual SE DESACONSEJA EL VIAJE SALVO POR RAZONES DE EXTREMA NECESIDAD. EN TODO CASO, SE DEBERAN EVITAR DETERMINADAS ZONAS."
+   },
+   {
+    "kind": "heading",
+    "text": "Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "La situación actual en Oriente Medio es de inestabilidad y de manera imprevista puede reactivarse el conflicto regional iniciado el 28 de febrero de este año, con el potencial de afectar a Líbano de una manera decisiva. En todo caso debe evitarse cualquier desplazamiento por los suburbios del sur de Beirut, todo viaje al sur del río Zahrani en las gobernaciones de Nabatiye y Líbano Sur, áreas del valle de la Bekaa y zonas fronterizas con Siria, por ser todos ellos lugares de especial alta peligrosidad. Se recomienda permanecer atento a las redes sociales y otros medios de comunicación de la Embajada de España en Beirut."
+   },
+   {
+    "kind": "text",
+    "text": "Se ruega inscribirse en el Registro consular de la Embajada de España en Líbano como transeúnte en el caso de ciudadanos no residentes."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda leer con atención el resto de estas recomendaciones de viaje y consultar para actualización la cuenta de la Embajada de España en Líbano en la red X (@EmbEspLibano)."
+   },
+   {
+    "kind": "text",
+    "text": "Ante la situación actual de tensión regional, se recomiendan las siguientes consignas de seguridad a los ciudadanos/as españoles que se encuentren en Líbano:"
+   },
+   {
+    "kind": "item",
+    "text": "Mantenerse informado acerca de la evolución de la situación."
+   },
+   {
+    "kind": "item",
+    "text": "Evitar los lugares donde se puedan producir aglomeraciones, manifestaciones y protestas."
+   },
+   {
+    "kind": "item",
+    "text": "Hallarse en todo momento debidamente documentado e informado."
+   },
+   {
+    "kind": "item",
+    "text": "Si sigue un tratamiento médico, proveerse de medicinas suficientes."
+   },
+   {
+    "kind": "item",
+    "text": "Llevar, si es posible, un teléfono móvil para realizar llamadas a familiares, la agencia de viajes contratada y a la Embajada de España en Líbano."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "La gran mayoría de los centros hospitalarios en Líbano son privados. El nivel de atención sanitaria privada, especialmente en la capital, ha sido tradicionalmente alto y de gran calidad si bien el sistema sanitario se ha visto también afectado por la crisis por lo que puede resultar muy costoso. Los cortes en el suministro eléctrico, la posible falta de abastecimiento de fuel para los grupos electrógenos, la escasez de medicamentos y el encarecimiento de los precios pueden incidir negativamente en el tratamiento de emergencias y urgencias hospitalarias, e incluso imposibilitar su prestación."
+   },
+   {
+    "kind": "text",
+    "text": "Teniendo en cuenta la recomendación anterior desaconsejando todo viaje al Líbano, se aconseja, en caso de viajar, contratar siempre antes de viajar un seguro médico cuya cobertura sea lo más amplia posible, con repatriación incluida."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Si el viajero necesita alguna medicación específica o sigue un tratamiento periódicamente, es muy recomendable que viaje con una cantidad suficiente para cubrir su estancia en Líbano o informarse antes de viajar de si podrá encontrar lo que necesite en el país."
+   },
+   {
+    "kind": "text",
+    "text": "Una vez en el país, se desaconseja por completo consumir agua corriente. Puede encontrarse agua embotellada con facilidad. Asimismo, conviene lavar bien y desinfectar las frutas y verduras antes de ingerirlas."
+   },
+   {
+    "kind": "text",
+    "text": "El nivel de contaminación en algunas playas del país es elevado. Se recomienda consultar publicaciones especializadas antes de realizar actividades acuáticas."
+   },
+   {
+    "kind": "text",
+    "text": "Algunos de los principales centros sanitarios de Beirut donde el personal médico suele hablar inglés y/o francés son:"
+   },
+   {
+    "kind": "item",
+    "text": "American University Hospital, Hamra (Beirut), tel. 961 1 350 000"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Rizk UMCRH, Achrafieh (Beirut), tel. 961 1 200 800"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Hotel Dieu de France, Achrafieh (Beirut), tel. 961 1 604 000"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Mont Liban, Ain El Remmaneh (Baabda), tel 961 5 957000"
+   },
+   {
+    "kind": "text",
+    "text": "Enfermedades gastrointestinales - Son frecuentes las enfermedades gastrointestinales, especialmente, en determinadas épocas del año. En el pasado se han producido brotes de cólera, enfermedad extremadamente virulenta, que afecta tanto a adultos como a niños, causada por la ingesta de alimentos o agua contaminados con la bacteria Vibrio cholerae. Los síntomas generales del cólera son: vómitos, grave diarrea y deshidratación severa. Aunque la mayoría de las personas infectadas con la bacteria pueden no desarrollar ningún síntoma, o que éstos sean leves, las que padecen un cólera grave pueden desarrollar una deshidratación severa que, de no ser tratada a tiempo mediante sales de rehidratación oral, puede conducir a una insuficiencia renal o a síntomas más graves. Conviene señalar que cuando los pacientes con cólera son tratados rápidamente, por lo general se recuperan sin consecuencias a largo plazo. La toma de antibióticos como medida de prevención no está indicada."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de padecer síntomas, se aconseja dirigirse a un centro hospitalario."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información sobre el cólera, puede consultar:"
+   },
+   {
+    "kind": "item",
+    "text": "Página web de la OMS relativa al cólera"
+   },
+   {
+    "kind": "item",
+    "text": "Página web de la OMS en Líbano"
+   },
+   {
+    "kind": "item",
+    "text": "Página web del ministerio de Sanidad en Líbano"
+   },
+   {
+    "kind": "text",
+    "text": "Para evitar contraer alguna enfermedad gastrointestinal, se aconseja seguir las siguientes pautas de higiene:"
+   },
+   {
+    "kind": "item",
+    "text": "Beber siempre agua embotellada."
+   },
+   {
+    "kind": "item",
+    "text": "Hacer siempre uso de agua limpia y potabilizada."
+   },
+   {
+    "kind": "item",
+    "text": "Lavarse las manos con frecuencia con jabón y agua."
+   },
+   {
+    "kind": "item",
+    "text": "Comer alimentos previamente cocinados y pelar y limpiar adecuadamente las frutas y las verduras."
+   },
+   {
+    "kind": "item",
+    "text": "Limpiar con agua caliente y jabón todas las superficies o utensilios que vayan a estar en contacto con comida."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Ninguna. No obstante, para aquellos viajeros directamente procedentes de países con riesgo de fiebre amarilla, se exige el certificado de vacunación contra esa enfermedad."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Ninguna en particular si se ha cumplido el calendario de vacunación vigente en España."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web"
+   }
+  ]
+ }
+}

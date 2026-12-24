@@ -1,0 +1,162 @@
+{
+ "iso": "CD",
+ "malaria": {
+  "year": 2021,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": true
+ },
+ "yellowFever": {
+  "entry": "all",
+  "ageMonths": 9,
+  "transitHours": null,
+  "advice": "yes",
+  "atRisk": true,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for all travellers aged 9 months or over. WHO vaccination recommendation: yes"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/democratic-republic-of-congo",
+  "areas": [
+   "All"
+  ],
+  "prophylaxis": [
+   "Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "polio",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna a las personas no inmunizadas previamente y en viajes a zonas de prevalecía de esta enfermedad."
+  },
+  {
+   "id": "cholera",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta indicada en viajeros con alto riesgo, sanitarios y personal de ayuda humanitaria y en estrecho contacto con la población."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Rep%C3%BAblica+Democr%C3%A1tica+del+Congo",
+  "updated": "2026-08-18",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE DESACONSEJA TODO VIAJE NO ESENCIAL A LA RDC. EN TODO CASO, DEBE EVITARSE VIAJAR AL ESTE Y NORESTE DEL PAÍS: ITURI, KIVU NORTE, KIVU SUR, TANGANICA, HAUT LOMANI, HAUT UELE Y BAS UELE, MAI-NDOMBE Y KWILU (ZONA ENTRE KWAMOUTH Y BANDUNDU, MUY CERCANA A LA CAPITAL)."
+   },
+   {
+    "kind": "text",
+    "text": "EL 15 DE MAYO, EL MINISTERIO DE SALUD DE LA RDC ANUNCIÓ UN BROTE DE ÉBOLA BUNDIBUGYO EN LA PROVINCIA NORORIENTAL DE ITURI, QUE HASTA EL MOMENTO SE HA EXTENDIDO A OTRAS CINCO PROVINCIAS: NORD KIVU, HAUT UELE, TSHOPO, SUD KIVU Y BAS UELE. SE DESACONSEJA TODO VIAJE A ESTA ZONA. LA ORGANIZACIÓN MUNDIAL DE LA SALUD (OMS) HA DECLARADO ESTA SITUACIÓN COMO UNA EMERGENCIA DE SALUD PÚBLICA DE INTERÉS INTERNACIONAL. DEBIDO A ELLO, ALGUNOS PAÍSES HAN INTENSIFICADO EL CONTROL SANITARIO PARA LOS VIAJEROS PROCEDENTES DE LA RDC. VERIFIQUE LOS REQUISITOS DE ENTRADA PARA EL PAÍS AL QUE VIAJA O A TRAVÉS DEL CUAL TRANSITA."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias son muy deficientes, siendo imprescindible que el viajero lleve consigo cualquier medicación que necesite habitualmente y cuente con un seguro privado de viaje que garantice la evacuación médica, en caso de ser necesario."
+   },
+   {
+    "kind": "text",
+    "text": "El 15 de mayo, el Ministerio de Salud de la RDC anunció un brote de ébola Bundibugyo en la provincia nororiental de Ituri. La Organización Mundial de la Salud (OMS) ha declarado esta situación como una Emergencia de Salud Pública de Interés Internacional. Debido a ello algunos países han intensificado el control sanitario para los viajeros procedentes de la RDC. Verifique los requisitos de entrada para el país al que viaja o a través del cual transita y, en cualquier caso, no se debe viajar a Ituri, Kivu Norte y Kivu Sur, Tshopo, Alto y Bajo Uele, que son las provincias donde se han detectado casos hasta la fecha."
+   },
+   {
+    "kind": "text",
+    "text": "Además, se registra una incidencia importante de enfermedades como el sarampión y otras enfermedades tropicales como la malaria. La OMS declaró en 2024 la situación de emergencia sanitaria internacional debido al brote de Mpox (viruela del mono) en la República Democrática del Congo (RDC). El brote de la enfermedad comenzó a mediados de 2023 y tuvo sus focos fundamentales en las regiones de Kivu Norte y Kivu Sur. El pasado dos de abril estas autoridades declararon el fin de la emergencia. No obstante, si se visita la RDC, deberá extremarse la precaución y adoptar medidas higiénicas (uso de gel hidroalcohólico y mascarillas), así como atender todas las recomendaciones profilácticas de las autoridades públicas sanitarias."
+   },
+   {
+    "kind": "text",
+    "text": "A pesar de las deficiencias del sistema sanitario, algunos hospitales de Kinshasa sí pueden ofrecer un servicio razonable en caso de necesidad. Se ruega ver el listado de hospitales. En el interior del país y en el este, la asistencia más recomendable es la dispensada por ONG internacionales como Médicos Sin Fronteras. Es especialmente importante tener en cuenta que los tratamientos médicos se pagan previamente y en efectivo (dólares), por lo que se deberá contar con una cantidad suficiente de dinero efectivo."
+   },
+   {
+    "kind": "text",
+    "text": "Hay que subrayar que las medicinas en venta en las farmacias de la capital pueden estar falsificadas o caducadas, por lo que es recomendable desplazarse con un botiquín básico. En Kinsasa existe, a día de hoy, un suministro relativamente suficiente de fármacos, pero ha de tenerse en cuenta que no todas las farmacias ofrecen adecuada fiabilidad, encontrándose situadas, en todo caso, en La Gombe las que mayores garantías pueden ofrecer. En el resto del país no se puede confiar en el suministro o fiabilidad de las medicinas."
+   },
+   {
+    "kind": "text",
+    "text": "La RDC es un país afectado por la malaria. Se recomienda ponerse en contacto con personal sanitario para informarse acerca de la conveniencia eventualmente de un tratamiento preventivo de la enfermedad. En todo caso, se recomienda encarecidamente el refuerzo de medidas profilácticas, en particular medidas de barrera contra los mosquitos, tales como repelentes y el uso de mosquiteras. En todo momento se recomienda consumir agua mineral embotellada adquirida en lugares fiables, puesto que el resto no es apta para consumo humano."
+   },
+   {
+    "kind": "text",
+    "text": "Los mayores riesgos sanitarios para el viajero son: paludismo/malaria, infecciones intestinales, cólera, sida/VIH y otras enfermedades de transmisión sexual. Hay mosca tse-tse endémica en varias provincias de la y, en estos momentos, el brote de ébola en el este del país."
+   },
+   {
+    "kind": "text",
+    "text": "Listado de hospitales en Kinshasa que ofrecen cierta fiabilidad:"
+   },
+   {
+    "kind": "text",
+    "text": "A continuación, se informa de los hospitales o centros de atención sanitaria que presentan mayor fiabilidad en Kinsasa. Es importante tener en cuenta que estos centros únicamente se encuentran en la capital, siendo prácticamente imposible garantizar la fiabilidad de otros hospitales o clínicas fuera de Kinsasa."
+   },
+   {
+    "kind": "item",
+    "text": "Centro Hospitalario Monkole (4804, Av. Ngafani. Quartier Masanga-Mbila). Commune de Mont Ngafula. En este hospital prestan servicio médicos españoles. Cuenta con un centro de atención sanitaria en Gombe (Av.Lokele, 75)."
+   },
+   {
+    "kind": "item",
+    "text": "CMK (Centre Médical Kinshasa). (168 Av.Wagenia face au Beach Ngobila. Gombe-Tlf: +243817069206/819916226)."
+   },
+   {
+    "kind": "item",
+    "text": "Centre Médical Mongala (48, Av. De la Mongala-Kinshasa/Gombe)."
+   },
+   {
+    "kind": "item",
+    "text": "Polyclinique de Kinshasa (34, Av. Des Flamboyants. Kinshasa/Gombe). El centro cuenta con personal médico español."
+   },
+   {
+    "kind": "item",
+    "text": "Centre Médical Diamant (Imm.Futur Tower, Boulevard 30 juin)."
+   }
+  ],
+  "entry": []
+ }
+}

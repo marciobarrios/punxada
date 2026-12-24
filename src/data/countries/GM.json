@@ -1,0 +1,191 @@
+{
+ "iso": "GM",
+ "malaria": {
+  "year": 2020,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": true
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": 12,
+  "advice": "yes",
+  "atRisk": true,
+  "year": 2020,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: yes"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "polio",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna a las personas no inmunizadas previamente y en viajes a zonas de prevalecía de esta enfermedad."
+  },
+  {
+   "id": "meningitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta recomendada si va a mantener un contacto estrecho con la población, en lugares masificados donde se producen aglomeraciones, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "schistosomiasis",
+   "quote": "Esquistosomiasis: Se adquiere por contacto con agua dulce que contiene larvas que penetran en la piel. Riesgo para el viajero: al nadar, lavar, vadear en aguas dulces contaminadas. Precauciones: Evitar el contacto directo con agua dulce potencialmente contaminada. En caso de exposición accidental, secar enérgicamente la piel."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Gambia",
+  "updated": "2025-03-04",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCION. Adicionalmente, se recomienda evitar los viajes nocturnos por carretera, a partir de las 18h, y abstenerse de realizar desplazamientos individuales y evitar las aglomeraciones. Los accidentes de tráfico son frecuentes, y el riesgo de muerte por esta causa es alto dado el mejorable servicio de emergencias/ambulancias. Los ahogamientos en las playas pueden ser frecuentes dadas las fuertes corrientes y, en este sentido, es importante tener en cuenta que no existen servicios de salvamento o vigilancia en las playas."
+   },
+   {
+    "kind": "text",
+    "text": "AVISO: Aunque Aunque Gambia es un país relativamente seguro, en los últimos meses se han registrado un número significativo de incidentes violentos, incluyendo asaltos a oficinas bancarias y establecimientos comerciales y casas de cambio (con armas de fuego) y viviendas particulares (allanamientos de morada). Hay que tener especial precaución n la temporada turística (octubre a abril) y en festividades como Navidad o fin del Ramadán, donde pueden producirse con mayor frecuencia los robos en las calles, especialmente en las zonas más turísticas (zona hotelera de Serrekunda y Senegambia).Se recomienda desplazarse con precaución y preferiblemente en grupo, y evitar aglomeraciones, especialmente en fecha señaladas. En conciertos y otros eventos de alta concurrencia se registran frecuentemente robos. Durante los partidos de fútbol en Banjul no cabe descartar que se puedan producir incidentes violentos. Igualmente, conviene alejarse de zonas donde se produzcan protestas ciudadanas y seguir las indicaciones de las fuerzas y cuerpos de seguridad. Se debe evitar los desplazamientos a pie de noche y se aconseja el bloqueo de las puertas en desplazamientos en coche y evitar atravesar con el coche zonas con multitudes."
+   },
+   {
+    "kind": "text",
+    "text": "En los hoteles se aconseja no dejar objetos de valor, salvo en cajas fuertes."
+   },
+   {
+    "kind": "text",
+    "text": "La Autoridad de Aviación Civil de Gambia ha implementado la recaudación del Impuesto del Sistema de Seguridad de Inmigración en el Aeropuerto Internacional. El pasajero deberá abonar 20 euros o 20$ en las casetas designadas a su entrada del país y, de nuevo, 20 euros 20$ a la salida del mismo."
+   },
+   {
+    "kind": "text",
+    "text": "La circulación por la RN5 y carreteras secundarias del norte de Casamance (área entre Bignona y la frontera con Gambia) debe hacerse con precauciones, ya que existe riesgo de asaltos armados, robos y agresiones físicas."
+   },
+   {
+    "kind": "text",
+    "text": "Es imprescindible llevar receta médica en caso de viajar con medicamentos. La receta debe estar a nombre del viajero, ir correctamente firmada y fechada por el médico, y preferiblemente acompañada de una traducción en inglés (especialmente en el caso de tranquilizantes y sedantes). La policía ha detenido o rechazado en frontera a ciudadanos extranjeros que transportaban medicamentos (especialmente tranquilizantes y sedantes, pero también una larga lista que abarca a más de 160 productos)."
+   },
+   {
+    "kind": "text",
+    "text": "Es necesario detenerse siempre en los controles militares y policiales en las carreteras, aunque en muchas ocasiones indican continuar la marcha antes de parar."
+   },
+   {
+    "kind": "text",
+    "text": "Quedan severamente penados el consumo y el tráfico de estupefacientes, aunque sea en cantidades pequeñas. Para los casos más graves, incluso está prevista la pena de muerte. No obstante, existe una moratoria de la aplicación de la pena de muerte desde septiembre de 2017. Las autoridades están mostrando rigor en la persecución de estos delitos y hay detenciones de ciudadanos extranjeros por este motivo."
+   },
+   {
+    "kind": "text",
+    "text": "Se contempla pena de prisión para el colectivo LGBT y, en este sentido, es aconsejable la discreción en sitios públicos. Según el Código Penal, en Gambia la homosexualidad está penada con prisión e incluso cadena perpetua para los casos recogidos en el artículo 144.A del Código Penal de Gambia."
+   },
+   {
+    "kind": "text",
+    "text": "Igualmente se persigue la pornografía. La producción, publicidad, importación, exportación o venta de cualquier forma de pornografía se castiga con penas de hasta 10 años de prisión y multas de 20.000 dalasis (390 euros aproximadamente)."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se recuerda, en cualquier caso, que el viaje se realiza siempre por cuenta y riesgo del viajero y que todos los gastos derivados de la hospitalización, el traslado de heridos o la repatriación de cadáveres corren a cargo del particular. Las prestaciones de la Seguridad Social española no operan en Gambia."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda viajar con un buen seguro médico internacional cuya cobertura sea lo más amplia posible y que incluya la repatriación en caso de emergencia sanitaria. Las condiciones sanitarias y la calidad de la atención médica son deficientes en el conjunto del país y limitadas en Banjul. No existe un servicio de ambulancias y de respuesta a emergencias que garantice un traslado rápido a un hospital en caso de situación crítica, especialmente en el interior del país. Ante casos médicos graves, se recomienda el traslado a España."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "item",
+    "text": "Obligatorias: La vacuna de la fiebre amarilla no es obligatoria si se viaja directamente desde España. En cambio sí es obligatoria para aquellos viajeros procedentes de zonas de riesgo, lo que es particularmente relevante si se viaja desde algún país vecino de la subregión. Esta norma puede cambiar en caso de un brote regional."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Hepatitis a y B, tétanos, meningitis AC, fiebre tifoidea y tratamiento antipalúdico. Para más información, puede consultarse la siguiente página web de Ministerio de Sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "Se aconseja beber agua embotellada, evitar el hielo, no ingerir verduras frescas o ensaladas y consumir los alimentos cocidos o cocinados. Son habituales las enfermedades derivadas del consumo de alimentos y bebidas en malas condiciones."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda el uso de repelente anti mosquitos y tratamiento antipalúdico en la época de lluvias (junio-noviembre). Debe saberse que los casos de malaria son comunes. Ante síntomas de fiebre, se recomienda realizarse un test de malaria. Se realizan de manera instantánea en las farmacias, donde también se puede comprar el tratamiento."
+   },
+   {
+    "kind": "text",
+    "text": "La disponibilidad de productos farmacéuticos en el país es limitada. El principal hospital del país es el hospital público de Banjul, Edward Francis Small Teaching Hospital."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "heading",
+    "text": "Números útiles en caso de enfermedad simple:"
+   },
+   {
+    "kind": "item",
+    "text": "Africmed (+220) 733 2101 (Abierto 24h y dispone de ambulancias (+220 1911))"
+   },
+   {
+    "kind": "item",
+    "text": "MEDICARE Clinic (+220) 248 2459. Ambulancias +220 7767222"
+   },
+   {
+    "kind": "item",
+    "text": "Urgencias Edward Francis Small Teaching Hospital de Banjul: (+220) 714 0627"
+   },
+   {
+    "kind": "item",
+    "text": "Medical Research Council: (+220) 49 54 42"
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: La vacuna de la fiebre amarilla no es obligatoria si se viaja directamente desde España. En cambio sí es obligatoria para aquellos viajeros procedentes de zonas de riesgo, lo que es particularmente relevante si se viaja desde algún país vecino de la subregión. Esta norma puede cambiar en caso de un brote regional."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Hepatitis a y B, tétanos, meningitis AC fiebre tifoidea y tratamiento antipalúdico. Para más información, puede consultarse la siguiente página web de Ministerio de Sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ]
+ }
+}

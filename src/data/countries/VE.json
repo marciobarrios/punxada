@@ -1,0 +1,212 @@
+{
+ "iso": "VE",
+ "malaria": {
+  "year": 2018,
+  "before": false,
+  "quote": "Malaria risk due to P. vivax (74.6%) and P. falciparum (25.4%) is high throughout the year in some areas of Amazonas, Bolívar, Delta Amacuro and Sucre states. There is moderate risk in Zulia State. There is low risk in Anzoátegui and Monagas states. Risk of P. falciparum malaria is mostly restricted to municipalities in areas of Amazonas (Alto Orinoco, Atabapo, Atures, Autana and Manapiare), Bolívar (Angostura, Cedeño, El Callao, Gran Sabana, Heres, Piar, Rocio and Sifontes), Delta Amacuro, and Sucre (Benítez, Bermúdez, Cajigal and Arismendi) states. WHO recommended prevention in risk areas: B in P. vivax risk areas; C in P. falciparum risk areas",
+  "level": "medication",
+  "types": [
+   "B",
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": 12,
+  "advice": "someAreas",
+  "atRisk": true,
+  "year": 2018,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from Brazil and for travellers having transited for more than 12 hours through an airport in Brazil. WHO vaccination recommendation: yes Recommended for all travellers aged 9 months or over, except as mentioned below. Generally not recommended for travellers whose itineraries are limited to the following areas: the entire states of Aragua, Carabobo, Miranda, Vargas and Yaracuy, and the Distrito Federal. Not recommended for travellers whose itineraries are limited to the following areas: all areas above 2300 m in the states of Merida, Trujillo and Tachira; the states of Falcon and Lara; Margarita Island; the capital city of Caracas; and the city of Valencia."
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura del mosquitos Aedes Aegypti, que pica durante la horas diurnas. Distribución: Por regiones tropicales y subtropicales de América Central y del Sur, el Sudeste y Sur de Asia, así como en zonas de África. Precauciones: Adoptar medidas para evitar las picaduras e los mosquitos tanto durante el día como al atardecer, utilizando repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada, pantalones largos y camisas de manga larga."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Venezuela",
+  "updated": "2026-09-17",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "Ante la situación que atraviesa el país en estos momentos, SE RECOMIENDA EXTREMAR LA PRECAUCION DURANTE EL VIAJE Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS."
+   },
+   {
+    "kind": "heading",
+    "text": "1. Situación en Venezuela:"
+   },
+   {
+    "kind": "text",
+    "text": "En caso de viajar a Venezuela se recomienda extremar las precauciones, en especial en zonas fronterizas y mantenerse alejado de manifestaciones o protestas de cualquier signo político. Se recuerda ser escrupuloso en el cumplimiento de la legislación local. Se recomienda mantenerse debidamente informado."
+   },
+   {
+    "kind": "text",
+    "text": "La mayoría de aerolíneas que operaban con Venezuela han retomado sus operaciones. Se recomienda consultar con las distintas aerolíneas. Sin embargo, después de los terremotos del 24 de junio, las compañías aéreas han tenido que desviar sus operaciones a aeropuertos secundarios, alejados de la capital al menos por 200 kms, mientras permanezca cerrado el aeropuerto internacional Simón Bolívar cercano a Caracas."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Aunque la situación en Venezuela ha mejorado en los últimos años tanto en términos de seguridad como de suministro de bienes básicos en algunos puntos del país, especialmente en Caracas, no conviene confiarse. La situación de seguridad sigue siendo muy delicada en muchos lugares del país y el suministro de electricidad y agua sigue interrumpiéndose de manera crónica. Fuera de la capital y de otras grandes ciudades, persiste la escasez de combustible."
+   },
+   {
+    "kind": "text",
+    "text": "Se recuerda que todo binacional hispano-venezolano, obligatoriamente por normativa venezolana, debe salir del país haciendo uso del pasaporte venezolano. Su carencia, aunque se esté en posesión del pasaporte español, no permitirá la salida del país, la cual no podrá llevarse a cabo hasta que no se haya obtenido el pasaporte venezolano."
+   },
+   {
+    "kind": "text",
+    "text": "Los vuelos internacionales han ido retornando a la normalidad, existiendo numerosas frecuencias que conectan Venezuela con España.. No obstante, se recuerda que el aeropuerto internacional de Caracas permanece cerrado a consecuencia de los terremotos. En los vuelos comerciales existentes se permite la entrada sin necesidad de visado a Venezuela de nacionales españoles para estancias inferiores a 90 días."
+   },
+   {
+    "kind": "text",
+    "text": "Fronteras terrestres:"
+   },
+   {
+    "kind": "text",
+    "text": "La frontera con Brasil fue abierta en febrero de 2022. Los pasos con Colombia se abrieron el 26 de septiembre de 2022."
+   },
+   {
+    "kind": "heading",
+    "text": "2. Móvil de Emergencia:"
+   },
+   {
+    "kind": "text",
+    "text": "Fuera del horario de atención al público, el Consulado dispone de dos líneas de emergencia consular operativas las 24 horas del día para atender exclusivamente emergencias de gravedad que afecten a personas de nacionalidad española."
+   },
+   {
+    "kind": "text",
+    "text": "Si llama desde España o desde fuera de Venezuela los números son: 00584242090264 y 00584242515020"
+   },
+   {
+    "kind": "text",
+    "text": "Si llama desde Venezuela los números son 04242090264 y 04242515020"
+   },
+   {
+    "kind": "heading",
+    "text": "3. Breve referencia a la situación interna:"
+   },
+   {
+    "kind": "text",
+    "text": "Venezuela continúa experimentando recurrentes cortes de suministro eléctrico en gran parte del país, especialmente en algunas regiones del interior, aunque en Caracas el suministro es prácticamente constante. Durante los cortes de luz, las telecomunicaciones e internet funcionan de manera intermitente. Es aconsejable tener reservas de agua y comida ya que durante los apagones no suelen funcionar los medios de pago electrónicos. La escasez de gasolina sigue siendo un grave problema en el interior del país, no así en la Gran Caracas en donde el suministro ha sido continuado en el último año."
+   },
+   {
+    "kind": "text",
+    "text": "Se debe tener en cuenta la existencia de algunas infecciones como dengue, chikungunya, zika, malaria, difteria o sarampión, sobre todo durante los meses de más calor y lluvias. Normalmente, no son enfermedades mortales, aunque implican riesgos diversos, en especial para personas con su sistema inmunológico debilitado, embarazadas, niños o ancianos. La OMS recomienda la vacunación contra la fiebre amarilla. En los últimos meses se han reportado brotes de fiebre amarilla en varios estados del país: Barinas, Monagas, Amazonas, Bolívar, Mérida, Lara, Apure, Portuguesa, Aragua, Trujillo, Táchira, Carabobo, Cojedes y Guárico."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la web de la OMS, la página web de Sanidad Exterior del Ministerio de Sanidad y la del Ministerio del Poder Popular para la Salud."
+   },
+   {
+    "kind": "text",
+    "text": "Ver más información en el apartado de Sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "Si bien es cierto que las tasas de criminalidad de Venezuela han descendido en los últimos años, la inseguridad sigue siendo elevada en todo el país, especialmente en las zonas del interior y en determinados barrios de las grandes ciudades como Caracas, Valencia, Maracaibo o Maracay. Es RECOMENDABLE que quienes viajan por Venezuela informen a familiares y amigos del itinerario de su viaje y que extremen al máximo las precauciones. Se desaconseja viajar por el interior del país de noche."
+   },
+   {
+    "kind": "text",
+    "text": "Prácticamente se ha normalizado el abastecimiento de alimentos, productos básicos de higiene y, en menor medida, medicinas, al menos en el área de Caracas, aunque la situación es desigual en el interior. Dada la inflación en bolívares, se recomienda disponer de dólares o tarjeta de crédito internacional. A veces es muy difícil encontrar efectivo en moneda nacional. El abastecimiento de combustible fuera de la Gran Caracas es irregular."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se aconseja contratar un seguro médico lo más amplio posible para la duración completa del viaje o la estancia. La sanidad privada en Venezuela es extremadamente cara."
+   },
+   {
+    "kind": "text",
+    "text": "Es aconsejable beber agua mineral embotellada y evitar consumir alimentos que se venden en puestos ambulantes."
+   },
+   {
+    "kind": "text",
+    "text": "En todo el país se dan casos de paludismo, dengue, fiebre chikungunya, malaria, difteria y sarampión. La OMS además ha emitido una alerta en relación con infección por el virus Zika, que se transmite por el mismo mosquito que transmite el dengue y la chikunguya. Se han reportado brotes de fiebre amarilla que han ocasionado fallecimientos."
+   },
+   {
+    "kind": "text",
+    "text": "Para mayor información consulte la página web de la OPS/OMS Venezuela y la página web de Sanidad."
+   },
+   {
+    "kind": "text",
+    "text": "Los servicios de salud en Venezuela varían mucho en cuanto a niveles de calidad. La atención en la sanidad pública se caracteriza por la escasez de medicamentos y de material sanitario en todo el país. La sanidad privada, se caracteriza por unos elevadísimos costes."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda viajar provistos de todos aquellos fármacos que puedan necesitarse durante el período de estancia en el país. Esto se aplica tanto para los medicamentos para tratamientos crónicos (antihipertensivos, reguladores de tiroides, psicofármacos -ansiolíticos, antidepresivos, antipsicóticos, anticonvulsivos, etc. – inhaladores para enfermedades respiratorias, fármacos para tratamientos cardiovasculares, etc.) como para los de uso habitual en caso de aparición súbita de cuadros febriles, gastrointestinales, etc. Se recomienda viajar con la receta médica, especialmente en el caso de tranquilizantes u opiáceos."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de dengue o fiebre chikungunya, se recomienda consultar con un médico. La medicación recomendada clínicamente es el paracetamol (acetaminofén) ya que no posee componentes que favorezcan la aparición de hemorragias, que son características de estas enfermedades. Evitar en estos casos el uso de aspirina (ácido acetilsalicílico). En general el tratamiento consiste en aliviar el dolor y la fiebre o cualquier otro síntoma que cause molestias al paciente. Para evitar la deshidratación producto de la fiebre, se recomienda controlarla, guardar reposo y tomar abundante agua. No hay una vacuna o medicamento específico contra estos virus."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: Fiebre amarilla y difteria."
+   },
+   {
+    "kind": "text",
+    "text": "Las autoridades han confirmado un total de 40 casos de fiebre amarilla en humanos en el último año por lo que si se viaja a una zona de riesgo la vacuna es recomendable. Algunos países exigen la vacuna contra la fiebre amarilla a los viajeros procedentes de Venezuela (ver documento)."
+   },
+   {
+    "kind": "text",
+    "text": "Información sobre centros de vacunación, certificados de exención de vacunación, así como otros datos de interés para el viajero están disponibles en la siguiente página web."
+   },
+   {
+    "kind": "heading",
+    "text": "Obligatorias:"
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Para información puede consultase la siguiente página web."
+   }
+  ]
+ }
+}

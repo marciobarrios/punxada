@@ -1,0 +1,160 @@
+{
+ "iso": "PE",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "Malaria risk due to P. vivax (80%) and P. falciparum (20%) exists throughout the year in rural areas in inter- Andean valleys below 2500 m. Twelve departments in the country reported indigenous malaria cases; 90% of cases are concentrated in the department of Loreto and 16% of the total cases are due to P. falciparum from Loreto. WHO recommended prevention in risk areas: B in P. vivax risk areas; C in Loreto Region",
+  "level": "medication",
+  "types": [
+   "B",
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "someAreas",
+  "atRisk": true,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: yes Recommended for all travellers aged 9 months or over going to areas below 2300 m in the regions of Amazonas, Loreto, Madre de Dios, San Martin, Ucayali, Puno, Cuzco, Junín, Pasco and Huánuco and going to designated areas of the following regions: far-north of Apurimac, far-northern Huancavelica, far- northeastern Ancash, eastern La Libertad, northern and eastern Cajamarca, northern and northeastern Ayacucho, and eastern Piura. Generally not recommended for travellers whose itineraries are limited to the following areas west of the Andes: regions of Lambayeque and Tumbes and the designated areas of western Piura and south, west and central Cajamarca. Not recommended for travellers whose itineraries are limited to the following areas: all areas above 2300 m, areas west of the Andes not listed above, the city of Cuzco, the capital city of Lima, Machu Picchu, and the Inca Trail."
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "chagas",
+   "quote": "Enfermedad de Chagas: Se transmite por insectos triatomineos hematófagos. Principalmente en áreas rurales donde vive en las paredes de viviendas de adobe. Riesgo para el viajero: Están expuestos cuando practican trekking, camping o utilizan viviendas de baja calidad. Precauciones: Usar mosquiteras sobres las camas de viviendas rurales y campamentos, así como el uso de insecticidas residuales en las viviendas."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Per%C3%BA",
+  "updated": "2026-08-28",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN Y EVITAR DETERMINADAS ZONAS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Las autoridades migratorias peruanas aplican de manera muy estricta la normativa de acceso y salida del país, especialmente en el Aeropuerto Internacional Jorge Chávez de Lima. Esto ha conllevado, en el caso de incumplimiento de esta normativa, la denegación de entrada y retorno inmediato al lugar de procedencia, o la retención de ciudadanos en la salida del país hasta que han regularizado su situación migratoria. Se recomienda encarecidamente revisar con cuidado su documentación de viaje y asegurarse de cumplir con la normativa peruana antes de embarcar y de ingresar al territorio."
+   },
+   {
+    "kind": "text",
+    "text": "Para ingresar a Perú, es obligatorio presentar un pasaporte en vigor con una vigencia mínima de seis meses. De lo contrario, se prohibirá el ingreso y se retornará al viajero a su país de procedencia. Habrá de prestarse especial atención al buen estado de conservación de la documentación, pues un pasaporte mínimamente dañado puede conllevar la denegación de entrada."
+   },
+   {
+    "kind": "text",
+    "text": "Especialmente en las fronteras terrestres, es crucial que el registro de entrada en el país se haga constar en el pasaporte, ya sea en formato virtual o en forma de sello físico. La ausencia del sello de entrada en el pasaporte puede ser considerada una irregularidad que dificulte la salida del territorio. Este trámite de regularización migratoria puede ser arduo y prolongado, y puede significar varios días de estancia obligada en Perú."
+   },
+   {
+    "kind": "text",
+    "text": "Cabe destacar que, a partir del 7 de diciembre de 2025, los pasajeros en conexión internacional en el Aeropuerto Jorge Chávez deberán pagar una tarifa aeroportuaria de 12,67 USD. El pago podrá hacerse online, en módulos presenciales de pago o a través de agentes aeroportuarios autorizados distribuidos a lo largo del recorrido del pasajero de conexión en Lima."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte el apartado de “Documentación y visados”."
+   },
+   {
+    "kind": "text",
+    "text": "Se viene registrando un incremento de la inseguridad ciudadana en los núcleos urbanos, especialmente en Lima y en las ciudades al norte del país. Por tanto, se aconseja viajar con las precauciones correspondientes por todo el territorio. Se recomienda a los españoles residentes y transeúntes en Perú que permanezcan atentos a los anuncios de las autoridades y medios locales, y que sigan las recomendaciones de las autoridades peruanas, tomando siempre las debidas precauciones durante sus desplazamientos fuera del hotel o alojamiento en que se encuentren. Se recomienda evitar zonas con alta concentración de personas, manifestaciones, protestas o disturbios, así como limitar los desplazamientos en áreas donde puedan producirse tensiones sociales o bloqueos. Se aconseja mantenerse informado a través de fuentes oficiales."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte el apartado de \"Seguridad\"."
+   },
+   {
+    "kind": "text",
+    "text": "Se ha elevado considerablemente la incidencia de la enfermedad del dengue, siendo prácticamente endémico en el país por lo que es importante estar atento a las recomendaciones sanitarias peruanas para conocer las zonas con eventuales brotes específicos."
+   },
+   {
+    "kind": "text",
+    "text": "Aunque no hay focos activos de gran conflictividad social, ni problemas de salud o de seguridad de gravedad, más allá de los descritos, la situación sociopolítica y sanitaria en el país se mantiene muy cambiante, por lo que se recomienda asesorarse bien antes de iniciar cualquier viaje, empezando por estas recomendaciones de viaje, sobre todo si es fuera de los circuitos turísticos más transitados."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "La atención en clínicas y hospitales es adecuada, especialmente en Lima, pero de pago para los turistas y demás visitantes. Sin embargo, la atención médica en clínicas privadas puede llegar a ser muy costosa y, fuera de la capital, la infraestructura y los servicios de las clínicas privadas en provincias suelen ser bastante limitados. Por ello, se recomienda encarecidamente contar con un seguro médico de viaje lo más amplio posible que cubra eventuales traslados o tratamientos especializados en caso de enfermedades preexistentes."
+   },
+   {
+    "kind": "text",
+    "text": "A continuación, se facilita acceso a los datos de los principales hospitales en Lima y Callao. Y de los principales hospitales en Perú."
+   },
+   {
+    "kind": "text",
+    "text": "En la selva hay que protegerse contra la fiebre amarilla (la vacuna, para ser efectiva, debe suministrarse al menos diez días antes del desplazamiento) y se recomienda el uso de la profilaxis contra la malaria. Asimismo, es absolutamente recomendable la aplicación de repelente contra insectos en cualquier viaje a la selva o ceja de selva y el uso de manga larga, especialmente al amanecer y al anochecer. Estas últimas medidas sirven también para prevenir el dengue, enfermedad de la que se. han registrado importantes brotes en determinadas zonas de la selva amazónica (departamentos de Ucayali, Loreto y San Martín) y algunos casos en los departamentos de Piura y Tumbes."
+   },
+   {
+    "kind": "text",
+    "text": "En la sierra, por encima de los 3.000 metros, puede afectar el mal de altura o soroche. Se recomienda descansar cuando se llegue a un destino elevado, sobre todo si se llega en avión desde la costa (por ejemplo, el viaje Lima-Cuzco), ingerir alimentos ligeros y tomar infusiones. Asimismo, es aconsejable el uso de protección solar de alto índice de FP en desplazamientos en altura y muy especialmente en la región de Arequipa donde los índices de radiación solar son de los más elevados del mundo."
+   },
+   {
+    "kind": "text",
+    "text": "En la costa, hay que tener cuidado tanto con los mosquitos como con las quemaduras solares, ya que los rayos del sol son especialmente fuertes, al encontrarse Perú muy cerca del ecuador."
+   },
+   {
+    "kind": "text",
+    "text": "En general, se debe evitar el consumo de agua corriente, así como de verduras y frutas sin desinfectar. Se recomienda no ingerir pescado, verduras y frutas en establecimientos con escasas garantías sanitarias. Es siempre aconsejable estar provistos de medicamentos anti-diarreicos y antihistamínicos."
+   },
+   {
+    "kind": "text",
+    "text": "En el caso de montañeros, es imprescindible estar en posesión de un seguro de asistencia de emergencia en montaña y asistencia médica, y muy recomendable el uso de un guía titulado y hacer excursiones en grupo."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información de interés se aconseja visitar la página del MINSA."
+   },
+   {
+    "kind": "text",
+    "text": "Y la página web de la Organización Mundial de la Salud."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Ninguna"
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Fiebre amarilla, si se prevé visitar zonas de la selva, o si se han visitado países o zonas del mundo donde es endémica. La vacuna de la fiebre amarilla debe administrarse, para ser efectiva, al menos diez días antes de la fecha del desplazamiento. Es igualmente recomendable, aunque no es imprescindible, estar vacunado contra la fiebre tifoidea, el tétanos, la polio y la hepatitis A y B. Finalmente, es muy recomendable estar vacunado, con pauta completa, contra la COVID-19. Sin embargo, desde el 27 de octubre de 2022, no se exige la presentación del carnet de vacunación para entrar en Perú o para acceder a establecimientos en el país."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, puede leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ]
+ }
+}

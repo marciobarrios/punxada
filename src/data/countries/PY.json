@@ -1,0 +1,209 @@
+{
+ "iso": "PY",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "Country certified malaria-free by WHO in 2018.28",
+  "level": "free",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": 24,
+  "advice": "someAreas",
+  "atRisk": true,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from Brazil, Bolivia, Peru, and Venezuela, and for travellers having transited for more than 24 hours in those countries. WHO vaccination recommendation: yes Recommended for all travellers aged 9 months or over, except as mentioned below. Generally not recommended for travellers whose itineraries are limited to the capital city of Asunción."
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "certified",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Paraguay",
+  "updated": "2026-05-07",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A PARAGUAY."
+   },
+   {
+    "kind": "text",
+    "text": "SIN EMBARGO, SE DEBE PRESTAR ESPECIAL ATENCIÓN A LAS SIGUIENTES CUESTIONES IMPORTANTES Y SE SUGIERE LEER CON ATENCIÓN EL RESTO DE ESTAS RECOMENDACIONES DE VIAJE."
+   },
+   {
+    "kind": "heading",
+    "text": "Exigencias sanitarias vigentes por fiebre amarilla para el ingreso a Paraguay"
+   },
+   {
+    "kind": "text",
+    "text": "Desde el 14 de febrero de 2022, Paraguay exige que todo viajero, nacional o extranjero, que provenga de zonas de riesgo (Brasil, Bolivia, Perú y Venezuela) esté vacunado contra la fiebre amarilla y cuente con un Certificado Internacional de Vacunación que lo acredite. Este Certificado deberá presentarse indefectiblemente en el momento de la compra del pasaje o al realizar los trámites migratorios. En caso de no contar con el mismo, las compañías aéreas pueden denegar el embarque y las autoridades migratorias paraguayas la entrada en el país."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información sobre los requisitos sanitarios de ingreso a Paraguay, visite la página web de la Dirección Nacional de Migraciones de Paraguay."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se recomienda consultar las recomendaciones del Ministerio de Sanidad de España relativas a Paraguay y la página web de la Organización Mundial de la Salud para obtener más información sobre estas enfermedades."
+   },
+   {
+    "kind": "text",
+    "text": "Dengue: El dengue es una enfermedad endémica en Paraguay y su incidencia aumenta significativamente todos los años durante la época de más calor (desde noviembre hasta abril) por la proliferación de su vector -el mosquito aedes aegypti-. El dengue no suele ser mortal, salvo en el caso de variedad hemorrágica, que puede afectar a personas que ya hayan padecido la enfermedad y se infecten de nuevo, a niños, ancianos o, en general, a personas con sistema inmunológico debilitado."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendaciones frente al dengue:"
+   },
+   {
+    "kind": "item",
+    "text": "Utilizar ropa fresca y cómoda, de colores claros y tejidos naturales como el lino o el algodón, que cubra la mayor parte de la superficie corporal."
+   },
+   {
+    "kind": "item",
+    "text": "Protegerse de las picaduras de los mosquitos mediante el uso de repelente al aire libre a cualquier hora del día y, en particular, al amanecer o al atardecer, que son los momentos de mayor actividad del mosquito."
+   },
+   {
+    "kind": "item",
+    "text": "En el interior de los domicilios se recomienda el uso de mosquiteras y telas metálicas en ventanas y puertas."
+   },
+   {
+    "kind": "item",
+    "text": "Durante la noche usar esprays o difusores con insecticida."
+   },
+   {
+    "kind": "item",
+    "text": "Eliminar criaderos de mosquitos: entre otros, desechando todo objeto en desuso que acumule agua y tapando herméticamente los tanques, baldes y/o botellas que se utilicen para acumular agua potable."
+   },
+   {
+    "kind": "text",
+    "text": "Ante la presencia de síntomas relacionados con el dengue, se recomienda consultar a un médico y evitar el desplazamiento a otras ciudades para impedir la dispersión del virus."
+   },
+   {
+    "kind": "text",
+    "text": "Actualmente, existe una vacuna contra el dengue (Qdenga). Para más información, consulten con el servicio de Sanidad Exterior."
+   },
+   {
+    "kind": "text",
+    "text": "Chikungunya: Se transmite por el mismo tipo de mosquito que el dengue (aedes agypti), por lo que su incidencia aumenta también en el verano austral."
+   },
+   {
+    "kind": "text",
+    "text": "Las recomendaciones para evitar la picadura son las mismas que para el dengue."
+   },
+   {
+    "kind": "text",
+    "text": "Zika: Se trata de otra variedad de virus transmitido por el mismo mosquito que el dengue y la chikungunya, el aedes aegypti. No hay una vacuna o medicamento específico contra este virus. La OMS ha alertado sobre riesgos en la salud del feto en caso de que embarazadas contraigan el virus zika."
+   },
+   {
+    "kind": "text",
+    "text": "Las recomendaciones para evitar la picadura son las mismas que para el dengue y la chikungunya."
+   },
+   {
+    "kind": "text",
+    "text": "El sistema de salud paraguayo es deficiente y en general los recursos sanitarios públicos son limitados para hacer frente a eventuales epidemias, como se ha demostrado durante la pandemia de Covid 19. Los hospitales y recursos sanitarios privados funcionan relativamente bien. Se recomienda contratar un seguro de atención médica de viaje con la mayor cobertura posible y que cubra todas las posibles incidencias."
+   },
+   {
+    "kind": "text",
+    "text": "Principales hospitales:"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Central Dr. Emilio Cubas, del Instituto de Previsión Social (sistema público, sólo atiende a asegurados): Teléfono + 595 (021) 290 136. Dirección: Calle Santísimo Sacramento, Asunción."
+   },
+   {
+    "kind": "item",
+    "text": "Centro Médico La Costa (privado): +595 (021) 217 1000. Av. Artigas 1500 y María Concepción Leyes de Chávez, Asunción."
+   },
+   {
+    "kind": "item",
+    "text": "Sanatorio Migone (privado): +595 21 218 2000. Eligio Ayala 1293, Asunción 1541."
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Nacional de Itaguá. + 595 (0294) 21450/4 (público). Itaguá."
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Regional de Encarnación: +595 (071) 202 271. Independencia Nacional, Encarnación. (público)"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Regional de Pilar (público): +595 (086) 232 475. Mello & Teniente René Ríos, Pilar."
+   },
+   {
+    "kind": "item",
+    "text": "IPS-Hospital Regional Villarrica. +595 541- 42386. AVDA. EPAÑA E/SPEZZINI, CENTRO, 5000 VILLARRICA (público)"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Regional Ciudad del Este. +595 61 506 710. Súper Carretera Mariscal López esquina Yguazu, Área 4, Cd. Del Este."
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Regional de Concepción. +595 03312 42214. Dr. Marcial Roig, Concepción"
+   }
+  ],
+  "entry": [
+   {
+    "kind": "heading",
+    "text": "Obligatorias:"
+   },
+   {
+    "kind": "text",
+    "text": "Si viaja a Paraguay desde Brasil, Bolivia, Perú o Venezuela debe estar vacunado contra la fiebre amarilla y contar con un Certificado Internacional de Vacunación que lo acredite. Este Certificado deberá presentarse indefectiblemente en el momento de la compra del pasaje o de realizar los trámites migratorios."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la página web de la Dirección Nacional de Migraciones."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: Fiebre amarilla"
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la siguiente la página web del servicio de Sanidad Exterior de España."
+   }
+  ]
+ }
+}

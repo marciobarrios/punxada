@@ -1,0 +1,182 @@
+{
+ "iso": "KN",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2017,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from countries with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": "Oral polio vaccination is required for travellers arriving from polio-endemic countries as identified by WHO.",
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=San+Crist%C3%B3bal+y+Nieves",
+  "updated": "2026-10-27",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "La temporada de huracanes 2026 comenzó el pasado 1 de junio y se extenderá previsiblemente hasta el próximo 30 de noviembre. Rogamos permanezcan siempre atentos a los partes meteorológicos y se sigan siempre las recomendaciones de las autoridades locales, en caso de resultar necesario."
+   },
+   {
+    "kind": "heading",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A ESTE PAÍS."
+   },
+   {
+    "kind": "heading",
+    "text": "Seguridad"
+   },
+   {
+    "kind": "text",
+    "text": "No hay grandes problemas, pero se aconseja no hacer ostentación objetos de valor."
+   },
+   {
+    "kind": "heading",
+    "text": "Visado"
+   },
+   {
+    "kind": "text",
+    "text": "No es necesario para estancias turísticas (máximo 90 días)"
+   },
+   {
+    "kind": "heading",
+    "text": "Sanidad"
+   },
+   {
+    "kind": "text",
+    "text": "No se aplican protocolos y requisitos de entrada relativos al COVID-19. Las condiciones sanitarias y de higiene, en general, buenas. Importante: protegerse de picaduras de mosquitos, transmisores del dengue, zika y chikungunya."
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono de emergencia consular: +1 876 577 9719."
+   },
+   {
+    "kind": "text",
+    "text": "Este teléfono está limitado exclusivamente a ciudadanos españoles en Jamaica, Bahamas, Antigua y Barbuda, Dominica y San Cristóbal y Nieves, en caso de requerir protección consular inmediata y urgente por causa grave."
+   },
+   {
+    "kind": "text",
+    "text": "A continuación, se proporcionan recomendaciones detalladas sobre los requisitos de entrada y estancia, la sanidad, la seguridad, entre otros asuntos importantes. Por favor, lea con atención el resto de estas recomendaciones de viaje."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se recomienda la contratación de un seguro médico lo más amplio posible."
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias y de higiene son, en general, aceptables."
+   },
+   {
+    "kind": "heading",
+    "text": "Enfermedades tropicales"
+   },
+   {
+    "kind": "text",
+    "text": "Para evitar las enfermedades de esta parte del Caribe, lo más importante es protegerse de las picaduras de los mosquitos, transmisores tanto del dengue como del zika y chikungunya."
+   },
+   {
+    "kind": "text",
+    "text": "La zona del Caribe estuvo potencialmente expuesta al virus de Zika. En la actualidad se han levantado todas las alertas tanto de zika, dengue o chikungunya, aunque las autoridades sanitarias ejercen controles para evitar su difusión."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información diríjanse a la página web de la OMS."
+   },
+   {
+    "kind": "text",
+    "text": "- Zika"
+   },
+   {
+    "kind": "text",
+    "text": "- Dengue"
+   },
+   {
+    "kind": "text",
+    "text": "- Chikungunya"
+   },
+   {
+    "kind": "text",
+    "text": "Para evitar la picadura del mosquito y las posibles infecciones por dengue, chikungunya o Zika, la Organización Mundial de la Salud (OMS/OPS) recomienda, tanto a las personas que habitan en zonas donde hay casos, como a los viajeros y especialmente a embarazadas:"
+   },
+   {
+    "kind": "item",
+    "text": "Cubrir la piel expuesta con camisas de manga larga, pantalones y sombreros"
+   },
+   {
+    "kind": "item",
+    "text": "Usar repelentes recomendados por las autoridades de salud y aplicar como indican las etiquetas"
+   },
+   {
+    "kind": "item",
+    "text": "Dormir en lugares que estén protegidos con mosquiteras."
+   },
+   {
+    "kind": "item",
+    "text": "Se recomienda también, especialmente en las zonas más húmedas, el uso de ropa de lino, de colores claros y manga larga."
+   },
+   {
+    "kind": "text",
+    "text": "Si se empiezan a notar los síntomas del virus (principalmente dolores en las articulaciones y fiebre), se debe acudir al médico cuanto antes para conseguir el diagnóstico adecuado."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "Obligatoria: Se exige certificado de vacunación contra la fiebre amarilla solamente a los viajeros mayores de 1 año procedentes de países con riesgo de transmisión de la fiebre amarilla. España no se considera incluida en estas zonas. Compruebe en esta lista cuáles son estos países."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: No son necesarias."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, recomendamos consultar la web de la Organización Mundial de la Salud (OMS), así como la página web de Sanidad Exterior del Ministerio de Sanidad y la del Ministry of Health de San Cristóbal y Nieves."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Se exige certificado de vacunación contra la fiebre amarilla solamente a los viajeros mayores de 1 año procedentes de países con riesgo de transmisión de la fiebre amarilla. España no se considera incluida en la zona de riesgo. Puede comprobar en la siguiente lista cuáles son los países incluidos."
+   }
+  ]
+ }
+}

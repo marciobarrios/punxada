@@ -1,0 +1,176 @@
+{
+ "iso": "CN",
+ "malaria": {
+  "year": 2021,
+  "before": false,
+  "quote": "Country certified malaria-free by WHO in 2021.27",
+  "level": "free",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "certified",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "cholera",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta indicada en viajeros con alto riesgo, sanitarios y personal de ayuda humanitaria y en estrecho contacto con la población."
+  },
+  {
+   "id": "japaneseEncephalitis",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda la vacunación de encefalitis japonesa en algunas zonas rurales del país, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  },
+  {
+   "id": "tickEncephalitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda valorar la vacunación de encefalitis por garrapatas alhaberse producido casos esporádicos en algunas zonas rurales del país, si van a visitar o trabajar en zonas boscosas, campos o pastos, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  },
+  {
+   "id": "flu",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se aconseja la vacunación frente a la gripe."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=China",
+  "updated": "2026-06-12",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN"
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "La atención médica en las principales ciudades es buena en general, dependiendo del hospital. En cambio, fuera de ellas, la calidad de la asistencia sanitaria es variable pudiendo ser precaria en zonas rurales."
+   },
+   {
+    "kind": "text",
+    "text": "La sanidad en China no es gratuita y las facturas médicas pueden ser elevadas en los hospitales a los que suelen acudir los extranjeros. Es por ello altamente recomendable contar con un seguro de viaje que incluya una muy amplia cobertura médica, sanitaria y de evacuación. Es habitual tener que adelantar el pago de los tratamientos para garantizar la asistencia sanitaria."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de estar bajo tratamiento médico, se recomienda encarecidamente llevar la medicación necesaria para la estancia en China. Muchos medicamentos habituales en España no existen o están prohibidos en China y en el mejor de los casos se requiere receta médica que frecuentemente los facultativos chinos son reacios a facilitar. Conviene tener presente que la mayoría de hospitales chinos no cuentan con personal de habla inglesa. En las grandes urbes hay muy buenos hospitales privados."
+   },
+   {
+    "kind": "text",
+    "text": "La mayoría de las carreteras y ciudades en Tibet, Qinghai, partes de Xinjiang, del oeste de Sichuan y del noroeste de Yunnan, están situados por encima de los 3000 metros. Por esta razón, se aconseja a los viajeros que tomen las precauciones necesarias para preparar el viaje y se esté alerta ante problemas de salud debido a la altura (superior a los 2.500 metros). En este sentido, es muy aconsejable que el viajero contrate un seguro médico de viaje que cubra todos los peligros y contingencias alpinas, como servicios de rescate en helicóptero."
+   },
+   {
+    "kind": "text",
+    "text": "Las autoridades medioambientales chinas han hecho grandes esfuerzos en los últimos años para mejorar la calidad del aire en Pekín y reducir los índices de contaminación en otras partes del país. Sin embargo, en Pekín y otros núcleos urbanos se registran a veces índices de contaminación entre 60 y 70 microgramos de PM 2.5 por metro cúbico de aire (las PM 2.5 son las partículas contaminantes más pequeñas y nocivas según la Organización Mundial de la Salud). La OMS considera seguros los niveles por debajo de los 15 microgramos. Para conocer los niveles de contaminación se puede descargar una aplicación gratuita en cualquier dispositivo móvil introduciendo el criterio de búsqueda Air Quality Index. Son especialmente vulnerables a la contaminación los ancianos, los niños y las personas que padezcan asma, bronquitis crónica, enfisema, insuficiencia cardíaca o cualquier otra enfermedad crónica respiratoria. En condiciones de alta contaminación, se aconseja evitar la práctica de ejercicio al aire libre y la exposición exterior. Es recomendable, asimismo, usar mascarillas homologadas e instalar máquinas purificadoras de aire en el domicilio."
+   },
+   {
+    "kind": "text",
+    "text": "El agua del grifo no es salubre, salvo en Hong Kong y Macao. Se recomienda beber agua embotellada."
+   },
+   {
+    "kind": "text",
+    "text": "Gripe A variantes H1N1 y H3N2: tras la pandemia de COVID19 en China, se han hecho comunes olas de epidemias de gripe A durante la temporada invernal, afectando principalmente a la población infantil y juvenil. Se recomienda la vacunación contra estas dos variantes."
+   },
+   {
+    "kind": "text",
+    "text": "Gripe aviar: La mayoría de los casos de gripe aviar/virus H7N9 se han dado en personas en contacto con aves infectadas en provincias del sur de China, incluyendo Guangdong. El contagio, que es muy excepcional y normalmente se limita a áreas rurales, puede producirse por el contacto directo con aves afectadas, pero no se transmite entre personas. Se recomienda evitar el contacto con aves. También es aconsejable consultar estas recomendaciones de viaje con regularidad por si se produjera alguna novedad al respecto."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, se recomienda consultar la página web de Sanidad Exterior del Ministerio de Sanidad y de la Organización Mundial de la Salud (OMS)"
+   },
+   {
+    "kind": "text",
+    "text": "Paludismo: Yunnan y la isla de Hainan son zonas de riesgo según la OMS, por lo que es necesario protegerse de las picaduras de mosquito."
+   },
+   {
+    "kind": "text",
+    "text": "Encefalitis japonesa: Esta infección viral, transmitida por mosquitos diurnos y nocturnos, se da en el este y sudeste de Asia y causa una inflamación del cerebro. Las enfermedades son raras, pero a menudo graves. No existe un medicamento eficaz, pero sí una vacuna. Para evitar la encefalitis japonesa, protéjase constantemente de las picaduras de mosquitos, especialmente durante el día, como parte de la profilaxis de exposición y vacúnese."
+   },
+   {
+    "kind": "text",
+    "text": "Tuberculosis: China es un país en el que la tuberculosis aún es frecuente. Además, la cepa china de esta enfermedad es especialmente resistente. Por ello, existe en este país un protocolo muy rígido para aislar a las personas tuberculosas (prohibición de viaje e internamiento en centro público especializado durante varios meses). El diagnóstico y el tratamiento son buenos en este país. Si se le diagnostica tuberculosis, póngase inmediatamente en contacto con el CG de España más cercano y con su aseguradora, para, en previsión de su incorporación al protocolo de aislamiento local, tramitar su repatriación médica."
+   },
+   {
+    "kind": "heading",
+    "text": "Otras enfermedades prevalentes:"
+   },
+   {
+    "kind": "text",
+    "text": "Gripe, fiebre tifoidea, sarampión, hepatitis A, hepatitis B, enfermedades de transmisión sexual."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Ninguna obligatoria."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendables: Tétanos, poliomielitis, rabia y dengue."
+   },
+   {
+    "kind": "text",
+    "text": "El virus dengue se transmite a través de picaduras del mosquito Aede, en áreas costeras del sur de China y partes de, a saber: Fujian, Guangdong, Guangxi, Hainan y Yunnan."
+   },
+   {
+    "kind": "text",
+    "text": "Fiebre amarilla: se solicita certificado de vacunación de fiebre amarilla para los extranjeros provenientes de países con riesgo de tener esa enfermedad."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, se puede consultar la página web del Ministerio de Sanidad y Consumo y de la Organización Mundial de la Salud (OMS)."
+   },
+   {
+    "kind": "text",
+    "text": "Asimismo, dada la extensión de China, se sugiere visitar la página web del Consulado General correspondiente a la zona donde se vaya a viajar."
+   }
+  ]
+ }
+}

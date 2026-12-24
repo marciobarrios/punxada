@@ -1,0 +1,196 @@
+{
+ "iso": "LR",
+ "malaria": {
+  "year": 2018,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": true
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": null,
+  "advice": "yes",
+  "atRisk": true,
+  "year": 2018,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over arriving from countries with risk of yellow fever transmission. WHO vaccination recommendation: yes"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "polio",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna a las personas no inmunizadas previamente y en viajes a zonas de prevalecía de esta enfermedad."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "schistosomiasis",
+   "quote": "Esquistosomiasis: Se adquiere por contacto con agua dulce que contiene larvas que penetran en la piel. Riesgo para el viajero: al nadar, lavar, vadear en aguas dulces contaminadas. Precauciones: Evitar el contacto directo con agua dulce potencialmente contaminada. En caso de exposición accidental, secar enérgicamente la piel."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Liberia",
+  "updated": "2024-03-25",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCION Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Documentación y visados: Para el ingreso en Liberia se precisa de pasaporte con una vigencia mínima de 6 meses, visado (obligatorio en todos los tipos de pasaporte) y certificado de vacunación contra la fiebre amarilla (consultar apartado DOCUMENTACIÓN Y VISADOS)"
+   },
+   {
+    "kind": "text",
+    "text": "Seguridad y criminalidad: Se recomienda no viajar por la noche y en general, no hacerlo nunca solo. No es aconsejable llevar encima importantes cantidades de dinero en metálico, ni joyas o artículos de valor demasiado llamativos (ver SEGURIDAD)"
+   },
+   {
+    "kind": "text",
+    "text": "Sanidad: obligatoria la vacuna de la fiebre amarilla y recomendadas Hepatitis a y B, fiebre tifoidea, tétanos, meningitis, poliomelitis y difteria. Recomendable seguro de viaje internacional (ver SANIDAD)"
+   },
+   {
+    "kind": "text",
+    "text": "En el apartado otras recomendaciones se ofrece información sobre tenencia de drogas, restricciones aduaneras, legislación LGTBI y movilidad."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "La atención sanitaria, tanto primaria como hospitalaria, es muy deficiente y no cumple con los estándares europeos mínimos. Se subraya la conveniencia de contratar un seguro médico, cuya cobertura sea lo más amplia posible e incluya la repatriación en caso de accidente, enfermedad o deceso."
+   },
+   {
+    "kind": "text",
+    "text": "Dado que las condiciones sanitarias del país son en extremo precarias, se recomienda llevar un pequeño botiquín con medicamentos básicos o los necesarios para el tratamiento de una dolencia crónica que se padezca. En caso de tener que adquirir medicamentos en Liberia, debe comprobarse su estado y la fecha de caducidad y en ningún caso conviene adquirirlos en la calle."
+   },
+   {
+    "kind": "text",
+    "text": "Es necesario respetar sistemáticamente las reglas de higiene, abstenerse de tocar o consumir carne de caza, y evitar todo tipo de contacto con personas que estén o pudiesen haber coincidido con personas infectadas. En caso de duda, se recomienda ponerse en contacto con la Embajada de España en Abidjan."
+   },
+   {
+    "kind": "text",
+    "text": "Se puede consultar la ficha-país de la OMS en el siguiente enlace."
+   },
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "text",
+    "text": "Junto al pasaporte debe llevarse la cartilla internacional de vacunación en la que figurarán las vacunas suministradas a su titular. La cartilla podrá ser requerida en frontera para confirmar que el viajero cumple con los requisitos sanitarios de entrada."
+   },
+   {
+    "kind": "text",
+    "text": "Obligatorias: fiebre amarilla."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Debe consultarse con un médico las otras posibles vacunas a administrar antes de viajar a Liberia. A salvo de lo que determine el médico, para estancias en Liberia suele recomendarse estar vacunado contra: hepatitis A y B, fiebre tifoidea, tétanos, meningitis, poliomielitis y difteria. En esta página web encontrará el centro de vacunación internacional más cercano de su domicilio."
+   },
+   {
+    "kind": "heading",
+    "text": "Enfermedades:"
+   },
+   {
+    "kind": "heading",
+    "text": "Malaria"
+   },
+   {
+    "kind": "text",
+    "text": "En Liberia existe riesgo de infección por paludismo (malaria), enfermedad transmitida por la picadura del mosquito del género Anopheles y potencialmente mortal si no es tratada con celeridad. En caso de presentar síntomas (fiebre, cefalea y escalofríos), que suelen aparecer a los 10-15 días de la picadura del mosquito infectante, se recomienda acudir al centro médico más cercano. Se recomienda asimismo consultar con su centro de vacunación internacional para obtener información acerca de las medidas profilácticas a tener en cuenta durante el viaje. En todo caso, se aconseja adoptar medidas preventivas contra las picaduras de mosquitos a través del uso de repelentes, mosquiteras y ropa que cubra las extremidades, especialmente al amanecer y atardecer."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, puede consultarse la siguiente página web del Ministerio de Sanidad, Servicios Sociales e Igualdad de España página web, así como la página web del Ministerio de Salud de Liberia."
+   },
+   {
+    "kind": "heading",
+    "text": "Zika"
+   },
+   {
+    "kind": "text",
+    "text": "De acuerdo con la clasificación de países afectados por el virus zika elaborada por la Organización Mundial de la Salud, en colaboración con el Centro Europeo de Control y Prevención de Enfermedades y con el Centro para el Control y la Prevención de Enfermedades de los Estados Unidos, Liberia aparece en la categoría 4: zona en la que el vector competente está establecido, pero sin constancia de transmisión pasada o activa."
+   },
+   {
+    "kind": "heading",
+    "text": "Ébola"
+   },
+   {
+    "kind": "text",
+    "text": "Si bien la OMS declaró el 9 de junio de 2016 que Liberia era un país \"libre de ébola\", no puede descartarse completamente que en algún momento puedan aparecer nuevos casos por lo que se recomienda extremar las precauciones. Se recuerda que las condiciones sanitarias del país continúan siendo muy deficientes."
+   },
+   {
+    "kind": "text",
+    "text": "El cólera y la malaria están presentes en Liberia y tienen síntomas tempranos similares a los del ébola. La fiebre tifoidea también es común. En 2021 se produjeron casos de poliovirus tipo 2 (cVDPV2) y de fiebre de Lassa. Ante los casos de fiebre de Marburg y ébola en Guinea en 2021 las autoridades liberianas están aumentando sus niveles de vigilancia epidemiológica."
+   },
+   {
+    "kind": "text",
+    "text": "El Informe de ONUSIDA sobre la epidemia mundial de sida de 2012 estimó que alrededor de 18.000 adultos de 15 años o más en Liberia vivían con el VIH; el porcentaje de prevalencia se estimó en alrededor del 0,9% de la población adulta. Debe tomar las precauciones habituales para evitar la exposición al VIH / SIDA."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, puede consultarse la página web de la Organización Mundial de la Salud (OMS)."
+   },
+   {
+    "kind": "heading",
+    "text": "Atención hospitalaria"
+   },
+   {
+    "kind": "text",
+    "text": "La principal farmacia y el principal hospital del país son:"
+   },
+   {
+    "kind": "item",
+    "text": "Hospital Católico, Congo Town, Monrovia (teléfono de emergencias: + 231 0086 736 888)"
+   },
+   {
+    "kind": "item",
+    "text": "Farmacia Charif, Randall Street, Monrovia (teléfono: + 231 0886 519 999)"
+   },
+   {
+    "kind": "text",
+    "text": "No se garantiza el funcionamiento ni la calidad de los servicios de los números facilitados. Si detectaran errores u omisiones se ruega se comuniquen con esta Embajada: emb.abidjan@maec.es"
+   }
+  ],
+  "entry": []
+ }
+}

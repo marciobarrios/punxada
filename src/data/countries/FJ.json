@@ -1,0 +1,170 @@
+{
+ "iso": "FJ",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2016,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Fiyi",
+  "updated": "2026-06-03",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de viajar a Fiyi, es conveniente asegurarse de los requisitos de tránsito por los distintos países que se deban atravesar."
+   },
+   {
+    "kind": "text",
+    "text": "En todo caso, y dado que la situación puede variar, es imprescindible consultar las páginas web oficiales para confirmar cuáles son las restricciones en cada momento y es recomendable consultar con la Embajada antes de intentar viajar a Fiyi:"
+   },
+   {
+    "kind": "item",
+    "text": "https://www.fiji.travel/"
+   },
+   {
+    "kind": "item",
+    "text": "https://www.fiji.gov.fj/"
+   },
+   {
+    "kind": "item",
+    "text": "http://www.immigration.gov.fj/"
+   },
+   {
+    "kind": "text",
+    "text": "Se reitera la conveniencia de inscribirse en el Registro de Viajeros del Ministerio de Asuntos Exteriores, Unión Europea y Cooperación."
+   },
+   {
+    "kind": "text",
+    "text": "Es conveniente contratar un seguro médico, cuya cobertura sea lo más amplia posible e incluya la repatriación en caso de accidente, enfermedad o deceso. Los servicios sanitarios no son equiparables a los españoles, por lo que en casos de gravedad es necesario el traslado a otros países como Australia o Nueva Zelanda para recibir tratamiento."
+   },
+   {
+    "kind": "heading",
+    "text": "Otra información importante"
+   },
+   {
+    "kind": "text",
+    "text": "Entre los meses de noviembre y abril, son frecuentes fuertes ciclones tropicales que pueden llegar a causar daños materiales importantes, inundaciones, cortes de suministro eléctrico y comunicaciones."
+   },
+   {
+    "kind": "text",
+    "text": "Fiyi mantiene una política muy estricta de control aduanero para proteger su ecosistema, que incluye la prohibición absoluta de entrada de plantas, animales y productos frescos. La ficha de entrada al país debe ser cuidadosa y minuciosamente rellenada, declarando cualquier producto sometido a restricciones. Cualquier falsedad u omisión al respecto acarrea una multa instantánea."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda leer con atención las normas al respecto y seguirlas escrupulosamente en todo momento, especialmente en la llegada al país. Podrá consultar este enlace."
+   },
+   {
+    "kind": "text",
+    "text": "Si va a intentar viajar a Fiyi, es recomendable comunicar sus planes de viaje a la embajada de España en Wellington, a través del email emb.wellington.sc@maec.es."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Las prestaciones sanitarias tienen las limitaciones propias de un país de escasa población y dimensiones y muy aislado. En todas las Islas del Pacífico es recomendable contratar un seguro médico de viaje de amplia cobertura y que incluya gastos de repatriación."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Se ha dado brotes localizados de leptospirosis, sarampión y dengue que han provocado varios fallecidos, así como casos de zika. Normalmente, no son enfermedades mortales, aunque implican riesgos diversos, en especial para personas con un sistema inmunológico debilitado, embarazadas, niños o ancianos. La OMS ha alertado sobre riesgos en la salud del feto en caso de que embarazadas contraigan el zika y existen evidencias de su transmisión por vía sexual. La mayor incidencia se registra en los meses de diciembre a abril (época de lluvias)."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda extremar las precauciones para evitar picaduras de mosquito y que se tengan en cuenta medidas de prevención y autoprotección, tales como:"
+   },
+   {
+    "kind": "item",
+    "text": "Utilizar camisas de manga larga y pantalones largos."
+   },
+   {
+    "kind": "item",
+    "text": "Utilizar repelentes de insectos."
+   },
+   {
+    "kind": "item",
+    "text": "Evitar lugares y horarios propensos a la proliferación de mosquitos en la medida de lo posible."
+   },
+   {
+    "kind": "item",
+    "text": "Tapar todo recipiente en el que se almacene agua y botellas de refrescos."
+   },
+   {
+    "kind": "text",
+    "text": "Además del contagio por picaduras de mosquito, se han dado casos de enfermedades como la fiebre tifoidea o la hepatitis A cuyo contagio se produce por vía alimenticia. Asimismo, se dan casos recurrentes de ciguatera por el consumo de pescados de coral. Para más información sobre la ciguatera se recomienda visitar la página del Ministerio de Pesca de Fiyi."
+   },
+   {
+    "kind": "heading",
+    "text": "Pesca en Fiyi"
+   },
+   {
+    "kind": "text",
+    "text": "Los viajeros interesados en practicar submarinismo deben ser conscientes de que la única cámara de descompresión se encuentra en el Colonial War Memorial Hospital de Suva. Se recomienda la contratación de seguros especializados para la realización de este tipo de actividades."
+   },
+   {
+    "kind": "text",
+    "text": "En los últimos años, las autoridades locales han alertado sobre un gran aumento de los casos de VIH entre la población."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información consulte la página web de la Organización Mundial de la Salud sobre Fiyi."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Fiebre Amarilla, cólera y viruela para viajeros procedentes de países donde existen esas enfermedades. Para más información consulte la página web de la autoridad aeroportuaria y el siguiente documento."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Se recomienda visitar a su médico con 6 semanas de anterioridad a su viaje para confirmar la necesidad de vacunación u otras medidas preventivas. Se han dado recientes casos de contagio de hepatitis A y fiebre tifoidea por intoxicación alimenticia con lo que se recomienda su vacunación."
+   }
+  ]
+ }
+}

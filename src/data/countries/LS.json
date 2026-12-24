@@ -1,0 +1,135 @@
+{
+ "iso": "LS",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2020,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Lesoto",
+  "updated": "2026-12-09",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "SE RECOMIENDA EXTREMAR LAS PRECAUCIONES AL VIAJAR Y ABSTENERSE DE HACERLO POR DETERMINADAS ZONAS."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda tomar medidas de seguridad personal, evitar concentraciones y restringir los movimientos durante la noche."
+   }
+  ],
+  "health": [
+   {
+    "kind": "heading",
+    "text": "Vacunas"
+   },
+   {
+    "kind": "item",
+    "text": "Obligatorias: Fiebre amarilla, en principio sólo a viajeros procedentes de zonas endémicas."
+   },
+   {
+    "kind": "item",
+    "text": "VIH: Lesoto tiene una de las mayores tasas de VIH del mundo, por tanto, se deben extremar las precauciones."
+   },
+   {
+    "kind": "item",
+    "text": "Cólera: Sólo para viajeros procedentes de zonas endémicas."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Lesoto cuenta con estructuras sanitarias muy básicas y no existen un servicio de ambulancias eficiente por lo que se recomienda utilizar los hospitales que se encuentran en Bloemfontein, a 140 kilómetros de Maseru."
+   },
+   {
+    "kind": "text",
+    "text": "En caso de que se utilice el sistema sanitario privado de Sudáfrica, es imprescindible contratar un seguro de viaje lo más completo posible que cubra, durante toda su estancia en el país, los gastos médicos y una eventual evacuación médica a España."
+   },
+   {
+    "kind": "text",
+    "text": "No es posible encontrar un gran número de medicinas en el país, por lo que es conveniente viajar con la cantidad necesaria de aquéllas que se tome habitualmente, acompañadas de la correspondiente receta médica cuando el medicamento así lo requiera."
+   },
+   {
+    "kind": "text",
+    "text": "En verano, de noviembre a febrero, las temperaturas pueden alcanzar los 32º, mientras que, en invierno, de mayo a agosto, se alcanzan -7º. Conviene ser prudente con el sol, ya que es fácil sufrir quemaduras debido a la altitud."
+   },
+   {
+    "kind": "heading",
+    "text": "Principales hospitales:"
+   },
+   {
+    "kind": "heading",
+    "text": "Bloemfontein (Súdáfrica)"
+   },
+   {
+    "kind": "item",
+    "text": "Medi-Clinic: Cnr Kellner & Parfitt Street, Westdene, 9301. +27 51 404 6666"
+   },
+   {
+    "kind": "item",
+    "text": "Rosepark Hospital: 57 Gustav Cres, Bloemfontein, 9301, Sudáfrica.+27 51 505 5111"
+   },
+   {
+    "kind": "heading",
+    "text": "Maseru"
+   },
+   {
+    "kind": "item",
+    "text": "Maseru Private Hospital: Ha Thetsane, Koffi Annan Road. +266 2231 3260."
+   },
+   {
+    "kind": "item",
+    "text": "Queen Mamohato Memorial Hospital: New Referral Hospital, Bots’abelo, Lepereng. +266-22-220-319"
+   }
+  ],
+  "entry": []
+ }
+}

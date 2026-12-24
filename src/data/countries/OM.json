@@ -1,0 +1,172 @@
+{
+ "iso": "OM",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "Sporadic transmission of P. falciparum and P. vivax may occur subsequent to international importations of parasites. In 2010, local outbreaks of P. falciparum and P. vivax were reported in Ash Sharqiyah North Governorate. Local cases were also reported in 2011 and 2012. WHO recommended prevention: none",
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over arriving from countries with risk of yellow fever transmission, with the addition of Rwanda and Tanzania in the African region; and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "zero",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Om%C3%A1n",
+  "updated": "2026-11-16",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "Espacio aéreo abierto."
+   },
+   {
+    "kind": "heading",
+    "text": "Se aconseja aplazar viaje hasta nuevo aviso."
+   },
+   {
+    "kind": "heading",
+    "text": "LA REGIÓN DE ORIENTE PRÓXIMO SE ENCUENTRA AFECTADA POR UN CONFLICTO DE ALCANCE REGIONAL. SE ACONSEJA APLAZAR SU VIAJE A OMÁN SALVO QUE SEA NECESARIO."
+   },
+   {
+    "kind": "text",
+    "text": "El espacio aéreo omaní permanece abierto. Aunque algunas compañías aéreas europeas no han reanudado su frecuencia de vuelos, es posible viajar a Europa, África y Asia a través de compañías aéreas tanto omaníes como de otros países. Habida cuenta de la inestabilidad por el conflicto regional, los vuelos están sujetos a modificaciones sin previo aviso."
+   },
+   {
+    "kind": "text",
+    "text": "Se ruega inscribirse en el Registro consular de la Embajada de España en Omán como transeúnte en el caso de ciudadanos no residentes."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda leer con atención el resto de estas recomendaciones de viaje y consultar para actualización la cuenta de la Embajada de España en Omán en la red X (@EmbEspMascate)."
+   },
+   {
+    "kind": "text",
+    "text": "Ante la situación actual de tensión regional, se recomiendan las siguientes consignas de seguridad a los ciudadanos/as españoles que se encuentren en Omán:"
+   },
+   {
+    "kind": "item",
+    "text": "Mantenerse informado acerca de la evolución de la situación."
+   },
+   {
+    "kind": "item",
+    "text": "Evitar los lugares donde se puedan producir aglomeraciones, manifestaciones y protestas."
+   },
+   {
+    "kind": "item",
+    "text": "Hallarse en todo momento debidamente documentado e informado."
+   },
+   {
+    "kind": "item",
+    "text": "Si sigue un tratamiento médico, proveerse de medicinas suficientes."
+   },
+   {
+    "kind": "item",
+    "text": "Llevar, si es posible, un teléfono móvil para realizar llamadas a familiares, la agencia de viajes contratada y a la Embajada de España en Omán."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Es muy conveniente contratar un seguro médico de viaje válido lo más amplio posible, que cubra todas las incidencias posibles, incluyendo un vuelo de repatriación en avión medicalizado si fuere necesario, así como para cubrir el coste de cualquier tratamiento médico en Omán. Las autoridades omaníes no autorizan la salida del país a los visitantes que no tienen seguro de viaje o a quienes tengan contraídas deudas hasta haberlas pagado."
+   },
+   {
+    "kind": "text",
+    "text": "Las condiciones sanitarias son las propias de un clima extremo, desértico y con fuerte humedad, sobre todo en los meses de verano, pudiendo llegar las temperaturas alcanzar los 45-50º en los meses de abril a septiembre con tasas de humedad en ocasiones del 80%."
+   },
+   {
+    "kind": "text",
+    "text": "Los servicios hospitalarios son relativamente buenos, aunque no equiparables a los españoles. Hay hospitales públicos en todos los centros importantes de población, con niveles de atención correctos, así como hospitales privados de buen nivel. Los hospitales están bien equipados y los médicos suelen hablar inglés. En condiciones normales se requiere a todo extranjero que utilice el sistema de salud privado y, sólo si se trata de casos que éstos no puedan atender por carecer de medios, son remitidos a un hospital público. Al no existir convenio con la Seguridad Social española deben abonarse los servicios sanitarios recibidos. El nivel del personal y de los equipos hospitalarios es superior en Mascate que en el resto del país. Numerosas farmacias y clínicas privadas pueden hacer frente a las necesidades cotidianas. Es necesario siempre aportar recetas, sin las cuales no pueden adquirirse los medicamentos."
+   },
+   {
+    "kind": "text",
+    "text": "Si necesita asistencia médica de emergencia durante su viaje, marque el 9999 y solicite una ambulancia. Debe comunicarse con su compañía de seguro / asistencia médica de inmediato si lo derivan a un centro médico para recibir tratamiento."
+   },
+   {
+    "kind": "heading",
+    "text": "Red de hospitales y farmacias de Omán:"
+   },
+   {
+    "kind": "item",
+    "text": "Hospitales"
+   },
+   {
+    "kind": "item",
+    "text": "Farmacias"
+   },
+   {
+    "kind": "text",
+    "text": "Vacunas: Ver sub-apartado “Vacunas\" en “documentación y visados\""
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la página web del Ministerio de Sanidad."
+   },
+   {
+    "kind": "heading",
+    "text": "Otras enfermedades:"
+   },
+   {
+    "kind": "item",
+    "text": "Paludismo: Puede existir transmisión esporádica de P. Falciparum y P. Vivax como consecuencia de la importación internacional de los parásitos. El Ministerio de Sanidad de España recomienda prevención de Tipo I (prevención de picaduras de mosquitos)."
+   },
+   {
+    "kind": "item",
+    "text": "Dengue: se han dado casos, por lo que se recomienda adoptar las medidas habituales de prevención de picaduras de mosquitos."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias en algunos casos: las autoridades omaníes exigen la presentación de la tarjeta internacional de vacunación contra la fiebre amarilla adoptada por la organización mundial de la salud solo para pasajeros procedentes de países en los que existe riesgo de trasmisión de dicha enfermedad. Para más información, consulte apartado “sanidad\""
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: ninguna"
+   },
+   {
+    "kind": "text",
+    "text": "La normativa para entrar en Omán puede cambiar, por lo que SE RECOMIENDA encarecidamente verificar los requisitos sanitarios con la compañía aérea con la que se va a desplazar a Omán, competente para implementar la normativa vigente y, en caso de dudas, consultar a la Embajada de Omán en España."
+   }
+  ]
+ }
+}

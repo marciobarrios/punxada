@@ -1,0 +1,181 @@
+{
+ "iso": "GQ",
+ "malaria": {
+  "year": 2019,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": true
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": null,
+  "advice": "yes",
+  "atRisk": true,
+  "year": 2019,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over arriving from countries with risk of yellow fever transmission. WHO vaccination recommendation: yes"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/equatorial-guinea",
+  "areas": [
+   "All"
+  ],
+  "prophylaxis": [
+   "Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "cholera",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta indicada en viajeros con alto riesgo, sanitarios y personal de ayuda humanitaria y en estrecho contacto con la población."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "schistosomiasis",
+   "quote": "Esquistosomiasis: Se adquiere por contacto con agua dulce que contiene larvas que penetran en la piel. Riesgo para el viajero: al nadar, lavar, vadear en aguas dulces contaminadas. Precauciones: Evitar el contacto directo con agua dulce potencialmente contaminada. En caso de exposición accidental, secar enérgicamente la piel."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Guinea+Ecuatorial",
+  "updated": "2026-12-14",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Realice los trámites de renovación de su visado, permiso de residencia o autorización de trabajo guineanos con la suficiente antelación. Para mayor información, consulte el apartado “Documentación y visados\" de estas Recomendaciones de Viaje. En la zona continental, las fronteras aéreas y marítimas permanecen abiertas. Las fronteras terrestres, no obstante, pueden resultar cerradas de forma ininterrumpida y sin previo aviso. Se recomienda viajar con precaución, especialmente en los desplazamientos marítimos. En el mismo sentido, no se recomienda realizar visitas turísticas a la isla de Annobón en estos momentos."
+   },
+   {
+    "kind": "text",
+    "text": "La evolución de la situación en materia de seguridad en Guinea Ecuatorial es constante. Se recomienda viajar con las debidas precauciones e informarse previamente antes de emprender su viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Se han producido ataques de piratas armados en aguas ecuatoguineanas a diversos tipos de embarcaciones, incluida una embarcación de pasajeros. Para mayor información, consulte el apartado “Seguridad” de estas Recomendaciones de Viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Debe extremarse la precaución en los controles de identidad, cada vez más frecuentes, efectuados por las fuerzas de seguridad o las fuerzas armadas. Para mayor información, consulte el apartado “Seguridad” de estas Recomendaciones de Viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Se dan situaciones en las que las autoridades aeroportuarias prohíben cautelarmente la salida del país de ciudadanos extranjeros a petición de socios locales con los que existen enfrentamientos comerciales o laborales y sin que medie necesariamente intervención judicial previa. Para mayor información, consulte el apartado “Seguridad” de estas Recomendaciones de Viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda hacer un seguimiento de la situación de seguridad del país a través de las actualizaciones y avisos que pueda hacer la Embajada a través de su cuenta de X."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "No existe convenio de seguridad social con Guinea Ecuatorial en materia de atención sanitaria, por lo que es indispensable viajar con seguro médico, lo más amplio posible. ES MUY RECOMENDABLE QUE DICHO SEGURO MEDICO CUBRA LA EVENTUALIDAD DE UNA REPATRIACIÓN MÉDICA."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Guinea Ecuatorial es uno de los países con mayor endemismo de enfermedades tropicales, como el paludismo y las fiebres tifoideas. Es conveniente seguir la profilaxis recetada por un médico, utilizar repelente de mosquitos y venir provisto de telas mosquiteras de viaje. Ante la menor evidencia de síntomas, se recomienda encarecidamente acudir a un centro médico para realizar la prueba de paludismo."
+   },
+   {
+    "kind": "text",
+    "text": "Las instalaciones hospitalarias, tanto en la isla de Bioko como en la Región Continental son, con excepciones, muy deficientes. Los servicios de ambulancia no están disponibles en el país. Se recomienda acudir al hospital con dinero en efectivo."
+   },
+   {
+    "kind": "text",
+    "text": "Se han detectado casos de poliomielitis en Guinea Ecuatorial. Se recomienda a todos los viajeros que comprueben que están adecuadamente vacunados."
+   },
+   {
+    "kind": "text",
+    "text": "En MALABO, en caso de enfermedad o accidente se puede acudir al Hospital La Paz (+240 555 666 160) o la Clínica Guadalupe (+240 222 573 173), con las debidas reservas. Asimismo, en el Laboratorio \"Castro Verde\" (+240 222 237 864) se realizan análisis fiables sobre la mayoría de enfermedades tropicales."
+   },
+   {
+    "kind": "text",
+    "text": "En BATA, capital de la Región Continental, lo más recomendable es acudir a la Clínica La Paz, con las debidas reservas. Para primeros auxilios y análisis de enfermedades tropicales, se puede acudir también a los centros de salud María Rafols (+240 222 542 920) y María Gay (+240 222 241 136), atendidos por religiosas españolas."
+   },
+   {
+    "kind": "text",
+    "text": "En fecha 8 de junio de 2023, la Organización Mundial de la Salud declaró el fin de la epidemia del virus de Marburgo en Guinea Ecuatorial, tras no haberse registrado ningún caso nuevo en los 42 días posteriores a la salida de tratamiento del último paciente. La epidemia había sido declarada en el país el día 13 de febrero de 2023."
+   },
+   {
+    "kind": "text",
+    "text": "Con fecha 18 de junio de 2026 el Gobierno de Guinea Ecuatorial ha decretado cuarentena de 21 días para todos aquellos que procedan de las regiones afectadas por la epidemia del Virus del Ébola, esto es, para todos los viajeros sin excepción que provengan de los países de Uganda y República Democrática del Congo (RDC). Dicha cuarentena se realizará en las instalaciones de los hoteles Bamy, Bisila Palace y Hotel Nacional Angue Ondó y los gastos correrán a cargo del viajero."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Es obligatorio llevar consigo la cartilla de vacunación internacional cuando se pretenda viajar a Guinea Ecuatorial."
+   },
+   {
+    "kind": "item",
+    "text": "Obligatorias: fiebre amarilla. Debe aparecer reflejada en la cartilla de vacunación internacional."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Tétanos-Difteria, Hepatitis A-B, Fiebre tifoidea, Cólera y la Tripe Viral (Sarampión, Paperas y Rubéola)."
+   },
+   {
+    "kind": "text",
+    "text": "Recientemente se han detectado casos de poliomielitis y sarampión en Guinea Ecuatorial. Se recomienda a todos los viajeros que comprueben que se encuentran efectivamente vacunados contra esta enfermedad."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la siguiente página web."
+   }
+  ]
+ }
+}

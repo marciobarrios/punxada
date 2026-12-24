@@ -1,0 +1,193 @@
+{
+ "iso": "KM",
+ "malaria": {
+  "year": 2018,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": true
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/comoros",
+  "areas": [
+   "All"
+  ],
+  "prophylaxis": [
+   "Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "polio",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna a las personas no inmunizadas previamente y en viajes a zonas de prevalecía de esta enfermedad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Comoras",
+  "updated": "2026-05-18",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "SE RECOMIENDA EXTREMAR LA PRECAUCIÓN DURANTE EL VIAJE."
+   },
+   {
+    "kind": "text",
+    "text": "Se sugiere leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "El Ministerio de Salud de Comoras ha decretado el 2 de febrero de 2024 la epidemia de cólera en el país, con varios casos confirmados, especialmente en el norte de la isla de Gran Comoras. Por ello se recomienda extremar las medidas de precaución (beber agua mineral, lavar las manos con frecuencia, hervir alimentos, cuidar la limpieza de baños y cocina). La vecina isla de Madagascar ha prohibido los vuelos directos y las conexiones por barco hacia Comoras."
+   },
+   {
+    "kind": "text",
+    "text": "A la llegada al país, ya no se exige ningún Certificado de vacunación."
+   },
+   {
+    "kind": "text",
+    "text": "A la entrada al país se exige visado que se obtiene en el aeropuerto a la llegada con un coste de 30 Euros aprox. (o 15.000 Francos Comorenses). La duración es por 45 días y con validez para una sola entrada al país. Solo se acepta el pago en efectivo (Euros, Dólares USA o moneda local)."
+   },
+   {
+    "kind": "text",
+    "text": "Para estancias turísticas se exige disponer de billete aéreo de regreso, reserva de hotel o prueba de alojamiento en el país y medios económicos de subsistencia equivalentes a 30 euros por cada día de estancia en el país."
+   },
+   {
+    "kind": "text",
+    "text": "Es posible la existencia de algún caso de paludismo y dengue. Es aconsejable y traer consigo medicamentos de tipo paliativo o preventivo, debido a la escasez y a la fragilidad del sistema sanitario local."
+   },
+   {
+    "kind": "text",
+    "text": "La temporada de ciclones va de enero a mayo. Antes de iniciar el viaje deben consultarse las circunstancias meteorológicas en que se encuentra el país en MyWorldWeather APP."
+   },
+   {
+    "kind": "text",
+    "text": "Hay un volcán activo llamado el Karthala cerca de la capital, Moroni, cuya última erupción fue el 2007; se aconseja consultar a las autoridades locales sobre los riesgos antes del viaje."
+   },
+   {
+    "kind": "heading",
+    "text": "Comunicaciones con España"
+   },
+   {
+    "kind": "text",
+    "text": "No existen vuelos directos entre España y las Comoras. Hay tres aerolíneas que vuelan a Moroni desde Europa hasta las Comoras (con conexiones): Ethiopian Airlines (vía Addis Abeba), EGYPT AIR (vía El Cairo) y KENYA AIRWAYS (vía Nairobi). La única compañía aérea que con vuelo diario a Comoras es Ethiopian Airlines (desde Addis Abeba)."
+   },
+   {
+    "kind": "heading",
+    "text": "Medios de transporte"
+   },
+   {
+    "kind": "text",
+    "text": "Las carreteras se encuentran en mal estado, salvo la de circunvalación de la isla Gran Comores y algunas carreteras que se han rehabilitado recientemente entre la capital Moroni y Mitsamiouli. El medio de transporte más común en Comores son los taxis colectivos, aunque no se recomiendan su uso debido a la falta de unos estándares mínimos de seguridad. No se recomienda el uso de canoas de transporte marítimo “kwassa-kwassa”."
+   },
+   {
+    "kind": "text",
+    "text": "El aeropuerto internacional de Moroni, Prince Said Ibrahim en Hahaya, se encuentra a 19 kilómetros al norte del centro de la capital Moroni. Las cuatro islas estás conectadas mediante ferry, método más barato de ir de isla en isla. También existen vuelos diarios entre las islas"
+   },
+   {
+    "kind": "text",
+    "text": "El alquiler de coches se encuentra disponible en Moroni (Gran Comores) y en las demás islas (de forma más limitada)."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "El Ministerio de Salud de Comoras ha decretado el 2 de febrero de 2024 la epidemia de cólera en el país, con varios casos confirmados, especialmente en el norte de la isla de Gran Comoras. Por ello se recomienda extremar las medidas de precaución (beber agua mineral, lavar las manos con frecuencia, hervir alimentos, cuidar la limpieza de baños y cocina). La vecina isla de Madagascar ha prohibido los vuelos directos y las conexiones por barco hacia Comoras."
+   },
+   {
+    "kind": "text",
+    "text": "Es posible la existencia de algún caso de paludismo y dengue (el ultimo detectado en mayo 2024). Es aconsejable y traer consigo medicamentos de tipo paliativo o preventivo, debido a la escasez y a la fragilidad del sistema sanitario local."
+   },
+   {
+    "kind": "text",
+    "text": "No hay ningún tipo de convenio en materia de sanidad. El sistema sanitario es precario y se recomienda a los turistas que obtengan un seguro privado antes de viajar para que, en caso de emergencia, se les pueda trasladar por helicóptero o avión a hospitales fuera del país."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda a los viajeros que traigan sus propios medicamentos (p.ej. Coartem-Riamet). La fragilidad del sistema sanitario en las tres islas exige que, en casos de hospitalización, la repatriación médica a centros hospitalarios mejor equipados, generalmente en la vecina isla francesa de Reunión y, a veces, en Mayotte o directamente en Europa. Por ello, es imprescindible disponer de un seguro de repatriación antes de viajar a las Comoras, ya que es difícil contratar uno en las islas."
+   },
+   {
+    "kind": "text",
+    "text": "Los doctores y los hospitales esperan pago en metálico por sus servicios."
+   },
+   {
+    "kind": "text",
+    "text": "Se tener al día las vacunas, sobre todo tétanos, hepatitis A y B y fiebres tifoideas, así como cólera. Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web"
+   },
+   {
+    "kind": "text",
+    "text": "También es recomendable vacunarse contra la rabia si se visitan zonas rurales. Hay chikungunya, dengue y malaria; por tanto, es preciso tomar todas las medidas habituales contra picaduras de mosquitos."
+   },
+   {
+    "kind": "text",
+    "text": "Manténgase alejado de animales muertos y evite el contacto con animales y perros callejeros (riesgo de rabia)."
+   },
+   {
+    "kind": "text",
+    "text": "Conviene protegerse de la contaminación digestiva, eligiendo alimentos con adecuada cocción, evitando alimentos crudos o poco cocidos (pescado, carne, aves, leche), pelando las frutas y verduras, evitando verduras crudas, mariscos o platos recalentados. Beber agua o bebidas embotelladas. Evitar cubitos de hielo y helados, así como zumos de frutas frescas."
+   },
+   {
+    "kind": "text",
+    "text": "Hospitales:"
+   },
+   {
+    "kind": "text",
+    "text": "Hospitalier National (CHN) -El-Maarouf: B.P. 17 Moroni, Tel: + 269-773-26-04."
+   },
+   {
+    "kind": "text",
+    "text": "Centre Hospitalier Regionale, Fomboni, Moheli, Tel: + 269- 336-45-12; + 269-333-58-37"
+   },
+   {
+    "kind": "text",
+    "text": "District Wanani Hospital, Wanani, Moheli, Tel: + 269-335-24-45"
+   }
+  ],
+  "entry": []
+ }
+}

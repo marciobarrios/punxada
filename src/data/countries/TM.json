@@ -1,0 +1,156 @@
+{
+ "iso": "TM",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2018,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "certified",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Turkmenist%C3%A1n",
+  "updated": "2026-10-29",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "SE RECOMIENDA VIAJAR CON PRECAUCIÓN. Se aconseja leer con atención el resto de estas Recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Es obligatorio realizar un test de Covid-19 a la llegada al país por aire. El test se hace en el aeropuerto y debe pagarse en metálico en dólares estadounidenses (USD 31). El test no es necesario si la entrada a país se hace por tierra o mar."
+   },
+   {
+    "kind": "text",
+    "text": "En Turkmenistán no hay zonas de riesgo por conflictos armados y es un país relativamente seguro, aunque pueden darse casos de pequeños hurtos y tirones en lugares turísticos."
+   },
+   {
+    "kind": "text",
+    "text": "Turkmenistán no ha sido recientemente objeto de ataques terroristas, pero debido a su ubicación geográfica es potencialmente vulnerable."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda encarecidamente al viajero contratar un seguro médico de viaje completo que contemple todo el espectro de asistencia médica durante su estancia, así como la repatriación en caso necesario."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda encarecidamente familiarizarse con las restricciones aduaneras respecto a la importación y exportación de bienes, y en particular con la importación de medicamentos, especialmente aquellos que contienen estupefacientes, sustancias psicotrópicas, narcóticos o sus precursores (Diazepam, Lorazepam, Tetrazepam, etc. Si se importan éstos medicamentos siempre se debe viajar con las recetas correspondientes, un informe médico traducido al ruso en el que estos medicamentos estén indicados con la cantidad recomendada para el tratamiento y declararlo en aduana. Los medicamentos y dispositivos médicos deben estar en el embalaje original del fabricante (más información en el apartado “Sanidad\"). Por favor consulte la siguiente página web para familiarizarse con las mismas: Customs regulations for passengers"
+   },
+   {
+    "kind": "text",
+    "text": "El uso de tarjetas de crédito o débito es muy limitado. Se aconseja llevar dinero en efectivo para toda la estancia. La moneda extranjera más aceptada es el dólar estadounidense."
+   },
+   {
+    "kind": "text",
+    "text": "La legislación turkmena prohíbe fumar y beber alcohol en espacios comunes. La posesión y el consumo de drogas son ilegales y pueden conllevar severas penas de cárcel."
+   },
+   {
+    "kind": "text",
+    "text": "La conexión a internet es muy limitada en todo el país, incluida la capital, y algunas aplicaciones de mensajería instantánea y redes sociales están bloqueadas."
+   },
+   {
+    "kind": "text",
+    "text": "En Turkmenistán, las manifestaciones de afecto en público entre personas del mismo sexo pueden acarrear penas que van de multas hasta penas de cárcel y deportación."
+   },
+   {
+    "kind": "text",
+    "text": "Debe llevar consigo el pasaporte en todo momento. Este es un requisito legal en Turkmenistán y la policía realiza controles con frecuencia."
+   },
+   {
+    "kind": "text",
+    "text": "Una vez en Turkmenistán se recomienda el cumplimiento escrupuloso de los plazos indicados en el visado. Un incumplimiento del plazo de validez máxima del visado puede acarrear numerosos problemas. En todo caso, habrá que pagar una multa, pudiendo llegar a ser motivo de arresto y deportación."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "La calidad de la atención médica es deficiente. Existen clínicas privadas, pero los costes son muy altos, sobre todo para los extranjeros. El servicio local de ambulancias en caso de emergencia es el 03 (003 desde móvil). Debe tenerse en cuenta que el operador sólo hablará ruso o turkmeno."
+   },
+   {
+    "kind": "text",
+    "text": "Clínicas y hospitales: listado disponible aquí."
+   },
+   {
+    "kind": "text",
+    "text": "Es fundamental disponer de un seguro de viaje, así como de dinero suficiente en caso de traslado a otro país por cuestiones médicas o repatriación. Se aconseja contactar con la compañía médica aseguradora si se ingresa en un centro médico para recibir tratamiento."
+   },
+   {
+    "kind": "text",
+    "text": "Únicamente debe consumirse agua embotellada o hervida y filtrada. Es recomendable evitar los cubitos de hielo y la leche no pasteurizada. También se aconseja rechazar los alimentos que se hayan tratado en condiciones poco higiénicas o de los que se crea que no han seguido la cadena de frío."
+   },
+   {
+    "kind": "text",
+    "text": "Puede consultar los datos de algunos centros médicos y hospitalarios en el apartado “Direcciones y teléfonos de interés” de estas Recomendaciones de viaje."
+   },
+   {
+    "kind": "heading",
+    "text": "Narcóticos"
+   },
+   {
+    "kind": "text",
+    "text": "La legislación turkmena es muy severa en cuanto a la tenencia de drogas, ya sea para consumo propio o para su venta. La tolerancia es cero en cuanto a la entrada en el país de psicotrópicos y sustancias narcóticas y sus precursores en cualquier forma, incluidas plantas que contienen estas sustancias o sus partes. No se permite ninguna cantidad de estas sustancias, aunque ésta sea ínfima. Las penas de privación de la libertad que contempla el código penal turkmeno son draconianas."
+   },
+   {
+    "kind": "heading",
+    "text": "Viajar con medicamentos"
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda a los viajeros que necesiten medicación que viajen con ella para evitar tener que recurrir al mercado local. Estos viajeros deberán llevar consigo documentación que justifique su necesidad. Si se trata de sustancias psicotrópicas, narcóticos o sus precursores, el viajero deberá declararlas y llevar consigo un informe médico traducido al ruso en el que estos medicamentos estén indicados con la cantidad necesaria y la duración del tratamiento. Algunos medicamentos, aparentemente inofensivos, como por ejemplo jarabes para la tos (que contengan codeína) pueden llevar en su composición sustancias de obligada declaración. Los medicamentos y dispositivos médicos deben estar en el embalaje original del fabricante. Consulte con su médico si los medicamentos que necesita llevan algunas de estas sustancias. Para saber si puede estar afectado, se recomienda consultar con la Embajada de Turkmenistán."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Obligatorias: No es obligatoria ninguna vacuna para entrar en el país. Se recomienda las vacunas de tétanos-difteria/tos ferina; triple vírica (sarampión, rubeola, parotiditis); hepatitis A y B; rabia; fiebre tifoidea."
+   }
+  ]
+ }
+}

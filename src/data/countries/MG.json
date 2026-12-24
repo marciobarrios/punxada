@@ -1,0 +1,274 @@
+{
+ "iso": "MG",
+ "malaria": {
+  "year": 2020,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country, with the highest risk in coastal areas. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2020,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  },
+  {
+   "id": "schistosomiasis",
+   "quote": "Esquistosomiasis: Se adquiere por contacto con agua dulce que contiene larvas que penetran en la piel. Riesgo para el viajero: al nadar, lavar, vadear en aguas dulces contaminadas. Precauciones: Evitar el contacto directo con agua dulce potencialmente contaminada. En caso de exposición accidental, secar enérgicamente la piel."
+  },
+  {
+   "id": "chikungunya",
+   "quote": "Fiebre de Chikungunya: Transmisión: Por picadura de los mosquitos durante las horas diurnas. Profilaxis: Ninguna. Precauciones: Los viajeros deben adoptar medidas para evitar las picaduras de mosquitos tanto durante el día como durante la noche."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Madagascar",
+  "updated": "2026-12-09",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "SE RECOMIENDA VIAJAR A MADAGASCAR CON PRECAUCIÓN"
+   },
+   {
+    "kind": "text",
+    "text": "Aunque la situación parece haberse tranquilizado, tras las manifestaciones y la confrontación política entre finales de septiembre y mediados de octubre del pasado año que degeneraron en actos de saqueo y vandalismo saldados con numerosos muertos y heridos, se aconseja a los viajeros extremar las precauciones."
+   },
+   {
+    "kind": "text",
+    "text": "Es fundamental seguir las indicaciones de las autoridades locales y evitar cualquier tipo de concentración o manifestación, ya que éstas pueden volverse impredecibles y escalar hacia situaciones de riesgo. Asimismo, se recomienda seguir con atención la información oficial sobre eventuales toques de queda."
+   },
+   {
+    "kind": "text",
+    "text": "Madagascar es un país con graves problemas sociales, en el que hacer turismo entraña riesgos derivados de la debilidad de sus instituciones y de su Estado de derecho. Existen precedentes de turistas que han tenido graves problemas con las instituciones locales. Se deben extremar las precauciones en el trato con la población local y verificar la fiabilidad de las agencias y guías turísticos utilizados."
+   },
+   {
+    "kind": "text",
+    "text": "También se recomienda cuidar mucho el respeto a los usos y tradicionales locales, evitando herir la sensibilidad local, en especial en lo referente a comportamientos homosexuales, fotografías a malgaches, vestimenta, trajes de baños, o respeto a lugares sagrados, como cementerios o templos tradicionales. El turismo sexual y los atentados contra el pudor están severamente penados."
+   },
+   {
+    "kind": "text",
+    "text": "La peste es endémica y hay un ciclo anual de brotes entre septiembre y abril, ambos meses inclusive. Se recomienda: evitar contacto con pacientes sospechosos de tener peste, tomar las precauciones necesarias contra picaduras de pulgas, evitar aglomeraciones que puedan acentuar la propagación de la enfermedad, así como consultar un médico en caso de fiebres altas, escalofríos, dolores corporales, debilidad, vómitos y náuseas, inflamación de ganglios o dificultades respiratorias."
+   },
+   {
+    "kind": "text",
+    "text": "El paludismo aumenta en los últimos años no solo en las zonas costeras sino también en otras zonas, como Maevatanana, Ankazobe y Tulear y el lago Alaotra; alcanzando incluso las tierras altas, como la zona de Antananarivo. Es preciso tomar siempre las medidas habituales contra picaduras de mosquitos."
+   },
+   {
+    "kind": "text",
+    "text": "La temporada de lluvias va de noviembre a abril, incluyendo el pico de la temporada de ciclones entre enero y marzo, lo que puede ser fuente de grandes daños. Antes de iniciar el viaje, deben consultarse las circunstancias meteorológicas en las que se encuentra el país, en el siguiente enlace."
+   },
+   {
+    "kind": "text",
+    "text": "Terremotos de intensidad media se detectan regularmente. Para la gestión de seísmos consultar la siguiente página web."
+   },
+   {
+    "kind": "text",
+    "text": "La conducción en carretera es peligrosa por el estado de las vías y las prácticas de conducción; no se debe circular de noche. Hay que asegurarse del buen estado de los barcos antes de navegar y nunca hacerlo de noche. En los ríos deben usarse embarcaciones de motor para poder huir de posibles asaltos."
+   },
+   {
+    "kind": "text",
+    "text": "Siempre hay que llevar a mano el pasaporte para identificarse debidamente y dejar copias del mismo en lugar seguro (no siempre la Policía acepta copias)."
+   },
+   {
+    "kind": "text",
+    "text": "En todo caso, se recomienda encarecidamente que se respete la legislación en vigor (p.e. en tema de divisas o de documentos de viaje, donde ha habido casos recientemente) y a las diversas autoridades locales en su trato con ellas."
+   },
+   {
+    "kind": "heading",
+    "text": "Comunicaciones con España"
+   },
+   {
+    "kind": "text",
+    "text": "No hay vuelos directos entre España y Madagascar. Las compañías aéreas con vuelos a Madagascar son Air France (vía Paris), Madagascar Airlines (vía Paris), Airlink (desde Johannesburgo), Air Mauritius (desde Mauricio), Corsair (en temporada), Turkish Airlines (vía Mauricio), Air Austral (vía Isla Reunión, Kenyan Airways (vía Nairobi), Ethiopian Airlines (vía Addis Abeba y Emirates (vía Seychelles y Mauricio)."
+   },
+   {
+    "kind": "text",
+    "text": "Hay conexiones por mar con Comoras, Mauricio y Reunión."
+   },
+   {
+    "kind": "text",
+    "text": "Para informarse de las evaluaciones de la OACI sobre el transporte aéreo en Madagascar, se puede consultar aquí."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Hay que estar vacunado contra la fiebre amarilla con 6 meses de antelación en caso de niños de más de 9 años y en caso de adultos nunca vacunados provenientes de países de África y América en que esa enfermedad sea endémica, al menos si ha habido un tránsito de más de 12 horas."
+   },
+   {
+    "kind": "text",
+    "text": "Es recomendable vacunarse contra difteria, tétanos, poliomielitis, tuberculosis, fiebres tifoideas y rabia. Es conveniente tener un carné de vacunación internacional al entrar en el país."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Los servicios sanitarios públicos son muy deficientes y los especialistas escasos y muy caros, aunque la calidad de los profesionales es adecuada."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda viajar con un seguro médico internacional que incluya la repatriación en avión medicalizado en caso necesario."
+   },
+   {
+    "kind": "heading",
+    "text": "Urgencias y consultas a domicilio"
+   },
+   {
+    "kind": "item",
+    "text": "Médical Plus: + 261 20 22 56758/+ 261 32 04 602 05/+ 261 33 11 613 05"
+   },
+   {
+    "kind": "item",
+    "text": "Espace Médical, Ambodivona: + 261 20 22 625 66/ + 261 34 02 088 16/ + 261 34 02 009 11/ + 261 34 05 625 66."
+   },
+   {
+    "kind": "item",
+    "text": "Assistance Plus: + 261 20 22 487 47/ + 261 32 07 801 13."
+   },
+   {
+    "kind": "text",
+    "text": "Los principales hospitales del país están todos en Antananarivo:"
+   },
+   {
+    "kind": "text",
+    "text": "Hôpital Joseph Ravoahangy Andrianavalona (HJRA):"
+   },
+   {
+    "kind": "text",
+    "text": "Route Nationale 1, Ampefiloha."
+   },
+   {
+    "kind": "text",
+    "text": "Telf.: + 261 33 11 890 58;"
+   },
+   {
+    "kind": "text",
+    "text": "Fax: + 261 20 22 618 62 49."
+   },
+   {
+    "kind": "text",
+    "text": "Correo electrónico: hjra@moov.mg"
+   },
+   {
+    "kind": "text",
+    "text": "Hôpital Joseph Raseta de Befelatanana (HJRB):"
+   },
+   {
+    "kind": "text",
+    "text": "Crn Lalana Andriamifidy & Lalana Rasalimo Street, Befelatanana."
+   },
+   {
+    "kind": "text",
+    "text": "Telf.: +261 20 222 2384"
+   },
+   {
+    "kind": "text",
+    "text": "Hôpital Militaire CENHOSOA:"
+   },
+   {
+    "kind": "text",
+    "text": "Rue Du Dr Moss, Soavinandriana."
+   },
+   {
+    "kind": "text",
+    "text": "Telf: +261 23 397 51; +261 32 07 230 30; +261 32 11 050 75"
+   },
+   {
+    "kind": "text",
+    "text": "Policlinique d´Ilafy (Clínica Privada):"
+   },
+   {
+    "kind": "text",
+    "text": "Andafiavaratra Ambohitrarahaba."
+   },
+   {
+    "kind": "text",
+    "text": "Telf: +261 20 22 425 66; +261 20 22 425 69; +261 33 11 073 91;"
+   },
+   {
+    "kind": "heading",
+    "text": "+261 32 07 243 28; +261 34 02 410 01."
+   },
+   {
+    "kind": "text",
+    "text": "Fax. +261 20 22 425 64."
+   },
+   {
+    "kind": "text",
+    "text": "Correo electrónico: clinilafy@polycliniqueilafy.com."
+   },
+   {
+    "kind": "text",
+    "text": "Página web"
+   },
+   {
+    "kind": "heading",
+    "text": "Laboratorio de análisis clínicos"
+   },
+   {
+    "kind": "text",
+    "text": "-Institut Pasteur de Madagascar"
+   },
+   {
+    "kind": "text",
+    "text": "Ambatofotsikely Avaradoha"
+   },
+   {
+    "kind": "text",
+    "text": "Telf: +261 20 22 412 72"
+   },
+   {
+    "kind": "text",
+    "text": "Correo electrónico: ipm@pasteur.mg"
+   }
+  ],
+  "entry": []
+ }
+}

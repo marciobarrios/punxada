@@ -1,0 +1,159 @@
+{
+ "iso": "PK",
+ "malaria": {
+  "year": 2022,
+  "before": false,
+  "quote": "Malaria risk due to P. vivax and P. falciparum exists throughout the year in the entire country below 2000 m, especially in rural areas from July through December. WHO recommended prevention in risk areas: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 12,
+  "transitHours": 12,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2022,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 1 year or over arriving from countries with risk of yellow fever transmission, and for travellers having transited for more than 12 hours through an airport of a country with risk of yellow fever transmission. WHO vaccination recommendation: no"
+ },
+ "otherRequirements": "Application of requirements according to relevant Temporary Recommendations, issued in the context of the Public Health Emergency of International Concern (PHEIC) related to the international spread of poliovirus, avaible through: https://www.who.int/groups/poliovirus-ihr-emergency-committee.",
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "polio",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna a las personas no inmunizadas previamente y en viajes a zonas de prevalecía de esta enfermedad."
+  },
+  {
+   "id": "japaneseEncephalitis",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda la vacunación de encefalitis japonesa en algunas zonas rurales del país, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "dengue",
+   "quote": "Dengue: Transmitido por la picadura de mosquitos que pica durante la horas diurnas. Precauciones: Medidas para evitar las picaduras de los mosquitos, repelentes de insectos y mosquiteras impregnadas en insecticidas para dormir. Llevar ropa adecuada."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Pakist%C3%A1n",
+  "updated": "2026-11-27",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "BUENA PARTE DEL TERRITORIO PAKISTANÍ NO ES SEGURO. SE RECOMIENDA EXTREMAR LA PRECAUCIÓN DURANTE EL VIAJE. EN TODO CASO, SE DEBERÁN EVITAR DETERMINADAS ZONAS CONSIDERADAS DE ALTO RIESGO (VER APARTADO SEGURIDAD)."
+   },
+   {
+    "kind": "text",
+    "text": "A la luz de los recientes acontecimientos acaecidos en el contexto del enfrentamiento entre Pakistán y Afganistán, se recomienda tomar siempre medidas de seguridad y autoprotección, y mantenerse alejado de concentraciones de personas y despliegues policiales. Se recomienda encarecidamente extremar las precauciones los viernes, días especialmente peligrosos en términos de seguridad en todo el país."
+   },
+   {
+    "kind": "text",
+    "text": "También es habitual que cuando hay concentraciones o manifestaciones se produzcan cortes de carreteras que pueden dificultar, o incluso imposibilitar, los desplazamientos entre las ciudades y hacia los aeropuertos. En los últimos años ha sido frecuente el cierre del espacio aéreo y de los aeropuertos sin previo aviso."
+   },
+   {
+    "kind": "text",
+    "text": "Por todo lo anterior, es de máxima importancia realizar un seguimiento constante de la situación a través de los medios de comunicación y redes sociales."
+   },
+   {
+    "kind": "text",
+    "text": "La frontera terrestre de Wagah-Attari continúa cerrada desde el 23 de abril de 2025."
+   },
+   {
+    "kind": "heading",
+    "text": "Advertencia para deportistas de riesgo"
+   },
+   {
+    "kind": "text",
+    "text": "En el caso de alpinistas y montañeros es fundamental contratar, antes de viajar a Pakistán, un SEGURO DE VIAJE LO SUFICIENTEMENTE AMPLIO PARA CUBRIR POSIBLES OPERACIONES DE RESCATE, así como el depósito de una cantidad mínima de 25.000$ en un banco del país, por si fuera necesario un rescate. La embajada en ningún caso garantiza, adelanta o desembolsa cantidad alguna. Para más información referida a alpinistas y montañeros en Pakistán, se ruega leer atentamente el apartado relativo a “otros\"."
+   },
+   {
+    "kind": "heading",
+    "text": "Información relacionada con enfermedades (Dengue y malaria)"
+   },
+   {
+    "kind": "text",
+    "text": "Conforme a las indicaciones del Ministerio de Sanidad del Gobierno de España, se recomienda viajar con precaución y abstenerse de hacerlo por determinadas zonas, especialmente aquellas afectadas por inundaciones, en las que son frecuentes los brotes de dengue y malaria. Se aconseja estar al tanto de la evolución de estas enfermedades en Pakistán y de las normas al respecto impuestas por las autoridades locales. La temporada de mayor incidencia de estas enfermedades es entre los meses de junio y octubre."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Se recomienda, antes del viaje, consultar a un médico en España, así como contratar un seguro de viaje que cubra los posibles gastos médicos y de repatriación. El sistema sanitario en Pakistán es muy deficiente. De hecho, fuera de las grandes ciudades, la asistencia médica de calidad es prácticamente inexistente."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda a los viajeros, independientemente de la duración del viaje, que traigan consigo su cartilla internacional de vacunación ante posibles controles por parte de las autoridades pakistaníes."
+   },
+   {
+    "kind": "text",
+    "text": "Se recuerda que en determinadas zonas de Pakistán se dan episodios de dengue y malaria, en especial con la llegada del monzón (meses de junio a agosto). Aunque desde hace unos años existe vacuna específica contra el dengue, esta no protege por completo y aun así se recomienda adoptar medidas preventivas contra las picaduras de mosquitos (ropa larga, repelente de insectos, mosquiteras) durante las estaciones de verano y otoño."
+   },
+   {
+    "kind": "text",
+    "text": "Se recuerda que Pakistán es, junto a Afganistán, el único país del mundo donde la polio no está erradicada."
+   },
+   {
+    "kind": "text",
+    "text": "En términos generales, hay que tener cuidado con la alimentación debido al bajo nivel general de higiene y salubridad. Debe beberse agua mineral, no beber nunca directamente del grifo y abstenerse de ingerir alimentos adquiridos en los puestos de venta al aire libre, así como frutas y verduras crudas."
+   },
+   {
+    "kind": "text",
+    "text": "Para mayor información, consulte la página web Sanidad Exterior y de la OMS."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "item",
+    "text": "Obligatorias: Fiebre amarilla para aquellas personas que viajen desde África o desde Iberoamérica. Para mayor información, consulte la página web de la OMS."
+   },
+   {
+    "kind": "item",
+    "text": "Recomendadas: Hepatitis, Fiebre Tifoidea, Tétanos, COVID."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Página web autoridades sanitarias de Pakistán."
+   }
+  ]
+ }
+}

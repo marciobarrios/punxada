@@ -1,0 +1,231 @@
+{
+ "iso": "TD",
+ "malaria": {
+  "year": 2020,
+  "before": false,
+  "quote": "Malaria risk due predominantly to P. falciparum exists throughout the year in the entire country. WHO recommended prevention: C",
+  "level": "medication",
+  "types": [
+   "C"
+  ],
+  "everywhere": true
+ },
+ "yellowFever": {
+  "entry": "fromRisk",
+  "ageMonths": 9,
+  "transitHours": null,
+  "advice": "someAreas",
+  "atRisk": true,
+  "year": 2021,
+  "before": false,
+  "quote": "Country requirement at entry: proof of vaccination against yellow fever is required for travellers aged 9 months or over arriving from countries with risk of yellow fever transmission. WHO vaccination recommendation: yes Recommended for all travellers aged 9 months or over going to areas south of the Sahara Desert. Not recommended for travellers whose itineraries are limited to areas within the Sahara Desert."
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "cases",
+  "year": 2025
+ },
+ "cdc": {
+  "url": "https://wwwnc.cdc.gov/travel/destinations/clinician/none/chad",
+  "areas": [
+   "All"
+  ],
+  "prophylaxis": [
+   "Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine"
+  ],
+  "medication": true,
+  "updated": "2025-04-23"
+ },
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisA",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  },
+  {
+   "id": "typhoid",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna ya que el riesgo de contraer esta enfermedad está asociado a bajas condiciones higiénicas en relación con la preparación y manipulación de los alimentos, con el control de la calidad del agua de bebida y con aquellos lugares donde la eliminación de aguas residuales no se controla."
+  },
+  {
+   "id": "polio",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Se recomienda esta vacuna a las personas no inmunizadas previamente y en viajes a zonas de prevalecía de esta enfermedad."
+  },
+  {
+   "id": "meningitis",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Esta vacuna esta recomendada si va a mantener un contacto estrecho con la población, en lugares masificados donde se producen aglomeraciones, por lo que deberá consultar con un Centro de Vacunación Internacional."
+  },
+  {
+   "id": "rabies",
+   "required": false,
+   "longTripsOnly": true,
+   "quote": "Se recomienda esta vacuna si puede estar expuesto al riesgo por tener contactos con animales tanto salvajes como domésticos."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "schistosomiasis",
+   "quote": "Esquistosomiasis: Se adquiere por contacto con agua dulce que contiene larvas que penetran en la piel. Riesgo para el viajero: al nadar, lavar, vadear en aguas dulces contaminadas. Precauciones: Evitar el contacto directo con agua dulce potencialmente contaminada. En caso de exposición accidental, secar enérgicamente la piel."
+  }
+ ],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Chad",
+  "updated": "2026-12-18",
+  "notes": [
+   {
+    "kind": "heading",
+    "text": "SE RECOMIENDA POSPONER CUALQUIER VIAJE NO INDISPENSABLE A CHAD."
+   },
+   {
+    "kind": "text",
+    "text": "Se anima a leer con atención el resto de estas recomendaciones de viaje."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda informar del itinerario, estancia prevista en Chad y número de contacto a la Embajada de España en Camerún (emb.yaunde@maec.es) y a la Oficina de la Encargada de Negocios a. i. de España en Yamena (ant.yamena@maec.es y amaia.mugica@maec.es)."
+   },
+   {
+    "kind": "text",
+    "text": "Dada la dimensión regional de las crisis en Mali, República Centroafricana, Libia, norte de Nigeria, Sudán y norte de Camerún, se recomienda a los ciudadanos españoles residentes en Chad extremar las precauciones y aumentar las medidas de autoprotección."
+   },
+   {
+    "kind": "text",
+    "text": "La situación en Chad sigue siendo inestable, por lo que se recomienda no viajar al país y posponer cualquier viaje no indispensable. Además, y ya que todos los países vecinos de Chad presentan crisis para la seguridad más o menos graves, las zonas fronterizas (no menos de 30 kilómetros) han de ser absolutamente evitadas."
+   },
+   {
+    "kind": "text",
+    "text": "Continúa prohibido el transporte fluvial para cruzar a Camerún desde Yamena. Continúa asimismo prohibida la navegación en el Lago Chad ante la amenaza de Boko Haram, con gran presencia en las zonas del Lago de Nigeria y Camerún. En la región chadiana del Lago Chad continúa declarado el Estado de Emergencia por la amenaza terrorista. Tras el último atentado de 5 de mayo de 2026, el Estado de Emergencia del 7 al 27 de mayo incluye medidas como la prohibición de circulación de personas durante el toque de queda o la prohibición de reuniones sin autorización."
+   },
+   {
+    "kind": "text",
+    "text": "En la capital se han producido varios ataques terroristas en mercados y edificios públicos y un aumento de la criminalidad común en los últimos tiempos, por lo que se recomienda aumentar la vigilancia y extremar las precauciones. Durante los desplazamientos en vehículo, conviene asegurarse de que todas las puertas y ventanas están cerradas. Incluso en las ciudades, se recomienda no viajar por carretera ni salir de noche."
+   },
+   {
+    "kind": "text",
+    "text": "Es altamente recomendable tener un seguro médico y de viajes, y que éste prevea tanto la hospitalización como la repatriación en caso de emergencia sanitaria."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Las condiciones de salud y sanitarias son muy precarias. Es altamente recomendable tener un seguro médico y de viajes, y que éste prevea tanto la hospitalización como la repatriación en caso de emergencia sanitaria."
+   },
+   {
+    "kind": "text",
+    "text": "Se recomienda la profilaxis contra la malaria o paludismo, así como tomar medidas y precauciones generales para evitar la picadura de los mosquitos portadores (repelentes, mosquiteras, manga larga, etc.). Últimamente se aprecia un aumento de los casos de dengue."
+   },
+   {
+    "kind": "text",
+    "text": "Esporádicamente se suceden epidemias de meningitis, relativamente frecuentes en el sur, por lo que se recomienda especialmente la vacunación. Lo mismo ocurre con enfermedades transmitidas o provocadas por el consumo de agua contaminada, siendo especialmente graves los brotes de cólera. Para protegerse de dichas enfermedades, beba solo agua potable o hervida, lave bien las frutas y verduras, evite comer alimentos vendidos en la calle y lávese las manos a menudo con agua limpia y jabón. Las personas que presenten síntomas (diarrea líquida, vómitos, fiebre y debilidad general) deben consultar a un médico con urgencia."
+   },
+   {
+    "kind": "text",
+    "text": "La enfermedad del SIDA afecta a un porcentaje considerable de la población, por lo que resulta indispensable adoptar las precauciones y medidas adecuadas al respecto."
+   },
+   {
+    "kind": "text",
+    "text": "El número de hospitales y establecimientos sanitarios es muy escaso y sus recursos son generalmente muy limitados, incluso en las grandes ciudades. El aprovisionamiento de material médico y medicinas es igualmente limitado."
+   },
+   {
+    "kind": "heading",
+    "text": "Centros médicos de interés:"
+   },
+   {
+    "kind": "text",
+    "text": "CMS (Centro médico-social de la Embajada de Francia) - Privado"
+   },
+   {
+    "kind": "text",
+    "text": "BP 898 N'Djaména (Quartier Aeroport)"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono: (+235) 22 52 28 37"
+   },
+   {
+    "kind": "text",
+    "text": "Correo electrónico: cms.tchad@gmail.com"
+   },
+   {
+    "kind": "text",
+    "text": "Horarios:"
+   },
+   {
+    "kind": "text",
+    "text": "Lunes-viernes: 8:00 a 12:30 – 15:00 a 17:00"
+   },
+   {
+    "kind": "text",
+    "text": "Sábado: 08:30 a 11:30"
+   },
+   {
+    "kind": "text",
+    "text": "SOS International - Privado, solo para personas previamente abonadas"
+   },
+   {
+    "kind": "text",
+    "text": "BP 1215 N'Djaména"
+   },
+   {
+    "kind": "text",
+    "text": "Avenue Sahoulba Gontchome (Quartier Klemat)"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono: +235 22 52 25 01"
+   },
+   {
+    "kind": "text",
+    "text": "Abierto 24 horas"
+   },
+   {
+    "kind": "heading",
+    "text": "Hôpital de la Renaissance"
+   },
+   {
+    "kind": "text",
+    "text": "BP 2029 N'Djaména (Quartier N'Djari)"
+   },
+   {
+    "kind": "text",
+    "text": "Teléfono: +235 22 53 20 90"
+   },
+   {
+    "kind": "text",
+    "text": "Abierto 24 horas"
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "Obligatoria para solicitar el visado: fiebre amarilla."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas, pero no obligatorias: antitetánica, hepatitis A y B, fiebre tifoidea, difteria y meningitis."
+   },
+   {
+    "kind": "text",
+    "text": "Además, Chad registra casos de malaria (o paludismo) durante todo el año, especialmente en el centro y sur del país. Los contagios aumentan drásticamente durante la temporada de lluvias (junio-noviembre). Tras la fuerte temporada de lluvias de 2024, también aumentaron los contagios de dengue."
+   }
+  ]
+ }
+}

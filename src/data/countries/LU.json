@@ -1,0 +1,88 @@
+{
+ "iso": "LU",
+ "malaria": {
+  "year": null,
+  "before": false,
+  "quote": null,
+  "level": "none",
+  "types": [],
+  "everywhere": false
+ },
+ "yellowFever": {
+  "entry": "none",
+  "ageMonths": null,
+  "transitHours": null,
+  "advice": "no",
+  "atRisk": false,
+  "year": 2020,
+  "before": false,
+  "quote": "Country requirement at entry: no WHO vaccination recommendation: no"
+ },
+ "otherRequirements": null,
+ "who": {
+  "status": "never",
+  "year": 2025
+ },
+ "cdc": null,
+ "vaccines": [
+  {
+   "id": "tetanus",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "Todas las personas deben tener actualizada la inmunización frente a tétanos difteria. Esta vacuna se recomienda a todos los viajeros con independencia del viaje, por ser una enfermedad de distribución mundial. La vacuna se administra en cualquier servicio o centro sanitario."
+  },
+  {
+   "id": "hepatitisB",
+   "required": false,
+   "longTripsOnly": false,
+   "quote": "En función de las actividades de riesgo previstas de deberá valorar la recomendación de esta vacuna, si no ha pasado la enfermedad ni se han vacunado con anterioridad."
+  }
+ ],
+ "diseases": [],
+ "maec": {
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Luxemburgo",
+  "updated": "2026-04-15",
+  "notes": [
+   {
+    "kind": "text",
+    "text": "NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS. Se sugiere leer con atención el resto de estas recomendaciones de viajes."
+   }
+  ],
+  "health": [
+   {
+    "kind": "text",
+    "text": "Luxemburgo cuenta con un sistema de salud nacional que ofrece una prestación de servicios eficaz y de calidad a los ciudadanos comunitarios que acudan con la correspondiente tarjeta sanitaria europea o con un seguro privado que ofrezca prestaciones equivalentes. A diferencia del sistema español, en Luxemburgo rige un sistema de copago y reembolso. Las prestaciones sanitarias deben ser abonadas previamente y su coste reclamado a la Caja Nacional de Salud luxemburguesa."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información consulte la página web de la Caja Nacional de Salud y la página web de la Comisión Europea sobre el uso de la Tarjeta Sanitaria Europea en Luxemburgo."
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   }
+  ],
+  "entry": [
+   {
+    "kind": "text",
+    "text": "No se precisa certificado de vacunación."
+   },
+   {
+    "kind": "text",
+    "text": "Obligatorias: Ninguna, más allá de tener actualizado el calendario de vacunación."
+   },
+   {
+    "kind": "text",
+    "text": "Recomendadas: Ninguna"
+   },
+   {
+    "kind": "text",
+    "text": "Antes de iniciar el viaje se recomienda consultar a su centro de vacunación internacional, así como leer las recomendaciones sanitarias por países del Ministerio de Sanidad en su página web."
+   },
+   {
+    "kind": "text",
+    "text": "Para más información, consulte la siguiente página web."
+   }
+  ]
+ }
+}
