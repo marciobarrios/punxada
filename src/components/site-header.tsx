@@ -1,7 +1,6 @@
 import { useTranslations } from "next-intl";
-import { Suspense } from "react";
 import { Link } from "@/i18n/navigation";
-import { LanguageLink } from "./language-link";
+import { LanguageMenu } from "./language-menu";
 
 export function SiteHeader() {
   const t = useTranslations();
@@ -21,9 +20,7 @@ export function SiteHeader() {
         <Link href="/fonts" className={link}>
           {t("nav.sources")}
         </Link>
-        <Suspense>
-          <LanguageLink className={link}>{t("nav.language")}</LanguageLink>
-        </Suspense>
+        <LanguageMenu />
       </nav>
     </header>
   );

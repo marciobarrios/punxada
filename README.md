@@ -1,6 +1,6 @@
 # Punxada
 
-A guide for travellers from Spain: which vaccines and medication to ask about before going to each country, according to official sources, and which public centre can see you. In Catalan and Spanish. _Punxada_ is Catalan for a jab.
+A guide for travellers from Spain: which vaccines and medication to ask about before going to each country, according to official sources, and which public centre can see you. In Catalan, Spanish and English. _Punxada_ is Catalan for a jab.
 
 It gives directions, not medical advice: it does not replace the visit to an international vaccination centre.
 

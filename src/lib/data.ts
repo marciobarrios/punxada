@@ -21,11 +21,11 @@ export function summaryOf(iso: string) {
   return country;
 }
 
-/** Finds the country by its address in this language, or in the other one when the language has just been changed. */
+/** Finds the country by its address in this language, or in another one when the language has just been changed. */
 export function findBySlug(slug: string, locale: Locale) {
   return (
     countries.find((country) => country.slug[locale] === slug) ??
-    countries.find((country) => country.slug.ca === slug || country.slug.es === slug)
+    countries.find((country) => Object.values(country.slug).includes(slug))
   );
 }
 

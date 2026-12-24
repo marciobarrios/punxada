@@ -10,7 +10,7 @@
     "route": "Ruta",
     "centres": "Centros",
     "sources": "Fuentes",
-    "language": "Català",
+    "language": "Idioma",
     "skip": "Ir al contenido"
   },
   "home": {
@@ -452,7 +452,7 @@
     "limit1": "No sustituye la visita: no sabe quién eres, dónde dormirás ni qué vacunas tienes.",
     "limit2": "No es instantánea: si hay un brote nuevo, manda lo que digan Exteriores, Sanidad y el centro.",
     "limit3": "No guarda nada de ti. La ruta vive en la dirección de la página y en ningún otro sitio.",
-    "translated": "Los resúmenes y la versión en catalán son nuestros. Los párrafos oficiales salen tal como son."
+    "translated": "Los resúmenes y las versiones en catalán e inglés son nuestros. Los párrafos oficiales salen tal como son."
   },
   "footer": {
     "disclaimer": "Esta web orienta y no sustituye la visita al centro de vacunación.",

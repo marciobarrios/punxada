@@ -7,12 +7,12 @@ import { levelOf } from "./layers";
 import { rowsOf } from "./stamps";
 import type { CountrySummary } from "./types";
 
-/** The other name is there so that "Kenia" finds Kenya whatever the language of the page. */
+/** The other names are there so that "Kenia" finds Kenya whatever the language of the page. */
 export const searchItem = (country: CountrySummary, locale: Locale): SearchItem => ({
   iso: country.iso,
   label: country.name[locale],
   slug: country.slug[locale],
-  aliases: country.name[locale === "ca" ? "es" : "ca"],
+  aliases: Object.values(country.name).join(" "),
 });
 
 export const searchItems = (locale: Locale) =>
