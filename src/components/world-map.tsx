@@ -35,6 +35,23 @@ type Props = {
   onSelect: (iso: string) => void;
 };
 
+/** The radius of the ring around the chosen country, in units of the drawing. */
+const RING = 42;
+
+/** Where the name of the chosen country goes: over its ring, and always inside the drawing. */
+function tagAt({ x, y }: { x: number; y: number }) {
+  if (x < 0 || x > WIDTH || y < 0 || y > HEIGHT) {
+    return null;
+  }
+  const below = y < RING * 3;
+  const side = x < WIDTH * 0.15 ? "0%" : x > WIDTH * 0.85 ? "-100%" : "-50%";
+  return {
+    left: `${(x / WIDTH) * 100}%`,
+    top: `${((y + (below ? RING + 8 : -RING - 8)) / HEIGHT) * 100}%`,
+    translate: `${side} ${below ? "0%" : "-100%"}`,
+  };
+}
+
 /** A drawing for the mouse and the finger. Everything it says is also in the search box and in the table of countries. */
 export function WorldMap({ region, countries, selected, onSelect }: Props) {
   const [hovered, setHovered] = useState<string | null>(null);
@@ -45,7 +62,9 @@ export function WorldMap({ region, countries, selected, onSelect }: Props) {
     return { x: x * zoom + left, y: y * zoom + top };
   };
   const target = place(selected);
-  const label = hovered === null ? null : { name: countries[hovered]?.name, ...place(hovered) };
+  const tag = tagAt(target);
+  const label =
+    hovered === null || (hovered === selected && tag) ? null : { name: countries[hovered]?.name, ...place(hovered) };
 
   // On a phone the map is wider than the screen, so it moves to the chosen country.
   useEffect(() => {
@@ -108,9 +127,17 @@ export function WorldMap({ region, countries, selected, onSelect }: Props) {
             })}
           </g>
           <g className="map-ring pointer-events-none" style={{ transform: `translate(${target.x}px, ${target.y}px)` }}>
-            <circle r="42" />
+            <circle r={RING} />
           </g>
         </svg>
+        {tag && (
+          <span
+            className="map-tag pointer-events-none absolute bg-ink px-3 py-1 text-lg font-bold whitespace-nowrap text-paper"
+            style={tag}
+          >
+            {countries[selected]?.name}
+          </span>
+        )}
         {label?.name && (
           <span
             className="pointer-events-none absolute -translate-x-1/2 -translate-y-full bg-ink px-3 py-1 text-lg font-bold whitespace-nowrap text-paper"

@@ -20,7 +20,9 @@ test("picks a country on the map and changes what it shows", async ({ page }) =>
   await page.goto("/ca");
   const brazil = page.locator('[data-iso="BR"]');
   await expect(brazil).toHaveAttribute("data-level", "high");
+  await expect(page.locator(".map-tag")).toHaveText("Kenya");
   await brazil.click();
+  await expect(page.locator(".map-tag")).toHaveText("Brasil");
   await expect(page.getByRole("link", { name: "Veure Brasil" })).toBeVisible();
   await expect(page.locator('[data-iso="CL"]')).toHaveAttribute("data-level", "none");
   await page.getByRole("radio", { name: "Febre groga" }).check({ force: true });

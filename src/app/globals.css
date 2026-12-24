@@ -103,6 +103,12 @@
 .map-ring {
   transition: transform 0.7s cubic-bezier(0.3, 0, 0.1, 1);
 }
+/* The name travels with the ring. */
+.map-tag {
+  transition-property: left, top, translate;
+  transition-duration: 0.7s;
+  transition-timing-function: cubic-bezier(0.3, 0, 0.1, 1);
+}
 .map-ring {
   fill: none;
   stroke: var(--color-stamp-blue);
