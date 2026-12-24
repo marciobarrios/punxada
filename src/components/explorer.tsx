@@ -38,9 +38,10 @@ const useReducedMotion = () =>
     () => true,
   );
 
-/** Goes through the layers on its own until the person touches, scrolls or types anything. */
+/** Goes through the layers on its own until the person touches or types anything. It waits while the poster is out of sight. */
 function useTour(onStep: (next: (layer: Layer) => Layer) => void) {
   const [stopped, setStopped] = useState(false);
+  const poster = useRef<HTMLElement>(null);
   const toggle = useRef<HTMLButtonElement>(null);
   const playing = !useReducedMotion() && !stopped;
 
@@ -49,7 +50,8 @@ function useTour(onStep: (next: (layer: Layer) => Layer) => void) {
       return;
     }
     const timer = setInterval(() => {
-      if (!document.hidden) {
+      const bottom = poster.current?.getBoundingClientRect().bottom ?? 0;
+      if (!document.hidden && bottom > innerHeight / 3) {
         onStep((layer) => TOUR[(TOUR.indexOf(layer) + 1) % TOUR.length]);
       }
     }, TOUR_STEP);
@@ -59,7 +61,7 @@ function useTour(onStep: (next: (layer: Layer) => Layer) => void) {
         setStopped(true);
       }
     };
-    const events = ["pointerdown", "keydown", "scroll"] as const;
+    const events = ["pointerdown", "keydown"] as const;
     for (const name of events) {
       addEventListener(name, stop, { passive: true });
     }
@@ -71,7 +73,7 @@ function useTour(onStep: (next: (layer: Layer) => Layer) => void) {
     };
   }, [playing, onStep]);
 
-  return { playing, toggle, onToggle: () => setStopped(playing) };
+  return { playing, poster, toggle, onToggle: () => setStopped(playing) };
 }
 
 export function Explorer({ countries }: { countries: Array<MapCountry> }) {
@@ -79,7 +81,7 @@ export function Explorer({ countries }: { countries: Array<MapCountry> }) {
   const locale = useLocale();
   const router = useRouter();
   const [layer, setLayer] = useState<Layer>("malaria");
-  const { playing, toggle, onToggle } = useTour(setLayer);
+  const { playing, poster, toggle, onToggle } = useTour(setLayer);
   const [region, setRegion] = useState<Region>("world");
   const [selected, setSelected] = useState("KE");
   const [picked, setPicked] = useState<MapCountry | null>(null);
@@ -92,7 +94,11 @@ export function Explorer({ countries }: { countries: Array<MapCountry> }) {
   };
 
   return (
-    <section data-palette={layer} className="poster-height relative flex flex-col overflow-x-clip lg:block">
+    <section
+      ref={poster}
+      data-palette={layer}
+      className="poster-height relative flex flex-col overflow-x-clip lg:block"
+    >
       <h1
         className={cn(
           "pointer-events-none relative z-10 px-5 font-display tracking-tight sm:px-9",
