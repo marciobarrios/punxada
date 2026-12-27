@@ -1,8 +1,14 @@
 import cloudflare from "@cloudflare/oxlint-config";
 import { defineConfig } from "oxlint";
 
+// Bun 1.5.0 refuses the option this preset gives the rule, and stops before it lints anything.
+const preset = {
+  ...cloudflare,
+  rules: { ...cloudflare.rules, "@typescript-eslint/await-thenable": "error" as const },
+};
+
 export default defineConfig({
-  extends: [cloudflare],
+  extends: [preset],
   env: cloudflare.env,
   ignorePatterns: [...(cloudflare.ignorePatterns ?? []), ".next/**", "data/**"],
   jsPlugins: ["@shadcn/lint"],

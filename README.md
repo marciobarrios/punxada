@@ -60,6 +60,8 @@ Then open http://localhost:3000.
 
 ## Checks
 
+Types, lint, format and unit tests run on [Bun](https://bun.com) 1.5, which has to be installed; pnpm and Node do the rest.
+
 ```sh
 pnpm typecheck
 pnpm lint
