@@ -1,0 +1,3 @@
+[test]
+# Playwright has its own files in e2e/.
+root = "tests"
