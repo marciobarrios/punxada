@@ -136,6 +136,10 @@
     "open": "Ver {country}",
     "openShort": "Verlo todo"
   },
+  "dateField": {
+    "empty": "Elige un día",
+    "clear": "Quita la fecha"
+  },
   "countdown": {
     "title": "¿Cuándo tienes que pedir cita?",
     "intro": "Sanidad recomienda pedirla entre 8 y 4 semanas antes de salir.",

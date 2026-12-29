@@ -136,6 +136,10 @@
     "open": "Veure {country}",
     "openShort": "Veure-ho tot"
   },
+  "dateField": {
+    "empty": "Tria un dia",
+    "clear": "Treu la data"
+  },
   "countdown": {
     "title": "Quan has de demanar cita?",
     "intro": "Sanitat recomana demanar-la entre 8 i 4 setmanes abans de marxar.",

@@ -136,6 +136,10 @@
     "open": "See {country}",
     "openShort": "See everything"
   },
+  "dateField": {
+    "empty": "Choose a day",
+    "clear": "Clear the date"
+  },
   "countdown": {
     "title": "When should you book?",
     "intro": "Spain’s Ministry of Health recommends booking between 8 and 4 weeks before you leave.",
