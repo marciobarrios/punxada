@@ -1,3 +1,4 @@
+import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
 import type { Page } from "@playwright/test";
 
@@ -144,15 +145,47 @@ test("turns the route into a list for the appointment", async ({ page }) => {
 test("says when to ask for the appointment", async ({ page }) => {
   await page.clock.setFixedTime(new Date("2027-01-10T10:00:00Z"));
   await page.goto("/ca");
-  const date = page.getByLabel("Dia de sortida");
-  // A date written before the page is ready goes unnoticed, so it is written again until there is an answer.
-  await expect(async () => {
-    await date.fill("");
-    await date.fill("2027-02-20");
-    await expect(page.getByText("Demana-la ara")).toBeVisible({ timeout: 1000 });
-  }).toPass({ timeout: 10_000 });
-  await date.fill("2027-01-15");
+  const field = page.getByRole("button", { name: "Dia de sortida" });
+  const calendar = page.getByRole("dialog", { name: "Dia de sortida" });
+  await field.click();
+  await expect(calendar.getByRole("button", { name: /^Avui, .*10 de gener/ })).toBeFocused();
+  await expect(calendar.getByRole("button", { name: /9 de gener/ }).first()).toBeDisabled();
+  await calendar.getByRole("button", { name: "Ves al mes següent" }).click();
+  await calendar.getByRole("button", { name: /20 de febrer/ }).click();
+  await expect(calendar).toBeHidden();
+  await expect(field).toHaveText("20 de febrer del 2027");
+  await expect(field).toBeFocused();
+  await expect(page.getByText("Demana-la ara")).toBeVisible();
+
+  // The same with the keyboard: from the chosen day, five weeks and a day back.
+  await field.press("Enter");
+  await expect(calendar.getByRole("button", { name: /20 de febrer/ })).toBeFocused();
+  for (const key of ["ArrowUp", "ArrowUp", "ArrowUp", "ArrowUp", "ArrowUp", "ArrowLeft"]) {
+    await page.keyboard.press(key);
+  }
+  await expect(calendar.getByRole("button", { name: /15 de gener/ })).toBeFocused();
+  await page.keyboard.press("Enter");
   await expect(page.getByText("Truca avui")).toBeVisible();
+
+  await field.click();
+  await calendar.getByRole("button", { name: "Treu la data" }).click();
+  await expect(field).toHaveText("Tria un dia");
+});
+
+test("keeps the departure day in the address of the route", async ({ page }) => {
+  await page.clock.setFixedTime(new Date("2030-01-10T10:00:00Z"));
+  await page.setViewportSize({ width: 360, height: 780 });
+  await page.goto("/ca/ruta?p=KE&d=2030-03-14");
+  const field = page.getByRole("button", { name: "Dia de sortida" });
+  await field.click();
+  const { violations } = await new AxeBuilder({ page }).include('[role="dialog"]').analyze();
+  expect(violations.map(({ id }) => id)).toEqual([]);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(360);
+  await page.getByRole("button", { name: /20 de març/ }).click();
+  await expect(page).toHaveURL(/d=2030-03-20/);
+  await field.click();
+  await page.getByRole("button", { name: "Treu la data" }).click();
+  await expect(page).not.toHaveURL(/d=/);
 });
 
 test("keeps the page when the language changes", async ({ page }) => {
