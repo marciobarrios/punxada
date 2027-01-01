@@ -3,11 +3,13 @@
   "iso": "AF",
   "name": {
    "ca": "Afganistan",
-   "es": "Afganistán"
+   "es": "Afganistán",
+   "en": "Afghanistan"
   },
   "slug": {
    "ca": "afganistan",
-   "es": "afganistan"
+   "es": "afganistan",
+   "en": "afghanistan"
   },
   "region": "asia",
   "malaria": {
@@ -60,11 +62,13 @@
   "iso": "AL",
   "name": {
    "ca": "Albània",
-   "es": "Albania"
+   "es": "Albania",
+   "en": "Albania"
   },
   "slug": {
    "ca": "albania",
-   "es": "albania"
+   "es": "albania",
+   "en": "albania"
   },
   "region": "europe",
   "malaria": {
@@ -105,11 +109,13 @@
   "iso": "DE",
   "name": {
    "ca": "Alemanya",
-   "es": "Alemania"
+   "es": "Alemania",
+   "en": "Germany"
   },
   "slug": {
    "ca": "alemanya",
-   "es": "alemania"
+   "es": "alemania",
+   "en": "germany"
   },
   "region": "europe",
   "malaria": {
@@ -150,11 +156,13 @@
   "iso": "DZ",
   "name": {
    "ca": "Algèria",
-   "es": "Argelia"
+   "es": "Argelia",
+   "en": "Algeria"
   },
   "slug": {
    "ca": "algeria",
-   "es": "argelia"
+   "es": "argelia",
+   "en": "algeria"
   },
   "region": "africa",
   "malaria": {
@@ -207,11 +215,13 @@
   "iso": "AD",
   "name": {
    "ca": "Andorra",
-   "es": "Andorra"
+   "es": "Andorra",
+   "en": "Andorra"
   },
   "slug": {
    "ca": "andorra",
-   "es": "andorra"
+   "es": "andorra",
+   "en": "andorra"
   },
   "region": "europe",
   "malaria": {
@@ -247,11 +257,13 @@
   "iso": "AO",
   "name": {
    "ca": "Angola",
-   "es": "Angola"
+   "es": "Angola",
+   "en": "Angola"
   },
   "slug": {
    "ca": "angola",
-   "es": "angola"
+   "es": "angola",
+   "en": "angola"
   },
   "region": "africa",
   "malaria": {
@@ -316,11 +328,13 @@
   "iso": "AI",
   "name": {
    "ca": "Anguilla",
-   "es": "Anguila"
+   "es": "Anguila",
+   "en": "Anguilla"
   },
   "slug": {
    "ca": "anguilla",
-   "es": "anguila"
+   "es": "anguila",
+   "en": "anguilla"
   },
   "region": "americas",
   "malaria": {
@@ -361,11 +375,13 @@
   "iso": "AG",
   "name": {
    "ca": "Antigua i Barbuda",
-   "es": "Antigua y Barbuda"
+   "es": "Antigua y Barbuda",
+   "en": "Antigua and Barbuda"
   },
   "slug": {
    "ca": "antigua-i-barbuda",
-   "es": "antigua-y-barbuda"
+   "es": "antigua-y-barbuda",
+   "en": "antigua-and-barbuda"
   },
   "region": "americas",
   "malaria": {
@@ -413,11 +429,13 @@
   "iso": "SA",
   "name": {
    "ca": "Aràbia Saudí",
-   "es": "Arabia Saudí"
+   "es": "Arabia Saudí",
+   "en": "Saudi Arabia"
   },
   "slug": {
    "ca": "arabia-saudi",
-   "es": "arabia-saudi"
+   "es": "arabia-saudi",
+   "en": "saudi-arabia"
   },
   "region": "asia",
   "malaria": {
@@ -480,11 +498,13 @@
   "iso": "AR",
   "name": {
    "ca": "Argentina",
-   "es": "Argentina"
+   "es": "Argentina",
+   "en": "Argentina"
   },
   "slug": {
    "ca": "argentina",
-   "es": "argentina"
+   "es": "argentina",
+   "en": "argentina"
   },
   "region": "americas",
   "malaria": {
@@ -528,11 +548,13 @@
   "iso": "AM",
   "name": {
    "ca": "Armènia",
-   "es": "Armenia"
+   "es": "Armenia",
+   "en": "Armenia"
   },
   "slug": {
    "ca": "armenia",
-   "es": "armenia"
+   "es": "armenia",
+   "en": "armenia"
   },
   "region": "asia",
   "malaria": {
@@ -583,11 +605,13 @@
   "iso": "AW",
   "name": {
    "ca": "Aruba",
-   "es": "Aruba"
+   "es": "Aruba",
+   "en": "Aruba"
   },
   "slug": {
    "ca": "aruba",
-   "es": "aruba"
+   "es": "aruba",
+   "en": "aruba"
   },
   "region": "americas",
   "malaria": {
@@ -628,11 +652,13 @@
   "iso": "AU",
   "name": {
    "ca": "Austràlia",
-   "es": "Australia"
+   "es": "Australia",
+   "en": "Australia"
   },
   "slug": {
    "ca": "australia",
-   "es": "australia"
+   "es": "australia",
+   "en": "australia"
   },
   "region": "oceania",
   "malaria": {
@@ -673,11 +699,13 @@
   "iso": "AT",
   "name": {
    "ca": "Àustria",
-   "es": "Austria"
+   "es": "Austria",
+   "en": "Austria"
   },
   "slug": {
    "ca": "austria",
-   "es": "austria"
+   "es": "austria",
+   "en": "austria"
   },
   "region": "europe",
   "malaria": {
@@ -718,11 +746,13 @@
   "iso": "AZ",
   "name": {
    "ca": "Azerbaidjan",
-   "es": "Azerbaiyán"
+   "es": "Azerbaiyán",
+   "en": "Azerbaijan"
   },
   "slug": {
    "ca": "azerbaidjan",
-   "es": "azerbaiyan"
+   "es": "azerbaiyan",
+   "en": "azerbaijan"
   },
   "region": "asia",
   "malaria": {
@@ -775,11 +805,13 @@
   "iso": "BS",
   "name": {
    "ca": "Bahames",
-   "es": "Bahamas"
+   "es": "Bahamas",
+   "en": "Bahamas"
   },
   "slug": {
    "ca": "bahames",
-   "es": "bahamas"
+   "es": "bahamas",
+   "en": "bahamas"
   },
   "region": "americas",
   "malaria": {
@@ -817,11 +849,13 @@
   "iso": "BH",
   "name": {
    "ca": "Bahrain",
-   "es": "Baréin"
+   "es": "Baréin",
+   "en": "Bahrain"
   },
   "slug": {
    "ca": "bahrain",
-   "es": "barein"
+   "es": "barein",
+   "en": "bahrain"
   },
   "region": "asia",
   "malaria": {
@@ -862,11 +896,13 @@
   "iso": "BD",
   "name": {
    "ca": "Bangladesh",
-   "es": "Bangladés"
+   "es": "Bangladés",
+   "en": "Bangladesh"
   },
   "slug": {
    "ca": "bangladesh",
-   "es": "banglades"
+   "es": "banglades",
+   "en": "bangladesh"
   },
   "region": "asia",
   "malaria": {
@@ -932,11 +968,13 @@
   "iso": "BB",
   "name": {
    "ca": "Barbados",
-   "es": "Barbados"
+   "es": "Barbados",
+   "en": "Barbados"
   },
   "slug": {
    "ca": "barbados",
-   "es": "barbados"
+   "es": "barbados",
+   "en": "barbados"
   },
   "region": "americas",
   "malaria": {
@@ -976,11 +1014,13 @@
   "iso": "BY",
   "name": {
    "ca": "Belarús",
-   "es": "Bielorrusia"
+   "es": "Bielorrusia",
+   "en": "Belarus"
   },
   "slug": {
    "ca": "belarus",
-   "es": "bielorrusia"
+   "es": "bielorrusia",
+   "en": "belarus"
   },
   "region": "europe",
   "malaria": {
@@ -1026,11 +1066,13 @@
   "iso": "BE",
   "name": {
    "ca": "Bèlgica",
-   "es": "Bélgica"
+   "es": "Bélgica",
+   "en": "Belgium"
   },
   "slug": {
    "ca": "belgica",
-   "es": "belgica"
+   "es": "belgica",
+   "en": "belgium"
   },
   "region": "europe",
   "malaria": {
@@ -1066,11 +1108,13 @@
   "iso": "BZ",
   "name": {
    "ca": "Belize",
-   "es": "Belice"
+   "es": "Belice",
+   "en": "Belize"
   },
   "slug": {
    "ca": "belize",
-   "es": "belice"
+   "es": "belice",
+   "en": "belize"
   },
   "region": "americas",
   "malaria": {
@@ -1120,11 +1164,13 @@
   "iso": "BJ",
   "name": {
    "ca": "Benín",
-   "es": "Benín"
+   "es": "Benín",
+   "en": "Benin"
   },
   "slug": {
    "ca": "benin",
-   "es": "benin"
+   "es": "benin",
+   "en": "benin"
   },
   "region": "africa",
   "malaria": {
@@ -1181,11 +1227,13 @@
   "iso": "BM",
   "name": {
    "ca": "Bermudes",
-   "es": "Bermudas"
+   "es": "Bermudas",
+   "en": "Bermuda"
   },
   "slug": {
    "ca": "bermudes",
-   "es": "bermudas"
+   "es": "bermudas",
+   "en": "bermuda"
   },
   "region": "americas",
   "malaria": {
@@ -1221,11 +1269,13 @@
   "iso": "BT",
   "name": {
    "ca": "Bhutan",
-   "es": "Bután"
+   "es": "Bután",
+   "en": "Bhutan"
   },
   "slug": {
    "ca": "bhutan",
-   "es": "butan"
+   "es": "butan",
+   "en": "bhutan"
   },
   "region": "asia",
   "malaria": {
@@ -1280,11 +1330,13 @@
   "iso": "BO",
   "name": {
    "ca": "Bolívia",
-   "es": "Bolivia"
+   "es": "Bolivia",
+   "en": "Bolivia"
   },
   "slug": {
    "ca": "bolivia",
-   "es": "bolivia"
+   "es": "bolivia",
+   "en": "bolivia"
   },
   "region": "americas",
   "malaria": {
@@ -1340,11 +1392,13 @@
   "iso": "BA",
   "name": {
    "ca": "Bòsnia i Hercegovina",
-   "es": "Bosnia y Herzegovina"
+   "es": "Bosnia y Herzegovina",
+   "en": "Bosnia and Herzegovina"
   },
   "slug": {
    "ca": "bosnia-i-hercegovina",
-   "es": "bosnia-y-herzegovina"
+   "es": "bosnia-y-herzegovina",
+   "en": "bosnia-and-herzegovina"
   },
   "region": "europe",
   "malaria": {
@@ -1390,11 +1444,13 @@
   "iso": "BW",
   "name": {
    "ca": "Botswana",
-   "es": "Botsuana"
+   "es": "Botsuana",
+   "en": "Botswana"
   },
   "slug": {
    "ca": "botswana",
-   "es": "botsuana"
+   "es": "botsuana",
+   "en": "botswana"
   },
   "region": "africa",
   "malaria": {
@@ -1454,11 +1510,13 @@
   "iso": "BR",
   "name": {
    "ca": "Brasil",
-   "es": "Brasil"
+   "es": "Brasil",
+   "en": "Brazil"
   },
   "slug": {
    "ca": "brasil",
-   "es": "brasil"
+   "es": "brasil",
+   "en": "brazil"
   },
   "region": "americas",
   "malaria": {
@@ -1505,11 +1563,13 @@
   "iso": "BN",
   "name": {
    "ca": "Brunei",
-   "es": "Brunéi"
+   "es": "Brunéi",
+   "en": "Brunei"
   },
   "slug": {
    "ca": "brunei",
-   "es": "brunei"
+   "es": "brunei",
+   "en": "brunei"
   },
   "region": "asia",
   "malaria": {
@@ -1559,11 +1619,13 @@
   "iso": "BG",
   "name": {
    "ca": "Bulgària",
-   "es": "Bulgaria"
+   "es": "Bulgaria",
+   "en": "Bulgaria"
   },
   "slug": {
    "ca": "bulgaria",
-   "es": "bulgaria"
+   "es": "bulgaria",
+   "en": "bulgaria"
   },
   "region": "europe",
   "malaria": {
@@ -1604,11 +1666,13 @@
   "iso": "BF",
   "name": {
    "ca": "Burkina Faso",
-   "es": "Burkina Faso"
+   "es": "Burkina Faso",
+   "en": "Burkina Faso"
   },
   "slug": {
    "ca": "burkina-faso",
-   "es": "burkina-faso"
+   "es": "burkina-faso",
+   "en": "burkina-faso"
   },
   "region": "africa",
   "malaria": {
@@ -1669,11 +1733,13 @@
   "iso": "BI",
   "name": {
    "ca": "Burundi",
-   "es": "Burundi"
+   "es": "Burundi",
+   "en": "Burundi"
   },
   "slug": {
    "ca": "burundi",
-   "es": "burundi"
+   "es": "burundi",
+   "en": "burundi"
   },
   "region": "africa",
   "malaria": {
@@ -1741,11 +1807,13 @@
   "iso": "KH",
   "name": {
    "ca": "Cambodja",
-   "es": "Camboya"
+   "es": "Camboya",
+   "en": "Cambodia"
   },
   "slug": {
    "ca": "cambodja",
-   "es": "camboya"
+   "es": "camboya",
+   "en": "cambodia"
   },
   "region": "asia",
   "malaria": {
@@ -1810,11 +1878,13 @@
   "iso": "CM",
   "name": {
    "ca": "Camerun",
-   "es": "Camerún"
+   "es": "Camerún",
+   "en": "Cameroon"
   },
   "slug": {
    "ca": "camerun",
-   "es": "camerun"
+   "es": "camerun",
+   "en": "cameroon"
   },
   "region": "africa",
   "malaria": {
@@ -1882,11 +1952,13 @@
   "iso": "CA",
   "name": {
    "ca": "Canadà",
-   "es": "Canadá"
+   "es": "Canadá",
+   "en": "Canada"
   },
   "slug": {
    "ca": "canada",
-   "es": "canada"
+   "es": "canada",
+   "en": "canada"
   },
   "region": "americas",
   "malaria": {
@@ -1924,11 +1996,13 @@
   "iso": "CV",
   "name": {
    "ca": "Cap Verd",
-   "es": "Cabo Verde"
+   "es": "Cabo Verde",
+   "en": "Cape Verde"
   },
   "slug": {
    "ca": "cap-verd",
-   "es": "cabo-verde"
+   "es": "cabo-verde",
+   "en": "cape-verde"
   },
   "region": "africa",
   "malaria": {
@@ -1978,11 +2052,13 @@
   "iso": "BQ",
   "name": {
    "ca": "Carib Neerlandès",
-   "es": "Caribe neerlandés"
+   "es": "Caribe neerlandés",
+   "en": "Caribbean Netherlands"
   },
   "slug": {
    "ca": "carib-neerlandes",
-   "es": "caribe-neerlandes"
+   "es": "caribe-neerlandes",
+   "en": "caribbean-netherlands"
   },
   "region": "americas",
   "malaria": {
@@ -2007,11 +2083,13 @@
   "iso": "VA",
   "name": {
    "ca": "Ciutat del Vaticà",
-   "es": "Ciudad del Vaticano"
+   "es": "Ciudad del Vaticano",
+   "en": "Vatican City"
   },
   "slug": {
    "ca": "ciutat-del-vatica",
-   "es": "ciudad-del-vaticano"
+   "es": "ciudad-del-vaticano",
+   "en": "vatican-city"
   },
   "region": "europe",
   "malaria": {
@@ -2047,11 +2125,13 @@
   "iso": "CO",
   "name": {
    "ca": "Colòmbia",
-   "es": "Colombia"
+   "es": "Colombia",
+   "en": "Colombia"
   },
   "slug": {
    "ca": "colombia",
-   "es": "colombia"
+   "es": "colombia",
+   "en": "colombia"
   },
   "region": "americas",
   "malaria": {
@@ -2107,11 +2187,13 @@
   "iso": "KM",
   "name": {
    "ca": "Comores",
-   "es": "Comoras"
+   "es": "Comoras",
+   "en": "Comoros"
   },
   "slug": {
    "ca": "comores",
-   "es": "comoras"
+   "es": "comoras",
+   "en": "comoros"
   },
   "region": "africa",
   "malaria": {
@@ -2168,11 +2250,13 @@
   "iso": "KP",
   "name": {
    "ca": "Corea del Nord",
-   "es": "Corea del Norte"
+   "es": "Corea del Norte",
+   "en": "North Korea"
   },
   "slug": {
    "ca": "corea-del-nord",
-   "es": "corea-del-norte"
+   "es": "corea-del-norte",
+   "en": "north-korea"
   },
   "region": "asia",
   "malaria": {
@@ -2230,11 +2314,13 @@
   "iso": "KR",
   "name": {
    "ca": "Corea del Sud",
-   "es": "Corea del Sur"
+   "es": "Corea del Sur",
+   "en": "South Korea"
   },
   "slug": {
    "ca": "corea-del-sud",
-   "es": "corea-del-sur"
+   "es": "corea-del-sur",
+   "en": "south-korea"
   },
   "region": "asia",
   "malaria": {
@@ -2287,11 +2373,13 @@
   "iso": "CI",
   "name": {
    "ca": "Costa d’Ivori",
-   "es": "Costa de Marfil"
+   "es": "Costa de Marfil",
+   "en": "Ivory Coast"
   },
   "slug": {
    "ca": "costa-d-ivori",
-   "es": "costa-de-marfil"
+   "es": "costa-de-marfil",
+   "en": "ivory-coast"
   },
   "region": "africa",
   "malaria": {
@@ -2353,11 +2441,13 @@
   "iso": "CR",
   "name": {
    "ca": "Costa Rica",
-   "es": "Costa Rica"
+   "es": "Costa Rica",
+   "en": "Costa Rica"
   },
   "slug": {
    "ca": "costa-rica",
-   "es": "costa-rica"
+   "es": "costa-rica",
+   "en": "costa-rica"
   },
   "region": "americas",
   "malaria": {
@@ -2407,11 +2497,13 @@
   "iso": "HR",
   "name": {
    "ca": "Croàcia",
-   "es": "Croacia"
+   "es": "Croacia",
+   "en": "Croatia"
   },
   "slug": {
    "ca": "croacia",
-   "es": "croacia"
+   "es": "croacia",
+   "en": "croatia"
   },
   "region": "europe",
   "malaria": {
@@ -2457,11 +2549,13 @@
   "iso": "CU",
   "name": {
    "ca": "Cuba",
-   "es": "Cuba"
+   "es": "Cuba",
+   "en": "Cuba"
   },
   "slug": {
    "ca": "cuba",
-   "es": "cuba"
+   "es": "cuba",
+   "en": "cuba"
   },
   "region": "americas",
   "malaria": {
@@ -2509,11 +2603,13 @@
   "iso": "CW",
   "name": {
    "ca": "Curaçao",
-   "es": "Curazao"
+   "es": "Curazao",
+   "en": "Curaçao"
   },
   "slug": {
    "ca": "curacao",
-   "es": "curazao"
+   "es": "curazao",
+   "en": "curacao"
   },
   "region": "americas",
   "malaria": {
@@ -2538,11 +2634,13 @@
   "iso": "DK",
   "name": {
    "ca": "Dinamarca",
-   "es": "Dinamarca"
+   "es": "Dinamarca",
+   "en": "Denmark"
   },
   "slug": {
    "ca": "dinamarca",
-   "es": "dinamarca"
+   "es": "dinamarca",
+   "en": "denmark"
   },
   "region": "europe",
   "malaria": {
@@ -2578,11 +2676,13 @@
   "iso": "DJ",
   "name": {
    "ca": "Djibouti",
-   "es": "Yibuti"
+   "es": "Yibuti",
+   "en": "Djibouti"
   },
   "slug": {
    "ca": "djibouti",
-   "es": "yibuti"
+   "es": "yibuti",
+   "en": "djibouti"
   },
   "region": "africa",
   "malaria": {
@@ -2650,11 +2750,13 @@
   "iso": "DM",
   "name": {
    "ca": "Dominica",
-   "es": "Dominica"
+   "es": "Dominica",
+   "en": "Dominica"
   },
   "slug": {
    "ca": "dominica",
-   "es": "dominica"
+   "es": "dominica",
+   "en": "dominica"
   },
   "region": "americas",
   "malaria": {
@@ -2697,11 +2799,13 @@
   "iso": "EG",
   "name": {
    "ca": "Egipte",
-   "es": "Egipto"
+   "es": "Egipto",
+   "en": "Egypt"
   },
   "slug": {
    "ca": "egipte",
-   "es": "egipto"
+   "es": "egipto",
+   "en": "egypt"
   },
   "region": "africa",
   "malaria": {
@@ -2749,11 +2853,13 @@
   "iso": "SV",
   "name": {
    "ca": "El Salvador",
-   "es": "El Salvador"
+   "es": "El Salvador",
+   "en": "El Salvador"
   },
   "slug": {
    "ca": "el-salvador",
-   "es": "el-salvador"
+   "es": "el-salvador",
+   "en": "el-salvador"
   },
   "region": "americas",
   "malaria": {
@@ -2805,11 +2911,13 @@
   "iso": "AE",
   "name": {
    "ca": "Emirats Àrabs Units",
-   "es": "Emiratos Árabes Unidos"
+   "es": "Emiratos Árabes Unidos",
+   "en": "United Arab Emirates"
   },
   "slug": {
    "ca": "emirats-arabs-units",
-   "es": "emiratos-arabes-unidos"
+   "es": "emiratos-arabes-unidos",
+   "en": "united-arab-emirates"
   },
   "region": "asia",
   "malaria": {
@@ -2845,11 +2953,13 @@
   "iso": "EC",
   "name": {
    "ca": "Equador",
-   "es": "Ecuador"
+   "es": "Ecuador",
+   "en": "Ecuador"
   },
   "slug": {
    "ca": "equador",
-   "es": "ecuador"
+   "es": "ecuador",
+   "en": "ecuador"
   },
   "region": "americas",
   "malaria": {
@@ -2900,11 +3010,13 @@
   "iso": "ER",
   "name": {
    "ca": "Eritrea",
-   "es": "Eritrea"
+   "es": "Eritrea",
+   "en": "Eritrea"
   },
   "slug": {
    "ca": "eritrea",
-   "es": "eritrea"
+   "es": "eritrea",
+   "en": "eritrea"
   },
   "region": "africa",
   "malaria": {
@@ -2965,11 +3077,13 @@
   "iso": "SK",
   "name": {
    "ca": "Eslovàquia",
-   "es": "Eslovaquia"
+   "es": "Eslovaquia",
+   "en": "Slovakia"
   },
   "slug": {
    "ca": "eslovaquia",
-   "es": "eslovaquia"
+   "es": "eslovaquia",
+   "en": "slovakia"
   },
   "region": "europe",
   "malaria": {
@@ -3020,11 +3134,13 @@
   "iso": "SI",
   "name": {
    "ca": "Eslovènia",
-   "es": "Eslovenia"
+   "es": "Eslovenia",
+   "en": "Slovenia"
   },
   "slug": {
    "ca": "eslovenia",
-   "es": "eslovenia"
+   "es": "eslovenia",
+   "en": "slovenia"
   },
   "region": "europe",
   "malaria": {
@@ -3075,11 +3191,13 @@
   "iso": "US",
   "name": {
    "ca": "Estats Units",
-   "es": "Estados Unidos"
+   "es": "Estados Unidos",
+   "en": "United States"
   },
   "slug": {
    "ca": "estats-units",
-   "es": "estados-unidos"
+   "es": "estados-unidos",
+   "en": "united-states"
   },
   "region": "americas",
   "malaria": {
@@ -3117,11 +3235,13 @@
   "iso": "EE",
   "name": {
    "ca": "Estònia",
-   "es": "Estonia"
+   "es": "Estonia",
+   "en": "Estonia"
   },
   "slug": {
    "ca": "estonia",
-   "es": "estonia"
+   "es": "estonia",
+   "en": "estonia"
   },
   "region": "europe",
   "malaria": {
@@ -3169,11 +3289,13 @@
   "iso": "SZ",
   "name": {
    "ca": "Eswatini",
-   "es": "Esuatini"
+   "es": "Esuatini",
+   "en": "Eswatini"
   },
   "slug": {
    "ca": "eswatini",
-   "es": "esuatini"
+   "es": "esuatini",
+   "en": "eswatini"
   },
   "region": "africa",
   "malaria": {
@@ -3226,11 +3348,13 @@
   "iso": "ET",
   "name": {
    "ca": "Etiòpia",
-   "es": "Etiopía"
+   "es": "Etiopía",
+   "en": "Ethiopia"
   },
   "slug": {
    "ca": "etiopia",
-   "es": "etiopia"
+   "es": "etiopia",
+   "en": "ethiopia"
   },
   "region": "africa",
   "malaria": {
@@ -3296,11 +3420,13 @@
   "iso": "FJ",
   "name": {
    "ca": "Fiji",
-   "es": "Fiyi"
+   "es": "Fiyi",
+   "en": "Fiji"
   },
   "slug": {
    "ca": "fiji",
-   "es": "fiyi"
+   "es": "fiyi",
+   "en": "fiji"
   },
   "region": "oceania",
   "malaria": {
@@ -3344,11 +3470,13 @@
   "iso": "PH",
   "name": {
    "ca": "Filipines",
-   "es": "Filipinas"
+   "es": "Filipinas",
+   "en": "Philippines"
   },
   "slug": {
    "ca": "filipines",
-   "es": "filipinas"
+   "es": "filipinas",
+   "en": "philippines"
   },
   "region": "asia",
   "malaria": {
@@ -3401,11 +3529,13 @@
   "iso": "FI",
   "name": {
    "ca": "Finlàndia",
-   "es": "Finlandia"
+   "es": "Finlandia",
+   "en": "Finland"
   },
   "slug": {
    "ca": "finlandia",
-   "es": "finlandia"
+   "es": "finlandia",
+   "en": "finland"
   },
   "region": "europe",
   "malaria": {
@@ -3446,11 +3576,13 @@
   "iso": "FR",
   "name": {
    "ca": "França",
-   "es": "Francia"
+   "es": "Francia",
+   "en": "France"
   },
   "slug": {
    "ca": "franca",
-   "es": "francia"
+   "es": "francia",
+   "en": "france"
   },
   "region": "europe",
   "malaria": {
@@ -3486,11 +3618,13 @@
   "iso": "GA",
   "name": {
    "ca": "Gabon",
-   "es": "Gabón"
+   "es": "Gabón",
+   "en": "Gabon"
   },
   "slug": {
    "ca": "gabon",
-   "es": "gabon"
+   "es": "gabon",
+   "en": "gabon"
   },
   "region": "africa",
   "malaria": {
@@ -3540,11 +3674,13 @@
   "iso": "GM",
   "name": {
    "ca": "Gàmbia",
-   "es": "Gambia"
+   "es": "Gambia",
+   "en": "Gambia"
   },
   "slug": {
    "ca": "gambia",
-   "es": "gambia"
+   "es": "gambia",
+   "en": "gambia"
   },
   "region": "africa",
   "malaria": {
@@ -3604,11 +3740,13 @@
   "iso": "GE",
   "name": {
    "ca": "Geòrgia",
-   "es": "Georgia"
+   "es": "Georgia",
+   "en": "Georgia"
   },
   "slug": {
    "ca": "georgia",
-   "es": "georgia"
+   "es": "georgia",
+   "en": "georgia"
   },
   "region": "asia",
   "malaria": {
@@ -3659,11 +3797,13 @@
   "iso": "GH",
   "name": {
    "ca": "Ghana",
-   "es": "Ghana"
+   "es": "Ghana",
+   "en": "Ghana"
   },
   "slug": {
    "ca": "ghana",
-   "es": "ghana"
+   "es": "ghana",
+   "en": "ghana"
   },
   "region": "africa",
   "malaria": {
@@ -3726,11 +3866,13 @@
   "iso": "GI",
   "name": {
    "ca": "Gibraltar",
-   "es": "Gibraltar"
+   "es": "Gibraltar",
+   "en": "Gibraltar"
   },
   "slug": {
    "ca": "gibraltar",
-   "es": "gibraltar"
+   "es": "gibraltar",
+   "en": "gibraltar"
   },
   "region": "europe",
   "malaria": {
@@ -3766,11 +3908,13 @@
   "iso": "GR",
   "name": {
    "ca": "Grècia",
-   "es": "Grecia"
+   "es": "Grecia",
+   "en": "Greece"
   },
   "slug": {
    "ca": "grecia",
-   "es": "grecia"
+   "es": "grecia",
+   "en": "greece"
   },
   "region": "europe",
   "malaria": {
@@ -3813,11 +3957,13 @@
   "iso": "GD",
   "name": {
    "ca": "Grenada",
-   "es": "Granada"
+   "es": "Granada",
+   "en": "Grenada"
   },
   "slug": {
    "ca": "grenada",
-   "es": "granada"
+   "es": "granada",
+   "en": "grenada"
   },
   "region": "americas",
   "malaria": {
@@ -3860,11 +4006,13 @@
   "iso": "GL",
   "name": {
    "ca": "Groenlàndia",
-   "es": "Groenlandia"
+   "es": "Groenlandia",
+   "en": "Greenland"
   },
   "slug": {
    "ca": "groenlandia",
-   "es": "groenlandia"
+   "es": "groenlandia",
+   "en": "greenland"
   },
   "region": "americas",
   "malaria": {
@@ -3905,11 +4053,13 @@
   "iso": "GP",
   "name": {
    "ca": "Guadalupe",
-   "es": "Guadalupe"
+   "es": "Guadalupe",
+   "en": "Guadeloupe"
   },
   "slug": {
    "ca": "guadalupe",
-   "es": "guadalupe"
+   "es": "guadalupe",
+   "en": "guadeloupe"
   },
   "region": "americas",
   "malaria": {
@@ -3950,11 +4100,13 @@
   "iso": "GF",
   "name": {
    "ca": "Guaiana Francesa",
-   "es": "Guayana Francesa"
+   "es": "Guayana Francesa",
+   "en": "French Guiana"
   },
   "slug": {
    "ca": "guaiana-francesa",
-   "es": "guayana-francesa"
+   "es": "guayana-francesa",
+   "en": "french-guiana"
   },
   "region": "americas",
   "malaria": {
@@ -3997,11 +4149,13 @@
   "iso": "GU",
   "name": {
    "ca": "Guam",
-   "es": "Guam"
+   "es": "Guam",
+   "en": "Guam"
   },
   "slug": {
    "ca": "guam",
-   "es": "guam"
+   "es": "guam",
+   "en": "guam"
   },
   "region": "oceania",
   "malaria": {
@@ -4042,11 +4196,13 @@
   "iso": "GT",
   "name": {
    "ca": "Guatemala",
-   "es": "Guatemala"
+   "es": "Guatemala",
+   "en": "Guatemala"
   },
   "slug": {
    "ca": "guatemala",
-   "es": "guatemala"
+   "es": "guatemala",
+   "en": "guatemala"
   },
   "region": "americas",
   "malaria": {
@@ -4102,11 +4258,13 @@
   "iso": "GN",
   "name": {
    "ca": "Guinea",
-   "es": "Guinea"
+   "es": "Guinea",
+   "en": "Guinea"
   },
   "slug": {
    "ca": "guinea",
-   "es": "guinea"
+   "es": "guinea",
+   "en": "guinea"
   },
   "region": "africa",
   "malaria": {
@@ -4177,11 +4335,13 @@
   "iso": "GW",
   "name": {
    "ca": "Guinea Bissau",
-   "es": "Guinea-Bisáu"
+   "es": "Guinea-Bisáu",
+   "en": "Guinea-Bissau"
   },
   "slug": {
    "ca": "guinea-bissau",
-   "es": "guinea-bisau"
+   "es": "guinea-bisau",
+   "en": "guinea-bissau"
   },
   "region": "africa",
   "malaria": {
@@ -4249,11 +4409,13 @@
   "iso": "GQ",
   "name": {
    "ca": "Guinea Equatorial",
-   "es": "Guinea Ecuatorial"
+   "es": "Guinea Ecuatorial",
+   "en": "Equatorial Guinea"
   },
   "slug": {
    "ca": "guinea-equatorial",
-   "es": "guinea-ecuatorial"
+   "es": "guinea-ecuatorial",
+   "en": "equatorial-guinea"
   },
   "region": "africa",
   "malaria": {
@@ -4313,11 +4475,13 @@
   "iso": "GY",
   "name": {
    "ca": "Guyana",
-   "es": "Guyana"
+   "es": "Guyana",
+   "en": "Guyana"
   },
   "slug": {
    "ca": "guyana",
-   "es": "guyana"
+   "es": "guyana",
+   "en": "guyana"
   },
   "region": "americas",
   "malaria": {
@@ -4372,11 +4536,13 @@
   "iso": "HT",
   "name": {
    "ca": "Haití",
-   "es": "Haití"
+   "es": "Haití",
+   "en": "Haiti"
   },
   "slug": {
    "ca": "haiti",
-   "es": "haiti"
+   "es": "haiti",
+   "en": "haiti"
   },
   "region": "americas",
   "malaria": {
@@ -4427,11 +4593,13 @@
   "iso": "HN",
   "name": {
    "ca": "Hondures",
-   "es": "Honduras"
+   "es": "Honduras",
+   "en": "Honduras"
   },
   "slug": {
    "ca": "hondures",
-   "es": "honduras"
+   "es": "honduras",
+   "en": "honduras"
   },
   "region": "americas",
   "malaria": {
@@ -4488,11 +4656,13 @@
   "iso": "HK",
   "name": {
    "ca": "Hong Kong",
-   "es": "Hong Kong"
+   "es": "Hong Kong",
+   "en": "Hong Kong"
   },
   "slug": {
    "ca": "hong-kong",
-   "es": "hong-kong"
+   "es": "hong-kong",
+   "en": "hong-kong"
   },
   "region": "asia",
   "malaria": {
@@ -4538,11 +4708,13 @@
   "iso": "HU",
   "name": {
    "ca": "Hongria",
-   "es": "Hungría"
+   "es": "Hungría",
+   "en": "Hungary"
   },
   "slug": {
    "ca": "hongria",
-   "es": "hungria"
+   "es": "hungria",
+   "en": "hungary"
   },
   "region": "europe",
   "malaria": {
@@ -4583,11 +4755,13 @@
   "iso": "YE",
   "name": {
    "ca": "Iemen",
-   "es": "Yemen"
+   "es": "Yemen",
+   "en": "Yemen"
   },
   "slug": {
    "ca": "iemen",
-   "es": "yemen"
+   "es": "yemen",
+   "en": "yemen"
   },
   "region": "asia",
   "malaria": {
@@ -4648,11 +4822,13 @@
   "iso": "CX",
   "name": {
    "ca": "Illa Christmas",
-   "es": "Isla de Navidad"
+   "es": "Isla de Navidad",
+   "en": "Christmas Island"
   },
   "slug": {
    "ca": "illa-christmas",
-   "es": "isla-de-navidad"
+   "es": "isla-de-navidad",
+   "en": "christmas-island"
   },
   "region": "oceania",
   "malaria": {
@@ -4703,11 +4879,13 @@
   "iso": "RE",
   "name": {
    "ca": "Illa de la Reunió",
-   "es": "Reunión"
+   "es": "Reunión",
+   "en": "Réunion"
   },
   "slug": {
    "ca": "illa-de-la-reunio",
-   "es": "reunion"
+   "es": "reunion",
+   "en": "reunion"
   },
   "region": "africa",
   "malaria": {
@@ -4751,11 +4929,13 @@
   "iso": "KY",
   "name": {
    "ca": "Illes Caiman",
-   "es": "Islas Caimán"
+   "es": "Islas Caimán",
+   "en": "Cayman Islands"
   },
   "slug": {
    "ca": "illes-caiman",
-   "es": "islas-caiman"
+   "es": "islas-caiman",
+   "en": "cayman-islands"
   },
   "region": "americas",
   "malaria": {
@@ -4791,11 +4971,13 @@
   "iso": "CK",
   "name": {
    "ca": "Illes Cook",
-   "es": "Islas Cook"
+   "es": "Islas Cook",
+   "en": "Cook Islands"
   },
   "slug": {
    "ca": "illes-cook",
-   "es": "islas-cook"
+   "es": "islas-cook",
+   "en": "cook-islands"
   },
   "region": "oceania",
   "malaria": {
@@ -4844,11 +5026,13 @@
   "iso": "FK",
   "name": {
    "ca": "Illes Falkland",
-   "es": "Islas Malvinas"
+   "es": "Islas Malvinas",
+   "en": "Falkland Islands"
   },
   "slug": {
    "ca": "illes-falkland",
-   "es": "islas-malvinas"
+   "es": "islas-malvinas",
+   "en": "falkland-islands"
   },
   "region": "americas",
   "malaria": {
@@ -4894,11 +5078,13 @@
   "iso": "FO",
   "name": {
    "ca": "Illes Fèroe",
-   "es": "Islas Feroe"
+   "es": "Islas Feroe",
+   "en": "Faroe Islands"
   },
   "slug": {
    "ca": "illes-feroe",
-   "es": "islas-feroe"
+   "es": "islas-feroe",
+   "en": "faroe-islands"
   },
   "region": "europe",
   "malaria": {
@@ -4934,11 +5120,13 @@
   "iso": "MP",
   "name": {
    "ca": "Illes Marianes del Nord",
-   "es": "Islas Marianas del Norte"
+   "es": "Islas Marianas del Norte",
+   "en": "Northern Mariana Islands"
   },
   "slug": {
    "ca": "illes-marianes-del-nord",
-   "es": "islas-marianas-del-norte"
+   "es": "islas-marianas-del-norte",
+   "en": "northern-mariana-islands"
   },
   "region": "oceania",
   "malaria": {
@@ -4984,11 +5172,13 @@
   "iso": "MH",
   "name": {
    "ca": "Illes Marshall",
-   "es": "Islas Marshall"
+   "es": "Islas Marshall",
+   "en": "Marshall Islands"
   },
   "slug": {
    "ca": "illes-marshall",
-   "es": "islas-marshall"
+   "es": "islas-marshall",
+   "en": "marshall-islands"
   },
   "region": "oceania",
   "malaria": {
@@ -5029,11 +5219,13 @@
   "iso": "PN",
   "name": {
    "ca": "Illes Pitcairn",
-   "es": "Islas Pitcairn"
+   "es": "Islas Pitcairn",
+   "en": "Pitcairn Islands"
   },
   "slug": {
    "ca": "illes-pitcairn",
-   "es": "islas-pitcairn"
+   "es": "islas-pitcairn",
+   "en": "pitcairn-islands"
   },
   "region": "oceania",
   "malaria": {
@@ -5069,11 +5261,13 @@
   "iso": "SB",
   "name": {
    "ca": "Illes Salomó",
-   "es": "Islas Salomón"
+   "es": "Islas Salomón",
+   "en": "Solomon Islands"
   },
   "slug": {
    "ca": "illes-salomo",
-   "es": "islas-salomon"
+   "es": "islas-salomon",
+   "en": "solomon-islands"
   },
   "region": "oceania",
   "malaria": {
@@ -5125,11 +5319,13 @@
   "iso": "TC",
   "name": {
    "ca": "Illes Turks i Caicos",
-   "es": "Islas Turcas y Caicos"
+   "es": "Islas Turcas y Caicos",
+   "en": "Turks and Caicos Islands"
   },
   "slug": {
    "ca": "illes-turks-i-caicos",
-   "es": "islas-turcas-y-caicos"
+   "es": "islas-turcas-y-caicos",
+   "en": "turks-and-caicos-islands"
   },
   "region": "americas",
   "malaria": {
@@ -5175,11 +5371,13 @@
   "iso": "VG",
   "name": {
    "ca": "Illes Verges Britàniques",
-   "es": "Islas Vírgenes Británicas"
+   "es": "Islas Vírgenes Británicas",
+   "en": "British Virgin Islands"
   },
   "slug": {
    "ca": "illes-verges-britaniques",
-   "es": "islas-virgenes-britanicas"
+   "es": "islas-virgenes-britanicas",
+   "en": "british-virgin-islands"
   },
   "region": "americas",
   "malaria": {
@@ -5220,11 +5418,13 @@
   "iso": "VI",
   "name": {
    "ca": "Illes Verges dels Estats Units",
-   "es": "Islas Vírgenes de EE. UU."
+   "es": "Islas Vírgenes de EE. UU.",
+   "en": "U.S. Virgin Islands"
   },
   "slug": {
    "ca": "illes-verges-dels-estats-units",
-   "es": "islas-virgenes-de-ee-uu"
+   "es": "islas-virgenes-de-ee-uu",
+   "en": "u-s-virgin-islands"
   },
   "region": "americas",
   "malaria": {
@@ -5265,11 +5465,13 @@
   "iso": "IN",
   "name": {
    "ca": "Índia",
-   "es": "India"
+   "es": "India",
+   "en": "India"
   },
   "slug": {
    "ca": "india",
-   "es": "india"
+   "es": "india",
+   "en": "india"
   },
   "region": "asia",
   "malaria": {
@@ -5338,11 +5540,13 @@
   "iso": "ID",
   "name": {
    "ca": "Indonèsia",
-   "es": "Indonesia"
+   "es": "Indonesia",
+   "en": "Indonesia"
   },
   "slug": {
    "ca": "indonesia",
-   "es": "indonesia"
+   "es": "indonesia",
+   "en": "indonesia"
   },
   "region": "asia",
   "malaria": {
@@ -5406,11 +5610,13 @@
   "iso": "IR",
   "name": {
    "ca": "Iran",
-   "es": "Irán"
+   "es": "Irán",
+   "en": "Iran"
   },
   "slug": {
    "ca": "iran",
-   "es": "iran"
+   "es": "iran",
+   "en": "iran"
   },
   "region": "asia",
   "malaria": {
@@ -5460,11 +5666,13 @@
   "iso": "IQ",
   "name": {
    "ca": "Iraq",
-   "es": "Irak"
+   "es": "Irak",
+   "en": "Iraq"
   },
   "slug": {
    "ca": "iraq",
-   "es": "irak"
+   "es": "irak",
+   "en": "iraq"
   },
   "region": "asia",
   "malaria": {
@@ -5520,11 +5728,13 @@
   "iso": "IE",
   "name": {
    "ca": "Irlanda",
-   "es": "Irlanda"
+   "es": "Irlanda",
+   "en": "Ireland"
   },
   "slug": {
    "ca": "irlanda",
-   "es": "irlanda"
+   "es": "irlanda",
+   "en": "ireland"
   },
   "region": "europe",
   "malaria": {
@@ -5565,11 +5775,13 @@
   "iso": "IS",
   "name": {
    "ca": "Islàndia",
-   "es": "Islandia"
+   "es": "Islandia",
+   "en": "Iceland"
   },
   "slug": {
    "ca": "islandia",
-   "es": "islandia"
+   "es": "islandia",
+   "en": "iceland"
   },
   "region": "europe",
   "malaria": {
@@ -5605,11 +5817,13 @@
   "iso": "IL",
   "name": {
    "ca": "Israel",
-   "es": "Israel"
+   "es": "Israel",
+   "en": "Israel"
   },
   "slug": {
    "ca": "israel",
-   "es": "israel"
+   "es": "israel",
+   "en": "israel"
   },
   "region": "asia",
   "malaria": {
@@ -5647,11 +5861,13 @@
   "iso": "IT",
   "name": {
    "ca": "Itàlia",
-   "es": "Italia"
+   "es": "Italia",
+   "en": "Italy"
   },
   "slug": {
    "ca": "italia",
-   "es": "italia"
+   "es": "italia",
+   "en": "italy"
   },
   "region": "europe",
   "malaria": {
@@ -5687,11 +5903,13 @@
   "iso": "JM",
   "name": {
    "ca": "Jamaica",
-   "es": "Jamaica"
+   "es": "Jamaica",
+   "en": "Jamaica"
   },
   "slug": {
    "ca": "jamaica",
-   "es": "jamaica"
+   "es": "jamaica",
+   "en": "jamaica"
   },
   "region": "americas",
   "malaria": {
@@ -5739,11 +5957,13 @@
   "iso": "JP",
   "name": {
    "ca": "Japó",
-   "es": "Japón"
+   "es": "Japón",
+   "en": "Japan"
   },
   "slug": {
    "ca": "japo",
-   "es": "japon"
+   "es": "japon",
+   "en": "japan"
   },
   "region": "asia",
   "malaria": {
@@ -5794,11 +6014,13 @@
   "iso": "JO",
   "name": {
    "ca": "Jordània",
-   "es": "Jordania"
+   "es": "Jordania",
+   "en": "Jordan"
   },
   "slug": {
    "ca": "jordania",
-   "es": "jordania"
+   "es": "jordania",
+   "en": "jordan"
   },
   "region": "asia",
   "malaria": {
@@ -5841,11 +6063,13 @@
   "iso": "KZ",
   "name": {
    "ca": "Kazakhstan",
-   "es": "Kazajistán"
+   "es": "Kazajistán",
+   "en": "Kazakhstan"
   },
   "slug": {
    "ca": "kazakhstan",
-   "es": "kazajistan"
+   "es": "kazajistan",
+   "en": "kazakhstan"
   },
   "region": "asia",
   "malaria": {
@@ -5896,11 +6120,13 @@
   "iso": "KE",
   "name": {
    "ca": "Kenya",
-   "es": "Kenia"
+   "es": "Kenia",
+   "en": "Kenya"
   },
   "slug": {
    "ca": "kenya",
-   "es": "kenia"
+   "es": "kenia",
+   "en": "kenya"
   },
   "region": "africa",
   "malaria": {
@@ -5971,11 +6197,13 @@
   "iso": "KG",
   "name": {
    "ca": "Kirguizstan",
-   "es": "Kirguistán"
+   "es": "Kirguistán",
+   "en": "Kyrgyzstan"
   },
   "slug": {
    "ca": "kirguizstan",
-   "es": "kirguistan"
+   "es": "kirguistan",
+   "en": "kyrgyzstan"
   },
   "region": "asia",
   "malaria": {
@@ -6026,11 +6254,13 @@
   "iso": "KI",
   "name": {
    "ca": "Kiribati",
-   "es": "Kiribati"
+   "es": "Kiribati",
+   "en": "Kiribati"
   },
   "slug": {
    "ca": "kiribati",
-   "es": "kiribati"
+   "es": "kiribati",
+   "en": "kiribati"
   },
   "region": "oceania",
   "malaria": {
@@ -6074,11 +6304,13 @@
   "iso": "KW",
   "name": {
    "ca": "Kuwait",
-   "es": "Kuwait"
+   "es": "Kuwait",
+   "en": "Kuwait"
   },
   "slug": {
    "ca": "kuwait",
-   "es": "kuwait"
+   "es": "kuwait",
+   "en": "kuwait"
   },
   "region": "asia",
   "malaria": {
@@ -6119,11 +6351,13 @@
   "iso": "LA",
   "name": {
    "ca": "Laos",
-   "es": "Laos"
+   "es": "Laos",
+   "en": "Laos"
   },
   "slug": {
    "ca": "laos",
-   "es": "laos"
+   "es": "laos",
+   "en": "laos"
   },
   "region": "asia",
   "malaria": {
@@ -6194,11 +6428,13 @@
   "iso": "LS",
   "name": {
    "ca": "Lesotho",
-   "es": "Lesoto"
+   "es": "Lesoto",
+   "en": "Lesotho"
   },
   "slug": {
    "ca": "lesotho",
-   "es": "lesoto"
+   "es": "lesoto",
+   "en": "lesotho"
   },
   "region": "africa",
   "malaria": {
@@ -6246,11 +6482,13 @@
   "iso": "LV",
   "name": {
    "ca": "Letònia",
-   "es": "Letonia"
+   "es": "Letonia",
+   "en": "Latvia"
   },
   "slug": {
    "ca": "letonia",
-   "es": "letonia"
+   "es": "letonia",
+   "en": "latvia"
   },
   "region": "europe",
   "malaria": {
@@ -6296,11 +6534,13 @@
   "iso": "LB",
   "name": {
    "ca": "Líban",
-   "es": "Líbano"
+   "es": "Líbano",
+   "en": "Lebanon"
   },
   "slug": {
    "ca": "liban",
-   "es": "libano"
+   "es": "libano",
+   "en": "lebanon"
   },
   "region": "asia",
   "malaria": {
@@ -6341,11 +6581,13 @@
   "iso": "LR",
   "name": {
    "ca": "Libèria",
-   "es": "Liberia"
+   "es": "Liberia",
+   "en": "Liberia"
   },
   "slug": {
    "ca": "liberia",
-   "es": "liberia"
+   "es": "liberia",
+   "en": "liberia"
   },
   "region": "africa",
   "malaria": {
@@ -6402,11 +6644,13 @@
   "iso": "LY",
   "name": {
    "ca": "Líbia",
-   "es": "Libia"
+   "es": "Libia",
+   "en": "Libya"
   },
   "slug": {
    "ca": "libia",
-   "es": "libia"
+   "es": "libia",
+   "en": "libya"
   },
   "region": "africa",
   "malaria": {
@@ -6447,11 +6691,13 @@
   "iso": "LI",
   "name": {
    "ca": "Liechtenstein",
-   "es": "Liechtenstein"
+   "es": "Liechtenstein",
+   "en": "Liechtenstein"
   },
   "slug": {
    "ca": "liechtenstein",
-   "es": "liechtenstein"
+   "es": "liechtenstein",
+   "en": "liechtenstein"
   },
   "region": "europe",
   "malaria": {
@@ -6489,11 +6735,13 @@
   "iso": "LT",
   "name": {
    "ca": "Lituània",
-   "es": "Lituania"
+   "es": "Lituania",
+   "en": "Lithuania"
   },
   "slug": {
    "ca": "lituania",
-   "es": "lituania"
+   "es": "lituania",
+   "en": "lithuania"
   },
   "region": "europe",
   "malaria": {
@@ -6544,11 +6792,13 @@
   "iso": "LU",
   "name": {
    "ca": "Luxemburg",
-   "es": "Luxemburgo"
+   "es": "Luxemburgo",
+   "en": "Luxembourg"
   },
   "slug": {
    "ca": "luxemburg",
-   "es": "luxemburgo"
+   "es": "luxemburgo",
+   "en": "luxembourg"
   },
   "region": "europe",
   "malaria": {
@@ -6584,11 +6834,13 @@
   "iso": "MO",
   "name": {
    "ca": "Macau",
-   "es": "Macao"
+   "es": "Macao",
+   "en": "Macau"
   },
   "slug": {
    "ca": "macau",
-   "es": "macao"
+   "es": "macao",
+   "en": "macau"
   },
   "region": "asia",
   "malaria": {
@@ -6644,11 +6896,13 @@
   "iso": "MK",
   "name": {
    "ca": "Macedònia del Nord",
-   "es": "Macedonia del Norte"
+   "es": "Macedonia del Norte",
+   "en": "North Macedonia"
   },
   "slug": {
    "ca": "macedonia-del-nord",
-   "es": "macedonia-del-norte"
+   "es": "macedonia-del-norte",
+   "en": "north-macedonia"
   },
   "region": "europe",
   "malaria": {
@@ -6699,11 +6953,13 @@
   "iso": "MG",
   "name": {
    "ca": "Madagascar",
-   "es": "Madagascar"
+   "es": "Madagascar",
+   "en": "Madagascar"
   },
   "slug": {
    "ca": "madagascar",
-   "es": "madagascar"
+   "es": "madagascar",
+   "en": "madagascar"
   },
   "region": "africa",
   "malaria": {
@@ -6758,11 +7014,13 @@
   "iso": "MY",
   "name": {
    "ca": "Malàisia",
-   "es": "Malasia"
+   "es": "Malasia",
+   "en": "Malaysia"
   },
   "slug": {
    "ca": "malaisia",
-   "es": "malasia"
+   "es": "malasia",
+   "en": "malaysia"
   },
   "region": "asia",
   "malaria": {
@@ -6818,11 +7076,13 @@
   "iso": "MW",
   "name": {
    "ca": "Malawi",
-   "es": "Malaui"
+   "es": "Malaui",
+   "en": "Malawi"
   },
   "slug": {
    "ca": "malawi",
-   "es": "malaui"
+   "es": "malaui",
+   "en": "malawi"
   },
   "region": "africa",
   "malaria": {
@@ -6877,11 +7137,13 @@
   "iso": "MV",
   "name": {
    "ca": "Maldives",
-   "es": "Maldivas"
+   "es": "Maldivas",
+   "en": "Maldives"
   },
   "slug": {
    "ca": "maldives",
-   "es": "maldivas"
+   "es": "maldivas",
+   "en": "maldives"
   },
   "region": "asia",
   "malaria": {
@@ -6930,11 +7192,13 @@
   "iso": "ML",
   "name": {
    "ca": "Mali",
-   "es": "Mali"
+   "es": "Mali",
+   "en": "Mali"
   },
   "slug": {
    "ca": "mali",
-   "es": "mali"
+   "es": "mali",
+   "en": "mali"
   },
   "region": "africa",
   "malaria": {
@@ -6996,11 +7260,13 @@
   "iso": "MT",
   "name": {
    "ca": "Malta",
-   "es": "Malta"
+   "es": "Malta",
+   "en": "Malta"
   },
   "slug": {
    "ca": "malta",
-   "es": "malta"
+   "es": "malta",
+   "en": "malta"
   },
   "region": "europe",
   "malaria": {
@@ -7041,11 +7307,13 @@
   "iso": "MA",
   "name": {
    "ca": "Marroc",
-   "es": "Marruecos"
+   "es": "Marruecos",
+   "en": "Morocco"
   },
   "slug": {
    "ca": "marroc",
-   "es": "marruecos"
+   "es": "marruecos",
+   "en": "morocco"
   },
   "region": "africa",
   "malaria": {
@@ -7091,11 +7359,13 @@
   "iso": "MQ",
   "name": {
    "ca": "Martinica",
-   "es": "Martinica"
+   "es": "Martinica",
+   "en": "Martinique"
   },
   "slug": {
    "ca": "martinica",
-   "es": "martinica"
+   "es": "martinica",
+   "en": "martinique"
   },
   "region": "americas",
   "malaria": {
@@ -7131,11 +7401,13 @@
   "iso": "MU",
   "name": {
    "ca": "Maurici",
-   "es": "Mauricio"
+   "es": "Mauricio",
+   "en": "Mauritius"
   },
   "slug": {
    "ca": "maurici",
-   "es": "mauricio"
+   "es": "mauricio",
+   "en": "mauritius"
   },
   "region": "africa",
   "malaria": {
@@ -7185,11 +7457,13 @@
   "iso": "MR",
   "name": {
    "ca": "Mauritània",
-   "es": "Mauritania"
+   "es": "Mauritania",
+   "en": "Mauritania"
   },
   "slug": {
    "ca": "mauritania",
-   "es": "mauritania"
+   "es": "mauritania",
+   "en": "mauritania"
   },
   "region": "africa",
   "malaria": {
@@ -7244,11 +7518,13 @@
   "iso": "YT",
   "name": {
    "ca": "Mayotte",
-   "es": "Mayotte"
+   "es": "Mayotte",
+   "en": "Mayotte"
   },
   "slug": {
    "ca": "mayotte",
-   "es": "mayotte"
+   "es": "mayotte",
+   "en": "mayotte"
   },
   "region": "africa",
   "malaria": {
@@ -7296,11 +7572,13 @@
   "iso": "MX",
   "name": {
    "ca": "Mèxic",
-   "es": "México"
+   "es": "México",
+   "en": "Mexico"
   },
   "slug": {
    "ca": "mexic",
-   "es": "mexico"
+   "es": "mexico",
+   "en": "mexico"
   },
   "region": "americas",
   "malaria": {
@@ -7350,11 +7628,13 @@
   "iso": "FM",
   "name": {
    "ca": "Micronèsia",
-   "es": "Micronesia"
+   "es": "Micronesia",
+   "en": "Micronesia"
   },
   "slug": {
    "ca": "micronesia",
-   "es": "micronesia"
+   "es": "micronesia",
+   "en": "micronesia"
   },
   "region": "oceania",
   "malaria": {
@@ -7402,11 +7682,13 @@
   "iso": "MZ",
   "name": {
    "ca": "Moçambic",
-   "es": "Mozambique"
+   "es": "Mozambique",
+   "en": "Mozambique"
   },
   "slug": {
    "ca": "mocambic",
-   "es": "mozambique"
+   "es": "mozambique",
+   "en": "mozambique"
   },
   "region": "africa",
   "malaria": {
@@ -7469,11 +7751,13 @@
   "iso": "MD",
   "name": {
    "ca": "Moldàvia",
-   "es": "Moldavia"
+   "es": "Moldavia",
+   "en": "Moldova"
   },
   "slug": {
    "ca": "moldavia",
-   "es": "moldavia"
+   "es": "moldavia",
+   "en": "moldova"
   },
   "region": "europe",
   "malaria": {
@@ -7522,11 +7806,13 @@
   "iso": "MC",
   "name": {
    "ca": "Mònaco",
-   "es": "Mónaco"
+   "es": "Mónaco",
+   "en": "Monaco"
   },
   "slug": {
    "ca": "monaco",
-   "es": "monaco"
+   "es": "monaco",
+   "en": "monaco"
   },
   "region": "europe",
   "malaria": {
@@ -7562,11 +7848,13 @@
   "iso": "MN",
   "name": {
    "ca": "Mongòlia",
-   "es": "Mongolia"
+   "es": "Mongolia",
+   "en": "Mongolia"
   },
   "slug": {
    "ca": "mongolia",
-   "es": "mongolia"
+   "es": "mongolia",
+   "en": "mongolia"
   },
   "region": "asia",
   "malaria": {
@@ -7617,11 +7905,13 @@
   "iso": "ME",
   "name": {
    "ca": "Montenegro",
-   "es": "Montenegro"
+   "es": "Montenegro",
+   "en": "Montenegro"
   },
   "slug": {
    "ca": "montenegro",
-   "es": "montenegro"
+   "es": "montenegro",
+   "en": "montenegro"
   },
   "region": "europe",
   "malaria": {
@@ -7646,11 +7936,13 @@
   "iso": "MS",
   "name": {
    "ca": "Montserrat",
-   "es": "Montserrat"
+   "es": "Montserrat",
+   "en": "Montserrat"
   },
   "slug": {
    "ca": "montserrat",
-   "es": "montserrat"
+   "es": "montserrat",
+   "en": "montserrat"
   },
   "region": "americas",
   "malaria": {
@@ -7686,11 +7978,13 @@
   "iso": "MM",
   "name": {
    "ca": "Myanmar (Birmània)",
-   "es": "Myanmar (Birmania)"
+   "es": "Myanmar (Birmania)",
+   "en": "Myanmar (Burma)"
   },
   "slug": {
    "ca": "myanmar-birmania",
-   "es": "myanmar-birmania"
+   "es": "myanmar-birmania",
+   "en": "myanmar-burma"
   },
   "region": "asia",
   "malaria": {
@@ -7748,11 +8042,13 @@
   "iso": "NA",
   "name": {
    "ca": "Namíbia",
-   "es": "Namibia"
+   "es": "Namibia",
+   "en": "Namibia"
   },
   "slug": {
    "ca": "namibia",
-   "es": "namibia"
+   "es": "namibia",
+   "en": "namibia"
   },
   "region": "africa",
   "malaria": {
@@ -7814,11 +8110,13 @@
   "iso": "NR",
   "name": {
    "ca": "Nauru",
-   "es": "Nauru"
+   "es": "Nauru",
+   "en": "Nauru"
   },
   "slug": {
    "ca": "nauru",
-   "es": "nauru"
+   "es": "nauru",
+   "en": "nauru"
   },
   "region": "oceania",
   "malaria": {
@@ -7861,11 +8159,13 @@
   "iso": "NP",
   "name": {
    "ca": "Nepal",
-   "es": "Nepal"
+   "es": "Nepal",
+   "en": "Nepal"
   },
   "slug": {
    "ca": "nepal",
-   "es": "nepal"
+   "es": "nepal",
+   "en": "nepal"
   },
   "region": "asia",
   "malaria": {
@@ -7925,11 +8225,13 @@
   "iso": "NI",
   "name": {
    "ca": "Nicaragua",
-   "es": "Nicaragua"
+   "es": "Nicaragua",
+   "en": "Nicaragua"
   },
   "slug": {
    "ca": "nicaragua",
-   "es": "nicaragua"
+   "es": "nicaragua",
+   "en": "nicaragua"
   },
   "region": "americas",
   "malaria": {
@@ -7983,11 +8285,13 @@
   "iso": "NE",
   "name": {
    "ca": "Níger",
-   "es": "Níger"
+   "es": "Níger",
+   "en": "Niger"
   },
   "slug": {
    "ca": "niger",
-   "es": "niger"
+   "es": "niger",
+   "en": "niger"
   },
   "region": "africa",
   "malaria": {
@@ -8059,11 +8363,13 @@
   "iso": "NG",
   "name": {
    "ca": "Nigèria",
-   "es": "Nigeria"
+   "es": "Nigeria",
+   "en": "Nigeria"
   },
   "slug": {
    "ca": "nigeria",
-   "es": "nigeria"
+   "es": "nigeria",
+   "en": "nigeria"
   },
   "region": "africa",
   "malaria": {
@@ -8134,11 +8440,13 @@
   "iso": "NU",
   "name": {
    "ca": "Niue",
-   "es": "Niue"
+   "es": "Niue",
+   "en": "Niue"
   },
   "slug": {
    "ca": "niue",
-   "es": "niue"
+   "es": "niue",
+   "en": "niue"
   },
   "region": "oceania",
   "malaria": {
@@ -8179,11 +8487,13 @@
   "iso": "NO",
   "name": {
    "ca": "Noruega",
-   "es": "Noruega"
+   "es": "Noruega",
+   "en": "Norway"
   },
   "slug": {
    "ca": "noruega",
-   "es": "noruega"
+   "es": "noruega",
+   "en": "norway"
   },
   "region": "europe",
   "malaria": {
@@ -8219,11 +8529,13 @@
   "iso": "NC",
   "name": {
    "ca": "Nova Caledònia",
-   "es": "Nueva Caledonia"
+   "es": "Nueva Caledonia",
+   "en": "New Caledonia"
   },
   "slug": {
    "ca": "nova-caledonia",
-   "es": "nueva-caledonia"
+   "es": "nueva-caledonia",
+   "en": "new-caledonia"
   },
   "region": "oceania",
   "malaria": {
@@ -8269,11 +8581,13 @@
   "iso": "NZ",
   "name": {
    "ca": "Nova Zelanda",
-   "es": "Nueva Zelanda"
+   "es": "Nueva Zelanda",
+   "en": "New Zealand"
   },
   "slug": {
    "ca": "nova-zelanda",
-   "es": "nueva-zelanda"
+   "es": "nueva-zelanda",
+   "en": "new-zealand"
   },
   "region": "oceania",
   "malaria": {
@@ -8314,11 +8628,13 @@
   "iso": "OM",
   "name": {
    "ca": "Oman",
-   "es": "Omán"
+   "es": "Omán",
+   "en": "Oman"
   },
   "slug": {
    "ca": "oman",
-   "es": "oman"
+   "es": "oman",
+   "en": "oman"
   },
   "region": "asia",
   "malaria": {
@@ -8366,11 +8682,13 @@
   "iso": "NL",
   "name": {
    "ca": "Països Baixos",
-   "es": "Países Bajos"
+   "es": "Países Bajos",
+   "en": "Netherlands"
   },
   "slug": {
    "ca": "paisos-baixos",
-   "es": "paises-bajos"
+   "es": "paises-bajos",
+   "en": "netherlands"
   },
   "region": "europe",
   "malaria": {
@@ -8409,11 +8727,13 @@
   "iso": "PK",
   "name": {
    "ca": "Pakistan",
-   "es": "Pakistán"
+   "es": "Pakistán",
+   "en": "Pakistan"
   },
   "slug": {
    "ca": "pakistan",
-   "es": "pakistan"
+   "es": "pakistan",
+   "en": "pakistan"
   },
   "region": "asia",
   "malaria": {
@@ -8473,11 +8793,13 @@
   "iso": "PW",
   "name": {
    "ca": "Palau",
-   "es": "Palaos"
+   "es": "Palaos",
+   "en": "Palau"
   },
   "slug": {
    "ca": "palau",
-   "es": "palaos"
+   "es": "palaos",
+   "en": "palau"
   },
   "region": "oceania",
   "malaria": {
@@ -8521,11 +8843,13 @@
   "iso": "PA",
   "name": {
    "ca": "Panamà",
-   "es": "Panamá"
+   "es": "Panamá",
+   "en": "Panama"
   },
   "slug": {
    "ca": "panama",
-   "es": "panama"
+   "es": "panama",
+   "en": "panama"
   },
   "region": "americas",
   "malaria": {
@@ -8576,11 +8900,13 @@
   "iso": "PG",
   "name": {
    "ca": "Papua Nova Guinea",
-   "es": "Papúa Nueva Guinea"
+   "es": "Papúa Nueva Guinea",
+   "en": "Papua New Guinea"
   },
   "slug": {
    "ca": "papua-nova-guinea",
-   "es": "papua-nueva-guinea"
+   "es": "papua-nueva-guinea",
+   "en": "papua-new-guinea"
   },
   "region": "oceania",
   "malaria": {
@@ -8634,11 +8960,13 @@
   "iso": "PY",
   "name": {
    "ca": "Paraguai",
-   "es": "Paraguay"
+   "es": "Paraguay",
+   "en": "Paraguay"
   },
   "slug": {
    "ca": "paraguai",
-   "es": "paraguay"
+   "es": "paraguay",
+   "en": "paraguay"
   },
   "region": "americas",
   "malaria": {
@@ -8686,11 +9014,13 @@
   "iso": "PE",
   "name": {
    "ca": "Perú",
-   "es": "Perú"
+   "es": "Perú",
+   "en": "Peru"
   },
   "slug": {
    "ca": "peru",
-   "es": "peru"
+   "es": "peru",
+   "en": "peru"
   },
   "region": "americas",
   "malaria": {
@@ -8744,11 +9074,13 @@
   "iso": "PF",
   "name": {
    "ca": "Polinèsia Francesa",
-   "es": "Polinesia Francesa"
+   "es": "Polinesia Francesa",
+   "en": "French Polynesia"
   },
   "slug": {
    "ca": "polinesia-francesa",
-   "es": "polinesia-francesa"
+   "es": "polinesia-francesa",
+   "en": "french-polynesia"
   },
   "region": "oceania",
   "malaria": {
@@ -8789,11 +9121,13 @@
   "iso": "PL",
   "name": {
    "ca": "Polònia",
-   "es": "Polonia"
+   "es": "Polonia",
+   "en": "Poland"
   },
   "slug": {
    "ca": "polonia",
-   "es": "polonia"
+   "es": "polonia",
+   "en": "poland"
   },
   "region": "europe",
   "malaria": {
@@ -8836,11 +9170,13 @@
   "iso": "PT",
   "name": {
    "ca": "Portugal",
-   "es": "Portugal"
+   "es": "Portugal",
+   "en": "Portugal"
   },
   "slug": {
    "ca": "portugal",
-   "es": "portugal"
+   "es": "portugal",
+   "en": "portugal"
   },
   "region": "europe",
   "malaria": {
@@ -8878,11 +9214,13 @@
   "iso": "PR",
   "name": {
    "ca": "Puerto Rico",
-   "es": "Puerto Rico"
+   "es": "Puerto Rico",
+   "en": "Puerto Rico"
   },
   "slug": {
    "ca": "puerto-rico",
-   "es": "puerto-rico"
+   "es": "puerto-rico",
+   "en": "puerto-rico"
   },
   "region": "americas",
   "malaria": {
@@ -8930,11 +9268,13 @@
   "iso": "QA",
   "name": {
    "ca": "Qatar",
-   "es": "Catar"
+   "es": "Catar",
+   "en": "Qatar"
   },
   "slug": {
    "ca": "qatar",
-   "es": "catar"
+   "es": "catar",
+   "en": "qatar"
   },
   "region": "asia",
   "malaria": {
@@ -8975,11 +9315,13 @@
   "iso": "GB",
   "name": {
    "ca": "Regne Unit",
-   "es": "Reino Unido"
+   "es": "Reino Unido",
+   "en": "United Kingdom"
   },
   "slug": {
    "ca": "regne-unit",
-   "es": "reino-unido"
+   "es": "reino-unido",
+   "en": "united-kingdom"
   },
   "region": "europe",
   "malaria": {
@@ -9015,11 +9357,13 @@
   "iso": "CF",
   "name": {
    "ca": "República Centreafricana",
-   "es": "República Centroafricana"
+   "es": "República Centroafricana",
+   "en": "Central African Republic"
   },
   "slug": {
    "ca": "republica-centreafricana",
-   "es": "republica-centroafricana"
+   "es": "republica-centroafricana",
+   "en": "central-african-republic"
   },
   "region": "africa",
   "malaria": {
@@ -9084,11 +9428,13 @@
   "iso": "CG",
   "name": {
    "ca": "República del Congo",
-   "es": "República del Congo"
+   "es": "República del Congo",
+   "en": "Republic of the Congo"
   },
   "slug": {
    "ca": "republica-del-congo",
-   "es": "republica-del-congo"
+   "es": "republica-del-congo",
+   "en": "republic-of-the-congo"
   },
   "region": "africa",
   "malaria": {
@@ -9158,11 +9504,13 @@
   "iso": "CD",
   "name": {
    "ca": "República Democràtica del Congo",
-   "es": "República Democrática del Congo"
+   "es": "República Democrática del Congo",
+   "en": "Democratic Republic of the Congo"
   },
   "slug": {
    "ca": "republica-democratica-del-congo",
-   "es": "republica-democratica-del-congo"
+   "es": "republica-democratica-del-congo",
+   "en": "democratic-republic-of-the-congo"
   },
   "region": "africa",
   "malaria": {
@@ -9227,11 +9575,13 @@
   "iso": "DO",
   "name": {
    "ca": "República Dominicana",
-   "es": "República Dominicana"
+   "es": "República Dominicana",
+   "en": "Dominican Republic"
   },
   "slug": {
    "ca": "republica-dominicana",
-   "es": "republica-dominicana"
+   "es": "republica-dominicana",
+   "en": "dominican-republic"
   },
   "region": "americas",
   "malaria": {
@@ -9282,11 +9632,13 @@
   "iso": "RO",
   "name": {
    "ca": "Romania",
-   "es": "Rumanía"
+   "es": "Rumanía",
+   "en": "Romania"
   },
   "slug": {
    "ca": "romania",
-   "es": "rumania"
+   "es": "rumania",
+   "en": "romania"
   },
   "region": "europe",
   "malaria": {
@@ -9335,11 +9687,13 @@
   "iso": "RW",
   "name": {
    "ca": "Ruanda",
-   "es": "Ruanda"
+   "es": "Ruanda",
+   "en": "Rwanda"
   },
   "slug": {
    "ca": "ruanda",
-   "es": "ruanda"
+   "es": "ruanda",
+   "en": "rwanda"
   },
   "region": "africa",
   "malaria": {
@@ -9407,11 +9761,13 @@
   "iso": "RU",
   "name": {
    "ca": "Rússia",
-   "es": "Rusia"
+   "es": "Rusia",
+   "en": "Russia"
   },
   "slug": {
    "ca": "russia",
-   "es": "rusia"
+   "es": "rusia",
+   "en": "russia"
   },
   "region": "europe",
   "malaria": {
@@ -9467,11 +9823,13 @@
   "iso": "EH",
   "name": {
    "ca": "Sàhara Occidental",
-   "es": "Sáhara Occidental"
+   "es": "Sáhara Occidental",
+   "en": "Western Sahara"
   },
   "slug": {
    "ca": "sahara-occidental",
-   "es": "sahara-occidental"
+   "es": "sahara-occidental",
+   "en": "western-sahara"
   },
   "region": "africa",
   "malaria": {
@@ -9512,11 +9870,13 @@
   "iso": "KN",
   "name": {
    "ca": "Saint Kitts i Nevis",
-   "es": "San Cristóbal y Nieves"
+   "es": "San Cristóbal y Nieves",
+   "en": "St. Kitts and Nevis"
   },
   "slug": {
    "ca": "saint-kitts-i-nevis",
-   "es": "san-cristobal-y-nieves"
+   "es": "san-cristobal-y-nieves",
+   "en": "st-kitts-and-nevis"
   },
   "region": "americas",
   "malaria": {
@@ -9559,11 +9919,13 @@
   "iso": "LC",
   "name": {
    "ca": "Saint Lucia",
-   "es": "Santa Lucía"
+   "es": "Santa Lucía",
+   "en": "St. Lucia"
   },
   "slug": {
    "ca": "saint-lucia",
-   "es": "santa-lucia"
+   "es": "santa-lucia",
+   "en": "st-lucia"
   },
   "region": "americas",
   "malaria": {
@@ -9606,11 +9968,13 @@
   "iso": "MF",
   "name": {
    "ca": "Saint Martin",
-   "es": "San Martín"
+   "es": "San Martín",
+   "en": "St. Martin"
   },
   "slug": {
    "ca": "saint-martin",
-   "es": "san-martin"
+   "es": "san-martin",
+   "en": "st-martin"
   },
   "region": "americas",
   "malaria": {
@@ -9635,11 +9999,13 @@
   "iso": "VC",
   "name": {
    "ca": "Saint Vincent i les Grenadines",
-   "es": "San Vicente y las Granadinas"
+   "es": "San Vicente y las Granadinas",
+   "en": "St. Vincent and Grenadines"
   },
   "slug": {
    "ca": "saint-vincent-i-les-grenadines",
-   "es": "san-vicente-y-las-granadinas"
+   "es": "san-vicente-y-las-granadinas",
+   "en": "st-vincent-and-grenadines"
   },
   "region": "americas",
   "malaria": {
@@ -9682,11 +10048,13 @@
   "iso": "BL",
   "name": {
    "ca": "Saint-Barthélemy",
-   "es": "San Bartolomé"
+   "es": "San Bartolomé",
+   "en": "St. Barthélemy"
   },
   "slug": {
    "ca": "saint-barthelemy",
-   "es": "san-bartolome"
+   "es": "san-bartolome",
+   "en": "st-barthelemy"
   },
   "region": "americas",
   "malaria": {
@@ -9711,11 +10079,13 @@
   "iso": "PM",
   "name": {
    "ca": "Saint-Pierre-et-Miquelon",
-   "es": "San Pedro y Miquelón"
+   "es": "San Pedro y Miquelón",
+   "en": "St. Pierre and Miquelon"
   },
   "slug": {
    "ca": "saint-pierre-et-miquelon",
-   "es": "san-pedro-y-miquelon"
+   "es": "san-pedro-y-miquelon",
+   "en": "st-pierre-and-miquelon"
   },
   "region": "americas",
   "malaria": {
@@ -9756,11 +10126,13 @@
   "iso": "WS",
   "name": {
    "ca": "Samoa",
-   "es": "Samoa"
+   "es": "Samoa",
+   "en": "Samoa"
   },
   "slug": {
    "ca": "samoa",
-   "es": "samoa"
+   "es": "samoa",
+   "en": "samoa"
   },
   "region": "oceania",
   "malaria": {
@@ -9804,11 +10176,13 @@
   "iso": "AS",
   "name": {
    "ca": "Samoa Americana",
-   "es": "Samoa Americana"
+   "es": "Samoa Americana",
+   "en": "American Samoa"
   },
   "slug": {
    "ca": "samoa-americana",
-   "es": "samoa-americana"
+   "es": "samoa-americana",
+   "en": "american-samoa"
   },
   "region": "oceania",
   "malaria": {
@@ -9849,11 +10223,13 @@
   "iso": "SM",
   "name": {
    "ca": "San Marino",
-   "es": "San Marino"
+   "es": "San Marino",
+   "en": "San Marino"
   },
   "slug": {
    "ca": "san-marino",
-   "es": "san-marino"
+   "es": "san-marino",
+   "en": "san-marino"
   },
   "region": "europe",
   "malaria": {
@@ -9889,11 +10265,13 @@
   "iso": "SH",
   "name": {
    "ca": "Santa Helena",
-   "es": "Santa Elena"
+   "es": "Santa Elena",
+   "en": "St. Helena"
   },
   "slug": {
    "ca": "santa-helena",
-   "es": "santa-elena"
+   "es": "santa-elena",
+   "en": "st-helena"
   },
   "region": "africa",
   "malaria": {
@@ -9934,11 +10312,13 @@
   "iso": "ST",
   "name": {
    "ca": "São Tomé i Príncipe",
-   "es": "Santo Tomé y Príncipe"
+   "es": "Santo Tomé y Príncipe",
+   "en": "São Tomé and Príncipe"
   },
   "slug": {
    "ca": "sao-tome-i-principe",
-   "es": "santo-tome-y-principe"
+   "es": "santo-tome-y-principe",
+   "en": "sao-tome-and-principe"
   },
   "region": "africa",
   "malaria": {
@@ -9988,11 +10368,13 @@
   "iso": "SN",
   "name": {
    "ca": "Senegal",
-   "es": "Senegal"
+   "es": "Senegal",
+   "en": "Senegal"
   },
   "slug": {
    "ca": "senegal",
-   "es": "senegal"
+   "es": "senegal",
+   "en": "senegal"
   },
   "region": "africa",
   "malaria": {
@@ -10053,11 +10435,13 @@
   "iso": "RS",
   "name": {
    "ca": "Sèrbia",
-   "es": "Serbia"
+   "es": "Serbia",
+   "en": "Serbia"
   },
   "slug": {
    "ca": "serbia",
-   "es": "serbia"
+   "es": "serbia",
+   "en": "serbia"
   },
   "region": "europe",
   "malaria": {
@@ -10113,11 +10497,13 @@
   "iso": "SC",
   "name": {
    "ca": "Seychelles",
-   "es": "Seychelles"
+   "es": "Seychelles",
+   "en": "Seychelles"
   },
   "slug": {
    "ca": "seychelles",
-   "es": "seychelles"
+   "es": "seychelles",
+   "en": "seychelles"
   },
   "region": "africa",
   "malaria": {
@@ -10161,11 +10547,13 @@
   "iso": "SL",
   "name": {
    "ca": "Sierra Leone",
-   "es": "Sierra Leona"
+   "es": "Sierra Leona",
+   "en": "Sierra Leone"
   },
   "slug": {
    "ca": "sierra-leone",
-   "es": "sierra-leona"
+   "es": "sierra-leona",
+   "en": "sierra-leone"
   },
   "region": "africa",
   "malaria": {
@@ -10233,11 +10621,13 @@
   "iso": "SG",
   "name": {
    "ca": "Singapur",
-   "es": "Singapur"
+   "es": "Singapur",
+   "en": "Singapore"
   },
   "slug": {
    "ca": "singapur",
-   "es": "singapur"
+   "es": "singapur",
+   "en": "singapore"
   },
   "region": "asia",
   "malaria": {
@@ -10286,11 +10676,13 @@
   "iso": "SX",
   "name": {
    "ca": "Sint Maarten",
-   "es": "Sint Maarten"
+   "es": "Sint Maarten",
+   "en": "Sint Maarten"
   },
   "slug": {
    "ca": "sint-maarten",
-   "es": "sint-maarten"
+   "es": "sint-maarten",
+   "en": "sint-maarten"
   },
   "region": "americas",
   "malaria": {
@@ -10315,11 +10707,13 @@
   "iso": "SY",
   "name": {
    "ca": "Síria",
-   "es": "Siria"
+   "es": "Siria",
+   "en": "Syria"
   },
   "slug": {
    "ca": "siria",
-   "es": "siria"
+   "es": "siria",
+   "en": "syria"
   },
   "region": "asia",
   "malaria": {
@@ -10365,11 +10759,13 @@
   "iso": "SO",
   "name": {
    "ca": "Somàlia",
-   "es": "Somalia"
+   "es": "Somalia",
+   "en": "Somalia"
   },
   "slug": {
    "ca": "somalia",
-   "es": "somalia"
+   "es": "somalia",
+   "en": "somalia"
   },
   "region": "africa",
   "malaria": {
@@ -10434,11 +10830,13 @@
   "iso": "LK",
   "name": {
    "ca": "Sri Lanka",
-   "es": "Sri Lanka"
+   "es": "Sri Lanka",
+   "en": "Sri Lanka"
   },
   "slug": {
    "ca": "sri-lanka",
-   "es": "sri-lanka"
+   "es": "sri-lanka",
+   "en": "sri-lanka"
   },
   "region": "asia",
   "malaria": {
@@ -10496,11 +10894,13 @@
   "iso": "ZA",
   "name": {
    "ca": "Sud-àfrica",
-   "es": "Sudáfrica"
+   "es": "Sudáfrica",
+   "en": "South Africa"
   },
   "slug": {
    "ca": "sud-africa",
-   "es": "sudafrica"
+   "es": "sudafrica",
+   "en": "south-africa"
   },
   "region": "africa",
   "malaria": {
@@ -10543,11 +10943,13 @@
   "iso": "SD",
   "name": {
    "ca": "Sudan",
-   "es": "Sudán"
+   "es": "Sudán",
+   "en": "Sudan"
   },
   "slug": {
    "ca": "sudan",
-   "es": "sudan"
+   "es": "sudan",
+   "en": "sudan"
   },
   "region": "africa",
   "malaria": {
@@ -10612,11 +11014,13 @@
   "iso": "SS",
   "name": {
    "ca": "Sudan del Sud",
-   "es": "Sudán del Sur"
+   "es": "Sudán del Sur",
+   "en": "South Sudan"
   },
   "slug": {
    "ca": "sudan-del-sud",
-   "es": "sudan-del-sur"
+   "es": "sudan-del-sur",
+   "en": "south-sudan"
   },
   "region": "africa",
   "malaria": {
@@ -10648,11 +11052,13 @@
   "iso": "SE",
   "name": {
    "ca": "Suècia",
-   "es": "Suecia"
+   "es": "Suecia",
+   "en": "Sweden"
   },
   "slug": {
    "ca": "suecia",
-   "es": "suecia"
+   "es": "suecia",
+   "en": "sweden"
   },
   "region": "europe",
   "malaria": {
@@ -10693,11 +11099,13 @@
   "iso": "CH",
   "name": {
    "ca": "Suïssa",
-   "es": "Suiza"
+   "es": "Suiza",
+   "en": "Switzerland"
   },
   "slug": {
    "ca": "suissa",
-   "es": "suiza"
+   "es": "suiza",
+   "en": "switzerland"
   },
   "region": "europe",
   "malaria": {
@@ -10735,11 +11143,13 @@
   "iso": "SR",
   "name": {
    "ca": "Surinam",
-   "es": "Surinam"
+   "es": "Surinam",
+   "en": "Suriname"
   },
   "slug": {
    "ca": "surinam",
-   "es": "surinam"
+   "es": "surinam",
+   "en": "suriname"
   },
   "region": "americas",
   "malaria": {
@@ -10789,11 +11199,13 @@
   "iso": "TJ",
   "name": {
    "ca": "Tadjikistan",
-   "es": "Tayikistán"
+   "es": "Tayikistán",
+   "en": "Tajikistan"
   },
   "slug": {
    "ca": "tadjikistan",
-   "es": "tayikistan"
+   "es": "tayikistan",
+   "en": "tajikistan"
   },
   "region": "asia",
   "malaria": {
@@ -10841,11 +11253,13 @@
   "iso": "TH",
   "name": {
    "ca": "Tailàndia",
-   "es": "Tailandia"
+   "es": "Tailandia",
+   "en": "Thailand"
   },
   "slug": {
    "ca": "tailandia",
-   "es": "tailandia"
+   "es": "tailandia",
+   "en": "thailand"
   },
   "region": "asia",
   "malaria": {
@@ -10906,11 +11320,13 @@
   "iso": "TW",
   "name": {
    "ca": "Taiwan",
-   "es": "Taiwán"
+   "es": "Taiwán",
+   "en": "Taiwan"
   },
   "slug": {
    "ca": "taiwan",
-   "es": "taiwan"
+   "es": "taiwan",
+   "en": "taiwan"
   },
   "region": "asia",
   "malaria": {
@@ -10959,11 +11375,13 @@
   "iso": "TZ",
   "name": {
    "ca": "Tanzània",
-   "es": "Tanzania"
+   "es": "Tanzania",
+   "en": "Tanzania"
   },
   "slug": {
    "ca": "tanzania",
-   "es": "tanzania"
+   "es": "tanzania",
+   "en": "tanzania"
   },
   "region": "africa",
   "malaria": {
@@ -11018,11 +11436,13 @@
   "iso": "IO",
   "name": {
    "ca": "Territori Britànic de l’Oceà Índic",
-   "es": "Territorio Británico del Océano Índico"
+   "es": "Territorio Británico del Océano Índico",
+   "en": "British Indian Ocean Territory"
   },
   "slug": {
    "ca": "territori-britanic-de-l-ocea-indic",
-   "es": "territorio-britanico-del-oceano-indico"
+   "es": "territorio-britanico-del-oceano-indico",
+   "en": "british-indian-ocean-territory"
   },
   "region": "africa",
   "malaria": {
@@ -11063,11 +11483,13 @@
   "iso": "PS",
   "name": {
    "ca": "Territoris palestins",
-   "es": "Territorios Palestinos"
+   "es": "Territorios Palestinos",
+   "en": "Palestinian Territories"
   },
   "slug": {
    "ca": "territoris-palestins",
-   "es": "territorios-palestinos"
+   "es": "territorios-palestinos",
+   "en": "palestinian-territories"
   },
   "region": "asia",
   "malaria": {
@@ -11113,11 +11535,13 @@
   "iso": "TL",
   "name": {
    "ca": "Timor-Leste",
-   "es": "Timor-Leste"
+   "es": "Timor-Leste",
+   "en": "Timor-Leste"
   },
   "slug": {
    "ca": "timor-leste",
-   "es": "timor-leste"
+   "es": "timor-leste",
+   "en": "timor-leste"
   },
   "region": "asia",
   "malaria": {
@@ -11177,11 +11601,13 @@
   "iso": "TG",
   "name": {
    "ca": "Togo",
-   "es": "Togo"
+   "es": "Togo",
+   "en": "Togo"
   },
   "slug": {
    "ca": "togo",
-   "es": "togo"
+   "es": "togo",
+   "en": "togo"
   },
   "region": "africa",
   "malaria": {
@@ -11241,11 +11667,13 @@
   "iso": "TK",
   "name": {
    "ca": "Tokelau",
-   "es": "Tokelau"
+   "es": "Tokelau",
+   "en": "Tokelau"
   },
   "slug": {
    "ca": "tokelau",
-   "es": "tokelau"
+   "es": "tokelau",
+   "en": "tokelau"
   },
   "region": "oceania",
   "malaria": {
@@ -11286,11 +11714,13 @@
   "iso": "TO",
   "name": {
    "ca": "Tonga",
-   "es": "Tonga"
+   "es": "Tonga",
+   "en": "Tonga"
   },
   "slug": {
    "ca": "tonga",
-   "es": "tonga"
+   "es": "tonga",
+   "en": "tonga"
   },
   "region": "oceania",
   "malaria": {
@@ -11335,11 +11765,13 @@
   "iso": "TT",
   "name": {
    "ca": "Trinidad i Tobago",
-   "es": "Trinidad y Tobago"
+   "es": "Trinidad y Tobago",
+   "en": "Trinidad and Tobago"
   },
   "slug": {
    "ca": "trinidad-i-tobago",
-   "es": "trinidad-y-tobago"
+   "es": "trinidad-y-tobago",
+   "en": "trinidad-and-tobago"
   },
   "region": "americas",
   "malaria": {
@@ -11387,11 +11819,13 @@
   "iso": "TN",
   "name": {
    "ca": "Tunísia",
-   "es": "Túnez"
+   "es": "Túnez",
+   "en": "Tunisia"
   },
   "slug": {
    "ca": "tunisia",
-   "es": "tunez"
+   "es": "tunez",
+   "en": "tunisia"
   },
   "region": "africa",
   "malaria": {
@@ -11437,11 +11871,13 @@
   "iso": "TM",
   "name": {
    "ca": "Turkmenistan",
-   "es": "Turkmenistán"
+   "es": "Turkmenistán",
+   "en": "Turkmenistan"
   },
   "slug": {
    "ca": "turkmenistan",
-   "es": "turkmenistan"
+   "es": "turkmenistan",
+   "en": "turkmenistan"
   },
   "region": "asia",
   "malaria": {
@@ -11487,11 +11923,13 @@
   "iso": "TR",
   "name": {
    "ca": "Turquia",
-   "es": "Turquía"
+   "es": "Turquía",
+   "en": "Türkiye"
   },
   "slug": {
    "ca": "turquia",
-   "es": "turquia"
+   "es": "turquia",
+   "en": "turkiye"
   },
   "region": "asia",
   "malaria": {
@@ -11537,11 +11975,13 @@
   "iso": "TV",
   "name": {
    "ca": "Tuvalu",
-   "es": "Tuvalu"
+   "es": "Tuvalu",
+   "en": "Tuvalu"
   },
   "slug": {
    "ca": "tuvalu",
-   "es": "tuvalu"
+   "es": "tuvalu",
+   "en": "tuvalu"
   },
   "region": "oceania",
   "malaria": {
@@ -11579,11 +12019,13 @@
   "iso": "TD",
   "name": {
    "ca": "Txad",
-   "es": "Chad"
+   "es": "Chad",
+   "en": "Chad"
   },
   "slug": {
    "ca": "txad",
-   "es": "chad"
+   "es": "chad",
+   "en": "chad"
   },
   "region": "africa",
   "malaria": {
@@ -11650,11 +12092,13 @@
   "iso": "CZ",
   "name": {
    "ca": "Txèquia",
-   "es": "Chequia"
+   "es": "Chequia",
+   "en": "Czechia"
   },
   "slug": {
    "ca": "txequia",
-   "es": "chequia"
+   "es": "chequia",
+   "en": "czechia"
   },
   "region": "europe",
   "malaria": {
@@ -11700,11 +12144,13 @@
   "iso": "UA",
   "name": {
    "ca": "Ucraïna",
-   "es": "Ucrania"
+   "es": "Ucrania",
+   "en": "Ukraine"
   },
   "slug": {
    "ca": "ucraina",
-   "es": "ucrania"
+   "es": "ucrania",
+   "en": "ukraine"
   },
   "region": "europe",
   "malaria": {
@@ -11752,11 +12198,13 @@
   "iso": "UG",
   "name": {
    "ca": "Uganda",
-   "es": "Uganda"
+   "es": "Uganda",
+   "en": "Uganda"
   },
   "slug": {
    "ca": "uganda",
-   "es": "uganda"
+   "es": "uganda",
+   "en": "uganda"
   },
   "region": "africa",
   "malaria": {
@@ -11823,11 +12271,13 @@
   "iso": "UY",
   "name": {
    "ca": "Uruguai",
-   "es": "Uruguay"
+   "es": "Uruguay",
+   "en": "Uruguay"
   },
   "slug": {
    "ca": "uruguai",
-   "es": "uruguay"
+   "es": "uruguay",
+   "en": "uruguay"
   },
   "region": "americas",
   "malaria": {
@@ -11875,11 +12325,13 @@
   "iso": "UZ",
   "name": {
    "ca": "Uzbekistan",
-   "es": "Uzbekistán"
+   "es": "Uzbekistán",
+   "en": "Uzbekistan"
   },
   "slug": {
    "ca": "uzbekistan",
-   "es": "uzbekistan"
+   "es": "uzbekistan",
+   "en": "uzbekistan"
   },
   "region": "asia",
   "malaria": {
@@ -11930,11 +12382,13 @@
   "iso": "VU",
   "name": {
    "ca": "Vanuatu",
-   "es": "Vanuatu"
+   "es": "Vanuatu",
+   "en": "Vanuatu"
   },
   "slug": {
    "ca": "vanuatu",
-   "es": "vanuatu"
+   "es": "vanuatu",
+   "en": "vanuatu"
   },
   "region": "oceania",
   "malaria": {
@@ -11979,11 +12433,13 @@
   "iso": "VE",
   "name": {
    "ca": "Veneçuela",
-   "es": "Venezuela"
+   "es": "Venezuela",
+   "en": "Venezuela"
   },
   "slug": {
    "ca": "venecuela",
-   "es": "venezuela"
+   "es": "venezuela",
+   "en": "venezuela"
   },
   "region": "americas",
   "malaria": {
@@ -12034,11 +12490,13 @@
   "iso": "VN",
   "name": {
    "ca": "Vietnam",
-   "es": "Vietnam"
+   "es": "Vietnam",
+   "en": "Vietnam"
   },
   "slug": {
    "ca": "vietnam",
-   "es": "vietnam"
+   "es": "vietnam",
+   "en": "vietnam"
   },
   "region": "asia",
   "malaria": {
@@ -12105,11 +12563,13 @@
   "iso": "WF",
   "name": {
    "ca": "Wallis i Futuna",
-   "es": "Wallis y Futuna"
+   "es": "Wallis y Futuna",
+   "en": "Wallis and Futuna"
   },
   "slug": {
    "ca": "wallis-i-futuna",
-   "es": "wallis-y-futuna"
+   "es": "wallis-y-futuna",
+   "en": "wallis-and-futuna"
   },
   "region": "oceania",
   "malaria": {
@@ -12150,11 +12610,13 @@
   "iso": "CL",
   "name": {
    "ca": "Xile",
-   "es": "Chile"
+   "es": "Chile",
+   "en": "Chile"
   },
   "slug": {
    "ca": "xile",
-   "es": "chile"
+   "es": "chile",
+   "en": "chile"
   },
   "region": "americas",
   "malaria": {
@@ -12197,11 +12659,13 @@
   "iso": "CN",
   "name": {
    "ca": "Xina",
-   "es": "China"
+   "es": "China",
+   "en": "China"
   },
   "slug": {
    "ca": "xina",
-   "es": "china"
+   "es": "china",
+   "en": "china"
   },
   "region": "asia",
   "malaria": {
@@ -12269,11 +12733,13 @@
   "iso": "CY",
   "name": {
    "ca": "Xipre",
-   "es": "Chipre"
+   "es": "Chipre",
+   "en": "Cyprus"
   },
   "slug": {
    "ca": "xipre",
-   "es": "chipre"
+   "es": "chipre",
+   "en": "cyprus"
   },
   "region": "europe",
   "malaria": {
@@ -12314,11 +12780,13 @@
   "iso": "ZM",
   "name": {
    "ca": "Zàmbia",
-   "es": "Zambia"
+   "es": "Zambia",
+   "en": "Zambia"
   },
   "slug": {
    "ca": "zambia",
-   "es": "zambia"
+   "es": "zambia",
+   "en": "zambia"
   },
   "region": "africa",
   "malaria": {
@@ -12376,11 +12844,13 @@
   "iso": "ZW",
   "name": {
    "ca": "Zimbàbue",
-   "es": "Zimbabue"
+   "es": "Zimbabue",
+   "en": "Zimbabwe"
   },
   "slug": {
    "ca": "zimbabue",
-   "es": "zimbabue"
+   "es": "zimbabue",
+   "en": "zimbabwe"
   },
   "region": "africa",
   "malaria": {

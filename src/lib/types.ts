@@ -1,4 +1,4 @@
-export type Localized = { ca: string; es: string };
+export type Localized = { ca: string; es: string; en: string };
 
 /** A piece of an official text, kept as plain text. */
 export type Block = { kind: "heading" | "text" | "item"; text: string };

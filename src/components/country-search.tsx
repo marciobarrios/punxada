@@ -51,16 +51,16 @@ export function CountrySearch({ items, label, placeholder, value, onPick, classN
       </div>
       <Combobox.Portal>
         <Combobox.Positioner sideOffset={6} className="z-50">
-          <Combobox.Popup className="on-ink max-h-80 w-(--anchor-width) overflow-y-auto overscroll-contain bg-ink text-xl font-semibold text-paper">
+          <Combobox.Popup className="on-ink max-h-80 w-(--anchor-width) overflow-y-auto overscroll-contain border-6 border-ink bg-ink text-xl font-semibold text-paper">
             <Combobox.Empty>
-              <p className="px-6 py-4 text-lg">{t("searchEmpty")}</p>
+              <p className="px-4.5 py-4 text-lg">{t("searchEmpty")}</p>
             </Combobox.Empty>
             <Combobox.List>
               {(item: SearchItem) => (
                 <Combobox.Item
                   key={item.iso}
                   value={item}
-                  className="cursor-pointer px-6 py-2.5 outline-none data-highlighted:bg-sheet data-highlighted:text-ink"
+                  className="cursor-pointer px-4.5 py-2.5 outline-none data-highlighted:bg-sheet data-highlighted:text-ink"
                 >
                   {item.label}
                 </Combobox.Item>

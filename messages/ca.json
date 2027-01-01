@@ -10,7 +10,7 @@
     "route": "Ruta",
     "centres": "Centres",
     "sources": "Fonts",
-    "language": "Castellano",
+    "language": "Idioma",
     "skip": "Ves al contingut"
   },
   "home": {
@@ -135,6 +135,10 @@
   "card": {
     "open": "Veure {country}",
     "openShort": "Veure-ho tot"
+  },
+  "dateField": {
+    "empty": "Tria un dia",
+    "clear": "Treu la data"
   },
   "countdown": {
     "title": "Quan has de demanar cita?",

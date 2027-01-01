@@ -11,6 +11,12 @@ const PAGES = [
   "/ca/llista?p=KE,TZ&l=1",
   "/es/centros",
   "/ca/fonts",
+  "/en",
+  "/en/country/democratic-republic-of-the-congo",
+  "/en/route?p=KE,TZ&d=2030-01-01",
+  "/en/list?p=KE,TZ&l=1",
+  "/en/centres",
+  "/en/sources",
 ];
 
 for (const path of PAGES) {

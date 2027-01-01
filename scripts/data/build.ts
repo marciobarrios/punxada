@@ -140,18 +140,22 @@ const slugify = (name: string) => fold(name).replaceAll(" ", "-");
 
 /** Where the usual name is not the one of the standard. */
 const NAMES: Record<string, Localized> = {
-  CD: { ca: "República Democràtica del Congo", es: "República Democrática del Congo" },
-  CG: { ca: "República del Congo", es: "República del Congo" },
-  CI: { ca: "Costa d’Ivori", es: "Costa de Marfil" },
-  LA: { ca: "Laos", es: "Laos" },
-  HK: { ca: "Hong Kong", es: "Hong Kong" },
-  MO: { ca: "Macau", es: "Macao" },
+  CD: {
+    ca: "República Democràtica del Congo",
+    es: "República Democrática del Congo",
+    en: "Democratic Republic of the Congo",
+  },
+  CG: { ca: "República del Congo", es: "República del Congo", en: "Republic of the Congo" },
+  CI: { ca: "Costa d’Ivori", es: "Costa de Marfil", en: "Ivory Coast" },
+  LA: { ca: "Laos", es: "Laos", en: "Laos" },
+  HK: { ca: "Hong Kong", es: "Hong Kong", en: "Hong Kong" },
+  MO: { ca: "Macau", es: "Macao", en: "Macau" },
 };
 
 function names(iso: string): Localized {
   if (NAMES[iso]) return NAMES[iso];
-  const [ca, es] = ["ca", "es"].map((locale) => new Intl.DisplayNames(locale, { type: "region" }).of(iso)!);
-  return { ca, es };
+  const [ca, es, en] = ["ca", "es", "en"].map((locale) => new Intl.DisplayNames(locale, { type: "region" }).of(iso)!);
+  return { ca, es, en: en.replace(" & ", " and ") };
 }
 
 const REGIONS = { Africa: "africa", Americas: "americas", Asia: "asia", Europe: "europe", Oceania: "oceania" } as const;
@@ -225,7 +229,7 @@ for (const { cca2: iso, region } of countries) {
   summaries.push({
     iso,
     name,
-    slug: { ca: slugify(name.ca), es: slugify(name.es) },
+    slug: { ca: slugify(name.ca), es: slugify(name.es), en: slugify(name.en) },
     region: REGIONS[region as keyof typeof REGIONS],
     malaria: { level, everywhere: country.malaria?.everywhere ?? false, types: country.malaria?.types ?? [] },
     malariaDisputed: country.who !== null && country.malaria !== null && risky !== (country.who.status === "cases"),

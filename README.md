@@ -1,6 +1,6 @@
 # Punxada
 
-A guide for travellers from Spain: which vaccines and medication to ask about before going to each country, according to official sources, and which public centre can see you. In Catalan and Spanish. _Punxada_ is Catalan for a jab.
+A guide for travellers from Spain: which vaccines and medication to ask about before going to each country, according to official sources, and which public centre can see you. In Catalan, Spanish and English. _Punxada_ is Catalan for a jab.
 
 It gives directions, not medical advice: it does not replace the visit to an international vaccination centre.
 
@@ -59,6 +59,8 @@ pnpm dev
 Then open http://localhost:3000.
 
 ## Checks
+
+Types, lint, format and unit tests run on [Bun](https://bun.com) 1.5, which has to be installed; pnpm and Node do the rest.
 
 ```sh
 pnpm typecheck

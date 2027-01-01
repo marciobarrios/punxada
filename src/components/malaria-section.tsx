@@ -11,6 +11,7 @@ export function MalariaSection({ country, summary }: { country: Country; summary
   const { level, everywhere } = summary.malaria;
   const risky = level === "medication" || level === "bites";
   const list = useTranslations("list");
+  const sources = useTranslations("sources");
   const stamp = (risky || level === "unclear") && (
     <Stamp tone="red" index={0} size="lg">
       {list(`malariaStamp.${level}`)}
@@ -35,7 +36,7 @@ export function MalariaSection({ country, summary }: { country: Country; summary
             <OfficialText title={t("quoteWho")} lang="en">
               <p>{malaria.quote}</p>
               <a href={SOURCES.list} className="mt-2 inline-block font-bold underline underline-offset-4">
-                OMS / Sanidad, 2023
+                {sources("list.name")}
               </a>
             </OfficialText>
           </div>

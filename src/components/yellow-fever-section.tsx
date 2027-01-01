@@ -7,6 +7,7 @@ import { Stamp } from "./stamp";
 
 export function YellowFeverSection({ country, summary }: { country: Country; summary: CountrySummary }) {
   const t = useTranslations("country");
+  const sources = useTranslations("sources");
   const { yellowFever, otherRequirements } = country;
   const { entry, advice, ageMonths, transitHours } = summary.yellowFever;
   const asks = entry === "fromRisk" || entry === "all";
@@ -44,7 +45,7 @@ export function YellowFeverSection({ country, summary }: { country: Country; sum
             <OfficialText title={t("quoteWho")} lang="en">
               <p>{yellowFever.quote}</p>
               <a href={SOURCES.list} className="mt-2 inline-block font-bold underline underline-offset-4">
-                OMS / Sanidad, 2023
+                {sources("list.name")}
               </a>
             </OfficialText>
           </div>

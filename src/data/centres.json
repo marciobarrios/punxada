@@ -13,17 +13,20 @@
   "email": "cvi.barcelona@correo.gob.es",
   "hours": {
    "ca": "De dilluns a divendres, de 9 a 14 h. A l'estiu l'horari pot canviar.",
-   "es": "De lunes a viernes, de 9 a 14 h. En verano el horario puede cambiar."
+   "es": "De lunes a viernes, de 9 a 14 h. En verano el horario puede cambiar.",
+   "en": "Monday to Friday, 9:00 to 14:00. Hours may change in summer."
   },
   "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
   "website": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/catalunya/servicios/sanidad",
   "fee": {
    "ca": "Taxa única de 19,46 € per pauta vacunal completa.",
-   "es": "Tasa única de 19,46 € por pauta vacunal completa."
+   "es": "Tasa única de 19,46 € por pauta vacunal completa.",
+   "en": "Single fee of €19.46 for a full course of vaccination."
   },
   "notes": {
    "ca": "Cal cita prèvia.",
-   "es": "Es necesaria cita previa."
+   "es": "Es necesaria cita previa.",
+   "en": "You need to book."
   },
   "yellowFever": true,
   "checked": {
@@ -46,17 +49,20 @@
   "email": "ccee.drassanes@vallhebron.cat",
   "hours": {
    "ca": "Cites: de dilluns a divendres, de 8 a 19.30 h.",
-   "es": "Citas: de lunes a viernes, de 8 a 19.30 h."
+   "es": "Citas: de lunes a viernes, de 8 a 19.30 h.",
+   "en": "Appointments: Monday to Friday, 8:00 to 19:30."
   },
   "bookingUrl": "https://ecap.ics.gencat.cat/VacunacioInternacionalInternet/Identificacio.aspx",
   "website": "https://hospital.vallhebron.com/en/about-us/centers/local-specialist-centres/drassanes-vall-dhebron-centre-international-health-and-infectious-diseases",
   "fee": {
    "ca": "Visita 60 €, administració de vacunes 45 €, taxa de vacunació obligatòria (febre groga) 19,46 €, visita urgent 140 € (no a tots els centres). Menors de 14 anys exempts.",
-   "es": "Visita 60 €, administración de vacunas 45 €, tasa de vacunación obligatoria (fiebre amarilla) 19,46 €, visita urgente 140 € (no en todos los centros). Menores de 14 años exentos."
+   "es": "Visita 60 €, administración de vacunas 45 €, tasa de vacunación obligatoria (fiebre amarilla) 19,46 €, visita urgente 140 € (no en todos los centros). Menores de 14 años exentos.",
+   "en": "Appointment €60, administering vaccines €45, compulsory vaccination fee (yellow fever) €19.46, urgent appointment €140 (not at every centre). Free for children under 14."
   },
   "notes": {
    "ca": "Cal cita prèvia; es recomana demanar-la almenys un mes abans del viatge.",
-   "es": "Es necesaria cita previa; se recomienda pedirla al menos un mes antes del viaje."
+   "es": "Es necesaria cita previa; se recomienda pedirla al menos un mes antes del viaje.",
+   "en": "You need to book; at least a month before the trip is recommended."
   },
   "yellowFever": true,
   "checked": {
@@ -80,17 +86,20 @@
   "email": "vacunes@bellvitgehospital.cat",
   "hours": {
    "ca": "De dilluns a divendres, de 8 a 14 h; dilluns també de 15.15 a 18 h.",
-   "es": "De lunes a viernes, de 8 a 14 h; los lunes también de 15.15 a 18 h."
+   "es": "De lunes a viernes, de 8 a 14 h; los lunes también de 15.15 a 18 h.",
+   "en": "Monday to Friday, 8:00 to 14:00; Mondays also 15:15 to 18:00."
   },
   "bookingUrl": "https://bellvitgehospital.cat/node/5298",
   "website": "https://bellvitgehospital.cat/index.php/ca/atencio-al-viatger",
   "fee": {
    "ca": "Visita 60 €, administració de vacunes 45 €, taxa de vacunació obligatòria (febre groga) 19,46 €, visita urgent 140 € (no a tots els centres). Menors de 14 anys exempts.",
-   "es": "Visita 60 €, administración de vacunas 45 €, tasa de vacunación obligatoria (fiebre amarilla) 19,46 €, visita urgente 140 € (no en todos los centros). Menores de 14 años exentos."
+   "es": "Visita 60 €, administración de vacunas 45 €, tasa de vacunación obligatoria (fiebre amarilla) 19,46 €, visita urgente 140 € (no en todos los centros). Menores de 14 años exentos.",
+   "en": "Appointment €60, administering vaccines €45, compulsory vaccination fee (yellow fever) €19.46, urgent appointment €140 (not at every centre). Free for children under 14."
   },
   "notes": {
    "ca": "Cal cita prèvia.",
-   "es": "Es necesaria cita previa."
+   "es": "Es necesaria cita previa.",
+   "en": "You need to book."
   },
   "yellowFever": true,
   "checked": {
@@ -113,17 +122,20 @@
   "email": null,
   "hours": {
    "ca": "Atenció telefònica: de dilluns a divendres, de 8.30 a 15 h.",
-   "es": "Atención telefónica: de lunes a viernes, de 8.30 a 15 h."
+   "es": "Atención telefónica: de lunes a viernes, de 8.30 a 15 h.",
+   "en": "By phone: Monday to Friday, 8:30 to 15:00."
   },
   "bookingUrl": "https://savi.clinic.cat/es",
   "website": "https://www.clinicbarcelona.org/ca/servei-atencio-al-viatger-internacional",
   "fee": {
    "ca": "2026: visita 37 €, visita i vacunació 60 €, taxa de febre groga 20 €. 2027: 40 €, 65 € i 20 €. S'aplica la tarifa del dia de la visita.",
-   "es": "2026: visita 37 €, visita y vacunación 60 €, tasa de fiebre amarilla 20 €. 2027: 40 €, 65 € y 20 €. Se aplica la tarifa del día de la visita."
+   "es": "2026: visita 37 €, visita y vacunación 60 €, tasa de fiebre amarilla 20 €. 2027: 40 €, 65 € y 20 €. Se aplica la tarifa del día de la visita.",
+   "en": "2026: appointment €37, appointment and vaccination €60, yellow fever fee €20. 2027: €40, €65 and €20. The price on the day of the appointment applies."
   },
   "notes": {
    "ca": "Cal cita prèvia, idealment 4-6 setmanes abans del viatge. La visita pot ser presencial o en línia.",
-   "es": "Es necesaria cita previa, idealmente 4-6 semanas antes del viaje. La visita puede ser presencial o en línea."
+   "es": "Es necesaria cita previa, idealmente 4-6 semanas antes del viaje. La visita puede ser presencial o en línea.",
+   "en": "You need to book, ideally 4-6 weeks before the trip. The appointment can be in person or online."
   },
   "yellowFever": true,
   "checked": {
@@ -146,17 +158,20 @@
   "email": "atencioviatger@tauli.cat",
   "hours": {
    "ca": "Taulells 7 i 8: de 8.30 a 16.30 h.",
-   "es": "Mostradores 7 y 8: de 8.30 a 16.30 h."
+   "es": "Mostradores 7 y 8: de 8.30 a 16.30 h.",
+   "en": "Desks 7 and 8: 8:30 to 16:30."
   },
   "bookingUrl": null,
   "website": "https://www.tauli.cat/organitzacio-assistencial/serveis-i-unitats/malalties-infeccioses/salut-internacional-i-consell-al-viatger",
   "fee": {
    "ca": "Visita completa (visita i vacunes) 55 €; menors de 18 anys 35 €; només visita 35 €; taxa de febre groga 20 €.",
-   "es": "Visita completa (visita y vacunas) 55 €; menores de 18 años 35 €; solo visita 35 €; tasa de fiebre amarilla 20 €."
+   "es": "Visita completa (visita y vacunas) 55 €; menores de 18 años 35 €; solo visita 35 €; tasa de fiebre amarilla 20 €.",
+   "en": "Full appointment (appointment and vaccines) €55; under 18s €35; appointment only €35; yellow fever fee €20."
   },
   "notes": {
    "ca": "Cal cita prèvia (opció 1 i després 1). En demanar-la, indiqueu el país de destinació.",
-   "es": "Es necesaria cita previa (opción 1 y después 1). Al pedirla, indique el país de destino."
+   "es": "Es necesaria cita previa (opción 1 y después 1). Al pedirla, indique el país de destino.",
+   "en": "You need to book (option 1, then 1). Say which country you are going to when you book."
   },
   "yellowFever": true,
   "checked": {
@@ -180,17 +195,20 @@
   "email": null,
   "hours": {
    "ca": "Programació: de dilluns a divendres, de 8 a 22 h. Atenció: dilluns, dimarts, dijous i divendres, de 9 a 14 h.",
-   "es": "Programación: de lunes a viernes, de 8 a 22 h. Atención: lunes, martes, jueves y viernes, de 9 a 14 h."
+   "es": "Programación: de lunes a viernes, de 8 a 22 h. Atención: lunes, martes, jueves y viernes, de 9 a 14 h.",
+   "en": "Booking: Monday to Friday, 8:00 to 22:00. Appointments: Monday, Tuesday, Thursday and Friday, 9:00 to 14:00."
   },
   "bookingUrl": "https://ecap.ics.gencat.cat/VacunacioInternacionalInternet/Identificacio.aspx",
   "website": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
   "fee": {
    "ca": "Visita 60 €, administració de vacunes 45 €, taxa de vacunació obligatòria (febre groga) 19,46 €, visita urgent 140 € (no a tots els centres). Menors de 14 anys exempts.",
-   "es": "Visita 60 €, administración de vacunas 45 €, tasa de vacunación obligatoria (fiebre amarilla) 19,46 €, visita urgente 140 € (no en todos los centros). Menores de 14 años exentos."
+   "es": "Visita 60 €, administración de vacunas 45 €, tasa de vacunación obligatoria (fiebre amarilla) 19,46 €, visita urgente 140 € (no en todos los centros). Menores de 14 años exentos.",
+   "en": "Appointment €60, administering vaccines €45, compulsory vaccination fee (yellow fever) €19.46, urgent appointment €140 (not at every centre). Free for children under 14."
   },
   "notes": {
    "ca": "Cal cita prèvia.",
-   "es": "Es necesaria cita previa."
+   "es": "Es necesaria cita previa.",
+   "en": "You need to book."
   },
   "yellowFever": true,
   "checked": {
@@ -213,17 +231,20 @@
   "email": null,
   "hours": {
    "ca": "Programació: de dilluns a divendres, de 8 a 22 h.",
-   "es": "Programación: de lunes a viernes, de 8 a 22 h."
+   "es": "Programación: de lunes a viernes, de 8 a 22 h.",
+   "en": "Booking: Monday to Friday, 8:00 to 22:00."
   },
   "bookingUrl": "https://ecap.ics.gencat.cat/VacunacioInternacionalInternet/Identificacio.aspx",
   "website": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
   "fee": {
    "ca": "Visita 60 €, administració de vacunes 45 €, taxa de vacunació obligatòria (febre groga) 19,46 €, visita urgent 140 € (no a tots els centres). Menors de 14 anys exempts.",
-   "es": "Visita 60 €, administración de vacunas 45 €, tasa de vacunación obligatoria (fiebre amarilla) 19,46 €, visita urgente 140 € (no en todos los centros). Menores de 14 años exentos."
+   "es": "Visita 60 €, administración de vacunas 45 €, tasa de vacunación obligatoria (fiebre amarilla) 19,46 €, visita urgente 140 € (no en todos los centros). Menores de 14 años exentos.",
+   "en": "Appointment €60, administering vaccines €45, compulsory vaccination fee (yellow fever) €19.46, urgent appointment €140 (not at every centre). Free for children under 14."
   },
   "notes": {
    "ca": "Cal cita prèvia.",
-   "es": "Es necesaria cita previa."
+   "es": "Es necesaria cita previa.",
+   "en": "You need to book."
   },
   "yellowFever": true,
   "checked": {
@@ -247,17 +268,20 @@
   "email": "salutimes@cst.cat",
   "hours": {
    "ca": "Programació: de dilluns a divendres, de 9.30 a 18.30 h. Atenció: dilluns i dimecres, de 15 a 19 h.",
-   "es": "Programación: de lunes a viernes, de 9.30 a 18.30 h. Atención: lunes y miércoles, de 15 a 19 h."
+   "es": "Programación: de lunes a viernes, de 9.30 a 18.30 h. Atención: lunes y miércoles, de 15 a 19 h.",
+   "en": "Booking: Monday to Friday, 9:30 to 18:30. Appointments: Monday and Wednesday, 15:00 to 19:00."
   },
   "bookingUrl": "https://salutimes.cat/instruccions-cita-online/",
   "website": "https://salutimes.cat/unitat-de-salut-internacional/",
   "fee": {
    "ca": "Primera visita 40 € (a partir de 15 anys), 30 € (menors de 15), gratuïta (menors de 5); revacunació amb infermeria 15 €.",
-   "es": "Primera visita 40 € (a partir de 15 años), 30 € (menores de 15), gratuita (menores de 5); revacunación con enfermería 15 €."
+   "es": "Primera visita 40 € (a partir de 15 años), 30 € (menores de 15), gratuita (menores de 5); revacunación con enfermería 15 €.",
+   "en": "First appointment €40 (aged 15 or over), €30 (under 15), free (under 5); repeat vaccination with a nurse €15."
   },
   "notes": {
    "ca": "Cal cita prèvia, 4-6 setmanes abans. Abans de la visita cal enviar el qüestionari del viatger a smutues@cst.cat.",
-   "es": "Es necesaria cita previa, 4-6 semanas antes. Antes de la visita hay que enviar el cuestionario del viajero a smutues@cst.cat."
+   "es": "Es necesaria cita previa, 4-6 semanas antes. Antes de la visita hay que enviar el cuestionario del viajero a smutues@cst.cat.",
+   "en": "You need to book, 4-6 weeks ahead. Before the appointment you have to send the traveller’s questionnaire to smutues@cst.cat."
   },
   "yellowFever": true,
   "checked": {
@@ -280,17 +304,20 @@
   "email": "atencioalviatger@hmar.cat",
   "hours": {
    "ca": "De dilluns a dijous, de 15 a 20 h. Telèfon: de 15 a 18.30 h.",
-   "es": "De lunes a jueves, de 15 a 20 h. Teléfono: de 15 a 18.30 h."
+   "es": "De lunes a jueves, de 15 a 20 h. Teléfono: de 15 a 18.30 h.",
+   "en": "Monday to Thursday, 15:00 to 20:00. Phone: 15:00 to 18:30."
   },
   "bookingUrl": null,
   "website": "https://www.parcdesalutmar.cat/en/usuaris/atencio-viatger-vacunes/",
   "fee": {
    "ca": "Visita 40,55 €; visita i vacuna 57,05 €; visita i febre groga 63,30 €; visita i vacunes amb febre groga 76,25 €; visita urgent i vacuna 132,70 €.",
-   "es": "Visita 40,55 €; visita y vacuna 57,05 €; visita y fiebre amarilla 63,30 €; visita y vacunas con fiebre amarilla 76,25 €; visita urgente y vacuna 132,70 €."
+   "es": "Visita 40,55 €; visita y vacuna 57,05 €; visita y fiebre amarilla 63,30 €; visita y vacunas con fiebre amarilla 76,25 €; visita urgente y vacuna 132,70 €.",
+   "en": "Appointment €40.55; appointment and vaccine €57.05; appointment and yellow fever €63.30; appointment and vaccines including yellow fever €76.25; urgent appointment and vaccine €132.70."
   },
   "notes": {
    "ca": "Cal cita prèvia. Atén tothom, visqui on visqui.",
-   "es": "Es necesaria cita previa. Atiende a cualquier persona, viva donde viva."
+   "es": "Es necesaria cita previa. Atiende a cualquier persona, viva donde viva.",
+   "en": "You need to book. Open to everyone, wherever they live."
   },
   "yellowFever": true,
   "checked": {
@@ -313,17 +340,20 @@
   "email": null,
   "hours": {
    "ca": "Visites: de dilluns a divendres, de 9 a 19 h.",
-   "es": "Visitas: de lunes a viernes, de 9 a 19 h."
+   "es": "Visitas: de lunes a viernes, de 9 a 19 h.",
+   "en": "Appointments: Monday to Friday, 9:00 to 19:00."
   },
   "bookingUrl": "http://www.ias.cat/ca/contacta/1059",
   "website": "https://www.ias.cat/ca/contingut/hospital/641",
   "fee": {
    "ca": "Visita 60 €, vacunes recomanades 45 €, febre groga 19,50 €, visita urgent 140 €. En visites familiars, els menors de 18 anys només paguen l'injectable.",
-   "es": "Visita 60 €, vacunas recomendadas 45 €, fiebre amarilla 19,50 €, visita urgente 140 €. En visitas familiares, los menores de 18 años solo pagan el inyectable."
+   "es": "Visita 60 €, vacunas recomendadas 45 €, fiebre amarilla 19,50 €, visita urgente 140 €. En visitas familiares, los menores de 18 años solo pagan el inyectable.",
+   "en": "Appointment €60, recommended vaccines €45, yellow fever €19.50, urgent appointment €140. In family appointments, under 18s only pay for the injection."
   },
   "notes": {
    "ca": "La cita només es demana amb el formulari web. El telèfon (ext. 1254) és només per a dubtes posteriors a la vacunació i d'agenda. Urgent: menys de 10 dies abans del viatge.",
-   "es": "La cita solo se pide con el formulario web. El teléfono (ext. 1254) es solo para dudas posteriores a la vacunación y de agenda. Urgente: menos de 10 días antes del viaje."
+   "es": "La cita solo se pide con el formulario web. El teléfono (ext. 1254) es solo para dudas posteriores a la vacunación y de agenda. Urgente: menos de 10 días antes del viaje.",
+   "en": "You can only book with the web form. The phone (ext. 1254) is only for questions after vaccination and about scheduling. Urgent: less than 10 days before the trip."
   },
   "yellowFever": true,
   "checked": {
@@ -346,17 +376,20 @@
   "email": "espaisalut.lleida.ics@gencat.cat",
   "hours": {
    "ca": "Dilluns, dimarts, dimecres i divendres, de 8 a 15 h; dijous, de 8 a 20 h.",
-   "es": "Lunes, martes, miércoles y viernes, de 8 a 15 h; jueves, de 8 a 20 h."
+   "es": "Lunes, martes, miércoles y viernes, de 8 a 15 h; jueves, de 8 a 20 h.",
+   "en": "Monday, Tuesday, Wednesday and Friday, 8:00 to 15:00; Thursday, 8:00 to 20:00."
   },
   "bookingUrl": "https://ecap.ics.gencat.cat/VacunacioInternacionalInternet/Identificacio.aspx",
   "website": "https://icsgsslleidapirineu.cat/atencio-primaria-i-comunitat-lleida/centre-vacunacions-internacionals-lleida",
   "fee": {
    "ca": "Visita 60 €, administració de vacunes 45 €, taxa de vacunació obligatòria (febre groga) 19,46 €, visita urgent 140 € (no a tots els centres). Menors de 14 anys exempts.",
-   "es": "Visita 60 €, administración de vacunas 45 €, tasa de vacunación obligatoria (fiebre amarilla) 19,46 €, visita urgente 140 € (no en todos los centros). Menores de 14 años exentos."
+   "es": "Visita 60 €, administración de vacunas 45 €, tasa de vacunación obligatoria (fiebre amarilla) 19,46 €, visita urgente 140 € (no en todos los centros). Menores de 14 años exentos.",
+   "en": "Appointment €60, administering vaccines €45, compulsory vaccination fee (yellow fever) €19.46, urgent appointment €140 (not at every centre). Free for children under 14."
   },
   "notes": {
    "ca": "Cal cita prèvia, idealment 4-6 setmanes abans del viatge.",
-   "es": "Es necesaria cita previa, idealmente 4-6 semanas antes del viaje."
+   "es": "Es necesaria cita previa, idealmente 4-6 semanas antes del viaje.",
+   "en": "You need to book, ideally 4-6 weeks before the trip."
   },
   "yellowFever": true,
   "checked": {
@@ -380,17 +413,20 @@
   "email": "cvi.tarragona@correo.gob.es",
   "hours": {
    "ca": "De dilluns a divendres, de 9 a 14 h.",
-   "es": "De lunes a viernes, de 9 a 14 h."
+   "es": "De lunes a viernes, de 9 a 14 h.",
+   "en": "Monday to Friday, 9:00 to 14:00."
   },
   "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
   "website": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
   "fee": {
    "ca": "Taxa única de 19,46 € per pauta vacunal completa.",
-   "es": "Tasa única de 19,46 € por pauta vacunal completa."
+   "es": "Tasa única de 19,46 € por pauta vacunal completa.",
+   "en": "Single fee of €19.46 for a full course of vaccination."
   },
   "notes": {
    "ca": "Cal cita prèvia.",
-   "es": "Es necesaria cita previa."
+   "es": "Es necesaria cita previa.",
+   "en": "You need to book."
   },
   "yellowFever": true,
   "checked": {
@@ -414,17 +450,20 @@
   "email": null,
   "hours": {
    "ca": "Programació: de dilluns a divendres, de 8 a 15 h. Atenció: dimarts, dimecres i divendres, de 9 a 14 h.",
-   "es": "Programación: de lunes a viernes, de 8 a 15 h. Atención: martes, miércoles y viernes, de 9 a 14 h."
+   "es": "Programación: de lunes a viernes, de 8 a 15 h. Atención: martes, miércoles y viernes, de 9 a 14 h.",
+   "en": "Booking: Monday to Friday, 8:00 to 15:00. Appointments: Tuesday, Wednesday and Friday, 9:00 to 14:00."
   },
   "bookingUrl": "https://ecap.ics.gencat.cat/VacunacioInternacionalInternet/Identificacio.aspx",
   "website": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
   "fee": {
    "ca": "Visita 60 €, administració de vacunes 45 €, taxa de vacunació obligatòria (febre groga) 19,46 €, visita urgent 140 € (no a tots els centres). Menors de 14 anys exempts.",
-   "es": "Visita 60 €, administración de vacunas 45 €, tasa de vacunación obligatoria (fiebre amarilla) 19,46 €, visita urgente 140 € (no en todos los centros). Menores de 14 años exentos."
+   "es": "Visita 60 €, administración de vacunas 45 €, tasa de vacunación obligatoria (fiebre amarilla) 19,46 €, visita urgente 140 € (no en todos los centros). Menores de 14 años exentos.",
+   "en": "Appointment €60, administering vaccines €45, compulsory vaccination fee (yellow fever) €19.46, urgent appointment €140 (not at every centre). Free for children under 14."
   },
   "notes": {
    "ca": "Cal cita prèvia.",
-   "es": "Es necesaria cita previa."
+   "es": "Es necesaria cita previa.",
+   "en": "You need to book."
   },
   "yellowFever": true,
   "checked": {
@@ -447,14 +486,16 @@
   "email": null,
   "hours": {
    "ca": "Programació: de dilluns a divendres, de 8 a 22 h.",
-   "es": "Programación: de lunes a viernes, de 8 a 22 h."
+   "es": "Programación: de lunes a viernes, de 8 a 22 h.",
+   "en": "Booking: Monday to Friday, 8:00 to 22:00."
   },
   "bookingUrl": null,
   "website": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
   "fee": null,
   "notes": {
    "ca": "Cal cita prèvia.",
-   "es": "Es necesaria cita previa."
+   "es": "Es necesaria cita previa.",
+   "en": "You need to book."
   },
   "yellowFever": false,
   "checked": {
@@ -477,14 +518,16 @@
   "email": null,
   "hours": {
    "ca": "Atenció: de 9 a 13 h i de 15 a 19 h. Programació: de dilluns a divendres, de 8 a 20 h.",
-   "es": "Atención: de 9 a 13 h y de 15 a 19 h. Programación: de lunes a viernes, de 8 a 20 h."
+   "es": "Atención: de 9 a 13 h y de 15 a 19 h. Programación: de lunes a viernes, de 8 a 20 h.",
+   "en": "Appointments: 9:00 to 13:00 and 15:00 to 19:00. Booking: Monday to Friday, 8:00 to 20:00."
   },
   "bookingUrl": null,
   "website": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
   "fee": null,
   "notes": {
    "ca": "Cal cita prèvia.",
-   "es": "Es necesaria cita previa."
+   "es": "Es necesaria cita previa.",
+   "en": "You need to book."
   },
   "yellowFever": false,
   "checked": {
@@ -507,14 +550,16 @@
   "email": null,
   "hours": {
    "ca": "Programació: de dilluns a divendres, de 8 a 20 h.",
-   "es": "Programación: de lunes a viernes, de 8 a 20 h."
+   "es": "Programación: de lunes a viernes, de 8 a 20 h.",
+   "en": "Booking: Monday to Friday, 8:00 to 20:00."
   },
   "bookingUrl": null,
   "website": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
   "fee": null,
   "notes": {
    "ca": "Cal cita prèvia.",
-   "es": "Es necesaria cita previa."
+   "es": "Es necesaria cita previa.",
+   "en": "You need to book."
   },
   "yellowFever": false,
   "checked": {
@@ -537,14 +582,16 @@
   "email": null,
   "hours": {
    "ca": "Programació: de dilluns a divendres, de 8 a 20 h.",
-   "es": "Programación: de lunes a viernes, de 8 a 20 h."
+   "es": "Programación: de lunes a viernes, de 8 a 20 h.",
+   "en": "Booking: Monday to Friday, 8:00 to 20:00."
   },
   "bookingUrl": null,
   "website": "https://canalsalut.gencat.cat/ca/vida-saludable/lleure-seguretat/viatges/centres-vacunals-salut-internacional/",
   "fee": null,
   "notes": {
    "ca": "Cal cita prèvia.",
-   "es": "Es necesaria cita previa."
+   "es": "Es necesaria cita previa.",
+   "en": "You need to book."
   },
   "yellowFever": false,
   "checked": {
@@ -567,17 +614,20 @@
   "email": "vacunes@hospiolot.cat",
   "hours": {
    "ca": "Telèfon: de dilluns a divendres, de 9 a 16 h.",
-   "es": "Teléfono: de lunes a viernes, de 9 a 16 h."
+   "es": "Teléfono: de lunes a viernes, de 9 a 16 h.",
+   "en": "Phone: Monday to Friday, 9:00 to 16:00."
   },
   "bookingUrl": "https://hospiolot.com/contacte-per-a-vacunacions/",
   "website": "https://hospiolot.com/consells-i-vacunacions-a-viatgers-internacionals/",
   "fee": {
    "ca": "Primera visita sense vacunes 35 €, amb vacunes 60 €, urgent 80 €, menors de 14 anys 20 €.",
-   "es": "Primera visita sin vacunas 35 €, con vacunas 60 €, urgente 80 €, menores de 14 años 20 €."
+   "es": "Primera visita sin vacunas 35 €, con vacunas 60 €, urgente 80 €, menores de 14 años 20 €.",
+   "en": "First appointment without vaccines €35, with vaccines €60, urgent €80, children under 14 €20."
   },
   "notes": {
    "ca": "Cal cita prèvia.",
-   "es": "Es necesaria cita previa."
+   "es": "Es necesaria cita previa.",
+   "en": "You need to book."
   },
   "yellowFever": false,
   "checked": {
@@ -600,7 +650,8 @@
   "email": "sanidad.almeria@correo.gob.es",
   "hours": {
    "ca": "de 9:00 h a 14:00 h",
-   "es": "de 9:00 h a 14:00 h"
+   "es": "de 9:00 h a 14:00 h",
+   "en": "de 9:00 h a 14:00 h"
   },
   "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
   "website": null,
@@ -643,7 +694,8 @@
   "email": "vacunacion_internacional.cadiz@correo.gob.es",
   "hours": {
    "ca": "de 9:00 h a 14:00 h",
-   "es": "de 9:00 h a 14:00 h"
+   "es": "de 9:00 h a 14:00 h",
+   "en": "de 9:00 h a 14:00 h"
   },
   "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
   "website": null,
@@ -666,7 +718,8 @@
   "email": null,
   "hours": {
    "ca": "Martes y jueves de 11:30h a 14:30 horas",
-   "es": "Martes y jueves de 11:30h a 14:30 horas"
+   "es": "Martes y jueves de 11:30h a 14:30 horas",
+   "en": "Martes y jueves de 11:30h a 14:30 horas"
   },
   "bookingUrl": null,
   "website": null,
@@ -689,7 +742,8 @@
   "email": "sanidad.algeciras.cadiz@correo.gob.es",
   "hours": {
    "ca": "de 9:00 h a 14:00 h",
-   "es": "de 9:00 h a 14:00 h"
+   "es": "de 9:00 h a 14:00 h",
+   "en": "de 9:00 h a 14:00 h"
   },
   "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
   "website": null,
@@ -712,7 +766,8 @@
   "email": null,
   "hours": {
    "ca": "Martes de 09:00h a 14:00 horas",
-   "es": "Martes de 09:00h a 14:00 horas"
+   "es": "Martes de 09:00h a 14:00 horas",
+   "en": "Martes de 09:00h a 14:00 horas"
   },
   "bookingUrl": null,
   "website": null,
@@ -735,7 +790,8 @@
   "email": null,
   "hours": {
    "ca": "Lunes a viernes de 8:30 h a 14:00 h",
-   "es": "Lunes a viernes de 8:30 h a 14:00 h"
+   "es": "Lunes a viernes de 8:30 h a 14:00 h",
+   "en": "Lunes a viernes de 8:30 h a 14:00 h"
   },
   "bookingUrl": null,
   "website": null,
@@ -758,7 +814,8 @@
   "email": "todos_sanidad.huelva@correo.gob.es",
   "hours": {
    "ca": "de 9:00 h a 14:00 h",
-   "es": "de 9:00 h a 14:00 h"
+   "es": "de 9:00 h a 14:00 h",
+   "en": "de 9:00 h a 14:00 h"
   },
   "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
   "website": null,
@@ -781,7 +838,8 @@
   "email": null,
   "hours": {
    "ca": "Martes y miércoles de 15:00 a 20:00 horas",
-   "es": "Martes y miércoles de 15:00 a 20:00 horas"
+   "es": "Martes y miércoles de 15:00 a 20:00 horas",
+   "en": "Martes y miércoles de 15:00 a 20:00 horas"
   },
   "bookingUrl": null,
   "website": null,
@@ -804,7 +862,8 @@
   "email": null,
   "hours": {
    "ca": "Lunes a viernes de 09:00 a 14:00 horas",
-   "es": "Lunes a viernes de 09:00 a 14:00 horas"
+   "es": "Lunes a viernes de 09:00 a 14:00 horas",
+   "en": "Lunes a viernes de 09:00 a 14:00 horas"
   },
   "bookingUrl": null,
   "website": null,
@@ -827,7 +886,8 @@
   "email": "centrodevacunacion.malaga@correo.gob.es",
   "hours": {
    "ca": "de 9:00 h a 14:00 h",
-   "es": "de 9:00 h a 14:00 h"
+   "es": "de 9:00 h a 14:00 h",
+   "en": "de 9:00 h a 14:00 h"
   },
   "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
   "website": null,
@@ -850,7 +910,8 @@
   "email": null,
   "hours": {
    "ca": "Viernes de 09:00 a 10:40 horas y de 11:30 a 14:10 (Citas cada 20 minutos)",
-   "es": "Viernes de 09:00 a 10:40 horas y de 11:30 a 14:10 (Citas cada 20 minutos)"
+   "es": "Viernes de 09:00 a 10:40 horas y de 11:30 a 14:10 (Citas cada 20 minutos)",
+   "en": "Viernes de 09:00 a 10:40 horas y de 11:30 a 14:10 (Citas cada 20 minutos)"
   },
   "bookingUrl": null,
   "website": null,
@@ -873,7 +934,8 @@
   "email": null,
   "hours": {
    "ca": "Viernes de 09:00 a 13:00 horas",
-   "es": "Viernes de 09:00 a 13:00 horas"
+   "es": "Viernes de 09:00 a 13:00 horas",
+   "en": "Viernes de 09:00 a 13:00 horas"
   },
   "bookingUrl": null,
   "website": null,
@@ -896,7 +958,8 @@
   "email": "sanidadexterior_chs.sevilla@correo.gob.es",
   "hours": {
    "ca": "de 9:00 h a 14:00 h",
-   "es": "de 9:00 h a 14:00 h"
+   "es": "de 9:00 h a 14:00 h",
+   "en": "de 9:00 h a 14:00 h"
   },
   "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
   "website": null,
@@ -919,7 +982,8 @@
   "email": null,
   "hours": {
    "ca": "Miércoles de 09:00 a 9:30 horas, con última cita a las 09:00",
-   "es": "Miércoles de 09:00 a 9:30 horas, con última cita a las 09:00"
+   "es": "Miércoles de 09:00 a 9:30 horas, con última cita a las 09:00",
+   "en": "Miércoles de 09:00 a 9:30 horas, con última cita a las 09:00"
   },
   "bookingUrl": null,
   "website": null,
@@ -942,7 +1006,8 @@
   "email": null,
   "hours": {
    "ca": "Jueves de 9:30 a 13:30 horas",
-   "es": "Jueves de 9:30 a 13:30 horas"
+   "es": "Jueves de 9:30 a 13:30 horas",
+   "en": "Jueves de 9:30 a 13:30 horas"
   },
   "bookingUrl": null,
   "website": null,
@@ -1025,7 +1090,8 @@
   "email": "cvi.laspalmas@correo.gob.es",
   "hours": {
    "ca": "de 9:00 h a 14:00 h",
-   "es": "de 9:00 h a 14:00 h"
+   "es": "de 9:00 h a 14:00 h",
+   "en": "de 9:00 h a 14:00 h"
   },
   "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
   "website": null,
@@ -1048,7 +1114,8 @@
   "email": "cvi.sctenerife@correo.gob.es",
   "hours": {
    "ca": "de 9:00 h a 14:00 h",
-   "es": "de 9:00 h a 14:00 h"
+   "es": "de 9:00 h a 14:00 h",
+   "en": "de 9:00 h a 14:00 h"
   },
   "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
   "website": null,
@@ -1071,7 +1138,8 @@
   "email": "cvi.cantabria@correo.gob.es",
   "hours": {
    "ca": "de 9:00 h a 14:00 h",
-   "es": "de 9:00 h a 14:00 h"
+   "es": "de 9:00 h a 14:00 h",
+   "en": "de 9:00 h a 14:00 h"
   },
   "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
   "website": null,
@@ -1230,7 +1298,8 @@
   "email": null,
   "hours": {
    "ca": "de petición de cita: 9:00 a 11:00",
-   "es": "de petición de cita: 9:00 a 11:00"
+   "es": "de petición de cita: 9:00 a 11:00",
+   "en": "de petición de cita: 9:00 a 11:00"
   },
   "bookingUrl": null,
   "website": null,
@@ -1253,7 +1322,8 @@
   "email": null,
   "hours": {
    "ca": "de petición de cita: 9:00 a 12:00",
-   "es": "de petición de cita: 9:00 a 12:00"
+   "es": "de petición de cita: 9:00 a 12:00",
+   "en": "de petición de cita: 9:00 a 12:00"
   },
   "bookingUrl": null,
   "website": null,
@@ -1276,7 +1346,8 @@
   "email": null,
   "hours": {
    "ca": "de petición de cita: 9:00 a 14:00. de vacunación: 9:00 a 10:30",
-   "es": "de petición de cita: 9:00 a 14:00. de vacunación: 9:00 a 10:30"
+   "es": "de petición de cita: 9:00 a 14:00. de vacunación: 9:00 a 10:30",
+   "en": "de petición de cita: 9:00 a 14:00. de vacunación: 9:00 a 10:30"
   },
   "bookingUrl": null,
   "website": null,
@@ -1299,7 +1370,8 @@
   "email": null,
   "hours": {
    "ca": "de petición de cita: 9:00 a 11:00",
-   "es": "de petición de cita: 9:00 a 11:00"
+   "es": "de petición de cita: 9:00 a 11:00",
+   "en": "de petición de cita: 9:00 a 11:00"
   },
   "bookingUrl": null,
   "website": null,
@@ -1323,7 +1395,8 @@
   "email": null,
   "hours": {
    "ca": "de petición de cita: 9:00 a 14:00",
-   "es": "de petición de cita: 9:00 a 14:00"
+   "es": "de petición de cita: 9:00 a 14:00",
+   "en": "de petición de cita: 9:00 a 14:00"
   },
   "bookingUrl": null,
   "website": null,
@@ -1346,7 +1419,8 @@
   "email": null,
   "hours": {
    "ca": "9:00 a 11:30",
-   "es": "9:00 a 11:30"
+   "es": "9:00 a 11:30",
+   "en": "9:00 a 11:30"
   },
   "bookingUrl": null,
   "website": null,
@@ -1369,7 +1443,8 @@
   "email": null,
   "hours": {
    "ca": "de petición de cita: 9:00 a 14:00",
-   "es": "de petición de cita: 9:00 a 14:00"
+   "es": "de petición de cita: 9:00 a 14:00",
+   "en": "de petición de cita: 9:00 a 14:00"
   },
   "bookingUrl": null,
   "website": null,
@@ -1393,7 +1468,8 @@
   "email": null,
   "hours": {
    "ca": "de petición de cita: 11:00 a 14:00. de vacunación: 9:00 a 12:00",
-   "es": "de petición de cita: 11:00 a 14:00. de vacunación: 9:00 a 12:00"
+   "es": "de petición de cita: 11:00 a 14:00. de vacunación: 9:00 a 12:00",
+   "en": "de petición de cita: 11:00 a 14:00. de vacunación: 9:00 a 12:00"
   },
   "bookingUrl": null,
   "website": null,
@@ -1416,7 +1492,8 @@
   "email": null,
   "hours": {
    "ca": "de petición de cita: 9:00 a 11:00",
-   "es": "de petición de cita: 9:00 a 11:00"
+   "es": "de petición de cita: 9:00 a 11:00",
+   "en": "de petición de cita: 9:00 a 11:00"
   },
   "bookingUrl": null,
   "website": null,
@@ -1439,7 +1516,8 @@
   "email": null,
   "hours": {
    "ca": "de petición de cita: 9:00 a 14:00",
-   "es": "de petición de cita: 9:00 a 14:00"
+   "es": "de petición de cita: 9:00 a 14:00",
+   "en": "de petición de cita: 9:00 a 14:00"
   },
   "bookingUrl": null,
   "website": null,
@@ -1462,7 +1540,8 @@
   "email": "vacui.fcosil.madrid@correo.gob.es",
   "hours": {
    "ca": "de 9:00 h a 14:00 h",
-   "es": "de 9:00 h a 14:00 h"
+   "es": "de 9:00 h a 14:00 h",
+   "en": "de 9:00 h a 14:00 h"
   },
   "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
   "website": null,
@@ -1485,7 +1564,8 @@
   "email": null,
   "hours": {
    "ca": "de 8:00 a 14:00 horas",
-   "es": "de 8:00 a 14:00 horas"
+   "es": "de 8:00 a 14:00 horas",
+   "en": "de 8:00 a 14:00 horas"
   },
   "bookingUrl": null,
   "website": "http://www.comunidad.madrid/servicios/salud/vacunacion-consejos-sanitarios-viajeros",
@@ -1528,7 +1608,8 @@
   "email": null,
   "hours": {
    "ca": "de solicitud: lunes a viernes, 9 a 13 horas. lunes a viernes, 8:30-13:30 horas",
-   "es": "de solicitud: lunes a viernes, 9 a 13 horas. lunes a viernes, 8:30-13:30 horas"
+   "es": "de solicitud: lunes a viernes, 9 a 13 horas. lunes a viernes, 8:30-13:30 horas",
+   "en": "de solicitud: lunes a viernes, 9 a 13 horas. lunes a viernes, 8:30-13:30 horas"
   },
   "bookingUrl": null,
   "website": "http://www.comunidad.madrid/servicios/salud/vacunacion-consejos-sanitarios-viajeros",
@@ -1551,7 +1632,8 @@
   "email": null,
   "hours": {
    "ca": "de lunes a viernes de 9 a 14 horas y de 15 a 20 horas",
-   "es": "de lunes a viernes de 9 a 14 horas y de 15 a 20 horas"
+   "es": "de lunes a viernes de 9 a 14 horas y de 15 a 20 horas",
+   "en": "de lunes a viernes de 9 a 14 horas y de 15 a 20 horas"
   },
   "bookingUrl": null,
   "website": "http://www.comunidad.madrid/servicios/salud/vacunacion-consejos-sanitarios-viajeros",
@@ -1574,7 +1656,8 @@
   "email": null,
   "hours": {
    "ca": "de lunes a viernes de 11:30 a 13:00 horas",
-   "es": "de lunes a viernes de 11:30 a 13:00 horas"
+   "es": "de lunes a viernes de 11:30 a 13:00 horas",
+   "en": "de lunes a viernes de 11:30 a 13:00 horas"
   },
   "bookingUrl": null,
   "website": null,
@@ -1597,7 +1680,8 @@
   "email": "vacunacioninternacional.hupa@salud.madrid.org",
   "hours": {
    "ca": "telefónica: de lunes a viernes de 9:00 a 14:00 horas",
-   "es": "telefónica: de lunes a viernes de 9:00 a 14:00 horas"
+   "es": "telefónica: de lunes a viernes de 9:00 a 14:00 horas",
+   "en": "telefónica: de lunes a viernes de 9:00 a 14:00 horas"
   },
   "bookingUrl": "https://vacunacioninternacional.sanidadmadrid.org/Acceso/servicio.aspx",
   "website": null,
@@ -1620,7 +1704,8 @@
   "email": "cvi.pamplona@correo.gob.es",
   "hours": {
    "ca": "de 9:00 h a 14:00 h",
-   "es": "de 9:00 h a 14:00 h"
+   "es": "de 9:00 h a 14:00 h",
+   "en": "de 9:00 h a 14:00 h"
   },
   "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
   "website": null,
@@ -1643,7 +1728,8 @@
   "email": "vacunas.alicante@correo.gob.es",
   "hours": {
    "ca": "de 9:00 h a 14:00 h",
-   "es": "de 9:00 h a 14:00 h"
+   "es": "de 9:00 h a 14:00 h",
+   "en": "de 9:00 h a 14:00 h"
   },
   "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
   "website": null,
@@ -1666,7 +1752,8 @@
   "email": null,
   "hours": {
    "ca": "para solicitar cita previa: lunes a viernes de 8:30 a 14:00h.. consulta: lunes, miércoles y jueves de 10:00 a 11:00h. y de 12:00 a 13:00h.",
-   "es": "para solicitar cita previa: lunes a viernes de 8:30 a 14:00h.. consulta: lunes, miércoles y jueves de 10:00 a 11:00h. y de 12:00 a 13:00h."
+   "es": "para solicitar cita previa: lunes a viernes de 8:30 a 14:00h.. consulta: lunes, miércoles y jueves de 10:00 a 11:00h. y de 12:00 a 13:00h.",
+   "en": "para solicitar cita previa: lunes a viernes de 8:30 a 14:00h.. consulta: lunes, miércoles y jueves de 10:00 a 11:00h. y de 12:00 a 13:00h."
   },
   "bookingUrl": null,
   "website": null,
@@ -1689,7 +1776,8 @@
   "email": "preventiva_dsmb@gva.es",
   "hours": {
    "ca": "para solicitar cita previa: lunes a viernes de 8:30 a 10:00h.. consulta: miércoles de 9:00 a 11:00 h.",
-   "es": "para solicitar cita previa: lunes a viernes de 8:30 a 10:00h.. consulta: miércoles de 9:00 a 11:00 h."
+   "es": "para solicitar cita previa: lunes a viernes de 8:30 a 10:00h.. consulta: miércoles de 9:00 a 11:00 h.",
+   "en": "para solicitar cita previa: lunes a viernes de 8:30 a 10:00h.. consulta: miércoles de 9:00 a 11:00 h."
   },
   "bookingUrl": null,
   "website": null,
@@ -1712,7 +1800,8 @@
   "email": null,
   "hours": {
    "ca": "para solicitar cita previa: lunes a viernes de 9:00 a 14:00h.. consulta: jueves de 09:00 a 13:00h.",
-   "es": "para solicitar cita previa: lunes a viernes de 9:00 a 14:00h.. consulta: jueves de 09:00 a 13:00h."
+   "es": "para solicitar cita previa: lunes a viernes de 9:00 a 14:00h.. consulta: jueves de 09:00 a 13:00h.",
+   "en": "para solicitar cita previa: lunes a viernes de 9:00 a 14:00h.. consulta: jueves de 09:00 a 13:00h."
   },
   "bookingUrl": null,
   "website": null,
@@ -1735,7 +1824,8 @@
   "email": "cvi_husju@gva.es",
   "hours": {
    "ca": "para solicitar cita previa: lunes a viernes de 9:00 a 12:00h.. consulta: TODO EL AÑO: miércoles de 9:00 a 13:50 h. / JULIO y AGOSTO: martes de 9:00 a 13:50 h.",
-   "es": "para solicitar cita previa: lunes a viernes de 9:00 a 12:00h.. consulta: TODO EL AÑO: miércoles de 9:00 a 13:50 h. / JULIO y AGOSTO: martes de 9:00 a 13:50 h."
+   "es": "para solicitar cita previa: lunes a viernes de 9:00 a 12:00h.. consulta: TODO EL AÑO: miércoles de 9:00 a 13:50 h. / JULIO y AGOSTO: martes de 9:00 a 13:50 h.",
+   "en": "para solicitar cita previa: lunes a viernes de 9:00 a 12:00h.. consulta: TODO EL AÑO: miércoles de 9:00 a 13:50 h. / JULIO y AGOSTO: martes de 9:00 a 13:50 h."
   },
   "bookingUrl": null,
   "website": null,
@@ -1758,7 +1848,8 @@
   "email": "mpreventiva_elda@gva.es",
   "hours": {
    "ca": "para solicitar cita previa: lunes a viernes de 8:00 a 15:00h.. consulta: miércoles de 8:30 a 13:15 h.",
-   "es": "para solicitar cita previa: lunes a viernes de 8:00 a 15:00h.. consulta: miércoles de 8:30 a 13:15 h."
+   "es": "para solicitar cita previa: lunes a viernes de 8:00 a 15:00h.. consulta: miércoles de 8:30 a 13:15 h.",
+   "en": "para solicitar cita previa: lunes a viernes de 8:00 a 15:00h.. consulta: miércoles de 8:30 a 13:15 h."
   },
   "bookingUrl": null,
   "website": null,
@@ -1781,7 +1872,8 @@
   "email": null,
   "hours": {
    "ca": "para solicitar cita previa: lunes a viernes de 9:00 a 10:30 h y de 13:30 a 14:30 h.. consulta: lunes, miércoles y viernes de 9:00 a 10:00 h. / Martes y jueves de 12:00 a 13:00 h.",
-   "es": "para solicitar cita previa: lunes a viernes de 9:00 a 10:30 h y de 13:30 a 14:30 h.. consulta: lunes, miércoles y viernes de 9:00 a 10:00 h. / Martes y jueves de 12:00 a 13:00 h."
+   "es": "para solicitar cita previa: lunes a viernes de 9:00 a 10:30 h y de 13:30 a 14:30 h.. consulta: lunes, miércoles y viernes de 9:00 a 10:00 h. / Martes y jueves de 12:00 a 13:00 h.",
+   "en": "para solicitar cita previa: lunes a viernes de 9:00 a 10:30 h y de 13:30 a 14:30 h.. consulta: lunes, miércoles y viernes de 9:00 a 10:00 h. / Martes y jueves de 12:00 a 13:00 h."
   },
   "bookingUrl": null,
   "website": null,
@@ -1805,7 +1897,8 @@
   "email": "preventiva_elx@gva.es",
   "hours": {
    "ca": "consulta: lunes a viernes de 12:30 a 14:00 h.. para solicitar cita previa: lunes a viernes de 12:30 a 15:00h.. consulta: lunes a viernes de 12:30 a 14:00 h.",
-   "es": "consulta: lunes a viernes de 12:30 a 14:00 h.. para solicitar cita previa: lunes a viernes de 12:30 a 15:00h.. consulta: lunes a viernes de 12:30 a 14:00 h."
+   "es": "consulta: lunes a viernes de 12:30 a 14:00 h.. para solicitar cita previa: lunes a viernes de 12:30 a 15:00h.. consulta: lunes a viernes de 12:30 a 14:00 h.",
+   "en": "consulta: lunes a viernes de 12:30 a 14:00 h.. para solicitar cita previa: lunes a viernes de 12:30 a 15:00h.. consulta: lunes a viernes de 12:30 a 14:00 h."
   },
   "bookingUrl": null,
   "website": null,
@@ -1828,7 +1921,8 @@
   "email": null,
   "hours": {
    "ca": "para solicitar cita previa: lunes, martes y jueves de 11:00 a 13:00 h.. consulta: lunes, martes y jueves de 11:00 a 13:00 h.",
-   "es": "para solicitar cita previa: lunes, martes y jueves de 11:00 a 13:00 h.. consulta: lunes, martes y jueves de 11:00 a 13:00 h."
+   "es": "para solicitar cita previa: lunes, martes y jueves de 11:00 a 13:00 h.. consulta: lunes, martes y jueves de 11:00 a 13:00 h.",
+   "en": "para solicitar cita previa: lunes, martes y jueves de 11:00 a 13:00 h.. consulta: lunes, martes y jueves de 11:00 a 13:00 h."
   },
   "bookingUrl": null,
   "website": null,
@@ -1851,7 +1945,8 @@
   "email": "vacunainternacional@vinaloposalud.com",
   "hours": {
    "ca": "consulta: lunes, martes, jueves y viernes de 12:00 a 14:00 h.",
-   "es": "consulta: lunes, martes, jueves y viernes de 12:00 a 14:00 h."
+   "es": "consulta: lunes, martes, jueves y viernes de 12:00 a 14:00 h.",
+   "en": "consulta: lunes, martes, jueves y viernes de 12:00 a 14:00 h."
   },
   "bookingUrl": null,
   "website": null,
@@ -1874,7 +1969,8 @@
   "email": "sanidad_vacunas.castellon@correo.gob.es",
   "hours": {
    "ca": "de 9:00 h a 14:00 h",
-   "es": "de 9:00 h a 14:00 h"
+   "es": "de 9:00 h a 14:00 h",
+   "en": "de 9:00 h a 14:00 h"
   },
   "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
   "website": null,
@@ -1897,7 +1993,8 @@
   "email": null,
   "hours": {
    "ca": "para solicitar cita previa: lunes y miércoles de 09:00 a 11:00 horas. consulta: lunes y miércoles de 09:00 a 11:00 horas",
-   "es": "para solicitar cita previa: lunes y miércoles de 09:00 a 11:00 horas. consulta: lunes y miércoles de 09:00 a 11:00 horas"
+   "es": "para solicitar cita previa: lunes y miércoles de 09:00 a 11:00 horas. consulta: lunes y miércoles de 09:00 a 11:00 horas",
+   "en": "para solicitar cita previa: lunes y miércoles de 09:00 a 11:00 horas. consulta: lunes y miércoles de 09:00 a 11:00 horas"
   },
   "bookingUrl": null,
   "website": null,
@@ -1920,7 +2017,8 @@
   "email": null,
   "hours": {
    "ca": "para solicitar cita previa: de lunes a viernes de 09:00 a 14:00 horas. consulta: martes, miércoles y viernes de 9:00 a 11:30 horas",
-   "es": "para solicitar cita previa: de lunes a viernes de 09:00 a 14:00 horas. consulta: martes, miércoles y viernes de 9:00 a 11:30 horas"
+   "es": "para solicitar cita previa: de lunes a viernes de 09:00 a 14:00 horas. consulta: martes, miércoles y viernes de 9:00 a 11:30 horas",
+   "en": "para solicitar cita previa: de lunes a viernes de 09:00 a 14:00 horas. consulta: martes, miércoles y viernes de 9:00 a 11:30 horas"
   },
   "bookingUrl": null,
   "website": null,
@@ -1943,7 +2041,8 @@
   "email": "hlp_preventiva@gva.es",
   "hours": {
    "ca": "para solicitar cita previa: lunes a viernes de 09:00 a 14:00 horas. consulta: miércoles 8:30 a 14:00 h.",
-   "es": "para solicitar cita previa: lunes a viernes de 09:00 a 14:00 horas. consulta: miércoles 8:30 a 14:00 h."
+   "es": "para solicitar cita previa: lunes a viernes de 09:00 a 14:00 horas. consulta: miércoles 8:30 a 14:00 h.",
+   "en": "para solicitar cita previa: lunes a viernes de 09:00 a 14:00 horas. consulta: miércoles 8:30 a 14:00 h."
   },
   "bookingUrl": null,
   "website": null,
@@ -1966,7 +2065,8 @@
   "email": "comunicaciones_sanidad.valencia@correo.gob.es",
   "hours": {
    "ca": "de 9:00 h a 14:00 h",
-   "es": "de 9:00 h a 14:00 h"
+   "es": "de 9:00 h a 14:00 h",
+   "en": "de 9:00 h a 14:00 h"
   },
   "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
   "website": null,
@@ -1989,7 +2089,8 @@
   "email": "cvi_hsa@gva.es",
   "hours": {
    "ca": "para solicitar cita previa: lunes a viernes de 08:30 a 14:30 horas. consulta: lunes y miércoles de 8:30 a 10:30 h. / jueves 15:00 a 19:00 h.",
-   "es": "para solicitar cita previa: lunes a viernes de 08:30 a 14:30 horas. consulta: lunes y miércoles de 8:30 a 10:30 h. / jueves 15:00 a 19:00 h."
+   "es": "para solicitar cita previa: lunes a viernes de 08:30 a 14:30 horas. consulta: lunes y miércoles de 8:30 a 10:30 h. / jueves 15:00 a 19:00 h.",
+   "en": "para solicitar cita previa: lunes a viernes de 08:30 a 14:30 horas. consulta: lunes y miércoles de 8:30 a 10:30 h. / jueves 15:00 a 19:00 h."
   },
   "bookingUrl": null,
   "website": null,
@@ -2012,7 +2113,8 @@
   "email": null,
   "hours": {
    "ca": "para solicitar cita previa: lunes a viernes de 10:00 a 14:00 horas. consulta: miércoles y viernes de 08:30 a 14:00 horas",
-   "es": "para solicitar cita previa: lunes a viernes de 10:00 a 14:00 horas. consulta: miércoles y viernes de 08:30 a 14:00 horas"
+   "es": "para solicitar cita previa: lunes a viernes de 10:00 a 14:00 horas. consulta: miércoles y viernes de 08:30 a 14:00 horas",
+   "en": "para solicitar cita previa: lunes a viernes de 10:00 a 14:00 horas. consulta: miércoles y viernes de 08:30 a 14:00 horas"
   },
   "bookingUrl": null,
   "website": null,
@@ -2035,7 +2137,8 @@
   "email": null,
   "hours": {
    "ca": "para solicitar cita previa: lunes a viernes de 09:00 a 11:00 horas. consulta: miércoles de 08:30 a 10:30 horas",
-   "es": "para solicitar cita previa: lunes a viernes de 09:00 a 11:00 horas. consulta: miércoles de 08:30 a 10:30 horas"
+   "es": "para solicitar cita previa: lunes a viernes de 09:00 a 11:00 horas. consulta: miércoles de 08:30 a 10:30 horas",
+   "en": "para solicitar cita previa: lunes a viernes de 09:00 a 11:00 horas. consulta: miércoles de 08:30 a 10:30 horas"
   },
   "bookingUrl": null,
   "website": null,
@@ -2058,7 +2161,8 @@
   "email": null,
   "hours": {
    "ca": "para solicitar cita previa: lunes a viernes de 09:00 a 11:00 horas. consulta: jueves de 09:30 a 11:30 horas",
-   "es": "para solicitar cita previa: lunes a viernes de 09:00 a 11:00 horas. consulta: jueves de 09:30 a 11:30 horas"
+   "es": "para solicitar cita previa: lunes a viernes de 09:00 a 11:00 horas. consulta: jueves de 09:30 a 11:30 horas",
+   "en": "para solicitar cita previa: lunes a viernes de 09:00 a 11:00 horas. consulta: jueves de 09:30 a 11:30 horas"
   },
   "bookingUrl": null,
   "website": null,
@@ -2081,7 +2185,8 @@
   "email": null,
   "hours": {
    "ca": "para solicitar cita previa: miércoles de 9:00 a 13:00 h.. de consulta: lunes y jueves de 8:30 a 14:00 h.",
-   "es": "para solicitar cita previa: miércoles de 9:00 a 13:00 h.. de consulta: lunes y jueves de 8:30 a 14:00 h."
+   "es": "para solicitar cita previa: miércoles de 9:00 a 13:00 h.. de consulta: lunes y jueves de 8:30 a 14:00 h.",
+   "en": "para solicitar cita previa: miércoles de 9:00 a 13:00 h.. de consulta: lunes y jueves de 8:30 a 14:00 h."
   },
   "bookingUrl": null,
   "website": null,
@@ -2104,7 +2209,8 @@
   "email": null,
   "hours": {
    "ca": "para solicitar cita previa: lunes a viernes de 14:00 a 15:00 h.. de consulta: viernes de 8:30 a 11:00 y de 12:00 a 14:00 h.",
-   "es": "para solicitar cita previa: lunes a viernes de 14:00 a 15:00 h.. de consulta: viernes de 8:30 a 11:00 y de 12:00 a 14:00 h."
+   "es": "para solicitar cita previa: lunes a viernes de 14:00 a 15:00 h.. de consulta: viernes de 8:30 a 11:00 y de 12:00 a 14:00 h.",
+   "en": "para solicitar cita previa: lunes a viernes de 14:00 a 15:00 h.. de consulta: viernes de 8:30 a 11:00 y de 12:00 a 14:00 h."
   },
   "bookingUrl": null,
   "website": null,
@@ -2127,7 +2233,8 @@
   "email": null,
   "hours": {
    "ca": "para solicitar cita previa: lunes y jueves de 9:30 a 12:30 h.. consulta: lunes, martes, miércoles y jueves de 9:00 a 14:00 horas",
-   "es": "para solicitar cita previa: lunes y jueves de 9:30 a 12:30 h.. consulta: lunes, martes, miércoles y jueves de 9:00 a 14:00 horas"
+   "es": "para solicitar cita previa: lunes y jueves de 9:30 a 12:30 h.. consulta: lunes, martes, miércoles y jueves de 9:00 a 14:00 horas",
+   "en": "para solicitar cita previa: lunes y jueves de 9:30 a 12:30 h.. consulta: lunes, martes, miércoles y jueves de 9:00 a 14:00 horas"
   },
   "bookingUrl": null,
   "website": null,
@@ -2150,7 +2257,8 @@
   "email": null,
   "hours": {
    "ca": "para solicitar cita previa: lunes a viernes de 12:30 a 14:30 h.. consulta: miércoles y jueves de 8:30 a 14:00 h.",
-   "es": "para solicitar cita previa: lunes a viernes de 12:30 a 14:30 h.. consulta: miércoles y jueves de 8:30 a 14:00 h."
+   "es": "para solicitar cita previa: lunes a viernes de 12:30 a 14:30 h.. consulta: miércoles y jueves de 8:30 a 14:00 h.",
+   "en": "para solicitar cita previa: lunes a viernes de 12:30 a 14:30 h.. consulta: miércoles y jueves de 8:30 a 14:00 h."
   },
   "bookingUrl": null,
   "website": null,
@@ -2173,7 +2281,8 @@
   "email": null,
   "hours": {
    "ca": "para solicitar cita previa: lunes a viernes de 08:30 a 14:00 h.. consulta: martes y miércoles de 15:00 a 17:30 h.",
-   "es": "para solicitar cita previa: lunes a viernes de 08:30 a 14:00 h.. consulta: martes y miércoles de 15:00 a 17:30 h."
+   "es": "para solicitar cita previa: lunes a viernes de 08:30 a 14:00 h.. consulta: martes y miércoles de 15:00 a 17:30 h.",
+   "en": "para solicitar cita previa: lunes a viernes de 08:30 a 14:00 h.. consulta: martes y miércoles de 15:00 a 17:30 h."
   },
   "bookingUrl": null,
   "website": null,
@@ -2196,7 +2305,8 @@
   "email": null,
   "hours": {
    "ca": "para solicitar cita previa: lunes a viernes de 12:00 a 13:00 h.. consulta: jueves de 12:00 a 13:00 h.",
-   "es": "para solicitar cita previa: lunes a viernes de 12:00 a 13:00 h.. consulta: jueves de 12:00 a 13:00 h."
+   "es": "para solicitar cita previa: lunes a viernes de 12:00 a 13:00 h.. consulta: jueves de 12:00 a 13:00 h.",
+   "en": "para solicitar cita previa: lunes a viernes de 12:00 a 13:00 h.. consulta: jueves de 12:00 a 13:00 h."
   },
   "bookingUrl": null,
   "website": null,
@@ -2219,7 +2329,8 @@
   "email": "dsxo-preventiva@gva.es",
   "hours": {
    "ca": "para solicitar cita previa: lunes a viernes de 9:00 a 14:30h.. consulta: miércoles de 9:00 a 11:00 h.",
-   "es": "para solicitar cita previa: lunes a viernes de 9:00 a 14:30h.. consulta: miércoles de 9:00 a 11:00 h."
+   "es": "para solicitar cita previa: lunes a viernes de 9:00 a 14:30h.. consulta: miércoles de 9:00 a 11:00 h.",
+   "en": "para solicitar cita previa: lunes a viernes de 9:00 a 14:30h.. consulta: miércoles de 9:00 a 11:00 h."
   },
   "bookingUrl": null,
   "website": null,
@@ -2242,7 +2353,8 @@
   "email": null,
   "hours": {
    "ca": "para solicitar cita previa: lunes a viernes de 08:00 a 10:30 h.. consulta: jueves de 09:00 a 14:00 h.",
-   "es": "para solicitar cita previa: lunes a viernes de 08:00 a 10:30 h.. consulta: jueves de 09:00 a 14:00 h."
+   "es": "para solicitar cita previa: lunes a viernes de 08:00 a 10:30 h.. consulta: jueves de 09:00 a 14:00 h.",
+   "en": "para solicitar cita previa: lunes a viernes de 08:00 a 10:30 h.. consulta: jueves de 09:00 a 14:00 h."
   },
   "bookingUrl": null,
   "website": null,
@@ -2266,7 +2378,8 @@
   "email": "cvi.badajoz@correo.gob.es",
   "hours": {
    "ca": "de 9:00 h a 14:00 h",
-   "es": "de 9:00 h a 14:00 h"
+   "es": "de 9:00 h a 14:00 h",
+   "en": "de 9:00 h a 14:00 h"
   },
   "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
   "website": null,
@@ -2290,7 +2403,8 @@
   "email": null,
   "hours": {
    "ca": "lunes, martes, miércoles, jueves y viernes de 8.00 a 10.30 horas",
-   "es": "lunes, martes, miércoles, jueves y viernes de 8.00 a 10.30 horas"
+   "es": "lunes, martes, miércoles, jueves y viernes de 8.00 a 10.30 horas",
+   "en": "lunes, martes, miércoles, jueves y viernes de 8.00 a 10.30 horas"
   },
   "bookingUrl": null,
   "website": null,
@@ -2313,7 +2427,8 @@
   "email": null,
   "hours": {
    "ca": "miércoles de 12:00 a 14:30 horas",
-   "es": "miércoles de 12:00 a 14:30 horas"
+   "es": "miércoles de 12:00 a 14:30 horas",
+   "en": "miércoles de 12:00 a 14:30 horas"
   },
   "bookingUrl": null,
   "website": null,
@@ -2336,7 +2451,8 @@
   "email": null,
   "hours": {
    "ca": "jueves de 9:30 a 13:30 horas",
-   "es": "jueves de 9:30 a 13:30 horas"
+   "es": "jueves de 9:30 a 13:30 horas",
+   "en": "jueves de 9:30 a 13:30 horas"
   },
   "bookingUrl": null,
   "website": null,
@@ -2359,7 +2475,8 @@
   "email": null,
   "hours": {
    "ca": "y para cita previa: lunes a viernes de 12:30 a 14:30 horas. de consultas: miércoles de 16:30 a 19:30 horas",
-   "es": "y para cita previa: lunes a viernes de 12:30 a 14:30 horas. de consultas: miércoles de 16:30 a 19:30 horas"
+   "es": "y para cita previa: lunes a viernes de 12:30 a 14:30 horas. de consultas: miércoles de 16:30 a 19:30 horas",
+   "en": "y para cita previa: lunes a viernes de 12:30 a 14:30 horas. de consultas: miércoles de 16:30 a 19:30 horas"
   },
   "bookingUrl": null,
   "website": null,
@@ -2382,7 +2499,8 @@
   "email": null,
   "hours": {
    "ca": "martes y jueves de 9:00 a 13:00 horas",
-   "es": "martes y jueves de 9:00 a 13:00 horas"
+   "es": "martes y jueves de 9:00 a 13:00 horas",
+   "en": "martes y jueves de 9:00 a 13:00 horas"
   },
   "bookingUrl": null,
   "website": null,
@@ -2405,7 +2523,8 @@
   "email": null,
   "hours": {
    "ca": "lunes, martes, jueves y viernes de 9:00 a 14:00 horas",
-   "es": "lunes, martes, jueves y viernes de 9:00 a 14:00 horas"
+   "es": "lunes, martes, jueves y viernes de 9:00 a 14:00 horas",
+   "en": "lunes, martes, jueves y viernes de 9:00 a 14:00 horas"
   },
   "bookingUrl": null,
   "website": null,
@@ -2428,7 +2547,8 @@
   "email": null,
   "hours": {
    "ca": "Consulta presencial: de lunes y viernes de 9:00 a 12:30 horas",
-   "es": "Consulta presencial: de lunes y viernes de 9:00 a 12:30 horas"
+   "es": "Consulta presencial: de lunes y viernes de 9:00 a 12:30 horas",
+   "en": "Consulta presencial: de lunes y viernes de 9:00 a 12:30 horas"
   },
   "bookingUrl": null,
   "website": null,
@@ -2451,7 +2571,8 @@
   "email": null,
   "hours": {
    "ca": "martes, miércoles y jueves de 8:30 a 10:00 h y de 12:30 a 14:30 horas",
-   "es": "martes, miércoles y jueves de 8:30 a 10:00 h y de 12:30 a 14:30 horas"
+   "es": "martes, miércoles y jueves de 8:30 a 10:00 h y de 12:30 a 14:30 horas",
+   "en": "martes, miércoles y jueves de 8:30 a 10:00 h y de 12:30 a 14:30 horas"
   },
   "bookingUrl": null,
   "website": null,
@@ -2474,7 +2595,8 @@
   "email": "comunicaciones_sanidad.acoruna@correo.gob.es",
   "hours": {
    "ca": "de 9:00 h a 14:00 h",
-   "es": "de 9:00 h a 14:00 h"
+   "es": "de 9:00 h a 14:00 h",
+   "en": "de 9:00 h a 14:00 h"
   },
   "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
   "website": null,
@@ -2697,7 +2819,8 @@
   "email": "medico.pontevedra@correo.gob.es",
   "hours": {
    "ca": "de 9:00 h a 14:00 h",
-   "es": "de 9:00 h a 14:00 h"
+   "es": "de 9:00 h a 14:00 h",
+   "en": "de 9:00 h a 14:00 h"
   },
   "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
   "website": null,
@@ -2761,14 +2884,16 @@
   "email": "inspeccionsanidad.illesbalears@correo.gob.es",
   "hours": {
    "ca": "de 9:00 h a 14:00 h",
-   "es": "de 9:00 h a 14:00 h"
+   "es": "de 9:00 h a 14:00 h",
+   "en": "de 9:00 h a 14:00 h"
   },
   "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
   "website": null,
   "fee": null,
   "notes": {
    "ca": "La cita online sólo está disponible para el CVI de Palma de Mallorca. Las citas para los CVI de Menorca e Ibiza sólo se pueden solicitar por teléfono.",
-   "es": "La cita online sólo está disponible para el CVI de Palma de Mallorca. Las citas para los CVI de Menorca e Ibiza sólo se pueden solicitar por teléfono."
+   "es": "La cita online sólo está disponible para el CVI de Palma de Mallorca. Las citas para los CVI de Menorca e Ibiza sólo se pueden solicitar por teléfono.",
+   "en": "La cita online sólo está disponible para el CVI de Palma de Mallorca. Las citas para los CVI de Menorca e Ibiza sólo se pueden solicitar por teléfono."
   },
   "yellowFever": null,
   "checked": null
@@ -2827,7 +2952,8 @@
   "email": "cvi.larioja@correo.gob.es",
   "hours": {
    "ca": "de 9:00 h a 14:00 h",
-   "es": "de 9:00 h a 14:00 h"
+   "es": "de 9:00 h a 14:00 h",
+   "en": "de 9:00 h a 14:00 h"
   },
   "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
   "website": null,
@@ -2850,7 +2976,8 @@
   "email": "cvi.bizkaia@correo.gob.es",
   "hours": {
    "ca": "de 9:00 h a 14:00 h",
-   "es": "de 9:00 h a 14:00 h"
+   "es": "de 9:00 h a 14:00 h",
+   "en": "de 9:00 h a 14:00 h"
   },
   "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
   "website": null,
@@ -2878,7 +3005,8 @@
   "fee": null,
   "notes": {
    "ca": "Horario de atención al público: de 9:00 h a 14:00 horas. El CVI de San Sebastián permanecerá cerrado desde el 23/11/2026 hasta el 04/12/2026, ambos inclusive.",
-   "es": "Horario de atención al público: de 9:00 h a 14:00 horas. El CVI de San Sebastián permanecerá cerrado desde el 23/11/2026 hasta el 04/12/2026, ambos inclusive."
+   "es": "Horario de atención al público: de 9:00 h a 14:00 horas. El CVI de San Sebastián permanecerá cerrado desde el 23/11/2026 hasta el 04/12/2026, ambos inclusive.",
+   "en": "Horario de atención al público: de 9:00 h a 14:00 horas. El CVI de San Sebastián permanecerá cerrado desde el 23/11/2026 hasta el 04/12/2026, ambos inclusive."
   },
   "yellowFever": null,
   "checked": null
@@ -2897,7 +3025,8 @@
   "email": "cvi.alava@correo.gob.es",
   "hours": {
    "ca": "de 9:00 h a 14:00 h. telefónica y presencial: de 9:00 a 14:00 h",
-   "es": "de 9:00 h a 14:00 h. telefónica y presencial: de 9:00 a 14:00 h"
+   "es": "de 9:00 h a 14:00 h. telefónica y presencial: de 9:00 a 14:00 h",
+   "en": "de 9:00 h a 14:00 h. telefónica y presencial: de 9:00 a 14:00 h"
   },
   "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
   "website": null,
@@ -2920,7 +3049,8 @@
   "email": "sanidad_gijon.asturias@correo.gob.es",
   "hours": {
    "ca": "de 9:00 h a 14:00 h",
-   "es": "de 9:00 h a 14:00 h"
+   "es": "de 9:00 h a 14:00 h",
+   "en": "de 9:00 h a 14:00 h"
   },
   "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
   "website": null,
@@ -2943,7 +3073,8 @@
   "email": "admon_sanidad.murcia@correo.gob.es",
   "hours": {
    "ca": "de 9:00 h a 14:00 h",
-   "es": "de 9:00 h a 14:00 h"
+   "es": "de 9:00 h a 14:00 h",
+   "en": "de 9:00 h a 14:00 h"
   },
   "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
   "website": null,
@@ -2966,7 +3097,8 @@
   "email": "admon_sanidad.cartagena@correo.gob.es",
   "hours": {
    "ca": "de 9:00 h a 14:00 h",
-   "es": "de 9:00 h a 14:00 h"
+   "es": "de 9:00 h a 14:00 h",
+   "en": "de 9:00 h a 14:00 h"
   },
   "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
   "website": null,
@@ -2989,7 +3121,8 @@
   "email": "comunicaciones_sanidad.ceuta@correo.gob.es",
   "hours": {
    "ca": "de 9:00 h a 14:00 h",
-   "es": "de 9:00 h a 14:00 h"
+   "es": "de 9:00 h a 14:00 h",
+   "en": "de 9:00 h a 14:00 h"
   },
   "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
   "website": null,
@@ -3012,7 +3145,8 @@
   "email": "vacui.sanidad.melilla@correo.gob.es",
   "hours": {
    "ca": "de 9:00 h a 14:00 h",
-   "es": "de 9:00 h a 14:00 h"
+   "es": "de 9:00 h a 14:00 h",
+   "en": "de 9:00 h a 14:00 h"
   },
   "bookingUrl": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
   "website": null,

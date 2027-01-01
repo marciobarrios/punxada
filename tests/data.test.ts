@@ -2,6 +2,7 @@ import { existsSync, readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import ca from "../messages/ca.json";
+import en from "../messages/en.json";
 import es from "../messages/es.json";
 import centresJson from "@/data/centres.json";
 import countriesJson from "@/data/index.json";
@@ -24,11 +25,14 @@ function flatten(tree: Tree, prefix = ""): Array<[string, string]> {
 const placeholders = (text: string) => [...text.matchAll(/\{(\w+)[},]/g)].map((match) => match[1]).toSorted();
 
 describe("messages", () => {
-  it("say the same things in both languages, with the same values", () => {
-    const spanish = new Map(flatten(es));
-    expect([...spanish.keys()]).toEqual(flatten(ca).map(([key]) => key));
+  it.each([
+    ["es", es],
+    ["en", en],
+  ])("say the same things in %s as in Catalan, with the same values", (_, messages) => {
+    const translated = new Map(flatten(messages));
+    expect([...translated.keys()]).toEqual(flatten(ca).map(([key]) => key));
     for (const [key, text] of flatten(ca)) {
-      expect(placeholders(spanish.get(key) ?? ""), key).toEqual(placeholders(text));
+      expect(placeholders(translated.get(key) ?? ""), key).toEqual(placeholders(text));
     }
   });
 });
@@ -41,7 +45,7 @@ describe("countries", () => {
       expect(existsSync(path.join(DATA, `countries/${iso}.json`)), iso).toBe(true);
       expect(shapes.has(iso), iso).toBe(true);
     }
-    for (const locale of ["ca", "es"] as const) {
+    for (const locale of ["ca", "es", "en"] as const) {
       expect(new Set(countries.map(({ slug }) => slug[locale])).size).toBe(countries.length);
     }
   });
